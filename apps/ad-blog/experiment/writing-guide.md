@@ -256,6 +256,7 @@ tags:
 - 역링크는 링크할 문단에 내용이 이어지는 1문장을 더해서 넣음 (목록 끝에 "Related" 링크만 붙이지 않음). 이 정도 추가는 `updatedAt`을 바꾸지 않음
 - 한 문단의 내부 링크는 4개까지. 이미 4개인 문단에는 역링크를 더하지 않고, 내용이 이어지는 다른 절에 넣거나 같은 주제끼리 새 문단으로 나눔 (2026-11-05: 색인된 같은 클러스터 글이 적어 `gemini-gems-to-skills`의 한 문단에 역링크가 12개·373단어로 쌓였던 사례. 세션 80에서 문장·링크는 그대로 두고 3문단으로 나눔)
 - 허브 글: 같은 클러스터 상시 글이 3편 쌓이면 허브 글(`Best Free {분야} Tools` 등)을 만들어 개별 글을 모두 연결하고, 새 측정이 생길 때마다 갱신 ([traffic-playbook.md](traffic-playbook.md) 3번)
+  - 허브 갱신은 요약 표 행만 더하지 않고 개수가 들어간 곳(설명·첫 두 문단·요약 표 위 문장·작업별 그림·How we tested 시험 파일 목록·상황별 추천)을 함께 고침. 새 상시 글을 발행하는 일반 세션이 표 행만 넣고 다음 개선 세션이 나머지를 맞춤 (2026-11-28 세션 106: `free-image-converter-photo-tools`가 표에는 11개 작업, 설명·첫 문단·그림에는 9개로 2주 가까이 어긋나 있었음)
 - 점검: `python3 -I apps/ad-blog/experiment/tools/link_audit.py --only-problems`
 - 앵커 텍스트: 링크 대상이 드러나게 씀 (`our test of 8 offline transcription models`). "click here"·"this article"·"read more" 금지, 링크를 연달아 붙이지 않음
 - 외부 링크: 1차 출처 위주. 경쟁 블로그·제휴 링크 금지

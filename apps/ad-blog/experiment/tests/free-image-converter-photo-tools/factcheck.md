@@ -3,7 +3,7 @@
 - 검증 유형 (가설 H3): **검증형** — 허브. XnConvert·ExifCleaner·웹 도구를 직접 실행한 측정 결과(How we tested)
 - 주 검색어 (가설 H6): `free image converter` — 브리프 주 검색어
 
-## 브리프 (2026-10-26 KST 12시 개선 세션, 허브)
+## 작성 전 브리프 (2026-10-26 KST 12시 개선 세션, 허브)
 
 | 항목 | 내용 |
 | --- | --- |
@@ -67,3 +67,16 @@
 - **CloudConvert 무료 한도 표기 정정**: 요금 페이지 표가 무료 플랜을 'Conversion Credits 10 / day', 'Daily reset'으로 적고 "conversions consume at least one credit, with additional credits charged for every extra minute"라고 설명 → '10 conversions a day' 두 곳을 '10 conversion credits a day, at least one per conversion'으로 (`source-cloudconvert-pricing-2026-11-13.txt`. 같은 페이지 아래 "Start free with 10 conversions per day" 문구도 있음)
 - 도구 수: 기존 14개(XnConvert·GIMP·CloudConvert·ezgif·iLoveIMG·remove.bg·removal.ai·Pixlr·ExifCleaner·ExifRemove·Jimpl·Verexif·IMGonline·HandBrake) + 123apps·Storrito·LosslessCut·VLC = 18개
 - 측정값은 두 영상 글의 결과·사실 확인표 그대로 (HandBrake·CloudConvert·123apps·VLC 기본 프로필 모두 재인코딩, VLC H.264+MP3 프로필 MP2 소리·Chromium 153 무음, HandBrake Fast 1080p30 1,440프레임 24 fps·날짜 교체·위치 삭제)
+
+## 2026-11-28 갱신 (세션 106 개선 세션, 허브 갱신)
+
+- 바꾼 것: 영상 시험 2건(`rotate-video-without-losing-quality` 11-22, `remove-audio-from-video` 11-24)을 허브 전체에 반영 — 요약 표 두 행은 각 글 발행 때 이미 들어가 있었지만 설명·첫 두 문단·요약 표 위 문장·작업별 추천 그림이 '9개 작업'으로 남아 있었음. 설명(23개 도구·11개 작업, 159자), 첫 문단(LosslessCut 회전·소리 빼기 + 'and … and' 겹친 문장 정리), 둘째 문단(11개 시험 10-15 ~ 11-24), 요약 표 위 문장(앱 8/11, 소리 빼기는 ezgif도 같음), How we tested(LosslessCut 3.69.0·3.70.0, 회전·소리 빼기 시험 파일 항목), **새 절 2개**('Best free way to rotate a video without losing quality: LosslessCut', 'Best free way to remove audio from a video: LosslessCut or ezgif'), 앱·웹 표 ezgif 행(Local processing), '어떤 도구를 설치할까' 영상 줄, 작업별 추천 그림 9 → 11칸(`charts.py` 4×3, `--picks-only`로 이 그림만 다시 그림). `updatedAt` 2026-11-28T18:00Z (RSS 피드 맨 앞·sitemap lastmod — 허브는 11-28 회차 URL is unknown)
+- 도구 수: 22개 + Cloudinary = **23개** (회전 시험 5개 LosslessCut·HandBrake·ezgif·123apps·VLC는 이미 셈. 소리 빼기 시험 6개 중 새 도구는 Cloudinary뿐. Clideo는 다운로드 403으로 결과 파일을 못 봐 'Other tools we looked at'이라 세지 않음)
+- 작업 수 11, 앱이 추천인 작업 8(HEIC·WebP·100 KB·메타데이터·Discord·iPhone 영상·회전·소리 빼기), 웹 3(배경·자르기·업스케일)
+
+| 주장 | 출처 | 확인 |
+| --- | --- | --- |
+| 회전: LosslessCut 3.70.0 720/720 프레임 동일·같은 크기(26,264,855 바이트)·날짜·위치 유지, HandBrake·ezgif·123apps·VLC 재인코딩, ezgif Copy original도 재인코딩(42.2 dB), HandBrake 42.3 dB, VLC Convert/Save 사본은 VLC 정상·Chromium 좌우 반전·Firefox 옆으로 | `rotate-video-without-losing-quality.mdx` 결과 표·VLC 절, `tests/rotate-video-without-losing-quality/` | 2026-11-22 측정 (글 본문 그대로) |
+| 소리 빼기: LosslessCut 3.70.0·ezgif Mute video 720/720 동일, 2.85% 작아짐, LosslessCut 날짜·위치 유지·ezgif 날짜 태그 삭제, Local processing도 같은 결과·업로드 요청 없음, HandBrake·Cloudinary·123apps·VLC 기본 프로필 49~75% 작아짐(재인코딩), 123apps 세로 영상 1728×720 | `remove-audio-from-video.mdx` 결과 표·ezgif 절·123apps 절, `tests/remove-audio-from-video/` | 2026-11-24 측정 |
+| ezgif 영상 도구: 최대 200MB, 업로드 1시간 뒤 삭제, Local processing(브라우저에서 처리) — Mute video·Rotate video 모두 | https://ezgif.com/mute-video, https://ezgif.com/rotate-video (이번 세션 Chromium, `source-ezgif-mute-video-2026-11-28.txt`·`source-ezgif-rotate-video-2026-11-28.txt`) | "Max file size: 200MB. All uploaded files are automatically deleted 1 hour after upload.", "When local processing is enabled, files are processed in browser without uploading to a server." 회전 도구의 Local processing은 시험하지 않아 표에는 Mute video만 씀 |
+| LosslessCut 무료·오픈 소스, Windows 10·11, macOS 13+, Linux, 최신 3.70.2(2026-10-28) | https://losslesscut.app/ (`source-losslesscut-app-2026-11-28.txt`) | "Free and open source", "Latest version 3.70.2 (October 28, 2026)", "Windows 10 and 11, macOS 13 or newer, Linux". 시험 판 3.70.0은 How we tested에 그대로 |

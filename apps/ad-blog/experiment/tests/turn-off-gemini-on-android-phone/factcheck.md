@@ -63,3 +63,11 @@
 
 - 바꾼 것: 설명(157자, 'no longer shows a way back' → 'now says there's no way back'), 둘째 문단, 셋째 문단(재확인 날짜), 'Can you switch back' 절(첫 문장 답 'No, not on a phone or tablet' + 새 문장 인용, 11-05 → 11-21 변화, 14554984 문단 끝), 개인정보 절 History, 상황별 추천 1줄, FAQ 1줄, How we checked 재확인 줄, `updatedAt`. 그림: 도움말 캡처 그림을 새 절 기준으로 다시 그림(`gemini-android-help-page-missing-section.webp` 지우고 `gemini-android-no-switch-to-assistant.webp`), 상황별 카드 그림의 History·Assistant 카드 문구. 대표 이미지·단축키 표 그림 그대로
 - 쓰지 않은 것: Samsung 측면 버튼 안내가 새 주소(ANS10002033)로 옮겨진 것(extlink 이동 200) — 내용을 다시 확인하지 않아 링크는 그대로 둠, 다음 갱신 때
+
+## 2026-11-28 외부 링크 주소 교체 (세션 106 개선 세션)
+
+Samsung 측면 버튼 안내 ANS00084203 → ANS10002033 (주간 점검 11-22·11-29 `extlink_check.py` '다른 주소로 이동'). 본문 단계·`updatedAt` 그대로, How we checked 출처 줄에 새 주소 확인 날짜만 더함.
+
+| 주장 | 출처 | 확인 |
+| --- | --- | --- |
+| Long press 선택지 Digital assistant·Bixby·Power off menu | https://www.samsung.com/us/support/answer/ANS10002033/ (이번 세션 Chromium `source-samsung-ANS10002033-2026-11-28.txt`) | 392~395행 "The options for Long press include: Digital assistant / Bixby / Power off menu (alternatively, use the Quick settings panel or Bixby)", 379행 "Settings, then tap Advanced features, and then tap Side button" |

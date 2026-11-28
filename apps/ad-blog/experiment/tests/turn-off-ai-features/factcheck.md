@@ -65,3 +65,20 @@
 - 언어 파일 `locales/en-US.pak`(`../chrome-enhanced-autofill-gmail/pak_strings.py`): 리소스 7569 `AI innovations`, 7570 `AI in Chrome` 두 문구가 나란히 있음
 - 반영: 첫 문단·요약 표·"words also differ" 문단·Chrome 절(10개 중 3개 결과 1문장)·How we checked, 그래픽 2장(`charts.py`: 요약 그래픽 Chrome 설명 + Firefox 행 추가, 경로 그래픽 Chrome 상자 "AI innovations or AI in Chrome" + Firefox 행 추가. Firefox 경로는 `turn-off-ai-in-firefox` 세션 62 화면 확인 내용). `updatedAt` 2026-10-29
 - 함께 고친 글: `turn-off-gemini-in-gmail` 118행 경로 괄호에 "on some computers the AI innovations item is named AI in Chrome" (`updatedAt` 그대로). `turn-off-ai-in-chrome`은 검증 기록 V3(11-18 판정) 전이라 손대지 않음 → 판정 뒤 같은 문장 반영
+
+## 2026-11-28 Gemini History 개정 반영 (세션 106 개선 세션, 허브 갱신)
+
+주간 SEO 점검(11-22) 우선순위 1의 남은 글. V9(색인 요청) 판정이 11-26에 끝나 허브를 고칠 수 있게 됨. 한 가지 변경(Gemini 절 정확성 갱신)이고 노출이 없어(Discovered) `--compare` 대상 아님 → 검증 기록 없음.
+
+| 주장 | 출처 (이번 세션 Chromium 렌더링, `source-*-2026-11-28.txt`) | 확인 |
+| --- | --- | --- |
+| 웹 경로 **Settings > History**, **On > Turn off** 또는 **Turn off and delete history** | https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop (`source-gemini-13278892-desktop-2026-11-28.txt`) | "At the bottom, click Settings   History .", "Near the top, click On  Turn off or Turn off and delete history." (11-22 사본과 본문 동일, 주소 줄만 다름) |
+| History를 꺼도 약 2개월 보관 | 같은 쪽 | "Even when History is off, your conversations will be saved with your account for around two months …" |
+| History가 꺼지면 쓸 수 있는 앱: Device assistance·Gemini Notebook·Messages·Phone·WhatsApp | 같은 쪽 'When History is off' | 다섯 줄 그대로 |
+| 연결 해제 경로 Customize > Connectors > More options > Disconnect | https://support.google.com/gemini/answer/13695044?hl=en (`source-gemini-13695044-2026-11-28.txt`) | "On the sidebar, click Customize", "At the top, click Connectors.", "To disconnect an app, click More options   Disconnect ." |
+| 연결 앱 목록 **97개**(11-28), 10월 83개 | https://support.google.com/gemini/table/17434654?hl=en (curl 원문 → `../gemini-connected-apps/parse_apps.py` → `connected-apps-2026-11-28.json`) | 97행. 11-19(90행) 대비 새 7개 Albertsons·Any.do·GoDaddy·Google Analytics·Safeway·Shaw's·Target, 빠진 앱 0. 10-23 83행은 `../gemini-connected-apps/connected-apps-2026-10-23.json` |
+| 새 History 설정·"rolling out … in the coming weeks"(11-16 발표) → 옛 이름 Keep Activity가 남은 계정 1문장 | https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/ (`source-blog-google-2026-11-16-updated-controls-2026-11-28.txt`) | "if you turn your new History setting off, future chats will be saved for around two months", "We'll start rolling out these changes globally in the Gemini app in the coming weeks." |
+| 휴대폰·태블릿은 Google Assistant로 돌아갈 수 없음 | https://support.google.com/gemini/answer/16938321?hl=en (`source-gemini-16938321-2026-11-28.txt`) | 이번 사본 73행 "You can no longer switch to Google Assistant on phones and tablets."(11-22 사본과 같은 줄). 기본 비서 None 경로는 57~58행 |
+
+- 바꾼 곳: Connected Apps 절 둘째 문단(Gemini Apps Activity·Keep Activity → Gemini History, 끄는 경로·2개월·남는 앱, 새 문단으로 97개 목록), Android 절 끝 문장, 'What turning off AI doesn't do'의 Gemini 줄, How we checked 11-28 줄. `updatedAt` 2026-11-28T18:00Z
+- 그대로 둔 것: 요약 표·그래픽 2장(Customize > Connectors > Disconnect 경로는 그대로 맞음), Gems → skills 문장(V8 12-03 판정 대상 글 링크만)

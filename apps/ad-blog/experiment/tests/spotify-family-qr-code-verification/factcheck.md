@@ -59,3 +59,11 @@
   - 사실 재확인: 2026-10-25 support.spotify.com/us/article/family-address-verification/ 다시 받음(curl 200) — "Plan members have 7 days to complete the QR code scan", "can’t join a different Family or Duo plan for 12 months", 대면 스캔 문장이 10-19 원문과 같음. 본문 변경 없음
 - 2026-11-26 (개선 세션 105, V4 `판단 불가`로 닫은 뒤 link_audit '칼럼 → 상시 글' 1건 해결): 마지막 문단에 같은 클러스터 상시 글 `iphone-duo-sold-out`으로 1문장 링크 추가 (`updatedAt` 그대로, 역링크 1문장이라 검증 기록 대상 아님)
   - "AppleCare One Family costs $49.99 a month for every eligible device of up to six people in one Family Sharing group" → https://www.apple.com/applecare/ Chromium 렌더링 2026-11-25T17:29 UTC ([source](source-apple-applecare-2026-11-26.txt)): "All your family’s eligible products for $49.99/mo. until cancelled.", "Cover devices for up to six people in your Family Sharing group, including yourself"
+
+## 2026-11-28 외부 링크 주소 교체 (세션 106 개선 세션)
+
+V4가 11-26 `판단 불가`로 닫혀 미뤘던 약관 주소를 고침. 본문 문장·`updatedAt` 그대로.
+
+| 주장 | 출처 | 확인 |
+| --- | --- | --- |
+| 가족·Duo 요금제는 "family members residing at the same address", 주소 재확인 요청, 자격 미달 시 이용 중지 | https://www.spotify.com/us/legal/paid-subscription-terms/ (옛 주소 `premium-family-terms/`가 이리로 리디렉트, `extlink_check.py` 11-29. 이번 세션 Chromium `source-spotify-paid-subscription-terms-2026-11-28.txt`) | 87행 "must be family members residing at the same address", 97행 "re-verification of your home address", 91행 "terminate or suspend access … if you fail to meet the eligibility criteria" |

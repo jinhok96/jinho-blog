@@ -2,6 +2,109 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-11-29 · 주간 SEO 점검
+
+점검 시각: 2026-11-29 02:25 KST (일요일 개선 세션이 먼저 하는 점검). 기준 `origin/main` a707e77. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(11-22 ~ 11-28) `main`에 머지된 글·코드 — 새 글 2(`rotate-video-without-losing-quality`·`remove-audio-from-video`), 수정 3(`windows-10-esu-extended` 전환·`google-gmail-photos-ads` History 개정·`spotify-family-qr-code-verification` 역링크), 세션 102의 Gemini 2편, 대시보드 지표 커밋. 데이터: `weekly_checks.py`(link_audit·stale_check·dup_check·extlink·app_versions·source_diff, 모두 종료 코드 0, source_diff 394초) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검 스크립트(스크래치패드 `audit/tech.py`·`onpage.py`·`top10.py`) + `gsc_report.py --no-inspect`. searchfit-seo 스킬은 이번 세션에 없음 → 저장소 `seo-audit`(기술·On-Page)·`ai-seo`(인용 구조) 체크리스트로 같은 항목을 봄. 우리 규칙과 다른 스킬 조언(FAQ·HowTo 스키마, llms.txt·pricing.md, 답 블록 길이 목표)은 적용하지 않음.
+
+**문제 (심각도별)**
+
+- 치명: 없음
+- 높음
+  - **색인 정체 계속**: 색인 18/60(30%), 이전 회차 뒤 새 크롤링 없음(가장 최근 크롤링 11-22 18:06 UTC). 이 회차 Discovered 20 · URL is unknown 21(24 → 20, 17 → 21 — 허브 `free-image-converter-photo-tools`처럼 Discovered → unknown으로 흔들리는 응답, 세션 104·105 해석과 같음). sitemap은 11-27 18:42, rss는 11-26 22:26에 다시 받아 감(약 2일 간격 유지). 허브 5편 중 3편(`best-free-pdf-tools`·`free-image-converter-photo-tools`·`turn-off-ai-features`) 크롤링 기록 없음
+  - **1차 출처 개정 2건 (source_diff)**: ① Apple [Siri, Dictation & Privacy](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)가 크게 바뀜(+56 −24) — 'Siri AI'·Private Cloud Compute 처리, Siri 요청 사용 데이터·Search 질의 저장과 **Help Apple Improve Search** 끄기, 'Improve Siri & Apple Intelligence' 옵트인, 회전하는 기기 식별자. 영향 글 `/posts/siri-history-on-iphone`·`/posts/ios-27-2-siri-ai-memory`(Siri 기록·삭제 안내) ② Gemini Apps Privacy Hub 11-24판: "**By default**, your Gemini Apps chats are not being used to show you ads" + Search의 Personal Intelligence에 Gemini chats를 연결하면(coming soon) 그 데이터가 광고에 쓰일 수 있다는 새 문단 → `/posts/google-gmail-photos-ads`(광고 절). 같은 diff: Gemini 도움말 14620100에 AI Pro·Ultra의 **AI credits** 구매 문단
+  - **Gemini Connected Apps 표 90 → 97개** (11-19 → 11-28, 새 7개 Albertsons·Any.do·GoDaddy·Google Analytics·Safeway·Shaw's·Target, 빠진 앱 0): `/posts/gemini-connected-apps`의 '90개' 집계·그림이 낡음 (허브 `turn-off-ai-features`는 이번 세션에 97로 고침)
+- 보통
+  - **주간 검색 클릭**: 확정 주 5 → 5 → 5 → 4 → 2 → 2, 11-23~29 주(미확정) 클릭 4·노출 444 — 노출이 직전 확정 주(176)의 2.5배로 늘어 조건 ③이 11-30 확정 뒤 1주가 될 가능성. 28일 노출 983(11-22) → 1,088
+  - **허브 숫자 어긋남**: `/posts/free-image-converter-photo-tools` 요약 표는 11개 작업인데 설명·첫 문단·작업별 그림이 9개(새 글 2편이 표 행만 넣음) → 이번 세션에 고침, writing-guide 링크 절에 규칙 1줄
+  - **낡은 미래형·지난 날짜 문장**(stale_check 36문장 중 고칠 것): `/posts/chrome-autofill-settings` "Chrome 158 reaches the stable channel on November 17 … we'll recheck"(Chrome 158.0.8127.88이 현재 안정판) · `/posts/turn-off-copilot-in-edge` "Edge 158 in the week of November 19"(Edge 158.0.4370.45 나옴) · `/posts/gemini-gems-to-skills` "by mid-November"(V8 12-03 뒤) · `/posts/pixel-watch-safety-signal-ending` "by mid-November"(콘텐츠 정리 7번 12-12 뒤) · `/posts/chrome-http-warning-default` "this week's"(칼럼)
+  - **앱·브라우저 새 판 11개 앱**(app_versions): Chrome 158(5편)·Edge 158·Firefox 161.0(3편)·Brave 1.100.59(2편)·GIMP 3.2.8(5편)·LibreOffice 26.8.3(3편)·PDFsam 6.0.11·Sejda 7.10.2(4편)·HandBrake 1.11.2·NAPS2 8.6.1·ExifCleaner 4.8.0. LosslessCut 최신판 3.70.2(10-28, 사이트) — 시험 판 3.70.0
+  - **외부 링크 이동 28**(깨짐 0): 문서 이전 성격은 Spotify 가족 약관 → Paid Subscription Terms, Samsung ANS00084203 → ANS10002033 → **이번 세션에 고침**. 나머지는 Apple `guide/…/{ID}`·Microsoft `help/{KB}` 짧은 주소·로그인 리디렉트라 규칙대로 유지. 확인 불가 50개(GitHub·Meta·Discord 등, 기존과 같음)
+  - **10위 안 검색어**(28일 평균 순위, 검색어×페이지): 15개(7일 전 창 10-24~11-21 22개). 빠진 것 대부분은 Spotify 뉴스 검색어(창에서 발행 직후 기간이 빠짐)와 `image-to-text-offline-free` 1회 노출 검색어. 새로 든 것: 홈(`/`)에 긴 질문형 검색어(`how can i convert photos scaned at 48 bits to 24 bits or lower?` 노출 28·6.3위 등 4개 — AI 검색이 만든 듯한 문장형, 클릭 0), `/posts/microsoft-end-of-support-dates`의 `25h2 support end date`·`office 2027` 10위. 8~20위: `offline ai assistant for pc free download` 10.6위·17회(`free-offline-ai-tools`), `office 2026 release date` 17.3위·6회, `optguideondevicemodel` 14.2위·6회(`turn-off-ai-in-chrome`). 11-22 점검(19개, 공개 검색어 기준)과 기준이 달라 직접 비교 불가
+  - 같은 문장 반복(dup_check): 2편 이상 반복 문장 10개(11-22와 같음), 글별 겹침 최대 `merge-pdf-files-free` 11.5%. 새 글 쌍 `remove-audio-from-video` ↔ `rotate-video-without-losing-quality` 1.4%(같은 시험 파일·방법 설명)
+
+**통과한 항목**
+
+- robots.txt 200(`Allow: /` + sitemap 위치). sitemap.xml `<loc>` **68 = 글 60 + 고정 페이지·홈·카테고리 8**, 저장소 글과 차이 0, `lastmod` 최신 2026-11-25T19:10Z
+- sitemap URL 68개 모두 200 · 자기 참조 canonical · noindex 없음 · h1 1개
+- `vercel.json` 리디렉트 11개 모두 308 한 번에 대상 글 200. `http://` → 308 → `https://`, `www` → 308 → 루트, 끝 슬래시 → 308. RSS 20개(최근 변경순)
+- 지난 7일 새 글·수정 글 5편 라이브 HTML: 제목(접미사 뺀) 46~69자(69자는 피드형 칼럼 Spotify, 75자 안)·꼬리표 없음, 설명 154~158자, h1 1개, BlogPosting·BreadcrumbList JSON-LD, og:image, alt 없는 이미지는 관련 글 카드 3개뿐, `<pre>` 0. 새 글 2편 `extlink_check.py --slug` 깨짐·이동 0
+- `link_audit.py`: 문제 없음 (받는 링크 2개 미만 0, 모든 클러스터 허브 있음)
+- AI 답변 인용(`ai-seo` Step 3): 새 글 2편 첫 문단이 답('change its rotation setting instead of re-encoding', 'use a tool that deletes the audio track and copies the video'), 소제목이 질문형('Does removing audio from a video lower its quality?')이고 첫 문장이 답, 측정값에 도구·판·날짜·표본(720프레임) 포함, 결과 비교 표 있음. 이번 세션 허브 새 절 2개도 같은 기준
+
+**목표 지표 현재값** (`session_report.py`, 2026-10-31 ~ 11-28)
+
+| 지표 | 현재 (11-29) | 목표 (11-30) | 11-22 점검 대비 |
+| --- | --- | --- | --- |
+| 색인율 | 18/60 (30%) | 80% 이상 | 17/58 (29%) → 18/60 |
+| 28일 노출 | 1,088 (클릭 13, CTR 1.2%, 평균 29.4위) | 2,000 | 983 → 1,088 |
+| 10위 안 검색어 수 | 15개 (검색어×페이지) | 40개 | 19개(공개 검색어) → 15개, 기준 다름 |
+| 허브가 있는 클러스터 (상시 글 3편 이상) | 5/5 | 전부 | 5/5 그대로 |
+| 받는 링크 2개 미만 글 | 0편 | 0편 | 0 → 0 |
+
+**다음 개선 세션 할 일 (우선순위)**
+
+1. **Apple Siri 개인정보 페이지 개정 반영** (정확성): `siri-history-on-iphone`(상시 글 — Siri AI·Private Cloud Compute·Help Apple Improve Search 끄기·Improve Siri & Apple Intelligence 옵트인을 글의 기록·삭제 안내와 대조) → `ios-27-2-siri-ai-memory`(칼럼, 문맥 확인). `source_diff.cjs --slug … --save`로 새 사본
+2. **Gemini 후속 2편**: `gemini-connected-apps` 97개 집계·그림(`parse_apps.py`·`charts.py` 다시 실행, 새 7개 지역·나이 조건) / `google-gmail-photos-ads` Privacy Hub 11-24판 광고 문단('By default'·Gemini chats 연결 시 광고 사용 가능). 이어서 `chrome-autofill-settings`(Chrome 158 실행 재확인 + Gemini History 3곳 + 조건 그림), `gemini-gems-to-skills`는 V8(12-03) 판정에 맞춰
+3. **V1~V3가 닫힌 글 대표 이미지 + Chrome 158 재확인**: `turn-off-ai-in-chrome`(대표 이미지 + Chrome 158 메뉴·정책 + AI Mode 절 — `optguideondevicemodel` 14.2위) 먼저, 같은 세션에 `turn-off-copilot-in-edge` Edge 158 재확인(지난 'Edge 158' 문장)
+
+**사용자가 할 일**
+
+- 없음 (색인 요청은 2026-11-05 결정대로 올리지 않음. AdSense 재신청 조건 미충족: 운영 49일·색인율 30%·주간 클릭 증가 0주)
+
+## 2026-11-29 · 세션 106 (정기 실행, 개선 세션): 주간 SEO 점검 + 허브 2편 갱신(`free-image-converter-photo-tools` 회전·소리 빼기 반영 9 → 11개 작업, `turn-off-ai-features` Gemini History 개정·연결 앱 97개) + 옮겨진 외부 링크 2곳
+
+세션 시각: 2026-11-29 02:15 KST(일) → `session_start.py` 판정 개선 세션(주간 SEO 점검 먼저, 이번 주 새 글 2/2편). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-zavhxp` = `origin/main` a707e77. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-11-28T17:16:02Z, batch 26건 성공·버전 `versions-after.json`과 일치, DB 문서 830개, 별도 커밋). `pnpm install --frozen-lockfile` 뒤 점검(첫 `next build` SecurityFatalError 재실행 통과, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 되돌림). 차트용 `/tmp/charts` 가상환경(matplotlib·Pillow·numpy) 새로 만듦.
+
+**지표 (`daily_metrics.py` 회차 2026-11-28T17:16:02Z, 2026-10-31 ~ 2026-11-28, 이전 회차 2026-11-27T17:15:44Z 대비)**
+
+- 노출 1,031 → **1,088**, 클릭 11 → **13**, CTR 1.2%, 평균 순위 29.4 → 29.4 (글별 노출 상위 8: `turn-off-ai-in-chrome` 169·34.2위·클릭 3 / `free-offline-ai-tools` 165·25.1위·클릭 6 / `microsoft-end-of-support-dates` 129·17.0위·클릭 1 / `jpg-to-pdf-free` 80·58.3위 / `merge-pdf-files-free` 78·57.5위 / `windows-11-24h2-end-of-support` 78·60.4위 / `image-to-text-offline-free` 37·26.3위 / `convert-publisher-file-to-pdf` 30·27.8위·클릭 1. 지운 URL `free-offline-text-to-speech` 46·11.4위 / `convert-heic-to-jpg` 1·1.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 · 11-23~29 **4** (미확정, 노출 **444**)
+- sitemap 마지막 다운로드: `rss.xml` 11-26 22:26, `sitemap.xml` 11-25 20:20 → **11-27 18:42** UTC
+- URL 검사: 색인 18/60 → 18/60, Crawled - currently not indexed 1 → 1 · Discovered 24 → **20** · URL is unknown 17 → **21**, 미색인 42편 중 Google이 본 링크가 있는 글 34 → 34. 가장 최근 크롤링(색인 페이지) 11-22 18:06 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (5편, `hub: true`): `best-free-pdf-tools` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음 / `free-image-converter-photo-tools` Discovered → **URL is unknown**·크롤링 기록 없음 / `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `microsoft-end-of-support-dates` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-22 00:35 UTC / `turn-off-ai-features` Discovered(sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-11-29 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V8 12-03 · V10 12-24
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 49일/92일(2027-01-11) · 색인율 30%(18/60, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 10-19~10-25 5 → 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2) → 미충족
+
+**해석**
+
+- 28일 노출 1,031 → 1,088·클릭 11 → 13. **11-23~29 주(미확정) 노출 444**는 직전 확정 주 176의 2.5배이고 클릭도 4로 이미 직전 주(2)보다 많음 → 11-30 확정 뒤 AdSense 조건 ③이 처음으로 1주가 될 수 있음(확정 데이터로 다음 세션에 확인). 노출 증가는 `turn-off-ai-in-chrome`·`free-offline-ai-tools`·`microsoft-end-of-support-dates`(129, 17.0위)에서 나옴
+- 이전 회차 뒤 새 크롤링 없음(7일째). URL is unknown 17 → 21·Discovered 24 → 20은 회차마다 흔들리는 응답(허브 `free-image-converter-photo-tools` Discovered → unknown). `windows-10-esu-extended`(V10)는 아직 `Crawled - currently not indexed` 그대로
+- 판단 시점이 지난 검증 기록 없음 → 판정 없음. V8 12-03 · V10 12-24
+
+**고른 작업**: 0 콘텐츠 정리 — 7번은 모두 12월 일정 뒤(가장 이른 remove.bg 12-01), 색인됐다가 빠진 새 글 없음 → 처리할 항목 없음. 방금 쓴 주간 점검과 세션 105 '다음 할 일' 1순위인 **허브 갱신 2편**(V9가 11-26에 닫혀 가능해짐, 개선 세션 3번)과, 판정 대기로 미뤘던 **옮겨진 외부 링크 2곳**(V4 닫힘, 주간 점검 보통 항목). `chrome-autofill-settings`(Chrome 158 실행 확인 + 조건 그림 다시 그리기)는 규모가 커서 다음 세션 우선순위 2로
+
+**한 일 (개선 세션, 쓴 스킬: `seo-audit` — 주간 점검 기술·On-Page(robots·sitemap·canonical·리디렉트·HTTPS, 새 글·수정 글 제목·설명·h1·JSON-LD·alt), 허브 새 절 On-Page(설명 159자, H2 설명형·기존 절과 같은 'Best free way to …' 틀, 그림 WebP·의미 있는 파일 이름·alt 갱신) / `copy-editing` — 새 문단 AI-Tell Check로 콜론 드러내기 1곳('was the one to avoid:')·이유를 몰아넣은 긴 문장 3곳 나눔(포인트 편집) / `ai-seo` — Step 3 추출 가능성 점검(새 글 2편·허브 새 절: 첫 문장이 답, 측정값에 도구·판·날짜·표본, 비교 표). searchfit-seo 스킬은 이번 세션에 없음)**
+
+| # | 순서 | 대상 | 바꾼 내용 | 검증 기록 |
+| --- | --- | --- | --- | --- |
+| 1 | 3 허브 갱신 (V9 대기 해제) | `free-image-converter-photo-tools` (URL is unknown) | 영상 시험 2건(회전 11-22·소리 빼기 11-24) 반영: 요약 표 두 행은 발행 때 이미 있었지만 설명·첫 두 문단·표 위 문장·그림이 '9개 작업'이었음 → 설명(23개 도구·11개 작업, 159자), 첫 문단(LosslessCut 회전·소리 빼기, 'and … and' 겹친 문장 정리), 둘째 문단(11개 시험 10-15 ~ 11-24), 앱 8/11·소리 빼기는 ezgif도 같음, How we tested(LosslessCut 3.69.0·3.70.0, 회전·소리 빼기 시험 파일), **새 절 2개**(회전: LosslessCut 720/720·ezgif Copy original도 재인코딩·VLC Convert/Save 사본 Chromium 좌우 반전 / 소리 빼기: LosslessCut·ezgif 720/720·2.85%·Local processing·123apps 세로 영상 1728×720), 앱·웹 표 ezgif 행, 상황별 추천 영상 줄, 작업별 추천 그림 9 → 11칸(`charts.py` 4×3). ezgif 두 쪽·LosslessCut 사이트 이번 세션 Chromium 재확인(최신 3.70.2). `updatedAt` 2026-11-28T18:00Z | - (허브 갱신, 노출 0이라 `--compare` 불가) |
+| 2 | 주간 점검(11-22) 우선순위 1 남은 허브 (정확성) | `turn-off-ai-features` (Discovered) | Gemini History 개정: Connected Apps 절의 Gemini Apps Activity·Keep Activity → **Gemini History**(옛 이름은 업데이트 전 계정 1문장), 끄는 경로 **Settings > History > Turn off / Turn off and delete history**, 꺼도 약 2개월 보관, 꺼지면 남는 앱 5개, **연결 앱 목록 97개(10월 83개)**를 새 문단으로. Android 절 끝 문장(휴대폰·태블릿은 Assistant로 못 돌아감), 'doesn't do'의 Gemini 줄, How we checked 11-28 줄. 1차 출처 4쪽(13278892·13695044·16938321·Google 블로그 11-16) Chromium + 연결 앱 표 curl → `parse_apps.py`(97행, 11-19 대비 새 7개·빠짐 0). 그림 2장 경로는 그대로 맞아 유지. `updatedAt` 2026-11-28T18:00Z | - (정확성 갱신) |
+| 3 | 주간 점검 보통 (외부 링크 이동) | `spotify-family-qr-code-verification`, `turn-off-gemini-on-android-phone` | Spotify 가족 약관 `premium-family-terms/` → `paid-subscription-terms/`(인용 문장 87·91·97행 그대로 확인, V4 닫혀 가능), Samsung 측면 버튼 안내 ANS00084203 → **ANS10002033**(Long press 선택지 3개 그대로, 본문·How we checked 2곳). 두 쪽 이번 세션 Chromium 사본. `updatedAt` 그대로 | - (링크 교체) |
+
+- 검증: `prepublish_check.py --slug turn-off-ai-features --build` **FAIL 0**(PASS 69·WARN 13 — 첫 `next build` SecurityFatalError 재실행 통과 / 제목 틀 비슷한 4편·태그 표기·slug 'features'·같은 문장 1개(Android 기본 비서 경로, 같은 클러스터 상시 글과 같은 메뉴 경로라 유지)·옛 출처 사본 머리말 7개는 기존). `--slug free-image-converter-photo-tools` 처음 FAIL 1(사실 확인표 맨 위 제목이 '브리프'라 '작성 전 브리프'를 못 찾음, 10-26 허브 → 제목만 고쳐) **FAIL 0**(WARN: 다른 글 이미지 3장 재사용·같은 문장 2개·옛 출처 머리말 — 모두 기존). 마지막 수정 뒤 lint·test·build 다시 통과(아래 배포 전). `extlink_check.py --slug` 4편 깨짐 0(남은 이동은 Apple 짧은 주소·로그인 리디렉트)
+- `link_audit.py --only-problems`: 0건 → 0건
+
+**알게 된 것**
+
+- **허브 숫자는 새 글 발행 때 표 행만 늘어 어긋남**: 일반 세션 103·104가 `free-image-converter-photo-tools` 요약 표에 행만 넣어, 설명·첫 문단·그림은 9개·표는 11개로 남아 있었음(검색 결과 설명에 '9 jobs'가 그대로 노출). → writing-guide 링크 절에 '허브 갱신 때 개수가 들어간 곳을 함께' 1줄
+- **Gemini 연결 앱 표는 1~2주 사이에도 늘어남**: 10-23 83 → 11-19 90 → 11-28 97(새 앱은 주로 미국 쇼핑·업무 앱). 글에는 개수를 날짜와 함께 쓰고, 집계 글(`gemini-connected-apps`)은 `parse_apps.py` 재실행으로 갱신
+- **ezgif는 도구마다 'Copy original' 결과가 다름**: 자르기(11-08)는 모든 프레임 그대로, 회전(11-22)은 같은 이름의 설정에도 재인코딩 → 허브에 두 결과를 나란히 씀. 회전 도구에도 이제 Local processing 상자가 있음(시험은 Mute video만)
+- 홈(`/`)에 AI 검색이 만든 듯한 긴 질문형 검색어 노출이 생김(28회·6.3위 등, 클릭 0) — 아직 해석하지 않고 다음 주간 점검에서 추이만 봄
+
+**다음 할 일**
+
+- **사용자: AdSense 재신청은 조건 충족 전까지 하지 않음** (현재 운영 49일·색인율 30%·주간 클릭 증가 0주 — 11-23~29 주 확정 뒤 1주가 될 수 있음). 그 밖의 사용자 할 일 없음
+- Claude(12-03 목 개선 세션): 위 주간 점검 우선순위 1~3 — **Siri 개인정보 페이지 개정**(`siri-history-on-iphone` → `ios-27-2-siri-ai-memory`), **Gemini 후속**(`gemini-connected-apps` 97개·`google-gmail-photos-ads` Privacy Hub 광고 문단·`chrome-autofill-settings` Chrome 158 + History), **V8 판정**(12-03, `--compare`는 확정 데이터 뒤 12-06 이후일 수 있음), V1~V3 닫힌 글 대표 이미지(`turn-off-ai-in-chrome` 먼저 + Chrome 158)·Edge 158 재확인
+- Claude: 11-23~29 주 확정 데이터로 AdSense 조건 ③ 확인(11-30 이후 회차). 갱신한 허브 2편의 `discoveredAt`·`crawledAt`를 다음 지표 블록에서 확인
+- Claude: `check-if-image-is-ai-generated` 색인됐는데 10-30 이후 노출 0 원인 찾기, `image-to-text-offline-free` 캡처 도구 문서 주소, `spotify-family-qr-code-verification` 대표 이미지(세션 105 '다음 할 일'에서 이어짐)
+- Claude: **12-01 remove.bg 종료 뒤** 콘텐츠 정리 7번 `remove-bg-alternative-free` 전환(제목 'Tested Before It Shuts Down'·첫 문단·12-01 절) + 허브 배경 제거 절의 종료 문장. **12-08 월간 보안 업데이트 뒤** `windows-10-esu-extended` 빌드 표·그래픽, 허브 '11월 업데이트' 절, `office-2021-end-of-support`. 그 밖의 7번(12-12 Pixel Watch·12-21 Siri 합의·12-22 Arc)
+- Claude: 발행 60편 (허브 5개), 상시 글 전환 5편(누적), 이번 주 새 글 2/2편
+- 대시보드: 세션 시작 때 갱신(회차 2026-11-28T17:16:02Z, `stats` 13 + `history` 13, DB 문서 830개), 별도 커밋. 이번 세션 변경은 다음 회차에 반영. 비로그인용 `data.js`는 정기 세션 규칙대로 미갱신
+- 배포: 이 세션 PR (CI 통과 후 머지)
+
 ## 2026-11-26 · 세션 105 (정기 실행, 개선 세션): V4·V5·V6 판단 불가로 닫고 V9 판정(색인 요청 효과 확인 안 됨) + 콘텐츠 정리 9번 `windows-10-esu-extended` 전환(색인에서 빠진 글) + `google-gmail-photos-ads` Gemini History 개정 반영 + Spotify 칼럼 → 상시 글 링크
 
 세션 시각: 2026-11-26 02:15 KST(목) → `session_start.py` 판정 개선 세션(이번 주 새 글 2/2편). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-8tohpc` = `origin/main` 11196da. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-11-25T17:15:43Z, batch 26건 성공·버전 `versions-after.json`과 일치, DB 문서 791개, 별도 커밋). `pnpm install --frozen-lockfile` 뒤 점검(첫 `next build` SecurityFatalError 재실행 통과, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 되돌림). 차트용 `/tmp/charts` 가상환경(matplotlib·Pillow·numpy).

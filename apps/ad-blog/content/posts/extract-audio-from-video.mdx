@@ -1,0 +1,144 @@
+---
+title: Extract Audio From a Video by Copying Its Sound Track
+description: We extracted audio from the same 2 test videos with 7 free tools. Three ways kept the exact original sound; four sites' MP3s also kept the video's GPS location.
+category: software
+createdAt: 2026-11-29T18:56:00Z
+tags:
+  - video
+  - video editing
+  - free tools
+  - privacy
+  - VLC
+---
+
+![Illustration of a magenta play button tile with a glowing golden sound wave flowing out of it into a pair of magenta headphones resting on a round stand, on a soft seafoam green background](./images/extract-audio-from-video/extract-audio-from-video-hero.webp)
+
+To extract audio from a video without losing any quality, copy the sound track out of the file instead of converting it to MP3. In our November 29, 2026 test, the free desktop app **LosslessCut** and **CloudConvert**'s free MP4 to M4A converter both did exactly that: the audio files they saved decoded to the same sound as our 30-second test video, sample for sample. If you need an MP3, **Audacity**'s default MP3 setting made the cleanest one we tested, perfectly in sync and with nothing extra inside.
+
+We put the same two test videos through seven free tools and nine settings. One is an MP4 saved the way Android phones store video; the other is a portrait clip built like an iPhone recording. Then we compared each audio file with the video's own sound, sample by sample, and looked at what else came along. The surprise was privacy. The MP3s from four websites, ezgif, 123apps, FreeConvert and CloudConvert, carried the video's GPS coordinates inside them, and from the iPhone-style clip also its recording date and the word "Apple". VLC's MP3 profile left the location behind but cut off the first 47 milliseconds of sound.
+
+| Method | Exact copy of the video's sound? | Best for |
+| --- | --- | --- |
+| **LosslessCut** (Windows, Mac, Linux) | Yes, every sample, saved as .aac with no tags | Keeping the original sound on your own computer |
+| **CloudConvert MP4 to M4A** (website) | Yes, every sample, as .m4a, but an MP4's location tag stays | A one-off job without installing anything |
+| **Audacity** (Windows, Mac, Linux) | No, MP3 at an average 184 kbps, in sync, no tags | An MP3 that plays everywhere, or sound you want to edit |
+| **ezgif, 123apps, FreeConvert, CloudConvert MP3** (websites) | No, MP3 at 128 to 241 kbps, and the video's location went into the file | Only after you strip the tags, or for videos with no location |
+| **VLC** (Windows, Mac, Linux) | No, 128 kbps MP3 missing its first 47 ms | Not recommended for this job |
+
+## Does extracting audio from a video lower its quality?
+
+Extracting audio keeps the original quality when the tool copies the video's sound track as it is, and lowers it a little whenever the tool converts the sound into a new MP3 or a new AAC file. A video file stores its picture and its sound as separate tracks, and the sound is already compressed, often in a format called AAC, as in both of our test files. An M4A file is simply an MPEG-4 file with only that kind of sound inside, so a tool can move the AAC track into an M4A without changing a single byte.
+
+Converting to MP3 is different. The tool has to unpack the AAC sound and compress it again in another format, which discards a bit more detail each time. How much depends on the bitrate, the amount of data per second. Our test video's sound ran at 196 kbps. The 128 kbps MP3s from 123apps, FreeConvert and VLC cut off everything above about 16 kHz, the very top of the treble, which the original kept up to 18.6 kHz. Audacity's default MP3, at an average of 184 kbps, kept that whole range.
+
+![VLC Codec Information window with the line Codec: MPEG AAC Audio (mp4a) boxed under Stream 1, next to VLC's Convert window with the Audio - MP3 profile boxed](./images/extract-audio-from-video/vlc-codec-and-mp3-profile.webp)
+
+To see what your own video holds, open it in the free VLC player and choose **Tools > Codec Information**. If the audio stream says **MPEG AAC Audio (mp4a)**, as both of our test files did, it can be saved as an M4A or AAC file with no conversion at all.
+
+## Which free tools extract audio without re-encoding?
+
+LosslessCut and CloudConvert's M4A converter were the only tools in our test that saved the video's sound without re-encoding it; every MP3 option, and 123apps' M4A option, compressed the sound again. Re-encoding means the sound was decoded and compressed a second time, so the result is a close copy rather than the original.
+
+![Results table of nine free tools and settings: LosslessCut's two methods and CloudConvert's MP4 to M4A kept identical sound, while Audacity, CloudConvert MP3, ezgif, 123apps, FreeConvert and VLC re-encoded it, four websites kept the location tag, and VLC cut the first 47 milliseconds](./images/extract-audio-from-video/extract-audio-tool-results.webp)
+
+Three results are worth knowing before you pick a tool:
+
+- **Identical sound:** LosslessCut's audio-only export and CloudConvert's M4A file matched all 1,293 sound packets of our MP4 and all 863 of the iPhone-style clip. LosslessCut's **Extract this track as file** saved the same sound data in a bare .aac file.
+- **Timing:** Every tool except two kept the sound lined up with the video to the millisecond. VLC's MP3 started 47 ms into the original, and LosslessCut's .aac file opened with 23 ms of encoder padding that the video file normally tells players to skip.
+- **Hidden tags:** The four websites' MP3s kept the location. Audacity, VLC and LosslessCut's .aac file carried none of the video's tags.
+
+## How to extract audio from a video in LosslessCut
+
+LosslessCut can save a video's sound track as a separate file from its **Tracks** list, and in our test that file decoded to exactly the same sound as the video. LosslessCut is free from its [official website](https://losslesscut.app/) and GitHub, while the app store versions cost money, according to the site. It runs on Windows 10 and 11, macOS 13 or newer, and Linux.
+
+1. Open LosslessCut and drag your video into the window.
+2. Click **Tracks** at the top left.
+3. Find the row whose **Codec** column says **aac** (it has a speaker icon), and click the small button at the right end of that row.
+4. Choose **Extract this track as file**. The audio file appears in the same folder as your video a moment later.
+
+![LosslessCut 3.70.0 Tracks list with the aac audio row boxed, the button at the end of that row boxed, and the menu item Extract this track as file boxed](./images/extract-audio-from-video/losslesscut-extract-this-track.webp)
+
+In our test, LosslessCut 3.70.0 saved a 0.74 MB .aac file from the 30-second MP4. The file holds no tags at all, so the recording date and location stayed behind. If you would rather get a file that keeps the date, switch the video track off instead: click the camera icon in the first row of **Tracks**, close the list, click **Export**, and click **Export** again in the window that opens. That gave us an audio-only .mp4 with every packet identical and both the date and location of our MP4 kept, while the iPhone-style clip kept only its date. Version 3.70.2 is the current release; we tested 3.70.0, the same build we used to [rotate a video without losing quality](/posts/rotate-video-without-losing-quality).
+
+## Extract audio as M4A online with CloudConvert
+
+CloudConvert's MP4 to M4A converter copied our video's sound into an M4A file without re-encoding it, using its default options and no account. Both the MP4 and the iPhone-style MOV (through the MOV to M4A page) came back with every sound packet identical and the same size as the original sound track, 0.74 MB and 0.49 MB.
+
+1. Go to [cloudconvert.com/mp4-to-m4a](https://cloudconvert.com/mp4-to-m4a), or the MOV to M4A page for an iPhone video.
+2. Click **Select File** and choose the video.
+3. Click **Convert**, then **Download** when it finishes.
+
+CloudConvert's [pricing page](https://cloudconvert.com/pricing) allows 10 free conversions a day. Your video is uploaded to its servers, and the M4A from our MP4 still carried the video's location tag. Nothing came over from the iPhone-style clip.
+
+## Save the audio as MP3 in Audacity
+
+Audacity is the free tool to use when you specifically need an MP3: in our test, Audacity 4.0.2's default MP3 setting averaged 184 kbps, kept the full range of the original sound, stayed in sync to the millisecond, and copied none of the video's tags. Audacity is a free audio editor for Windows, macOS and Linux, and 4.0.2 is the current version on its [download page](https://www.audacityteam.org/download/).
+
+1. On Windows or a Mac, install the free FFmpeg library first. Audacity can't ship it because of patent restrictions, so its [FFmpeg guide](https://www.audacityteam.org/manual/installing-ffmpeg/) links a separate installer; restart Audacity afterward.
+2. Choose **File > Import** and pick your video. The sound appears as a waveform.
+3. Choose **File > Export audio**, then **Export to computer**.
+4. Set **Format** to **MP3 Files**. Leave **Bit Rate Mode** on **Preset** and **Quality** on **Standard, 170-210 kbps**, then click **Export**.
+
+![Audacity 4.0.2 Export audio window with Format set to MP3 Files and Bit Rate Mode Preset with Quality Standard, 170-210 kbps boxed, beside notes on the measured results](./images/extract-audio-from-video/audacity-export-mp3-default.webp)
+
+The export window opens on WAV, an uncompressed format. That WAV was 5.3 MB for our 30 seconds, about seven times the size of the original sound track, and holds no more detail than the video had. Audacity 3.4.2 produced a byte-for-byte identical MP3 from the same video, so older installs behave the same. Audacity's FFmpeg guide notes that Audacity 4 needs macOS 13 or newer.
+
+## Online MP3 converters copied the video's location
+
+All four websites we tried for MP3, ezgif, 123apps, FreeConvert and CloudConvert, re-encoded the sound and wrote the video's GPS coordinates into the MP3 as a hidden text tag. From our iPhone-style clip they also copied the recording date and the maker tag "Apple". Anyone who receives the file can read those tags with a free tag editor.
+
+They differed in sound quality:
+
+- **CloudConvert:** an average of 241 kbps by default, the highest bitrate of the four.
+- **ezgif:** 192 kbps by default, with 128, 256 and 320 kbps in the **Audio Bitrate** menu. Its [Video to MP3 page](https://ezgif.com/video-to-mp3) takes files up to 200 MB, needs no account, and says uploads are deleted after an hour.
+- **123apps** and **FreeConvert:** 128 kbps, with everything above about 16 kHz cut. Both gave us the same audio data, down to the file size. 123apps' **m4a** button also re-encoded the sound at 128 kbps instead of copying it. FreeConvert's page lists a 1 GB file limit and says files are deleted after 8 hours.
+
+## How to remove the hidden tags from an MP3
+
+You can delete the location and date tags from an MP3 you already made with Kid3, a free, open-source tag editor for Windows, macOS, Linux and Android, and the sound stays exactly the same. In our test, Kid3 3.9.5 showed the three hidden tags in the ezgif MP3, and after removing them the file decoded to the same sound as before.
+
+1. Download Kid3 from its [official site](https://kid3.kde.org/) and open the MP3.
+2. Expand **Tag 2** on the right. Look for rows such as **location** or **com.apple.quicktime**.
+3. Click **Remove** to clear all Tag 2 fields, then save the file with Ctrl+S.
+
+![Kid3 3.9.5 showing an MP3 made by ezgif with three com.apple.quicktime rows boxed, holding the recording date, the GPS position and the maker Apple, and the Remove button boxed](./images/extract-audio-from-video/kid3-hidden-location-tag.webp)
+
+**Remove** also clears any title or artist you typed, so add those back afterward if you need them. Photos have the same problem, and our test of [removing metadata from photos](/posts/remove-metadata-from-photos) covers the free tools that strip it.
+
+## VLC's MP3 profile cut the first 47 milliseconds
+
+VLC's **Audio - MP3** profile is not a good way to extract audio: in our test, VLC 3.0.20 re-encoded the sound at 128 kbps and the result was missing its first 47 milliseconds. The gap was the same in every two-second stretch we checked, so the whole MP3 runs 47 ms ahead of the video's soundtrack, and the file came out 38 ms shorter. VLC copied no tags.
+
+The steps are **Media > Convert / Save**, **Add** the video, **Convert / Save**, then pick **Audio - MP3** under **Profile** and a destination file. VLC is still handy for checking the sound format, as shown above. We tested the Ubuntu build, 3.0.20; [VideoLAN's download page](https://www.videolan.org/vlc/) offers 3.0.24.
+
+## Extract audio on iPhone, Mac, Windows or Android
+
+On a Mac, QuickTime Player can save a video's sound as an M4A file, and on any phone you can use the websites above in the browser. We couldn't run these built-in apps, so the points below come from each company's documentation.
+
+- **Mac:** In QuickTime Player, choose **File > Export As > Audio Only**. Apple says this makes "an Apple MPEG 4 audio file with an AAC audio track" ([Apple Support](https://support.apple.com/guide/quicktime-player/export-movies-qtp20e395859/mac)). Apple doesn't say whether it copies the sound or re-encodes it. LosslessCut and Audacity also run on a Mac.
+- **Windows:** LosslessCut and Audacity are the free apps we tested. Microsoft's Clipchamp editor can export a project that contains only audio as an .m4a file, according to [Microsoft Support](https://support.microsoft.com/en-us/clipchamp/exporting-and-saving-a-video-in-clipchamp).
+- **iPhone and Android:** ezgif says its converter works in phone browsers. Expect the same hidden location tag as on a computer.
+
+## Other tools we looked at
+
+- **ezgif at 320 kbps:** larger (1.2 MB for 30 seconds) and closer to the original than the default, but still re-encoded and still tagged with the location.
+- **ezgif's Local processing mode:** didn't finish within our 400-second limit in a headless browser, so we have no result to report.
+- **Audacity WAV:** fine for editing, but it adds no detail and takes about seven times the space.
+- **123apps M4A:** re-encoded at 128 kbps, despite being the same file type as a copy.
+
+## How we tested
+
+- **Test files:** a 30-second clip from the open movie *Tears of Steel* (CC BY 3.0, Blender Foundation), saved as a 1920×800 MP4 with 196 kbps AAC stereo sound, a recording date and a location tag the way Android phones store them. We also made a 20-second portrait MOV with HEVC video, the same kind of AAC sound, and Apple's date, location and maker tags. These are the same files as in our test of [removing audio from a video](/posts/remove-audio-from-video). They imitate how phones save video; they weren't filmed on a phone. The coordinates point to the Statue of Liberty.
+- **Apps:** LosslessCut 3.70.0, Audacity 4.0.2 and 3.4.2, VLC 3.0.20 and Kid3 3.9.5, run on Linux. Websites: ezgif, 123apps Audio Extractor, CloudConvert and FreeConvert in Chromium on Linux, default settings, no account. All tests ran on November 29, 2026.
+- **What we measured:** whether each sound packet matched the original; whether every decoded sample matched; the time offset against the original sound; how much sound remained above 16 kHz; loudness; and every tag in the file. These checks used measurement tools in our test environment; you don't need them to follow the steps above.
+- **Limits:** we tested AAC sound only. A video with another sound format, such as Opus, may not copy into an M4A. Phone apps, QuickTime and Clipchamp were not run.
+
+## Which method should you use?
+
+- **You want the sound exactly as recorded:** LosslessCut's **Extract this track as file**. It's offline, it copies every sample, and it leaves the location behind.
+- **You can't install anything:** CloudConvert's MP4 to M4A. It copies the sound exactly, but uploads the video and keeps an MP4's location tag.
+- **You need an MP3:** Audacity with its default **Standard** preset. Want a transcript instead? Our test of [offline transcription apps](/posts/transcribe-audio-offline-free) shows how to turn the file into text without uploading it.
+- **You already used an online converter:** open the MP3 in Kid3 and remove the tags before you share it.
+- **Skip** VLC's Audio - MP3 profile for anything that has to line up with the video.
+
+If you need the opposite, a silent video, see our test of free ways to [remove audio from a video](/posts/remove-audio-from-video). For iPhone clips that won't play elsewhere, our test of how to [convert iPhone video to MP4](/posts/convert-iphone-video-to-mp4) found which tools keep every frame, and our [guide to free photo and video tools](/posts/free-image-converter-photo-tools) collects the winners from every test.

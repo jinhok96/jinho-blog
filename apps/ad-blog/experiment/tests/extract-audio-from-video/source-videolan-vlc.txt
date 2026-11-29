@@ -1,0 +1,263 @@
+# 가져온 시각: 2026-11-29T18:39:49.157Z
+# 원본: https://www.videolan.org/vlc/
+Official download of VLC media player, the best Open Source player - VideoLAN
+https://www.videolan.org/vlc/
+
+Toggle navigation
+VideoLAN 
+Team & Organization
+Consulting Services & Partners
+Events
+Legal
+Press center
+Contact us
+VLC 
+Download
+Features
+Customize
+Get Goodies
+Projects 
+DVBlast
+x264
+x262
+x265
+multicat
+dav1d
+VLC Skin Editor
+VLC media player
+libVLC
+libdvdcss
+libdvdnav
+libdvdread
+libbluray
+libdvbpsi
+libaacs
+libdvbcsa
+biTStream
+vlc-unity
+All Projects
+Contribute 
+Getting started
+Donate
+Report a bug
+Support
+ donate
+ donate
+VideoLAN, a project and a non-profit organization.
+Previous
+Next
+ 
+VLC media player
+VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
+var ws; function openWSCounterSocket() { if (ws === undefined || ws.readyState === undefined || ws.readyState > 1) { ws = new WebSocket("wss://get.videolan.org/wscounter/3.0.24"); ws.onmessage = function(event) { var value = event.data.replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1,"); $('#wscounter').text(value + " downloads so far"); }; } } $(function() { openWSCounterSocket(); setInterval(openWSCounterSocket, 5000); });
+Download VLC
+Windows
+Windows 64bit
+Windows ARM 64
+macOS (Universal)
+macOS (Apple Silicon)
+Linux
+Android
+Other Systems
+Version 3.0.24  •  Linux
+    
+//Editable details for the client side OS appropriate download detection. var PLATFORMS = {"windows":{"name":"Windows","size":"43&nbsp;MB","latestVersion":"3.0.24","location":"\/\/get.videolan.org\/vlc\/3.0.24\/win32\/vlc-3.0.24-win32.exe"},"windows64":{"name":"Windows 64bit","size":"44&nbsp;MB","latestVersion":"3.0.24","location":"\/\/get.videolan.org\/vlc\/3.0.24\/win64\/vlc-3.0.24-win64.exe"},"windowsarm64":{"name":"Windows ARM 64","size":"39&nbsp;MB","latestVersion":"3.0.24","location":"\/\/get.videolan.org\/vlc\/3.0.24\/winarm64\/vlc-3.0.24-winarm64.exe"},"osx":{"name":"macOS (Universal)","size":"95&nbsp;MB","latestVersion":"3.0.24","location":"\/\/get.videolan.org\/vlc\/3.0.24\/macosx\/vlc-3.0.24-universal.dmg"},"osxarm64":{"name":"macOS (Apple Silicon)","size":"54&nbsp;MB","latestVersion":"3.0.24","location":"\/\/get.videolan.org\/vlc\/3.0.24\/macosx\/vlc-3.0.24-arm64.dmg"},"linux":{"name":"Linux","latestVersion":"3.0.24","location":"\/vlc\/#download"},"android":{"name":"Android","latestVersion":"3.7.0","location":"\/\/play.google.com\/store\/apps\/details?id=org.videolan.vlc"},"ios":{"name":"iOS","size":"56.5&nbsp;MB","latestVersion":"3.7.0","location":"\/\/itunes.apple.com\/app\/apple-store\/id650377962?pt=454758&amp;ct=vodownloadpage&amp;mt=8"},"tvos":{"name":"Apple TV - tvOS","size":"21.7&nbsp;MB","latestVersion":"3.7.0","location":"\/vlc\/download-appletv.html"},"osx32":{"name":"Mac OS X (32bit)","size":"26&nbsp;MB","location":"\/\/get.videolan.org\/vlc\/2.0.10\/macosx\/vlc-2.0.10-intel.dmg"},"osxPPC":{"name":"Mac OS X (PPC)","size":"25&nbsp;MB","location":"\/\/get.videolan.org\/vlc\/2.0.10\/macosx\/vlc-2.0.10-powerpc.dmg"},"osxintel64":{"name":"macOS (Intel)","size":"61&nbsp;MB","latestVersion":"3.0.24","location":"\/\/get.videolan.org\/vlc\/3.0.24\/macosx\/vlc-3.0.24-intel64.dmg"},"debian":{"name":"Debian GNU\/Linux","location":"\/vlc\/download-debian.html"},"ubuntu":{"name":"Ubuntu","location":"snap:\/\/vlc"},"fedora":{"name":"Fedora Linux","location":"\/vlc\/download-fedora.html"},"redhat":{"name":"RedHat Linux","location":"\/vlc\/download-redhat.html"},"gentoo":{"name":"Gentoo Linux","location":"\/vlc\/download-gentoo.html"},"suse":{"name":"Suse Linux","location":"\/vlc\/download-suse.html"},"mandriva":{"name":"Mandriva Linux","location":"\/vlc\/download-mandriva.html"},"beos":{"name":"BeOS","location":"\/vlc\/download-beos.html"},"freebs":{"name":"FreeBSD","location":"\/vlc\/download-freebsd.html"},"winrt":{"name":"Windows Store","latestVersion":"3.1.2","location":"\/vlc\/download-winrt.html"},"chromeos":{"name":"Chrome OS","location":"\/vlc\/download-chromeos.html"}}; //Attempt to load the bright button gradient into cache for faster switching on mouse over (may not work on all browsers.) var cache = new Image(); cache.src = '/style/images/downloadButtonGradientOrangeBright.png'; function getOS() { var OS="windows"; //Default if (navigator.appVersion.indexOf("Win")!=-1) { if (navigator.userAgent.indexOf('Windows NT 5.0') == -1 && navigator.userAgent.indexOf('Windows NT 5.1') == -1 && (navigator.userAgent.indexOf('Win64')>-1 || navigator.platform=='Win64' || navigator.userAgent.indexOf('x86_64')>-1 || navigator.userAgent.indexOf('x86_64')>-1 || navigator.userAgent.indexOf('amd64')>-1 || navigator.userAgent.indexOf('AMD64')>-1 || navigator.userAgent.indexOf('WOW64')>-1 )) { OS="windows64"; } else { if (window.external && window.external.getHostEnvironmentValue && window.external.getHostEnvironmentValue('os-architecture').indexOf("ARM64") !== -1) { OS="windowsarm64"; } else { try{ var canvas = document.createElement('canvas'); var gl = canvas.getContext('webgl'); var debugInfo = gl.getExtension('WEBGL_debug_renderer_info'); var renderer = gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL); if(renderer.indexOf("Qualcomm") !== -1) OS="windowsarm64"; } catch (e) { } } } } //MacOS, MacOS X, macOS if (navigator.appVersion.indexOf("Mac")!=-1) { if (navigator.platform.indexOf("MacPPC")!= -1 || navigator.platform.indexOf("PowerPC") != -1 ) { OS="osxPPC"; } else if (navigator.userAgent.indexOf("OS X 10.5")!=-1 || navigator.userAgent.indexOf("OS X 10.6")!=-1) { OS="osx32"; } else { OS="osx"; try { var glcontext = document.createElement("canvas").getContext("webgl"); var debugrenderer = glcontext ? glcontext.getExtension('WEBGL_debug_renderer_info') : null; var renderername = debugrenderer && glcontext.getParameter(debugrenderer.UNMASKED_RENDERER_WEBGL) || ""; if (renderername.match(/Apple/) && !renderername.match(/Apple GPU/)) { OS="osxarm64"; } else if (renderername.match(/Intel|AMD|NVIDIA|Radeon|GeForce/)) { OS="osxintel64"; } } catch (e) { } } } if (navigator.platform.indexOf("Linux")!=-1) { if((navigator.userAgent.indexOf("Ubuntu") != -1) || (navigator.userAgent.indexOf("ubuntu") != -1)) OS="ubuntu"; else if(navigator.userAgent.indexOf("Debian") != -1) OS="debian"; else if(navigator.userAgent.indexOf("Android") != -1) OS="android"; else if(navigator.userAgent.indexOf("Mandriva") != -1) OS="mandriva"; else if(navigator.userAgent.indexOf("Red Hat") != -1) OS="redhat"; else if(navigator.userAgent.indexOf("Fedora") != -1) OS="fedora"; else if(navigator.userAgent.indexOf("SUSE") != -1) OS="suse"; else if(navigator.userAgent.indexOf("Gentoo") != -1) OS="gentoo"; else OS="linux"; } if (navigator.userAgent.indexOf("iPad") != -1 || navigator.userAgent.indexOf("iPhone") != -1 || navigator.userAgent.indexOf("iPod") != -1) { OS="ios"; } if (navigator.platform.indexOf("BeOS") !=-1) OS="beos"; if (navigator.platform.indexOf("freebsd") != -1) OS="freebsd"; if (navigator.platform.indexOf("FreeBSD") != -1) OS="freebsd"; return OS; } $(document).ready(function () { var OS = getOS() || {}; if (null === "windows" && OS.indexOf("windows") !== 0) return; var details = ''; var separator = " &nbsp;&#8226;&nbsp; "; details += PLATFORMS[OS].latestVersion ? "Version " + PLATFORMS[OS].latestVersion : ''; details += PLATFORMS[OS].name ? separator + PLATFORMS[OS].name : ''; details += PLATFORMS[OS].size ? separator + PLATFORMS[OS].size : ''; if (details) $('#downloadDetails').html(details); $('#downloadButton2').attr('href', PLATFORMS[OS].location || '/vlc/#download'); });
+Simple, fast and powerful
+ Plays everything - Files, Discs, Webcams, Devices and Streams.
+ Plays most codecs with no codec packs needed - MPEG-2, MPEG-4, H.264, MKV, WebM, WMV, MP3...
+ Runs on all platforms - Windows, Linux, Mac OS X, Unix, iOS, Android ...
+ Completely Free - no spyware, no ads and no user tracking.
+LEARN MORE 
+ 
+Customize
+ Add skins.
+ Create skins with VLC skin editor.
+ Install extensions.
+Screenshots
+Previous
+Next
+VIEW ALL SCREENSHOTS
+Official Downloads of VLC media player
+Windows
+Get VLC for Windows
+Get VLC for Windows Store
+Get VLC for Windows Phone
+Apple Platforms
+Get VLC for Mac OS X
+Get VLC for iOS
+Get VLC for Apple TV
+Sources
+
+You can also directly get the source code.
+
+GNU/Linux
+Get VLC for Debian GNU/Linux
+Get VLC for Ubuntu
+Get VLC for Mint
+Get VLC for openSUSE
+Get VLC for Gentoo Linux
+Get VLC for Fedora
+Get VLC for Arch Linux
+Get VLC for Slackware Linux
+Get VLC for Red Hat Enterprise Linux
+Other Systems
+Get VLC for Android
+Get VLC for Chrome OS
+Get VLC for FreeBSD
+Get VLC for NetBSD
+Get VLC for OpenBSD
+Get VLC for Solaris
+Get VLC for QNX
+Get VLC for OS/2
+ 
+ 
+VLC MEDIA PLAYER
+VLC
+VLC for Windows
+VLC for Mac OS X
+VLC for Ubuntu
+VLC for Android
+VLC for iOS
+Skins
+Extensions
+Features
+Screenshots
+VLC Skin Editor
+ALL PROJECTS
+VideoLan Movie Creator
+DVBlast
+x264
+x262
+x265
+multicat
+dav1d
+VLMa
+libVLC
+libdvdcss
+libdvdnav
+libdvdread
+libbluray
+libdvbpsi
+libaacs
+libdvbcsa
+biTStream
+vlc-unity
+COMMUNITY
+Wiki
+Forums
+Mailing-Lists
+FAQ
+Donate money
+Donate time
+Get Goodies
+VIDEOLAN
+Project and Organization
+Team
+Legal
+Contact us
+Partners
+Mirrors
+Press center
+Events
+Security center
+Get Involved
+News
+LANGUAGE: 
+Afrikaans | Afrikaans
+Amharic | አማርኛ
+Aragonese | Aragonese
+Arabic | العربية
+Assamese (India) | অসমীয়া (ভাৰত)
+Asturian | asturianu
+Azerbaijani | azərbaycan
+Belarusian | беларуская
+Bulgarian | български
+Bangla (Bangladesh) | বাংলা (বাংলাদেশ)
+Bangla (India) | বাংলা (ভারত)
+Breton | brezhoneg
+Bosnian | bosanski
+Catalan | català
+Corsican | Corsican
+Czech | čeština
+Welsh | Cymraeg
+Danish | dansk
+German | Deutsch
+Divehi | Divehi
+Greek | Ελληνικά
+English (United Kingdom) | English (United Kingdom)
+Spanish | español
+Spanish (Mexico) | español (México)
+Estonian | eesti
+Basque | euskara
+Persian | فارسی
+Finnish | suomi
+Faroese | føroyskt
+French | français
+Western Frisian | Frysk
+Irish | Gaeilge
+Scottish Gaelic | Gàidhlig
+Galician | galego
+Gujarati (India) | ગુજરાતી (ભારત)
+Hebrew | עברית
+Hindi | हिन्दी
+Croatian | hrvatski
+Hungarian | magyar
+Indonesian | Indonesia
+Icelandic | íslenska
+Italian | italiano
+Japanese | 日本語
+Georgian | ქართული
+Khmer | ខ្មែរ
+Kannada | ಕನ್ನಡ
+Korean | 한국어
+Kyrgyz | кыргызча
+Luxembourgish | Lëtzebuergesch
+Lao | ລາວ
+Lithuanian | lietuvių
+Latvian | latviešu
+Macedonian | македонски
+Malayalam | മലയാളം
+Mongolian | монгол
+Marathi | मराठी
+Malay | Melayu
+Burmese | မြန်မာ
+Burmese (Myanmar [Burma]) | မြန်မာ (မြန်မာ)
+Norwegian Bokmål | norsk bokmål
+Nepali | नेपाली
+Dutch | Nederlands
+Norwegian Nynorsk | norsk nynorsk
+Odia (India) | ଓଡ଼ିଆ (ଭାରତ)
+Polish | polski
+Portuguese (Brazil) | português (Brasil)
+Portuguese (Portugal) | português (Portugal)
+Romanian | română
+Russian | русский
+Sardinian | sardu
+Sinhala | සිංහල
+Slovak | slovenčina
+Slovenian | slovenščina
+Albanian | shqip
+Serbian | српски
+Swedish | svenska
+Tamil | தமிழ்
+Telugu | తెలుగు
+Thai | ไทย
+Turkish | Türkçe
+Tatar | татар
+Uyghur | ئۇيغۇرچە
+Ukrainian | українська
+Urdu | اردو
+Uzbek | o‘zbek
+Vietnamese | Tiếng Việt
+Walloon | Walloon
+Chinese (China) | 中文（中国）
+Chinese (Taiwan) | 中文（台灣）
+
+Legal | Report Trademark Abuse
+VideoLAN, VLC, VLC media player and x264 are trademarks internationally registered by the VideoLAN non-profit organization.
+VideoLAN software is licensed under various open-source licenses: use and distribution are defined by each software license.
+
+Design by Made By Argon. Some icons are licensed under the CC BY-SA 3.0+.
+The VLC cone icon was designed by Richard Øiestad. Icons for VLMC, DVBlast and x264 designed by Roman Khramov.
+
+{ "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VLC media player", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows, macOS, Linux, Android, iOS", "url": "https://www.videolan.org/vlc/", "image": "https://www.videolan.org/images/largeVLC.png", "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }, "publisher": { "@type": "Organization", "name": "VideoLAN", "url": "https://www.videolan.org/" } }

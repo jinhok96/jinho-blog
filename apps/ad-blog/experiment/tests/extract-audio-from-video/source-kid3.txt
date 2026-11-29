@@ -1,0 +1,234 @@
+# 가져온 시각: 2026-11-29T18:40:32.378Z
+# 원본: https://kid3.kde.org/
+Kid3 - Audio Tagger
+https://kid3.kde.org/
+
+Skip to content
+Kid3 - Audio Tagger
+ 
+Features
+Information
+Download
+Git
+History
+Support
+Donate
+KDEKid3
+Made by KDE
+Kid3
+
+An audio tagger
+
+On Linux
+
+Kid3
+
+An audio tagger
+
+On macOS
+
+Kid3
+
+An audio tagger
+
+On Android
+
+Kid3 - Audio Tagger
+
+If you want to easily tag multiple MP3, Ogg/Vorbis, FLAC, Monkey's Audio, MPC, MP4/AAC, MP2, Matroska/WebM, Opus, Speex, TrueAudio, WavPack, WMA/WMV, WAV and AIFF files (e.g. full albums) without typing the same information again and again and have control over both ID3v1 and ID3v2 tags, then Kid3 is the program you are looking for.
+
+Features
+
+With Kid3 you can:
+
+Edit ID3v1.1 tags
+Edit all ID3v2.3 and ID3v2.4 frames
+Convert between ID3v1.1, ID3v2.3 and ID3v2.4 tags
+Edit tags in MP3, Ogg/Vorbis, DSF, FLAC, Monkey's Audio, MPC, MP4/AAC, MP2, Matroska/WebM, Opus, Speex, TrueAudio, WavPack, WMA/WMV, WAV, AIFF files and tracker modules (MOD, S3M, IT, XM)
+Edit tags of multiple files, e.g. the artist, album, year and genre of all files of an album typically have the same values and can be set together
+Generate tags from filenames
+Generate tags from the contents of tag fields
+Generate filenames from tags
+Rename and create directories from tags
+Generate playlist files
+Automatically convert upper and lower case and replace strings
+Import from gnudb.org, MusicBrainz, Discogs, Amazon and other sources of album data
+Export tags as CSV, HTML, playlists, Kover XML and in other formats
+Edit synchronized lyrics and event timing codes, import and export LRC files
+Automate tasks using QML/JavaScript, D-Bus or the command-line interface
+Requirements
+
+Kid3 runs under Linux (KDE or only Qt), Windows, macOS and Android and uses Qt, id3lib, libogg, libvorbis, libvorbisfile, libFLAC++, libFLAC, TagLib, Chromaprint.
+
+Information
+The Kid3 Handbook (PDF)
+Thanks to all those who translated the handbook:
+ca: El manual del Kid3 (PDF) (by Antoni Bella)
+de: Das Kid3 Handbuch (PDF) (by Urs Fleisch)
+it: Manuale di Kid3 (PDF) (by Vincenzo Reale)
+nl: Het handboek van Kid3 (PDF) (by Freek de Kruijf)
+pt: O Manual do Kid3 (PDF) (by José Pires)
+ru: Руководство пользователя Kid3 (by Мария Шикунова)
+sv: Handbok Kid3 (PDF) (by Stefan Asserhäll)
+uk: Підручник з Kid3 (PDF) (by Yuri Chornoivan)
+The KDE Gitlab hosts the source code repository and issues for help.
+At the Kid3 project page at SourceForge you can download all releases of Kid3.
+The Kid3 page at linux-apps.org offers the possibility to rate Kid3 and to submit comments.
+The Kid3 page at Open HUB offers code metrics and the possibility to rate Kid3 and to submit comments.
+License
+
+Kid3 is open source software licensed under the GNU General Public License (GPL).
+
+Download
+Sourcecode kid3-3.10.2.tar.gz (PGP Signature)
+Ubuntu users can add the PPA for Kid3:
+sudo add-apt-repository ppa:ufleisch/kid3
+sudo apt-get update
+sudo apt-get install kid3     # KDE users
+sudo apt-get install kid3-qt  # without KDE dependencies
+sudo apt-get install kid3-cli # for the command-line interface
+
+Linux Flatpak at Flathub
+Linux binaries (64-bit) kid3-3.10.2-Linux.tgz (PGP Signature)
+Windows binaries (64-bit) kid3-3.10.2-win32-x64.zip (PGP Signature) , or alternatively, Qt 5 binaries for Windows 7 and earlier kid3-3.10.2-win32-x64-Qt5.zip (PGP Signature)
+macOS binaries Apple Silicon kid3-3.10.2-Darwin-arm64.dmg (PGP Signature) , Intel kid3-3.10.2-Darwin-amd64.dmg (PGP Signature) , or alternatively, Qt 5 binaries for older macOS (at least 10.10, before 11) kid3-3.10.2-Darwin-Qt5.dmg (PGP Signature)
+Android package kid3-3.10.2-android-armeabi-v7a.apk (PGP Signature) , kid3-3.10.2-android-arm64-v8a.apk (PGP Signature)
+SHA256 sums for all release files (PGP Signature)
+
+The PGP signature can be verified on pgp.mit.edu or keys.mailvelope.com.
+
+The latest development snapshot binaries for Linux, Windows and Mac can be downloaded from the SourceForge development folder.
+
+Thanks to all those who created the following packages:
+Windows Chocolatey Package
+Windows Scoop Package
+macOS Homebrew Package
+Android F-Droid Package
+Package for Arch Linux (by Jaroslav Lichtblau)
+Packaging of the KDE Framework version for KaOS
+Package for Chakra (by Neophytos Kolokotronis)
+kid3 and kid3-qt for Debian Unstable (by Mark Purcell, Patrick Matthäi)
+kid3 and kid3-qt for Ubuntu
+Package for Mageia (by daviddavid)
+Overview of packages for openSUSE
+kid3 for openSUSE (by Packman)
+Gentoo Package (by Johannes Huber)
+Overview of packages for Fedora (by Hedayat Vatankhah)
+kid3 for openmamba (by Marco Bellezza)
+Package for Alt Linux (by Sergey V Turchin)
+Port for FreeBSD (by Max Brazhnikov)
+Port for NetBSD (by Thomas Klausner)
+Port for OpenBSD (by Vadim Zhukov)
+Git
+
+To get the source code repository, fetch it using Git
+
+git clone git@invent.kde.org:multimedia/kid3.git
+mkdir build
+cd build
+cmake ../kid3
+
+
+Or browse the Kid3 code on KDE Projects.
+
+Then you can build Kid3 with the usual cmake and make commands or build an RPM or deb package.
+
+Development snapshot binaries for Linux, Windows and Mac are available in the development folder.
+
+A nightly Flatpak build of Kid3 is available in the KDE Flatpak repository.
+
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak remote-add --if-not-exists kdeapps https://distribute.kde.org/kdeapps.flatpakrepo
+flatpak install kdeapps org.kde.kid3
+flatpak run org.kde.kid3//master
+
+History
+Date	Release	Changes
+08 Oct 2026	3.10.2	This bugfix release fixes Discogs import and supports large Apple Music catalog IDs. The build system is improved too.
+24 Jul 2026	3.10.1	This bugfix release fixes adding frames in MP4 files and deleting frames in Matroska files. Timestamps in chapters and synchronized lyrics can now be larger than 24 hours. The build system is improved too.
+06 Jun 2026	3.10.0	Kid3 3.10.0 adds support for Matroska and WebM files. MP4 chapters can now also be edited with the TagLib metadata plugin. BEXT and iXML chunks in WAV files are supported. Besides these new features, various bugs have been fixed.
+24 Jul 2025	3.9.7	Kid3 3.9.7 fixes various bugs in the GUI, CLI and scripting API. Improvements have also been made to the build and CI/CD system.
+21 Sep 2024	3.9.6	Kid3 3.9.6 shows previews for multiple embedded pictures. Editing chapters for MP3 audiobooks has been simplified. Packages for macOS are now signed and notarized. For Android, the arm64-v8a architecture is now supported too. Various bugs have been fixed.
+24 Feb 2024	3.9.5	Kid3 3.9.5 brings keyboard shortcuts for its audio player and improves its usability with a new preference option to fix the audio output used. The code has been modernized for C++17 and now supports TagLib 2.0.
+09 Jul 2023	3.9.4	Kid3 3.9.4 is the first release with all binary packages built using Qt 6. It brings improvements in the audio player and fixes a few bugs in the Discogs import and Windows file handling.
+29 Jan 2023	3.9.3	Revision 3.9.3-1 only for Windows, libssp-0.dll is added to archive, so that OggFlacMetadata plugin is working, see bug 464998.
+12 Jan 2023	3.9.3	Several bugs are fixed, for example the handling of multiple path arguments of kid3-cli on Windows, and dealing with invalid keys in FLAC Vorbis comments. As a new feature a user action is provided which can automatically fix ID3v2 standard violations.
+06 Aug 2022	3.9.2	This bugfix release fixes wrong modifications of frames when importing. New features include support for chapters in MP4 audio books, importing from URLs containing search results from Discogs and MusicBrainz, and a Norwegian translation.
+15 Jan 2022	3.9.1	Kid3 3.9.1 fixes bugs which were introduced with release 3.9.0, notably a crash which occurs when tags are displayed in the file list. Also problems with the new formatting of folder and playlist file names are solved. Other fixes concern users of MP4 files and of the Android version.
+18 Dec 2021	3.9.0	Kid3 3.9.0 brings new features. It is now possible to add custom frames to the quick access frames, which are always directly editable in the frame table. Standard frame values can now be edited directly in columns of the file list. Users of kid3-cli have now the possibility to run QML scripts. Customization of the quick access frames is now also possible on Android. It also comes with translations to new languages and bug fixes.
+20 Jun 2021	3.8.7	This bugfix release fixes wrong values written for some genres in ID3v1 and ID3v2 tags when using genre numbers as well as some other minor bugs.
+18 Mar 2021	3.8.6	This bugfix release fixes a crash in the Windows 64-bit package. It fixes the Discogs and Amazon imports and removes the TrackType.org import because this service is no longer available.
+31 Jan 2021	3.8.5	This bugfix release fixes a crash that happens when adding a Chapter frame. Additionally it brings an option to set the user interface language in the preferences, better support for multiple genres and the possibility to import from Discogs using an API key.
+26 Sep 2020	3.8.4	Besides bug fixes, this release provides usability improvements, such as more navigation keyboard shortcuts and the possibility to customize them. The file type detection is more tolerant.
+10 May 2020	3.8.3	Besides bug fixes, this release provides usability improvements, additional keyboard shortcuts and user action scripts. Special thanks go to various people at KDE, who translated the user interface and the handbook to new languages.
+23 Jan 2020	3.8.2	This bugfix release fixes a crash that happens when frames are removed from M4A files. Additionally it brings new Catalan, Portuguese and Ukrainian translations.
+23 Dec 2019	3.8.1	This bugfix release solves some problems with the binary packages for Linux and Android. Improvements include information about the number of files in the status bar and about the identifier of RVA2 and UFID frames in the frame table. String replacements are now executed in order and support regular expressions.
+24 Aug 2019	3.8.0	The CLI now supports JSON for input and output and is independent of any GUI libraries. Other improvements concern better compatibility with iTunes. The import from tags function can now operate on all selected files and return extracted values to scripts.
+18 Mar 2019	3.7.1	This release primarily brings bug fixes and usability improvements. Most new features target the Android version, which now supports a dark theme, a better file selection dialog and more configuration options.
+23 Dec 2018	3.7.0	The most important new feature is a playlist editor. Playlist items can be added, removed and reordered. Improvements include editors for the formats to convert between tags and file names and drop down lists with available tag values when multiple files are selected. The new file list fixes problems with updates when directories are renamed.
+24 Aug 2018	3.6.2	This bugfix release fixes the use of free form MP4 atoms, import from CSV with DOS line endings, the application icon in KDE wayland sessions and other bugs. The generation of file names from tags is improved by supporting conditional text around a value from the tags, which is only inserted when the corresponding value exists.
+23 Apr 2018	3.6.1	This bugfix release improves the speed when saving with a lot of unchanged files in the directory. It fixes wrong parsing of the xid atom when using the Mp4v2Metadata plugin, scrolling to the opened file when using a custom sort order in the file list and avoids changing the file name extension when setting file names from the tags.
+18 Mar 2018	3.6.0	Ratings can now be edited using stars with configurable mapping between rating values and the number of stars. New options include a maximum length for file names and showing hidden files. Support for MP4 files is improved by handling more atom types. Bug fixes include renaming of directories with subfolders on Windows and finding frames by their frame ID. The Android app has a fresh look in Material style.
+02 Nov 2017	3.5.1	This bugfix release fixes a crash with DSF files having sample rates other than 2822400 or 5644800 Hz. It also brings a few usability improvements.
+16 Jun 2017	3.5.0	Besides bug fixes and performance improvements, Kid3 3.5.0 brings new features like marking violations of the ID3v2 standard. It is now possible to assign keyboard shortcuts to user actions. The command line version can access frame fields, multiple frames of the same kind and subsets of frames. It starts faster and can run on systems without UI.
+18 Feb 2017	3.4.5	This bugfix release brings improvements with handling lots of files. File tree expansion and filtering are significantly faster and consume less memory. Folders can be explicitly excluded or included. Importing from MusicBrainz and Discogs has been fixed.
+23 Dec 2016	3.4.4	This bugfix release fixes the import of durations when importing from file or clipboard, and building with Chromaprint 1.4. New features include a portable mode storing the configuration file in the application folder, copying of images to the clipboard and an MPRIS D-Bus interface for the audio player on Linux.
+01 Nov 2016	3.4.3	Tagging of WAV files is improved by supporting ID3v2.3.0 tags on WAV files and better interoperability with RIFF INFO tags by configuring the track field to be "ITRK" and the RIFF chunk to use a lowercase "id3 " name. The latest iTunes tags for classical music are now supported. Bug fixes solve crashes with FLAC files and support for translated names and the 3rd tag in kid3-cli.
+24 Aug 2016	3.4.2	This bugfix release fixes issues with copy pasting of tags with multiple frames of the same type (e.g. multiple artists) and deleting frames in kid3-cli. It adapts to changes of the web services used for fetching lyrics. Usability improvements include complex quick access frames like pictures and selection of the file list filter in the settings.
+24 Jun 2016	3.4.1	This bugfix release fixes the wrong marking of ID3v2 Date frames as modified and makes it possible to directly add Date frames with ISO date/time values to files which do not yet have an ID3v2.4.0, M4A or Vorbis tag. For the Windows version, issues with incorrect relative paths in playlists, importing from Discogs and temporary files generated by id3lib were fixed.
+23 Apr 2016	3.4.0	It is now possible to edit more than two tags, for example ID3v1, ID3v2 and APE tags of MP3 files or ID3v1, ID3v2 and Vorbis tags of FLAC files. Support for RIFF INFO chunks in WAV files has been added. Bug fixes include the editing of synchronized lyrics on Windows.
+10 Mar 2016	3.3.2	This bugfix release adapts the import to changes of the Discogs service. It is now possible to set the encoding used for exported files and playlists. Third-party libraries have been fixed to solve random crashes on Windows and file corruptions when writing WAV files.
+04 Feb 2016	3.3.1-1	Minor fix to find kid3qml plugin only for Windows, see bug #124.
+17 Dec 2015	3.3.1	Package for Android, support GEOB frames in CLI. Improvements for high pixel density displays and handling read-only files. Bug fixes include selection of text encoding in picture frames, higher resolution application icons and a workaround for cropped pictures on high pixel density displays.
+01 Oct 2015	3.3.0	Support audiobook and podcast frames. Configurable order of the quick access frames, a more user friendly naming of the frames, and the possibility to use submenus and separators in the user actions context menu.
+12 May 2015	3.2.1	This bug fix release fixes a bug on Mac OS X where the file tree of network shares is not shown correctly, cover art pictures which are displayed too small, single quotes in kid3-cli and packaging issues. Cover art in APE tags is now supported.
+18 Mar 2015	3.2.0	Script interface to write extensions and automate tasks using QML/JavaScript. Example scripts to embed, export and resize album art, export tags and fetch lyrics from a web service. Support for building with KDE 5 and tagging DSF and Ogg/FLAC files. More options to number tracks and marking oversized embedded album art.
+09 Nov 2014	3.1.2	This bug fix release offers the possibility to change the permissions when trying to save read-only files. It fixes bugs like editing a frame for multiple files which do not all already have such a frame or the use of special characters in M4A files on Windows. The number of open file descriptors is reduced, which should solve problems when working with a huge number of files. The Discogs import has been updated to address the latest restrictions.
+24 Aug 2014	3.1.1	This bug fix release fixes incorrect behavior when removing custom frames (COMM, PRIV, TXXX, free form), setting of POPM frames using kid3-cli, import of composer from MusicBrainz and other smaller issues, as well as platform-specific bugs such as kid3-cli output redirection on Windows, support for case-sensitive filesystems on OS X and drag'n'drop on OS X 10.10.
+23 Apr 2014	3.1	Support for synchronized lyrics and event timing codes, find and replace strings in tags and file names, details and sort columns in file list, bug fixes and usability improvements.
+29 Nov 2013	3.0.2	This bugfix release solves the problem that translations and the documentation were not found on Mac OS X 10.9 Mavericks. The application is now correctly terminated when the main window is closed while the handbook is open. Session restoration and the genres list have been improved. A few build system issues are fixed too.
+29 Oct 2013	3.0.1	This is a bug fix release for 3.0. It fixes the incorrect configuration conversion and toolbar configuration in the KDE version, the filename format configuration, bugs in the fingerprint import and several build issues for different Linux distributions.
+23 Oct 2013	3	Flexible architecture with common shared libraries and plugins for metadata libraries and importers, new command-line application, support for Opus format, bug fixes and usability improvements.
+10 Mar 2013	2.3	Automatic batch import for multiple directories, improved import, configurable quick access tag frames, better responsiveness when working with a huge number of files, long operations can be aborted, bug fixes and usability improvements.
+03 Dec 2012	2.2.1	This is a bug fix release for 2.2. It fixes the selection of a wrong language if the primary language is not supported and the first fallback language should be English and that the English instead of the German handbook was displayed for a German locale.
+26 Oct 2012	2.2	Improved Discogs and AcoustID audio fingerprint import, bug fixes and usability improvements.
+12 May 2012	2.1	Chromaprint Acoustid fingerprint import, keyboard shortcuts, improved iTunes support, icons, bug fixes.
+02 Nov 2011	2.0.1	Minor bugfixes. The build system is also improved and should work out of the box on most distributions.
+05 Sep 2011	2	Extract and move information between tags, many improvements and refactorings, e.g. in file list, import, numbering tracks, renaming directories, GUI and usability.
+05 Feb 2011	1.6	Improved numbering of tracks, GUI and usability.
+26 Sep 2010	1.5	Faster filtering, simple audio player, GUI and usability improvements.
+26 Mar 2010	1.4	Support for Ogg cover art, import from Amazon, usability improvements.
+30 Oct 2009	1.3	Support for WMA/ASF, AIFF and WAV files, advanced playlist creation, improved tag editing.
+25 Apr 2009	1.2	Import of album cover art, options to mark changed tag fields and to store the ID3v2 genre as text instead of numeric string.
+25 Oct 2008	1.1	All tags (not only artist, album, ...) can be used for all operations (e.g. import, export, tag <-> file name, rename, ...), additional tags can be imported from Discogs and MusicBrainz, setting character encoding for ID3v1.1 tags.
+03 Apr 2008	1	File filter, D-Bus interface, FLAC picture support, rename directory wizard, usability improvements.
+02 Dec 2007	0.1	Direct editing of all frames. Support for MP4/AAC, MP2, Speex, TrueAudio and WavPack files. Usability improvements. Support build with KDE 4.
+12 Jun 2007	0.9	Hierarchical directory tree, enhanced context menu commands, editor for custom genres, mark truncated ID3v1.1 fields, import from gnudb.org and TrackType.org, usability improvements.
+22 Nov 2006	0.8.1	Fixed bug: A new Custom genre was added on termination.
+21 Nov 2006	0.8	Import from freedb2.org, Discogs and MusicBrainz release database. Support for ID3v2.4 and MPC using TagLib. Support build with Qt4 and tunepimp 0.5.x.
+28 Jun 2006	0.7	Export, show/hide ID3v1.1/ID3v2.3, custom genres, automatic track numbering, improved import (search history, track reordering), split filename and tag format into separate options and commands, builds with libtunepimp 0.4.x.
+31 Oct 2005	0.6	Support for Ogg/Vorbis and FLAC files, import from MusicBrainz, usability improvements.
+31 Jul 2004	0.5	Length and count check on import, shortcut configuration, rename and create directories from tags.
+24 Jan 2004	0.4	Direct import from freedb.org. Minor GUI changes.
+21 Oct 2003	0.3	Automatic case conversion and string replacements. Import of album data from freedb.org and other sources. Improved Windows version: persisted configuration, online help.
+14 May 2003	0.2.1	Use automake/autoconf to build, no change on code.
+28 Apr 2003	0.2	Placed controls in a scrollview, so that window can be resized. Show busy cursor while reading and writing files.
+12 Jan 2003	0.1	First release at SourceForge
+Support
+If you found a bug, create a bug report.
+If you need a feature, create a new wishlist item.
+Ask for help by creating a new issue.
+Contact the author: Urs Fleisch <ufleisch at users.sourceforge.net>.
+Donate to KDE Why Donate?
+Amount
+€
+Donate via PayPal
+Other ways to donate
+Visit the KDE MetaStore
+
+Show your love for KDE! Purchase books, mugs, apparel, and more to support KDE.
+
+Browse
+
+Maintained by KDE Webmasters (public mailing list).
+KDE® and the K Desktop Environment® logo are registered trademarks of KDE e.V. | Legal

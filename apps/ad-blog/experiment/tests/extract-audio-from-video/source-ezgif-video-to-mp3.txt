@@ -1,0 +1,170 @@
+# 가져온 시각: 2026-11-29T18:39:57.688Z
+# 원본: https://ezgif.com/video-to-mp3
+Video to MP3 Converter - Extract Audio Online
+https://ezgif.com/video-to-mp3
+
+Skip to main content
+if (window.innerWidth > 800) { googletag.cmd.push(function () { googletag.display('hdr'); }); }
+GIF maker
+Video tools
+Audio
+Transform
+Optimize
+Effects
+Split
+Add text
+WebP
+APNG
+AVIF
+JXL
+SVG
+PDF
+Add Sound to Video
+Mute Video
+Change Volume
+Video to MP3
+Cut Audio
+Merge Audio
+Compress Audio
+Fade In/Out
+Waveform
+Audio Speed
+Denoise
+Audio Converter »
+if (window.innerWidth > 800) { googletag.cmd.push(function () { googletag.display('ezgif_com_300x600_1'); }); }
+if (window.innerWidth > 800) { googletag.cmd.push(function () { googletag.display('ezgif_com_300x600_2'); }); }
+Video to MP3 Converter (Extract Audio Online)
+Looking specifically for MP4 to MP3 converter? Click here »
+Single file mode
+Local batch mode
+
+Choose, paste, or drag and drop a file here:
+
+
+Or enter direct video URL:
+
+
+Supported file types: MP4, WebM, AVI, MOV, MKV, FLV, WMV, MPEG, M4V, 3GP and others...
+Max file size: 200MB. All uploaded files are automatically deleted 1 hour after upload.
+
+ 
+Local processing
+When local processing is enabled, files are processed in browser without uploading to a server. Some features may be limited. If you experience issues, leave this unchecked.
+
+This tool converts multiple files at once directly in your browser. Processing is fast, private, and has no file count limits since everything happens locally on your device. You can also switch to single file mode using the switch above.
+
+Drag & Drop video files here or click to browse
+
+Convert multiple files locally in your browser
+window.currentMode = 'video-to-mp3';
+
+MP3 Bitrate: 
+64 kbps
+96 kbps
+128 kbps
+192 kbps (recommended)
+256 kbps
+320 kbps
+
+Output MP3 files:
+Download all as ZIP
+(function() { var toggle = document.getElementById('upload-mode-toggle'); var serverBtn = document.getElementById('mode-server-btn'); var batchBtn = document.getElementById('mode-batch-btn'); var bulkWrap = document.getElementById('bulk-converter-wrap'); var serverWrap = document.getElementById('server-upload-wrap'); var bulkOutput = document.getElementById('bulk-output-wrap'); var cookieName = 'upload_server'; function getCookie(name) { var prefix = name + "="; var ca = document.cookie.split(';'); for (var i = 0; i < ca.length; i++) { var c = ca[i].trim(); if (c.indexOf(prefix) === 0) return c.substring(prefix.length); } return null; } function setCookie(name, val) { var d = new Date(); d.setTime(d.getTime() + (365 * 24 * 60 * 60 * 1000)); document.cookie = name + "=" + val + "; expires=" + d.toUTCString() + "; path=/"; } function applyState(isServer) { if (toggle) toggle.checked = !isServer; if (serverBtn) serverBtn.classList.toggle('active', isServer); if (batchBtn) batchBtn.classList.toggle('active', !isServer); if (serverWrap) serverWrap.style.display = isServer ? 'block' : 'none'; if (bulkWrap) bulkWrap.style.display = isServer ? 'none' : 'block'; if (bulkOutput) bulkOutput.style.display = isServer ? 'none' : 'block'; if (!isServer) { var clientWrap = document.getElementById('client-video-to-mp3-wrap'); if (clientWrap) clientWrap.style.display = 'none'; } } if (bulkWrap && serverWrap) { var cookieVal = getCookie(cookieName); var isServer = cookieVal === '0' || cookieVal === 'batch' ? false : true; applyState(isServer); if (toggle) { toggle.addEventListener('change', function() { var server = !this.checked; setCookie(cookieName, server ? '1' : '0'); applyState(server); }); } if (serverBtn) { serverBtn.addEventListener('click', function() { setCookie(cookieName, '1'); applyState(true); }); } if (batchBtn) { batchBtn.addEventListener('click', function() { setCookie(cookieName, '0'); applyState(false); }); } } })();
+
+Audio Bitrate: 
+128 kbps (smaller file size)
+192 kbps (standard / recommended)
+256 kbps (high quality)
+320 kbps (highest quality)
+
+if (window.innerWidth > 800) { googletag.cmd.push(function() { googletag.display('mid_res'); }); }
+if (window.innerWidth < 801) { googletag.cmd.push(function() { googletag.display('mad'); }); }
+Free Online Video to MP3 Converter — Extract Audio from Any Video
+
+Convert any video to MP3 online for free. This tool extracts the audio stream from video files and saves it as an MP3 audio track. Whether you need to save music from a clip, extract dialogue from a movie scene, or convert recorded video webinars and lectures into audio podcasts, this converter gets it done in seconds.
+
+Supports all common video containers and codecs: MP4, WebM, MOV, AVI, MKV, FLV, WMV, 3GP, OGV, M4V, and more. No software installation, no account registration, and no watermarks — works straight in your browser on desktop, tablet, and mobile devices.
+
+How to Convert Video to MP3:
+Select video: Choose a video file from your computer or phone, or paste a direct video URL.
+Select bitrate: Choose your preferred MP3 bitrate (128k, 192k, 256k, or 320 kbps).
+Convert: Click "Convert Video to MP3!". The tool extracts the audio and presents an MP3 player with download options.
+Supported Video Formats
+
+You can upload virtually any video format:
+
+MP4 to MP3: The most common video format across cameras, phones, and the web.
+WebM to MP3: HTML5 video format widely used on YouTube and modern websites.
+MOV to MP3: QuickTime video recorded by iPhones, iPads, and digital cameras.
+AVI & MKV to MP3: Popular formats for movies, television recordings, and media players.
+FLV & WMV to MP3: Legacy flash video and Windows Media video formats.
+Related Video and Audio Tools
+MP4 to MP3 Converter — dedicated converter optimized for MP4 video files
+Cut Audio — trim and cut MP3 audio files to custom start and end times
+Change Volume — boost or decrease volume on audio and video tracks
+Add Sound to Video — combine audio with video or replace existing sound
+Online Audio Converter — convert between MP3, WAV, FLAC, M4A, OGG, and AAC
+Video to GIF — turn video clips into high quality animated GIFs
+Frequently Asked Questions
+Is this video to MP3 converter completely free?
+
+Yes, it is 100% free with no watermarks, no signups, and no hidden fees. All uploaded files are automatically deleted after 1 hour.
+
+What is the maximum video upload size?
+
+You can upload video files up to 200 MB directly through the web form or from a web URL.
+
+Can I choose the MP3 audio quality?
+
+Yes, you can choose output bitrates ranging from 128 kbps (compact file size) up to 320 kbps (maximum MP3 fidelity).
+
+Can I edit or cut the audio after converting?
+
+Yes! Once your MP3 is generated, click the "Cut Audio" action button right below the player to trim the audio, or use our other audio tools.
+
+Search ezgif.com
+Search
+Sitemap
+Help / FAQ
+About and contacts
+Privacy and Cookies
+Terms of Service
+Join r/ezgif on Reddit!
+Auto
+Dark
+Light
+Video tools
+MP4 video to GIF converter
+GIF to MP4 converter
+Rotate video
+Online video cutter
+Video reverser
+Video crop tool
+Online MP4 converter
+MP4 to MP3 converter
+Popular file converters
+PDF to PNG converter
+WebP to JPG converter
+WebP to PNG converter
+AVIF to JPG converter
+PNG to JPG converter
+HEIC converters
+RAW converters
+BMP converters
+Popular tools
+WebP to GIF converter
+Video to JPG converter
+Remove background
+Video speed changer
+JPG to GIF converter
+GIF to JPG converter
+PNG to SVG converter
+PDF to GIF converter
+Other tools
+Image to Data URI
+MNG tools
+ICO and ANI tools
+QR and Barcode generators
+Aseprite tools
+Metadata viewer
+Lottie & TGS tools
+All ezgif.com converters

@@ -2,6 +2,62 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-11-30 · 세션 107 (정기 실행, 일반 세션): 영상에서 소리만 뽑기 — 같은 시험 영상 2개를 무료 도구 7개·9가지 설정으로 처리해 소리 패킷·샘플·싱크·태그 대조
+
+세션 시각: 2026-11-30 02:15 KST(월) → `session_start.py` 판정 일반 세션(이번 주 새 글 0/2편, 뉴스 칼럼 대체 가능). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-vcmpva` = `origin/main` d8a4c47. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-11-29T17:16:13Z, batch 26건 성공·버전 `versions-after.json`과 일치, DB 문서 843개, 별도 커밋). 대표 이미지 엔진은 `session_start.py`가 백그라운드로 준비. `pnpm install --frozen-lockfile` 뒤 점검(첫 `next build` SecurityFatalError 재실행 통과, 빌드가 바꾼 `packages/nextjs-routes/dist/cli.js`는 되돌림). 차트·분석용 `/tmp/charts` 가상환경(numpy·scipy·matplotlib·Pillow) 새로 만듦.
+
+**지표 (`daily_metrics.py` 회차 2026-11-29T17:16:13Z, 2026-11-01 ~ 2026-11-29, 이전 회차 2026-11-28T17:16:02Z 대비)**
+
+- 노출 1,088 → **1,165**, 클릭 13 → 13, CTR 1.1%, 평균 순위 29.4 → 29.4 (글별 노출 상위 8: `turn-off-ai-in-chrome` 167·33.0위·클릭 3 / `free-offline-ai-tools` 166·25.9위·클릭 6 / `microsoft-end-of-support-dates` 160·17.1위·클릭 1 / `jpg-to-pdf-free` 91·59.9위 / `merge-pdf-files-free` 83·56.5위 / `windows-11-24h2-end-of-support` 78·60.4위 / `convert-publisher-file-to-pdf` 41·38.6위·클릭 1 / `image-to-text-offline-free` 39·25.3위. 지운 URL `free-offline-text-to-speech` 45·11.5위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 · 11-23~29 4 (미확정, 노출 **541**)
+- sitemap 마지막 다운로드: `rss.xml` 11-26 22:26 → **11-28 18:36**, `sitemap.xml` 11-27 18:42 UTC
+- URL 검사: 색인 18/60 → 18/60, Crawled - currently not indexed 1 → 1 · Discovered 20 → 20 · URL is unknown 21 → 21, 미색인 42편 중 Google이 본 링크가 있는 글 34 → **36**. 가장 최근 크롤링(색인 페이지) 11-29 14:23 UTC (`turn-off-ai-in-chrome`). 이전 회차 뒤 새로 크롤링된 페이지: `iphone-duo-sold-out` 11-29 08:45 / `turn-off-ai-in-chrome` 11-29 14:23
+- 허브 (5편, `hub: true`): `best-free-pdf-tools` Discovered → **URL is unknown**·크롤링 기록 없음 / `free-image-converter-photo-tools` URL is unknown → **Discovered**(rss.xml·sitemap.xml)·크롤링 기록 없음 / `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `microsoft-end-of-support-dates` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-22 00:35 UTC / `turn-off-ai-features` Discovered → **URL is unknown**·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-11-30 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V8 12-03 · V10 12-24
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 50일/92일(2027-01-11) · 색인율 30%(18/60, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 10-19~10-25 5 → 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2) → 미충족
+
+**해석**
+
+- 28일 노출 1,088 → 1,165, 클릭 13 그대로. 11-23~29 주(미확정) 클릭 4·노출 541로 직전 확정 주(2·176)보다 큼 → 12-01 전후 확정되면 AdSense 조건 ③이 처음 1주가 될 수 있음(다음 회차에서 확인)
+- **7일 만에 새 크롤링 2건**: `iphone-duo-sold-out` 11-29 08:45, `turn-off-ai-in-chrome` 11-29 14:23 UTC(둘 다 색인 글 재크롤링). rss.xml은 11-28 18:36에 다시 받아 감(세션 106 허브 2편 갱신이 피드 맨 앞에 오른 뒤). 허브 `free-image-converter-photo-tools` URL is unknown → Discovered, `best-free-pdf-tools`·`turn-off-ai-features` Discovered → URL is unknown은 회차마다 흔들리는 응답(세션 104~106과 같은 해석)
+- 판단 시점이 지난 검증 기록 없음 → 판정 없음. V8 12-03 · V10 12-24
+
+**주제 선정 근거**
+
+- 뉴스 칼럼 대체: `demand_check.py discover`(11-22~29)에 영향이 오래 가는 소비자 뉴스 없음 — Google 11-23 'A more tailored Google Search…'는 기존 글 `google-gmail-photos-ads` 갱신거리(주간 점검 우선순위 2와 같음), Chrome Releases는 정기 안정판 갱신, Workspace·OpenAI 글은 업무·개발자 대상 → 칼럼 대신 상시 글
+- 클러스터 공백 후보(우선순위 1·2): `ai-settings` 남은 후보(Galaxy AI·Acrobat AI·Dia·Edge/Brave 모바일)는 문서 기반이고 대형 매체가 차지하거나 1차 출처로 메뉴를 확인할 수 없음. `photo-video` 후보 `vlc convert no sound`(Google·Bing만, 3곳 없음)·`convert hdr video to sdr`(3곳이지만 Dolby Vision 시험 파일을 못 만듦)보다 새 후보 **`extract audio from video`**(Google·Bing·YouTube 3곳, 하위 18개)가 나음. Trends 3개월: `extract audio from video` 0.5 > `remove audio from video`(세션 104 글) 0.2 > `extract audio from mp4` 0.0. 가장 구체적인 3곳 변형 `how to extract audio from video on iphone`은 iPhone 앱을 실행할 수 없어 소제목으로(세션 104 선례)
+- WebSearch 상위: Adobe·Riverside·Descript·Mubert·CapCut·Wondershare·Movavi(업체·도구 페이지)와 FFmpeg 명령 글(mux·Cloudinary·Baeldung) → 비개발자 도구의 결과 파일을 잰 글 없음. 세션 104와 같은 시험 파일(MD5 동일)·측정 방식으로 직접 검증 가능
+
+**발행**: `extract-audio-from-video` — `Extract Audio From a Video by Copying Its Sound Track` (`photo-video` 상시 글, 검색형, `software`, 주 검색어 `extract audio from video`, Trends 0.51)
+
+- 측정 (2026-11-29 UTC, 가로 MP4 AAC 1,293패킷·세로 iPhone식 MOV AAC 863패킷, `results.jsonl`): **소리 그대로는 3가지** — LosslessCut 3.70.0 영상 트랙 끔 + Export(패킷 1,293/1,293, MP4는 날짜·위치 태그 남음), CloudConvert MP4/MOV to M4A 기본값(패킷 모두 같음, MP4 위치 태그 남음), LosslessCut Extract this track as file(.aac, 샘플 같음·+23.22 ms 인코더 패딩, 태그 없음). Audacity 4.0.2 MP3 기본(Preset Standard) 평균 184 kbps·지연 0·태그 없음·16 kHz 위 그대로(3.4.2와 바이트 동일). **웹 MP3 4곳(ezgif 192k·CloudConvert 241k VBR·123apps·FreeConvert 128k)은 영상의 GPS 위치를 ID3 TXXX 태그로 옮김**(iPhone식은 날짜·'Apple'까지), 123apps·FreeConvert·VLC 128k는 16 kHz 위 차단. **VLC 3.0.20 Audio - MP3는 앞 47.05 ms를 자름**(2초 구간 14개 모두 같은 지연), 태그 없음. 123apps 'm4a'도 128 kbps로 다시 압축. Kid3 3.9.5 Remove + 저장으로 태그 삭제, 소리 그대로
+- 본문 2.5천 단어(표 포함), 대표 이미지(Z-Image-Turbo 51분, 시드 59359380) + 그래픽 5장(결과 표·LosslessCut 메뉴·VLC 코덱 정보·Audacity 내보내기·Kid3 숨은 태그), 1차 출처 사본 12개, 내부 링크 6편(허브·소리 빼기·회전·iPhone 영상 변환·사진 메타데이터·오프라인 받아쓰기)
+- 받는 링크: **색인된 `convert-heic-to-jpg-free`** iPhone 영상 문단 1문장, 허브 `free-image-converter-photo-tools` 요약 표 1행, `remove-audio-from-video` 마지막 문단 1문장 (역링크라 `updatedAt` 그대로)
+- 검증: `prepublish_check.py --slug extract-audio-from-video --build` **FAIL 0**(PASS 70·WARN 3 — 첫 `next build` SecurityFatalError 재실행 통과 / 점검 중 고친 README·writing-guide / 명령줄 단어 'FFmpeg' 2줄은 Audacity 공식 설치 파일(GUI) 안내라 유지). 빌드 HTML 제목·설명·BlogPosting/BreadcrumbList·h1·og 이미지가 대표 그림에서 나옴(MAD 0.47). `extlink_check.py --slug` 고유 URL 10개 정상. 저장소 `seo-audit` 스킬 On-Page(제목 53자·주 검색어 앞·H1 일치, 설명 160자, 첫 100단어 주 검색어, H2 12개 질문·설명형, alt 6장, 내부 링크 6편, 같은 의도 글 없음 — 고칠 것 없음). `ai-seo` 기준으로 소제목 첫 문장이 답·측정값에 도구·판·날짜·표본. searchfit-seo 스킬은 이번 세션에 없음
+- `link_audit.py --only-problems`: 0건 → 0건
+
+**알게 된 것**
+
+- **웹 MP3 변환기는 영상의 위치 태그를 MP3로 옮김**: ezgif·123apps·FreeConvert·CloudConvert 모두 FFmpeg 기본 메타데이터 복사로 MP4 ©xyz·QuickTime Apple 태그를 ID3 TXXX로 씀(Kid3에서 보임). Audacity·VLC·LosslessCut .aac는 태그 없음 → writing-guide 비교·측정 글에 '결과 파일 태그 확인' 1줄
+- **'M4A' 버튼도 다시 압축할 수 있음**: 123apps m4a는 128 kbps AAC로 다시 인코딩, CloudConvert MP4 to M4A는 그대로 복사. 형식 이름이 아니라 패킷 MD5로 확인
+- **ADTS .aac는 편집 목록이 없어 인코더 패딩(1,024샘플=23.22 ms)이 앞에 붙음**: 패킷 해시는 달라도 지연을 맞추면 샘플이 같음 → 교차 상관으로 지연을 맞춘 뒤 비교(`analyze.py`·`lag_windows.py`)
+- **AppImage 실행은 해시 대조 여부로 갈림**: 공개 해시 없는 LosslessCut 3.70.2는 자동 권한 검사에 거부, 기록된 해시의 3.70.0과 공식 페이지 해시가 있는 Audacity 4.0.2는 `sha256sum -c` 뒤 통과 → README 인프라 상태 '외부 실행 파일'에 기록
+- Audacity 최신판이 4.0.2(Qt 새 화면, 메뉴 File > Import · File > Export audio > Export to computer). MP3 기본값·결과는 3.4.2와 같음. Audacity 4는 macOS 13 이상(Audacity FFmpeg 안내)
+
+**다음 할 일**
+
+- **사용자: AdSense 재신청은 조건 충족 전까지 하지 않음** (현재 운영 50일·색인율 30%·주간 클릭 증가 0주 — 11-23~29 주 확정 뒤 1주가 될 수 있음). 그 밖의 사용자 할 일 없음
+- Claude(12-03 목 개선 세션): 2026-11-29 주간 점검 우선순위 1~3 — **Siri 개인정보 페이지 개정**(`siri-history-on-iphone` → `ios-27-2-siri-ai-memory`), **Gemini 후속**(`gemini-connected-apps` 97개·`google-gmail-photos-ads` Privacy Hub 광고 문단·`chrome-autofill-settings` Chrome 158 + History), **V8 판정**(12-03), V1~V3 닫힌 글 대표 이미지·Edge 158 재확인. 11-23~29 주 확정 데이터로 AdSense 조건 ③ 확인
+- Claude(개선 세션, 허브 갱신): `free-image-converter-photo-tools`에 이번 글을 표 행만 넣음 → 설명·첫 두 문단·작업별 그림(11 → 12개 작업)·새 절·상황별 추천을 맞춤(writing-guide 링크 절 규칙)
+- Claude(12-02 수 일반 세션): backlog 새 후보 `merge videos without losing quality`(`combine videos` 3곳) 등 클러스터 공백 후보부터. 이번 주 새 글 1/2편
+- Claude: **12-01 remove.bg 종료 뒤** 콘텐츠 정리 7번 `remove-bg-alternative-free` 전환. 12-08 월간 업데이트·Chrome 159 뒤 `windows-10-esu-extended`·허브 '11월 업데이트' 절·`office-2021-end-of-support`
+- Claude: 발행 61편 (허브 5개), 상시 글 전환 5편(누적), 이번 주 새 글 1/2편
+- 대시보드: 세션 시작 때 갱신(회차 2026-11-29T17:16:13Z, `stats` 13 + `history` 13, DB 문서 843개), 별도 커밋. 이번 세션 변경은 다음 회차에 반영
+- 배포: 이 세션 PR (CI 통과 후 머지)
+
 ## 2026-11-29 · 주간 SEO 점검
 
 점검 시각: 2026-11-29 02:25 KST (일요일 개선 세션이 먼저 하는 점검). 기준 `origin/main` a707e77. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(11-22 ~ 11-28) `main`에 머지된 글·코드 — 새 글 2(`rotate-video-without-losing-quality`·`remove-audio-from-video`), 수정 3(`windows-10-esu-extended` 전환·`google-gmail-photos-ads` History 개정·`spotify-family-qr-code-verification` 역링크), 세션 102의 Gemini 2편, 대시보드 지표 커밋. 데이터: `weekly_checks.py`(link_audit·stale_check·dup_check·extlink·app_versions·source_diff, 모두 종료 코드 0, source_diff 394초) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검 스크립트(스크래치패드 `audit/tech.py`·`onpage.py`·`top10.py`) + `gsc_report.py --no-inspect`. searchfit-seo 스킬은 이번 세션에 없음 → 저장소 `seo-audit`(기술·On-Page)·`ai-seo`(인용 구조) 체크리스트로 같은 항목을 봄. 우리 규칙과 다른 스킬 조언(FAQ·HowTo 스키마, llms.txt·pricing.md, 답 블록 길이 목표)은 적용하지 않음.

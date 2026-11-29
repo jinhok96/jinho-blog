@@ -121,6 +121,16 @@
    "refAvg": 34.47,
    "refMax": 100
   },
+  "extract audio from video": {
+   "avg": 0.51,
+   "max": 2.0,
+   "measuredAt": "2026-11-29",
+   "points": 93,
+   "raw": 0.51,
+   "recent7": 1.0,
+   "refAvg": 31.14,
+   "refMax": 100
+  },
   "free image converter": {
    "avg": 0.41,
    "max": 3.0,

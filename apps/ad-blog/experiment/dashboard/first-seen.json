@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:16:13Z",
+ "updatedAt": "2026-11-30T17:16:18Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "apple-mail-exchange-not-syncing": {
@@ -43,7 +43,9 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "chrome-http-warning-default": {},
+  "chrome-http-warning-default": {
+   "firstSeenLinkAt": "2026-11-30T00:30:39Z"
+  },
   "compress-image-to-100kb": {
    "indexedAt": "2026-10-20",
    "firstCrawlAt": "2026-10-19T12:27:20Z",
@@ -106,6 +108,15 @@
     "/sitemap.xml"
    ]
   },
+  "extract-audio-from-video": {
+   "discoveredAt": "2026-11-30T17:16:18Z",
+   "feedSeenAt": "2026-11-30T17:16:18Z",
+   "sitemapSeenAt": "2026-11-30T17:16:18Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
+  },
   "free-image-converter-photo-tools": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
@@ -121,6 +132,7 @@
    "crawledAt": "2026-10-14T19:12:53Z"
   },
   "gemini-connected-apps": {
+   "firstSeenLinkAt": "2026-11-30T00:30:39Z",
    "discoveredAt": "2026-11-20T17:16:46Z",
    "feedSeenAt": "2026-11-21T17:15:46Z",
    "sitemapSeenAt": "2026-11-20T17:16:46Z",
@@ -129,6 +141,7 @@
    ]
   },
   "gemini-free-flash-lite": {
+   "firstSeenLinkAt": "2026-11-30T00:30:39Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
    "feedSeenAt": "2026-11-06T09:44:48Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z",

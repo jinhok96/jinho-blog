@@ -1,0 +1,20 @@
+---
+title: Promptfoo로 AI 애플리케이션 평가 시작하기
+description: Promptfoo는 AI 애플리케이션과 에이전트를 평가하고 레드팀 테스트를 수행하는 오픈소스 라이브러리입니다.
+category: openai
+sourceUrl: https://developers.openai.com/api/docs/guides/promptfoo-codex
+createdAt: 2025-07-21
+---
+
+> 원문: [Get started with Promptfoo](https://developers.openai.com/api/docs/guides/promptfoo-codex) — OpenAI Developers
+> 이 글은 원문의 핵심 내용을 요약한 것입니다. 저작권은 원문 저자에게 있으며, 자세한 내용은 원문에서 확인하세요.
+
+Promptfoo는 AI 애플리케이션과 에이전트의 평가 및 레드팀 테스트를 위한 오픈소스 라이브러리입니다. 테스트 케이스와 검사를 정의하여 애플리케이션의 동작을 측정하고, 프롬프트나 모델을 비교하며, 실패를 조사할 수 있습니다. 또한, 적대적인 입력으로 애플리케이션을 탐색하여 보안 위험을 발견할 수 있습니다.
+
+- **Promptfoo 설치 및 기본 평가 실행**: Node.js를 설치한 후 `npx promptfoo@latest init --example getting-started` 명령어로 예제를 설정하고, `export OPENAI_API_KEY="<your-api-key>"`로 API 키를 설정한 뒤 `npx promptfoo@latest eval` 및 `npx promptfoo@latest view` 명령어로 평가를 실행하고 결과를 확인할 수 있습니다.
+- **평가 구성**: `promptfooconfig.yaml` 파일에서 프롬프트, 모델 제공자, 테스트 케이스를 설정하며, 각 테스트에는 예상 문구를 확인하는 검증(assertion)이 포함됩니다.
+- **Codex와의 연동**: Promptfoo 플러그인을 사용하여 Codex에서 평가를 설정하고 실행할 수 있습니다.
+- **평가 결과 분석**: `promptfoo@latest view`로 열리는 결과 뷰어에서 모델 출력과 검증 통과 여부를 비교하고, 필요시 프롬프트나 테스트 케이스를 수정하여 재평가할 수 있습니다.
+- **고급 기능 활용**: [Configuration guide](https://www.promptfoo.dev/docs/configuration/guide/)에서 평가 설정을 심화하고, [assertions and metrics](https://www.promptfoo.dev/docs/configuration/expected-outputs/) 섹션에서 검증 및 점수화 방법을 선택하며, [red-teaming guide](https://www.promptfoo.dev/docs/red-team/)를 통해 보안 위험 테스트를 수행할 수 있습니다.
+
+자세한 내용은 원문에서 확인하세요.

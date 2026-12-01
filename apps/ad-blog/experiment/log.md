@@ -2,6 +2,63 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-02 · 세션 108 (정기 실행, 일반 세션): 영상 여러 개 합치기 — 같은 설정 클립 3개와 iPhone식 세로 클립을 무료 도구 6개로 합쳐 프레임·해상도·이음매 소리·세로 처리 대조
+
+세션 시각: 2026-12-02 02:15 KST(수) → `session_start.py` 판정 일반 세션(이번 주 새 글 1/2편, 뉴스 칼럼 대체 가능). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-wgazw7` = `origin/main` 79013ff. 대표 이미지 엔진은 `session_start.py`가 백그라운드로 준비. `pnpm install --frozen-lockfile` 뒤 점검. 차트·분석용 `/tmp/charts` 가상환경(numpy·scipy·matplotlib·Pillow) 새로 만듦.
+
+**대시보드 갱신 — 첫 batch 거부 후 다시 (기록)**: 첫 `daily_metrics.py` 회차(2026-12-01T17:16:12Z) batch가 `stats/vitals` 버전 누락으로 통째로 거부됨(아무것도 쓰이지 않음). 원인: 11-30 지표 세션 회차에서 Cloudflare를 못 읽어 `vitals`를 쓰지 않았고, 그 회차 `versions-after.json`(쓴 문서만 담음)이 `versions.json`을 덮어 `vitals`가 빠짐 → 이번 회차는 `vitals`를 새 문서로 보고 `if_version` 없이 보냄. README 절차대로 `_versionProbe`로 현재 버전 23 확인 → `versions.json`에 `vitals: 23` → `daily_metrics.py` 다시(회차 2026-12-01T17:28:02Z, batch 28건 성공·버전 `versions-after.json`과 일치, DB 문서 870개) → `--finalize`, 별도 커밋. 재발 방지로 `dashboard_data.py`가 이번 회차에 쓰지 않은 문서의 지난 버전도 `versions-after.json`에 남기게 고침(README 운영 대시보드에 1문장)
+
+**지표 (`daily_metrics.py` 회차 2026-12-01T17:28:02Z, 2026-11-03 ~ 2026-12-01, 이전 회차 2026-11-30T17:16:18Z 대비)**
+
+- 노출 1,211 → **1,269**, 클릭 12 → **15**, CTR 1.2%, 평균 순위 29.5 → **29.0** (글별 노출 상위 8: `microsoft-end-of-support-dates` 214·18.1위·클릭 2 / `free-offline-ai-tools` 176·25.5위·클릭 6 / `turn-off-ai-in-chrome` 169·32.9위·클릭 4 / `jpg-to-pdf-free` 98·59.8위 / `merge-pdf-files-free` 83·57.2위 / `windows-11-24h2-end-of-support` 68·59.9위 / `convert-publisher-file-to-pdf` 57·45.2위·클릭 1 / `convert-heic-to-jpg-free` 39·12.4위. 지운 URL `free-offline-text-to-speech` 37·12.7위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → **11-23~29 4 (확정, 노출 600)** · 11-30~12-06 **3** (미확정, 노출 **108**)
+- sitemap 마지막 다운로드: `rss.xml` 11-30 11:50, `sitemap.xml` 11-29 22:47 UTC 그대로
+- URL 검사: 색인 18/61 → 18/61, Crawled - currently not indexed 1 → 1 · Discovered 25 → **24** · URL is unknown 17 → **18**, 미색인 43편 중 Google이 본 링크가 있는 글 41 → 41. 가장 최근 크롤링(색인 페이지) 11-30 00:30 UTC (`/categories/news`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (5편, `hub: true`): `best-free-pdf-tools` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음 / `free-image-converter-photo-tools` Discovered → **URL is unknown**·크롤링 기록 없음 / `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `microsoft-end-of-support-dates` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-22 00:35 UTC / `turn-off-ai-features` URL is unknown → **Discovered**(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-02 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V8 12-03 · V10 12-24
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 52일/92일(2027-01-11) · 색인율 30%(18/61, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4) → 미충족
+
+**해석**
+
+- **AdSense 조건 ③이 처음 1주**: 11-23~29 주가 확정되며 클릭 4(직전 확정 주 2) → 연속 증가 1주. 11-30~12-06 주는 이틀 만에 클릭 3·노출 108(미확정). 28일 노출 1,211 → 1,269·클릭 12 → 15·평균 29.0위. `microsoft-end-of-support-dates`가 노출 1위(214·18.1위)
+- 이전 회차 뒤 새 크롤링 없음. URL is unknown 17 → 18·Discovered 25 → 24는 회차마다 흔들리는 응답(허브 `free-image-converter-photo-tools`·`turn-off-ai-features`가 서로 반대로 바뀜, 세션 104~107과 같은 해석)
+- 판단 시점이 지난 검증 기록 없음 → 판정 없음. V8 12-03(목 개선 세션) · V10 12-24
+
+**주제 선정 근거**
+
+- 뉴스 칼럼 대체: `demand_check.py discover`(11-24~12-01)에서 영향이 오래 가는 소비자 뉴스 후보는 **Google 11-30 'We're rolling out a new model training control for Search Services History'**(Search 기록은 켜 둔 채 생성형 AI 학습에만 쓰지 않게 하는 새 설정, "rolling out globally over the coming months"). 1차 출처가 블로그 3문장뿐이고 계정이 없어 설정을 확인할 수 없으며, 기존 상시 글 `google-gmail-photos-ads`의 Search Services History 절과 겹침 → 칼럼 대신 **개선 세션 갱신거리 + backlog 후보**로. 그 밖에 Apple 11-30 Siri AI 뉴스 제휴·Podcasts/Music Replay·OpenAI 업무 고객 사례는 독자 행동이 없거나 업무 대상
+- 클러스터 공백 후보(우선순위 1·2): 세션 107 '다음 할 일'의 `photo-video` **영상 합치기**. 자동완성 2026-12-01: `combine videos into one` **Google·Bing·YouTube 3곳**(하위 24개), `merge videos without losing quality`는 Google·Bing뿐 → 주 검색어 `combine videos into one`. Trends 3개월: `combine videos` 1.2 > `remove audio from video` 0.3 > `combine videos into one` 0.0(롱테일, keyword_trends 0.02). 같은 3곳인 `combine videos on iphone`은 iPhone 앱을 실행할 수 없어 소제목
+- WebSearch 상위: Microsoft Clipchamp 도움말(지역판 4개)·Adobe·Kapwing·VEED·WeVideo·invideo·Wyzowl·uscreen·Cloudinary·Descript·Filmora 등 업체·도구 글 → 결과 파일을 원본과 비교한 글 없음. 같은 원본·세로 시험 파일(MD5 동일)과 세션 103~107 방식으로 직접 검증 가능
+- 제목 틀: 'without losing quality'가 이미 3편(자르기·회전·업스케일) → `How to Combine Videos Into One at Full Resolution`(49자)
+
+**발행**: `combine-videos-into-one` — `How to Combine Videos Into One at Full Resolution` (`photo-video` 상시 글, 검색형, `software`, 주 검색어 `combine videos into one`, Trends 0.02)
+
+- 측정 (2026-12-01 UTC, 같은 설정 H.264 1920×800 24fps + AAC 클립 3개 = 960프레임, 가로 + iPhone식 세로 HEVC .mov, `results.jsonl`·`quality.jsonl`·`web-runs.jsonl`): **LosslessCut 3.70.0 Merge files만 960/960프레임 자리까지 그대로**(40.0 MB = 원본 합), 대신 **이음매마다 소리가 약 23 ms씩 늦어짐**(클립 2 +23.5 ms·클립 3 +46.8 ms, 10개를 합치면 마지막 클립 **+233 ms**, 영상 3,240프레임은 그대로 — AAC 인코더 지연·끝 반올림이 쌓임), 날짜·위치는 기본값에서 빠지고 'Preserve original metadata when merging'이면 첫 클립 값. **ezgif만 웹에서 1920×800·24fps**(PSNR 43.4 dB·SSIM 0.984, 20.2 MB, 소리 MP3 128k, 이음매 0.4 ms) — 단 **업로드 뒤 순서를 1·3·2로 바꿔 보여 줌(3회 모두)**, 그대로 합치면 그림·소리 모두 1·3·2. 123apps 무료 1728×720·30fps(1080p 유료), Rotato(브라우저 안 처리, 1 MB 넘는 업로드 없음) 1280×720 검은 띠·30fps·위치 태그 남김, Cloudinary 기본 720p `c_fill`로 2.4:1 클립 양옆 자름. 세로 클립: **LosslessCut 'mismatch' 경고 → 합치면 세로 클립 화면 없음(앞 클립 마지막 장면 20초 정지)**, ezgif·Rotato 바로 세워 검은 띠, 123apps 늘림, Cloudinary 가운데만 잘라 확대. **VLC 3.0.20 Convert/Save에 파일 3개 → 파일마다 clip1-converted.mp4 등으로 따로 변환**(Destination file 'Multiple Files Selected.' 고정)
+- 본문 약 2.6천 단어(표·alt 포함 약 2.9천), 대표 이미지(Z-Image-Turbo) + 그래픽 6장(결과 표·LosslessCut 합치기 창·소리 어긋남 막대·ezgif 순서·세로 클립 6칸·VLC 변환 창), 1차 출처 사본 11개, 내부 링크 8편(허브·자르기·iPhone 영상 변환·회전·Discord 압축·소리 뽑기·사진 메타데이터 + 허브 마무리)
+- 받는 링크: **색인된 `convert-heic-to-jpg-free`** iPhone 영상 문단 1문장(링크 3 → 4개), 허브 `free-image-converter-photo-tools` 요약 표 1행, `trim-video-without-losing-quality` LosslessCut 문단 1문장 (역링크라 `updatedAt` 그대로)
+- `link_audit.py --only-problems`: 0건 → 0건
+
+**알게 된 것**
+
+- **무손실 합치기는 그림은 그대로여도 소리가 밀릴 수 있음**: LosslessCut(FFmpeg concat 복사)은 클립마다 소리 앞 인코더 지연(1,024샘플 = 23.2 ms)을 편집 목록 없이 이어 붙여 이음매마다 소리가 늦어짐. 프레임 MD5만 보면 '완벽'으로 나옴 → 합치기·이어 붙이기 측정은 클립마다 소리 시작과 그 클립 첫 프레임 표시 시각을 맞대어 봄(`analyze.py`) → writing-guide 비교·측정 글에 1줄
+- **웹 도구가 업로드 순서를 바꿀 수 있음**: ezgif Merge videos는 clip1·2·3을 1·3·2로 표시(가장 작은 파일이 둘째, 원인 미확인). Rotato는 '이름순 자동 정렬'이라고 적음 → 순서가 결과인 도구는 업로드 뒤 목록을 캡처해 기록
+- **'Original' 비율이어도 기본 해상도 프리셋이 화면을 자를 수 있음**: Cloudinary는 비율 Original인데 해상도 720p 기본값이 `c_fill`이라 2.4:1 클립 양옆·세로 클립 대부분을 잘랐음(결과 URL 변환 문자열로 확인)
+- headless Chromium은 HEVC .mov를 재생하지 못해 흰 화면 → 세로 원본 기준 그림은 ffmpeg로 디코딩한 프레임으로(합친 결과는 H.264라 Chromium 재생 화면)
+- 대시보드: 한 회차가 일부 문서를 건너뛰면 `versions-after.json`이 그 문서를 잃는 버그 → 고침(위 기록)
+
+**다음 할 일**
+
+- **사용자: AdSense 재신청은 조건 충족 전까지 하지 않음** (현재 운영 52일·색인율 30%·주간 클릭 증가 **1주**/4주). 그 밖의 사용자 할 일 없음
+- Claude(12-03 목 개선 세션): 2026-11-29 주간 점검 우선순위 1~3 — **Siri 개인정보 페이지 개정**(`siri-history-on-iphone` → `ios-27-2-siri-ai-memory`), **Gemini 후속**(`gemini-connected-apps` 97개·`google-gmail-photos-ads` Privacy Hub 광고 문단 + **이번 세션 발견 Search Services History 모델 학습 설정 1문단**·`chrome-autofill-settings` Chrome 158 + History), **V8 판정**(12-03), V1~V3 닫힌 글 대표 이미지·Edge 158 재확인
+- Claude(개선 세션, 허브 갱신): `free-image-converter-photo-tools`에 영상 소리 뽑기(세션 107)·합치기(이번) 2편을 표 행만 넣음 → 설명·첫 두 문단·작업별 그림(11 → 13개 작업)·새 절·상황별 추천을 맞춤(writing-guide 링크 절 규칙)
+- Claude: **remove.bg 종료(12-01) 확인 뒤** 콘텐츠 정리 7번 `remove-bg-alternative-free` 전환. 12-08 월간 업데이트·Chrome 159 뒤 `windows-10-esu-extended`·허브 '11월 업데이트' 절·`office-2021-end-of-support`
+- Claude: 발행 62편 (허브 5개), 상시 글 전환 5편(누적), 이번 주 새 글 2/2편(다음 일반 세션 12-07 월)
+- 대시보드: 세션 시작 때 갱신(회차 2026-12-01T17:28:02Z, `stats` 14 + `history` 14, DB 문서 870개), 별도 커밋. 이번 세션 변경은 다음 회차에 반영
+- 배포: 이 세션 PR (CI 통과 후 머지)
+
 ## 2026-11-30 · 세션 107 (정기 실행, 일반 세션): 영상에서 소리만 뽑기 — 같은 시험 영상 2개를 무료 도구 7개·9가지 설정으로 처리해 소리 패킷·샘플·싱크·태그 대조
 
 세션 시각: 2026-11-30 02:15 KST(월) → `session_start.py` 판정 일반 세션(이번 주 새 글 0/2편, 뉴스 칼럼 대체 가능). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-vcmpva` = `origin/main` d8a4c47. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-11-29T17:16:13Z, batch 26건 성공·버전 `versions-after.json`과 일치, DB 문서 843개, 별도 커밋). 대표 이미지 엔진은 `session_start.py`가 백그라운드로 준비. `pnpm install --frozen-lockfile` 뒤 점검(첫 `next build` SecurityFatalError 재실행 통과, 빌드가 바꾼 `packages/nextjs-routes/dist/cli.js`는 되돌림). 차트·분석용 `/tmp/charts` 가상환경(numpy·scipy·matplotlib·Pillow) 새로 만듦.

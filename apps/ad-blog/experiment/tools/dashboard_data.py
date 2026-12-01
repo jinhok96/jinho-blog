@@ -813,7 +813,10 @@ def main() -> None:
     writes += history_writes(docs, pathlib.Path(args.out) / 'history')
     (out.parent / 'writes.json').write_text(json.dumps(writes, ensure_ascii=False), encoding='utf-8')
     # batch가 성공하면 문서마다 버전이 1씩 오름(새 문서는 1, 2026-11-04 확인) → 성공 뒤 이 파일을 versions.json으로 복사
-    after = {w['doc_id']: w.get('if_version', 0) + 1 for w in writes if w['collection'] == 'stats'}
+    # 이번 회차에 쓰지 않은 문서(Cloudflare를 못 읽은 회차의 vitals 등)도 지난 버전을 그대로 남김
+    # (2026-12-02 세션 108: 빠뜨리면 다음 회차가 그 문서를 새 문서로 보고 if_version 없이 보내 batch 전체가 거부됨)
+    after = {k: int(v) for k, v in versions.items()}
+    after.update({w['doc_id']: w.get('if_version', 0) + 1 for w in writes if w['collection'] == 'stats'})
     (out.parent / 'versions-after.json').write_text(json.dumps(after, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     # 비로그인 열람용 스냅숏 (아티팩트 DB는 로그인한 사람만 읽을 수 있음). 아티팩트 파일 data.js로 발행
     snapshot = json.dumps({'docs': docs}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

@@ -1,14 +1,16 @@
 {
- "daily-2026-10": 121,
- "daily-2026-11": 54,
- "traffic": 77,
- "engagement": 44,
- "audience": 24,
- "posts": 122,
- "breakdown": 118,
- "experiments": 119,
- "knowhow": 121,
- "sessions": 121,
- "summary": 121,
- "sources": 25
+ "daily-2026-10": 122,
+ "daily-2026-11": 55,
+ "daily-2026-12": 1,
+ "traffic": 78,
+ "vitals": 24,
+ "engagement": 45,
+ "audience": 25,
+ "posts": 123,
+ "breakdown": 119,
+ "experiments": 120,
+ "knowhow": 122,
+ "sessions": 122,
+ "summary": 122,
+ "sources": 26
 }

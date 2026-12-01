@@ -51,6 +51,16 @@
    "refAvg": 34.45,
    "refMax": 100
   },
+  "combine videos into one": {
+   "avg": 0.02,
+   "max": 1.0,
+   "measuredAt": "2026-12-01",
+   "points": 92,
+   "raw": 0.02,
+   "recent7": 0.0,
+   "refAvg": 32.25,
+   "refMax": 100
+  },
   "compress image to 100kb": {
    "avg": 0.01,
    "max": 1.0,

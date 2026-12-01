@@ -1,0 +1,20 @@
+[000055cc10d02860] dbus interface error: Failed to connect to the D-Bus session daemon: /usr/bin/dbus-launch terminated abnormally without any error message
+[000055cc10d02860] main interface error: no suitable interface module
+[000055cc10c68220] main libvlc error: interface "dbus,none" initialization failed
+[000055cc10c68220] main libvlc: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-tester'
+[000055cc10cfed00] main playlist: playlist is empty
+Non-native QFileDialog supports only local files
+Non-native QFileDialog supports only local files
+[00007fcd18002ac0] file access out error: cannot create /tmp/cv/clips/clip1-converted.mp4: Permission denied
+[00007fcd18001700] stream_out_standard stream out error: no suitable sout access module for `file{no-overwrite}/mp4:///tmp/cv/clips/clip1-converted.mp4'
+[00007fcd18000f50] main stream output error: stream chain failed for `transcode{vcodec=h264,acodec=mpga,ab=128,channels=2,samplerate=44100,scodec=none}:std{access=file{no-overwrite},mux=mp4,dst='/tmp/cv/clips/clip1-converted.mp4'}'
+[00007fcd24000c90] main input error: cannot start stream output instance, aborting
+[00007fcd1801a4d0] file access out error: cannot create /tmp/cv/clips/clip2-converted.mp4: Permission denied
+[00007fcd18012170] stream_out_standard stream out error: no suitable sout access module for `file{no-overwrite}/mp4:///tmp/cv/clips/clip2-converted.mp4'
+[00007fcd18023c80] main stream output error: stream chain failed for `transcode{vcodec=h264,acodec=mpga,ab=128,channels=2,samplerate=44100,scodec=none}:std{access=file{no-overwrite},mux=mp4,dst='/tmp/cv/clips/clip2-converted.mp4'}'
+[00007fcd24000c90] main input error: cannot start stream output instance, aborting
+[00007fcd1c0043c0] file access out error: cannot create /tmp/cv/clips/clip3-converted.mp4: Permission denied
+[00007fcd1c004d90] stream_out_standard stream out error: no suitable sout access module for `file{no-overwrite}/mp4:///tmp/cv/clips/clip3-converted.mp4'
+[00007fcd1c002260] main stream output error: stream chain failed for `transcode{vcodec=h264,acodec=mpga,ab=128,channels=2,samplerate=44100,scodec=none}:std{access=file{no-overwrite},mux=mp4,dst='/tmp/cv/clips/clip3-converted.mp4'}'
+[00007fcd24000c90] main input error: cannot start stream output instance, aborting

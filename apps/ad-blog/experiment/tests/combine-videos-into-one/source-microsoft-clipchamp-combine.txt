@@ -1,0 +1,136 @@
+# 가져온 시각: 2026-12-01T17:34:32.292Z
+# 원본: https://support.microsoft.com/en-us/clipchamp/how-to-combine-videos
+How to combine videos | Microsoft Support
+https://support.microsoft.com/en-us/clipchamp/how-to-combine-videos
+
+Skip to main content
+Support
+Microsoft 365
+Office
+Products
+Devices
+More
+Buy Microsoft 365
+Search
+Sign in
+ME
+Sign in with Microsoft Sign in or create an account.
+Hello, Select a different account.
+You have multiple accounts Choose the account you want to sign in with.
+How to combine videos
+Applies To
+Get help with Copilot
+How do I troubleshoot exporting a video?
+How do I edit a video in clipchamp?
+Explain how to combine videos.
+document.getElementById('copilotgrowth-banner-dismiss-button').addEventListener('click', function () { document.getElementById('copilotBanner').style.display = 'none'; document.cookie = 'copilotBannerDismissed=true; path=/'; });
+
+Note
+
+The tutorial steps in this article are for the Clipchamp video editor for personal accounts. The same principles apply to Clipchamp for work and school.
+
+How to combine multiple assets on the timeline
+
+If you have two or more videos that you would like to merge together, easily do this by combining assets on the timeline in the Microsoft Clipchamp video editor. 
+
+To import your own videos, go to the My media on the toolbar and click the import media button then browse files from your device or OneDrive.
+To use royalty-free stock videos, click on the content library tab on the toolbar then click on the visuals drop down arrow and select the videos category.
+
+Drag and drop the video assets you would like to combine onto the timeline side by side on the same timeline track to play them consecutively.
+
+Edit the length of any video clips using the trim tool. There are two ways to do this:
+
+Click on the asset on the timeline that you would like to trim, then click and drag the trimming handles.
+Trim multiple assets at once with the multi-item editing feature by holding down the shift or command key then click on the assets you want to trim and drag the trim handles for all assets.
+
+To delete any gaps between clips, use the gap removal feature by moving your cursor over the gap, then pressing the delete this gap button (for both Windows and Mac).
+
+Note: You can also split the videos to remove unwanted parts or add filters, text, and other effects. For more information, see: How to edit a video.
+
+How to add transitions between video clips (optional)
+Click on the transitions tab on the toolbar to browse different options.
+Drag and drop a transition between two assets on the timeline.
+The transition will automatically snap into place to combine two clips.
+Troubleshooting exporting a video
+
+If you can't export your video or it's exporting slowly, see this article for exporting from Clipchamp (troubleshooting).
+
+Still need help?
+
+Contact Clipchamp Support.
+
+Was this information helpful?
+Yes
+No
+What's new
+Surface Laptop Ultra
+Surface Pro
+Surface Laptop
+Surface RTX Spark Dev Box
+Explore Copilot
+Explore Microsoft products
+Windows 11 apps
+Microsoft Store
+Account profile
+Download Center
+Microsoft Store support
+Returns
+Order tracking
+Certified Refurbished
+Why buy from Microsoft Store
+Flexible Payments
+Education
+Microsoft in education
+Devices for education
+Microsoft Teams for Education
+Microsoft 365 Education
+How to buy for your school
+Educator training and development
+Deals for students and parents
+AI for education
+Business
+Microsoft AI
+Microsoft Security
+Dynamics 365
+Microsoft 365
+Microsoft Power Platform
+Microsoft Teams
+Microsoft Copilot
+Small Business
+Developer & IT
+Azure
+Microsoft Developer
+Microsoft Learn
+Support for AI marketplace apps
+Microsoft Tech Community
+Microsoft Marketplace
+Software companies
+Visual Studio
+Company
+Careers
+About Microsoft
+Company news
+Privacy at Microsoft
+Investors
+Diversity and inclusion
+Accessibility
+Sustainability
+English (United States)
+Your Privacy Choices
+Consumer Health Privacy
+Sitemap
+Contact Microsoft
+Privacy
+Terms of use
+Trademarks
+Safety & eco
+Recycling
+About our ads
+© Microsoft 2026
+(function () { function getCookie(name) { var cookies = document.cookie.split('; '); for (var i = 0; i < cookies.length; i++) { var kvp = cookies[i].split('='); if (kvp[0] === name) { return decodeURIComponent(kvp[1]); } } return null; } if (typeof window.oneDS === 'object') { window.analytics = new window.oneDS.ApplicationInsights(); var config = { instrumentationKey: "ac04587c8d6b439297eee84d88c95e8b-e1b6c3bf-fa11-485c-aebc-a825e1f68c8f-7432", disableCookiesUsage: true, cookieCfg: { ignoreCookies: ["MicrosoftApplicationsTelemetryDeviceId", "MSFPC"] }, channelConfiguration: { eventsLimitInMem: 50 }, propertyConfiguration: { gpcDataSharingOptIn: false, callback: { userConsentDetails: () => { const consentDetails = { Required: true, Analytics: false, Advertising: false, SocialMedia: false }; return consentDetails; } } }, webAnalyticsConfiguration: { autoCapture: { pageView: true, onLoad: true, onUnload: true, click: true, scroll: true, resize: true, lineage: false, jsError: true, msTags: true }, autoPopulateParentIdAndParentName: true, isLoggedIn: false, urlCollectHash: true, urlCollectQuery: true, useDefaultContentName: true, useShortNameForContentBlob: false } }; var isFirstTime = true; var jsLocalId = null; //Telemetry initializers are used to modify the contents of collected telemetry before being sent from the user's browser window.analytics.addTelemetryInitializer(function (e) { if (isFirstTime) { var context = window.analytics.getPropertyManager().getPropertiesContext(); var ext = e.ext = e.ext || {}; if (jsLocalId) { // Set the localId so it's set automatically for all future events context.user.setLocalId(jsLocalId); var userExt = ext.user = ext.user || {}; userExt.localId = jsLocalId; } isFirstTime = false; } }); window.analytics.initialize(config, []); } })();
+$(function () { var signInUrl = "/en-us/authentication/signin"; var signOutUrl = "/en-us/authentication/signout"; var switchAccountUrl = "/en-us/authentication/switchaccount"; var shellOptions = { meControlOptions: { apiGeneration: 'GEN2', authProviderConfig: { type: 'webAadWithMsaProxy', appSignInUrl: signInUrl, appSignInToUrl: signInUrl, appSignOutUrl: signOutUrl, appSwitchUrl: switchAccountUrl, appSwitchToUrl: switchAccountUrl, aad: { signOutUrl: 'https://login.microsoftonline.com:443/uxlogout?appid=ee272b19-4411-433f-8f28-5c13cb6fd407\u0026wreply=https%3A%2F%2Fsupport.microsoft.com%2Fsignin-oidc\u0026shouldforgetuser=False', signOutAndForgetUrl: 'https://login.microsoftonline.com:443/uxlogout?appid=ee272b19-4411-433f-8f28-5c13cb6fd407\u0026wreply=https%3A%2F%2Fsupport.microsoft.com%2Fsignin-oidc\u0026shouldforgetuser=True', forgetUrl: 'https://login.microsoftonline.com:443/forgetuser', rememberedAccountsUrl: 'https://login.microsoftonline.com:443/savedusers?appid=ee272b19-4411-433f-8f28-5c13cb6fd407\u0026wreply=https%3A%2F%2Fsupport.microsoft.com%2Fsignin-oidc', }, }, } }; window.smcMeControlOptions = shellOptions.meControlOptions; if (window.msCommonShell) { window.msCommonShell.load(shellOptions); } else { window.onShellReadyToLoad = function () { window.onShellReadyToLoad = null; window.msCommonShell.load(shellOptions); }; } });
+$(async function () { await window.manageSilentSignIn.handleAllSilentSignIn(); })
+if (window.UcsCreative === undefined) { window.UcsCreative = {}; }
+window.silentSigninProgress = true; var silentSigninStartLog = { actionType: 'A', content: { contentId: 'silentSignInStarted' } }; window.analytics.captureContentUpdate(silentSigninStartLog);
+if (occe && occe.Resources) { occe.Resources.addLocalizedStrings({"L_Feedback_ThankYou":"L_Feedback_ThankYou"}); }
+window.addEventListener('load', function () { if (typeof window.initPromotionLogger !== 'undefined') { window.initPromotionLogger(); } });

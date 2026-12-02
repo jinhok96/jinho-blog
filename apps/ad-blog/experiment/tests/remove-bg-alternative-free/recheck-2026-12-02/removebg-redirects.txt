@@ -1,0 +1,30 @@
+== https://www.remove.bg/
+HTTP/1.1 200 Connection Established
+HTTP/2 301 
+date: Wed, 02 Dec 2026 17:26:38 GMT
+location: https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting
+== https://www.remove.bg/upload
+HTTP/1.1 200 Connection Established
+HTTP/2 301 
+date: Wed, 02 Dec 2026 17:26:38 GMT
+location: https://www.canva.com/features/image-upload/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting
+== https://www.remove.bg/faq
+HTTP/1.1 200 Connection Established
+HTTP/2 301 
+date: Wed, 02 Dec 2026 17:26:39 GMT
+location: https://www.canva.com/help/removebg-migrated-to-canva/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting
+== https://www.remove.bg/api
+HTTP/1.1 200 Connection Established
+HTTP/2 301 
+date: Wed, 02 Dec 2026 17:26:39 GMT
+location: https://docs.leonardo.ai/docs/remove-bg?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting
+== https://www.remove.bg/pricing
+HTTP/1.1 200 Connection Established
+HTTP/2 301 
+date: Wed, 02 Dec 2026 17:26:39 GMT
+location: https://www.canva.com/pricing/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting
+== https://www.remove.bg/users/sign_in
+HTTP/1.1 200 Connection Established
+HTTP/2 302 
+date: Wed, 02 Dec 2026 17:26:40 GMT
+location: https://accounts.kaleido.ai/oauth/authorize?client_id=Wr--JQP_UWyenrH54zWrGh9OFuYRnRCYntYqsGNeQBM&locale=en&redirect_uri=https%3A%2F%2Fwww.remove.bg%2Fauth%3Fpassback%255Bredirect_to%255D%3D%252Fusers%252Fsign_in%26passback%255Bstate%255D%3D5a7038cff694ff05ef8bc37bfeb6c7e5de703f0a2bc6801fbc173d7f7a82d5a54cf5794ae0d124bff865b4132ba269774e49968e19a6d0edd91154fb829685e3&response_type=code

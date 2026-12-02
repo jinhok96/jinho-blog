@@ -3,6 +3,7 @@ title: iOS 27.2 Lets Siri AI Remember Past Chats and Read Your Voicemails
 description: iOS 27.2 lets Siri AI recall past chats and use voicemails, Messages photos and Calendar guests. We matched Apple's docs to see which setting limits each one.
 category: news
 createdAt: 2026-10-26T21:47:00Z
+updatedAt: 2026-12-02T18:00:00Z
 tags:
   - Siri
   - Apple Intelligence
@@ -16,7 +17,7 @@ tags:
 
 Apple's iOS 27.2 update, released October 26, 2026, lets Siri AI recall your past conversations and pull answers from photos attached in Messages, Calendar event attendees and your voicemails. It only reaches people who turned on Siri AI (Beta) on an iPhone 15 Pro, iPhone 15 Pro Max or an iPhone 16 model or later. Apple's guide lists no switch that turns off the recall on its own: you limit it by deleting Siri conversations or shortening **Settings > Siri > Keep Conversations**, and you keep an app's data away from Siri with the new **Settings > Siri > Excluded Apps** list, which also removes that app from Search and suggestions.
 
-On October 26 (UTC), we compared Apple's iOS 27.2 release notes with five iPhone User Guide pages, two Apple privacy pages and three security notes, and checked them against the copy of the guide we saved on October 23 for [our guide to turning off Apple Intelligence on iPhone](/posts/turn-off-apple-intelligence-iphone). Apple's own pages don't agree yet: the updated guide sends you to Excluded Apps, while Apple's Siri privacy page, dated September 14, still describes a switch inside each app's Siri settings.
+On October 26 (UTC), we compared Apple's iOS 27.2 release notes with five iPhone User Guide pages, two Apple privacy pages and three security notes, and checked them against the copy of the guide we saved on October 23 for [our guide to turning off Apple Intelligence on iPhone](/posts/turn-off-apple-intelligence-iphone). At first Apple's own pages didn't agree: the updated guide sent you to Excluded Apps, while Apple's Siri privacy page, then dated September 14, still described a switch inside each app's Siri settings. When we checked again on December 2, the revised privacy page, dated October 26, pointed to Excluded Apps too.
 
 | What changed in iOS 27.2 | Who gets it | Where you control it |
 | --- | --- | --- |
@@ -61,17 +62,17 @@ Excluded Apps works one whole app at a time. Apple's [Siri settings guide](https
 
 ![Apple's iPhone User Guide section Exclude apps from Siri, Search, and suggestions, with a box around the sentences saying excluded apps aren't available to Siri, Search, or suggestions and all apps are included by default, followed by the steps Settings, Siri, Excluded Apps, Add Apps](./images/ios-27-2-siri-ai-memory/apple-guide-excluded-apps.webp)
 
-Apple's guide and release notes don't describe a setting that turns off the recall while keeping Siri AI on, as of October 27, 2026. The controls Apple documents for Siri conversations are deleting them and choosing how long to keep them, and Apple doesn't say whether deleting a conversation also removes what Siri retained from it. Our guide to [seeing and deleting Siri history on iPhone](/posts/siri-history-on-iphone) covers the other places your Siri requests are kept, including Apple's own copy.
+Apple's guide and release notes don't describe a setting that turns off the recall while keeping Siri AI on, as of December 2, 2026. The controls Apple documents for Siri conversations are deleting them and choosing how long to keep them, and Apple doesn't say whether deleting a conversation also removes what Siri retained from it. Our guide to [seeing and deleting Siri history on iPhone](/posts/siri-history-on-iphone) covers the other places your Siri requests are kept, including Apple's own copy.
 
-Apple's pages also differ on where your requests go. Its [Apple Intelligence privacy guide](https://support.apple.com/guide/iphone/apple-intelligence-and-privacy-iphe3f499e0e/ios) says requests sent to Private Cloud Compute, Apple's servers for larger models, are "not stored or made accessible to Apple." Its [Siri, Dictation & Privacy page](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/), dated September 14, 2026, says Apple stores transcripts of Siri interactions under a random identifier and may keep them for up to two years. Neither page says which rule covers a Siri AI conversation.
+Apple's revised [Siri, Dictation & Privacy page](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/) now explains where a Siri AI request goes: it's handled on your iPhone or sent to Private Cloud Compute, Apple's servers for larger models, where the data "is not stored or made accessible to Apple." The September version didn't mention Siri AI. Your Siri app conversations sync between your devices with end-to-end encryption, "which cannot be read by Apple." Apple still keeps data about each request, such as its category and whether it worked, under a random identifier for up to two years. It also stores search-type requests unless you turn off **Help Apple Improve Search** in **Settings > Search**. The page lists your Siri app conversation history among the extra data Apple collects only if you opt in to **Improve Siri and Dictation** or **Improve Siri & Apple Intelligence**.
 
-![Comparison of three Apple pages: the iPhone User Guide saved October 23, 2026 put Call Context cards under Settings, Apps, Phone, Apple Intelligence and Siri; the guide on October 26 says to see Exclude apps from Siri, Search, and suggestions; the Siri, Dictation and Privacy page dated September 14, 2026 still lists Settings, Siri, Apps, app name, Use with Siri Requests](./images/ios-27-2-siri-ai-memory/apple-siri-docs-before-after.webp)
+![Comparison of four versions of Apple pages: the iPhone User Guide saved October 23, 2026 put Call Context cards under Settings, Apps, Phone, Apple Intelligence and Siri; the guide on October 26 says to see Exclude apps from Siri, Search, and suggestions; the Siri, Dictation and Privacy page dated September 14, 2026 listed Settings, Siri, Apps, app name, Use with Siri Requests; its revision dated October 26, 2026 says Settings, Siri, Excluded Apps, keeping the per-app switch only for apps built for older Siri](./images/ios-27-2-siri-ai-memory/apple-siri-docs-before-after.webp)
 
 ## What to do now
 
 You can update first and adjust Siri afterward, or skip Siri AI entirely. Apple's [update guide](https://support.apple.com/en-us/128058) and Siri pages give these steps:
 
-1. **Install the update.** Go to **Settings > General > Software Update**. An iPhone XS, XS Max or XR gets iOS 18.7.11 from the same screen, and that one fixes a bug Apple says may have been exploited.
+1. **Install the update.** Go to **Settings > General > Software Update**. The latest version is now iOS 27.2.1, released November 9 with bug fixes and security updates. An iPhone XS, XS Max or XR gets iOS 18.7.11 from the same screen, and that one fixes a bug Apple says may have been exploited.
 2. **Shorten how long Siri keeps conversations.** Go to **Settings > Siri > Keep Conversations** and choose **30 days** or **1 year**. Apple says older conversations are then permanently deleted.
 3. **Delete conversations you don't want Siri to look back on.** In the **Siri** app, touch and hold a conversation and tap **Delete**. To remove several, tap the button in the top-right corner, then **Select**.
 4. **Keep an app's data away from Siri.** Go to **Settings > Siri > Excluded Apps > Add Apps**, select Messages, Calendar, Phone or Safari, then tap the checkmark. Those apps also disappear from Search and suggestions.
@@ -80,7 +81,7 @@ You can update first and adjust Siri afterward, or skip Siri AI entirely. Apple'
 
 ## Our take
 
-Siri AI's memory needs its own off switch and a clear answer on deletion before it leaves beta. Apple is adding recall and three new data sources in one update, but the only documented ways to limit recall are deleting conversations or shortening their storage, and the only way to wall off an app also removes it from Search. Google's Gemini, by comparison, has a separate **Memory** switch and lets you ask "Did you use any info from past chats?" ([Gemini Apps Help](https://support.google.com/gemini/answer/16598469)), as we covered in [our guide to turning off Gemini Apps Activity](/posts/turn-off-gemini-apps-activity). Apple should also update its Siri privacy page, which still points to a per-app switch and doesn't say how long Siri AI conversations are kept on its side.
+Siri AI's memory needs its own off switch and a clear answer on deletion before it leaves beta. Apple is adding recall and three new data sources in one update, but the only documented ways to limit recall are deleting conversations or shortening their storage, and the only way to wall off an app also removes it from Search. Google's Gemini, by comparison, has a separate **Memory** switch and lets you ask "Did you use any info from past chats?" ([Gemini Apps Help](https://support.google.com/gemini/answer/16598469)), as we covered in [our guide to turning off Gemini Apps Activity](/posts/turn-off-gemini-apps-activity). Apple has since revised its Siri privacy page to point to Excluded Apps and to say that Siri AI requests on its servers aren't stored. The memory switch is still missing.
 
 The other view: Siri AI is opt-in, much of it runs on the iPhone or on servers Apple says don't store requests, and one Excluded Apps list is easier to manage than a switch inside every app. For most people, setting Keep Conversations to 30 days and excluding Phone if voicemails are sensitive is a reasonable middle ground.
 
@@ -88,11 +89,11 @@ The other view: Siri AI is opt-in, much of it runs on the iPhone or on servers A
 
 - **More languages:** Apple says Chinese (Traditional), Norwegian, Turkish and Vietnamese come "by the end of the year" ([Apple Newsroom](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)).
 - **A paid tier:** Apple says Siri AI has daily usage limits and that "expanded access to such features will be available for a fee in the future," without a date or price ([Apple Newsroom](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)).
-- **A memory control:** whether a later update adds a separate switch for recall, and whether Apple updates its Siri privacy page.
+- **A memory control:** whether a later update adds a separate switch for recall. Apple's guide still listed none on December 2, 2026.
 - **The EU:** Siri AI is still unavailable there on iPhone, iPad and Apple Watch.
 
 For every AI setting we track across Chrome, Gmail, Windows and iPhone, see our [guide to turning off AI features](/posts/turn-off-ai-features).
 
 ## How we checked
 
-On October 26, 2026 (UTC), we opened Apple's "About iOS 27 Updates" release notes, the iOS 27 iPhone User Guide pages "Change Siri settings," "Get started with Siri AI," "Use the Siri app," "Apple Intelligence and privacy" and "Turn off and restrict access to Apple Intelligence features," the Siri, Dictation & Privacy and Search & Privacy pages, and the security notes for iOS 27.2, iOS 26.7.2 and iOS 18.7.11. We compared the "Turn off and restrict access" page with the copy we saved on October 23 and counted the unique CVE IDs in each security note. We didn't have an iPhone running iOS 27.2, so the menu names come from Apple's guide, not our own screen.
+On October 26, 2026 (UTC), we opened Apple's "About iOS 27 Updates" release notes, the iOS 27 iPhone User Guide pages "Change Siri settings," "Get started with Siri AI," "Use the Siri app," "Apple Intelligence and privacy" and "Turn off and restrict access to Apple Intelligence features," the Siri, Dictation & Privacy and Search & Privacy pages, and the security notes for iOS 27.2, iOS 26.7.2 and iOS 18.7.11. We compared the "Turn off and restrict access" page with the copy we saved on October 23 and counted the unique CVE IDs in each security note. On December 2, 2026 (UTC), we compared all of these pages with our October copies again: the Siri privacy page had been revised, the release notes added iOS 27.2.1, and the guide pages we cite were unchanged. We didn't have an iPhone running iOS 27.2, so the menu names come from Apple's guide, not our own screen.

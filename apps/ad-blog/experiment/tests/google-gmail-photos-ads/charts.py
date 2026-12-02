@@ -67,7 +67,8 @@ def policy_compare():
 SWITCH_ROWS = [
     ('Disconnect Gmail and\nPhotos from Search', 'Search, AI Mode, and Maps stop\nreading your email and photos,\nso they can\'t shape ads',
      'Past Search Services History\nstays until you delete it'),
-    ('Personalized\nRecommendations off', 'Personal Intelligence stops: Google\nlists this switch as a requirement',
+    # 2026-12-03 세션 109: Google 도움말이 Personalized Recommendations → Search Services Personalization으로 이름을 바꿈
+    ('Search Services\nPersonalization off', 'Personal Intelligence stops: Google\nlists this switch as a requirement',
      'Results still use your current\nlocation and recent searches'),
     ('Gmail: Smart features in\nother Google products off', 'Search and the Gemini app can\'t\nuse your email',
      'Gemini features inside\nGmail keep working'),
@@ -94,7 +95,7 @@ def switch_table():
         if 0 < i < len(SWITCH_ROWS) - 1:
             ax.plot([0, 1], [y - rh / 2, y - rh / 2], color=cs.BORDER, lw=1)
     cs.footer(fig, 'Sources: Google Search Help (answers 16859283, 17026260), Gmail Help (15604322), My Ad Center Help (12155656),',
-              'checked November 14, 2026')
+              'checked November 14, 2026; Search setting name rechecked December 2, 2026')
     cs.save(fig, f'{OUT}/gmail-photos-ads-switches.webp')
 
 
@@ -127,7 +128,7 @@ def timeline():
 
 PATHS = [
     ('Search: disconnect\nGmail and Photos', ['Google Account', 'Search Services\nPersonalization', 'Additional Personal\nIntelligence Connected\nContent Apps', 'Disconnect\neach app']),
-    ('Search: turn off\nrecommendations', ['Google Account', 'Data & privacy', 'Personalization\nsettings', 'Personalized\nRecommendations\noff']),
+    ('Search: turn off\npersonalization', ['Google Account', 'Data & privacy', 'Personalization\nsettings', 'Search Services\nPersonalization\noff']),
     ('Gemini app:\ndisconnect apps', ['Gemini app:\nMenu', 'Your profile\npicture', 'Personal\nIntelligence', 'Connected Apps:\nturn each off']),
     ('Turn off\npersonalized ads', ['My Ad Center\n(myadcenter.\ngoogle.com)', 'Personalized ads', 'Select Off', 'Confirm']),
 ]
@@ -151,7 +152,7 @@ def menu_paths():
                 ax.annotate('', xy=(x + bw + gap - 0.004, y), xytext=(x + bw + 0.004, y),
                             arrowprops=dict(arrowstyle='-|>', color=cs.MUTED, lw=1.5), zorder=2)
     cs.footer(fig, 'Menu names from Google Search Help (16859283, 17026260), Gemini Apps Help (16598406) and My Ad Center Help (12155656),',
-              'checked November 14, 2026. We could not open these screens without a Google account.')
+              'checked November 14 and December 2, 2026. We could not open these screens without a Google account.')
     cs.save(fig, f'{OUT}/personal-intelligence-menu-paths.webp')
 
 

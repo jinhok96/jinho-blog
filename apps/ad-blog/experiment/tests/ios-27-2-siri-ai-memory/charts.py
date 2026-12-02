@@ -122,24 +122,26 @@ DOCS = [
     ('iPhone User Guide', 'Oct 23, 2026', 'Call Context cards:\nSettings > Apps > Phone >\nApple Intelligence & Siri >\nShow When Calling', False),
     ('iPhone User Guide', 'Oct 26, 2026', 'Call Context cards:\n"See Exclude apps from\nSiri, Search, and\nsuggestions."', True),
     ('Siri, Dictation &\nPrivacy page', 'Dated Sept 14, 2026', 'Per-app control:\nSettings > Siri > Apps >\n[app name] > Use with\nSiri Requests', False),
+    # 2026-12-03 세션 109: 개정판(페이지 날짜 2026-10-26, 2026-12-02 UTC에 열어 봄)이 Excluded Apps로 바뀜
+    ('Siri, Dictation &\nPrivacy page', 'Dated Oct 26, 2026', 'Excluded Apps:\nSettings > Siri >\nExcluded Apps\n(per-app switch only for\napps built for older Siri)', True),
 ]
 
 
 def doc_changes():
     fig, ax = canvas('Apple\'s own pages caught up at different speeds',
-                     'Where each Apple page told you to control Siri\'s access to an app. Only the newest guide points to Excluded Apps.')
+                     'Where each Apple page said to control Siri\'s access to an app. The two newest pages point to Excluded Apps.')
     n = len(DOCS)
-    gap = 0.03
-    w = (1 - gap * (n - 1)) / n
+    gap = 0.03 if n <= 3 else 0.025
+    w = ((1 if n <= 3 else 0.99) - gap * (n - 1)) / n
     for i, (doc, date, text, hi) in enumerate(DOCS):
         x = i * (w + gap)
         box(ax, x, 0.04, w, 0.9, cs.SURFACE, edge=cs.ACCENT if hi else cs.BORDER, lw=2.5 if hi else 1)
-        ax.text(x + 0.025, 0.84, doc, fontsize=13, color=cs.MUTED, fontweight='semibold', va='center', linespacing=1.3, zorder=2)
-        ax.text(x + 0.025, 0.68, date, fontsize=20, fontweight='bold', va='center', zorder=2,
+        ax.text(x + 0.02, 0.84, doc, fontsize=13, color=cs.MUTED, fontweight='semibold', va='center', linespacing=1.3, zorder=2)
+        ax.text(x + 0.02, 0.68, date, fontsize=16 if n > 3 else 20, fontweight='bold', va='center', zorder=2,
                 color=cs.ACCENT if hi else cs.FOREGROUND)
-        ax.text(x + 0.025, 0.56, text, fontsize=13, va='top', linespacing=1.6, zorder=2)
+        ax.text(x + 0.02, 0.56, text, fontsize=12 if n > 3 else 13, va='top', linespacing=1.6, zorder=2)
     cs.footer(fig, 'Sources: "Turn off and restrict access to Apple Intelligence features" (support.apple.com/guide/iphone/iph3fed3f2c3), saved by ToolProof',
-              'on Oct 23 and Oct 26, 2026 (UTC); apple.com/legal/privacy/data/en/ask-siri-dictation, opened Oct 26, 2026.')
+              'on Oct 23 and Oct 26, 2026 (UTC); apple.com/legal/privacy/data/en/ask-siri-dictation, opened Oct 26 and Dec 2, 2026 (UTC).')
     cs.save(fig, f'{OUT}/apple-siri-docs-before-after.webp')
 
 

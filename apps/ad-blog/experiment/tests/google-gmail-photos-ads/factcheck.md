@@ -122,3 +122,18 @@ slug: `google-gmail-photos-ads`
 
 - 바꾼 곳 (한 가지 변경 = 정확성 갱신, 검증 기록 없음): 둘째 문단 재확인 날짜·이유, 비교 표 3칸(Search 앱 목록·Gemini 필수 설정·지워지지 않는 기록), Search 단계 2(Wallet·Gemini chats coming soon), Gemini 절 머리말·단계 3·5(새 경로·약 2개월·꺼지면 남는 앱·옛 이름 안내), 그림 2장 다시 그림(`charts_gemini.py`: 'Saved to your Gemini History', 표 'Turn off History'·footer 약 2개월) + alt 2곳, Deleting 줄, 연결 글 문장, 추천 '아무것도 원하지 않음', 이용 조건 Search 줄(Drive·Wallet), How we checked 11-25 줄. `updatedAt` 2026-11-14T17:50Z → 2026-11-25T19:10Z
 - 쓰지 않은 것: Google 11-23 'A more tailored Google Search' 발표 — blog.google에서 원문을 찾지 못해(WebSearch 1회) 날짜·내용을 쓰지 않고 도움말 현재 문구만 씀. Gemini chats 연결은 'coming soon'이라 단계로 쓰지 않음
+
+## 2026-12-02 후속 갱신 (세션 109 개선 세션, 2026-11-29 주간 점검 우선순위 2 + 세션 108 발견 Search 기록 모델 학습 설정)
+
+한 가지 변경: 11월 말 Google의 Search·Gemini 설정 문서 개정 반영. 사본은 `-2026-12-03` 붙은 파일(`render.cjs`, 2026-12-02 17:50~18:00 UTC)
+
+| 주장 | 출처 | 확인 방법 |
+| --- | --- | --- |
+| Privacy Hub "Last updated: December 2, 2026", "By default, your Gemini Apps chats are not being used to show you ads" (11-14 사본(10-26판)에는 "By default" 없음, 11-26 사본(11-24판)부터 있음) | support.google.com/gemini/answer/13594961 | `source-gemini-13594961-privacy-hub-2026-12-03.txt` vs `-2026-11-14`·`-2026-11-26` |
+| "(Coming soon) Eligible users can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode … This means Gemini chats data may also be used to show you ads", "You can't connect Gemini to Personal Intelligence in AI Mode when History is off" | 같은 문서 | 같은 파일 |
+| 'Personalized Recommendations' → 'Search Services Personalization' (제목·단계 "Turn Search Services Personalization on or off": Data & privacy > Personalization settings, google.com/search-personalization), PI 요건 "You must have Search Services Personalization enabled" | websearch 17026260·16859283·17025248 | `source-websearch-17026260-personalized-recommendations-2026-12-03.txt`·`-16859283-…-2026-12-03.txt`·`-17025248-…-2026-12-03.txt`(11-26 사본과 diff) |
+| 11-30 "We're rolling out a new model training control for Search Services History" — 기록은 켜 둔 채 이후 활동의 생성형 AI 학습 제외, "rolling out globally over the coming months" | blog.google/…/search-services-history-controls/ | `source-blog-search-services-history-controls-2026-12-03.txt` |
+| 설정 이름 "Allow model training with your Search Services History"(Search Services History 설정에서 상자 해제), 학습에 이미 고른 기록은 계정과 분리돼 최대 4년 보관, 기록이 꺼지면 학습 설정도 자동 꺼짐 | websearch 18989250 | `source-websearch-18989250-genai-training-2026-12-03.txt` |
+| 그림 2장 다시: 메뉴 경로(2행 'Search Services Personalization off')·스위치 4개(2행 이름) | 위 출처 | `charts.py` `menu_paths`·`switch_table` |
+
+- 쓰지 않은 것: 'Allow review of saved media'(미디어 사람 검토 옵트인 — 이 글의 연결 앱 주제와 거리가 멀어 뺌), Privacy Hub의 법적 근거 문구 변경(독자 행동 없음)

@@ -2,6 +2,64 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-03 · 세션 109 (정기 실행, 개선 세션): 콘텐츠 정리 7번 `remove-bg-alternative-free` 전환(remove.bg 종료 뒤) + Apple Siri 개인정보 페이지 개정을 칼럼 `ios-27-2-siri-ai-memory`에 반영 + `google-gmail-photos-ads` 11월 말 Google 설정 개정(광고 '기본값'·Search 기록 학습 설정·스위치 이름)
+
+세션 시각: 2026-12-03 02:15 KST(목) → `session_start.py` 판정 개선 세션(이번 주 새 글 2/2편). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-hmyvk8` = `origin/main` 515d11f. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-02T17:16:11Z, batch 28건 성공·버전 `versions-after.json`과 일치, DB 문서 884개, 별도 커밋). `pnpm install --frozen-lockfile` 뒤 점검(첫 `next build` SecurityFatalError 재실행 통과, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 되돌림). 차트·이미지용 `/tmp/charts` 가상환경(scikit-image·matplotlib·numpy·Pillow) 새로 만듦.
+
+**지표 (`daily_metrics.py` 회차 2026-12-02T17:16:11Z, 2026-11-04 ~ 2026-12-02, 이전 회차 2026-12-01T17:28:02Z 대비)**
+
+- 노출 1,269 → **1,315**, 클릭 15 → 15, CTR 1.1%, 평균 순위 29.0 → **29.8** (글별 노출 상위 8: `microsoft-end-of-support-dates` 245·17.4위·클릭 2 / `turn-off-ai-in-chrome` 174·34.7위·클릭 4 / `free-offline-ai-tools` 164·27.0위·클릭 6 / `jpg-to-pdf-free` 108·59.4위 / `merge-pdf-files-free` 88·57.6위 / `convert-publisher-file-to-pdf` 66·46.7위·클릭 1 / `windows-11-24h2-end-of-support` 65·60.0위 / `image-to-text-offline-free` 39·25.4위. 지운 URL `free-offline-text-to-speech` 36·12.8위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 · 11-30~12-06 3 (미확정, 노출 **198**)
+- sitemap 마지막 다운로드: `rss.xml` 11-30 11:50 → **12-02 10:41**, `sitemap.xml` 11-29 22:47 → **12-02 04:38** UTC
+- URL 검사: 색인 18/61 → **18/62**, Crawled - currently not indexed 1 → 1 · Discovered 24 → **22** · URL is unknown 18 → **21**, 미색인 44편 중 Google이 본 링크가 있는 글 41 → 41. 가장 최근 크롤링(색인 페이지) 11-30 00:30 UTC (`/categories/news`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (5편, `hub: true`): `best-free-pdf-tools` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음 / `free-image-converter-photo-tools` URL is unknown → **Discovered**(rss.xml·sitemap.xml)·크롤링 기록 없음 / `free-offline-ai-tools` 색인·마지막 크롤링 11-21 15:48 UTC / `microsoft-end-of-support-dates` 색인·마지막 크롤링 11-22 00:35 UTC / `turn-off-ai-features` Discovered → **URL is unknown**·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-03 KST):
+  - V8 `gemini-gems-to-skills` (지표 position, 배포 2026-11-05, 판단 시점 2026-12-03) `gsc_report.py --compare` 출력:
+
+    ## 개선 효과 판정: /posts/gemini-gems-to-skills (web, 지표 position)
+
+    - 변경일 2026-11-05, 전 2026-10-08 ~ 2026-11-04, 후 2026-11-06 ~ 2026-12-03 (각 28일, 확정 데이터)
+    - 판단 시점 전: 2026-12-06 이후 다시 실행
+  - 판단 시점 전: V10 12-24
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 53일/92일(2027-01-11) · 색인율 29%(18/62, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4) → 미충족
+
+**해석**
+
+- 28일 노출 1,269 → 1,315(노출 1위 `microsoft-end-of-support-dates` 245·17.4위), 클릭 15 그대로. 11-30~12-06 주는 사흘 만에 클릭 3·노출 198(미확정) — 직전 확정 주(4)를 넘으면 AdSense 조건 ③이 2주가 됨(12-09 전후 확정)
+- sitemap·rss를 12-02에 다시 받아 감(세션 108 새 글 뒤). 새 크롤링은 없음. URL is unknown 18 → 21·Discovered 24 → 22와 허브 2편이 서로 반대로 바뀐 것은 회차마다 흔들리는 응답(세션 104~108과 같은 해석). 글 수 61 → 62는 세션 108 새 글
+- **V8은 판정 못 함**: 후 기간 끝(12-03)이 확정 데이터 밖이라 `--compare`가 '12-06 이후 다시 실행'을 냄 → 12-06(일) 개선 세션에서 판정
+
+**고른 작업**: 0 콘텐츠 정리 — 7번 중 `remove-bg-alternative-free`가 날짜(12-01 remove.bg 종료)를 넘겨 처리 가능(전환 1편, 나머지 7번은 12-12·12-21·12-22 뒤). 이어서 2026-11-29 주간 점검 우선순위 1(Apple Siri 개인정보 페이지 개정)·2(Gemini·Search 후속). 우선순위 1을 확인해 보니 `siri-history-on-iphone`은 11-09에 이미 개정판(10-26판)을 반영해 `source_diff` 출처 21개 바뀜 0 → 고칠 것 없음. 주간 점검이 잡은 차이는 같은 페이지를 인용한 **칼럼 `ios-27-2-siri-ai-memory`의 10-26 사본** 쪽이었고, 그 칼럼 본문이 '9-14판이 아직 앱별 스위치를 가리킨다'·'어느 규칙이 Siri AI에 적용되는지 페이지가 말하지 않는다'고 써 있어 낡음 → 칼럼 후속(개선 세션 5번)으로 처리
+
+**한 일 (개선 세션, 쓴 스킬: `copy-editing` — 새 문단만 Point edit 모드, AI-Tell Check로 뒤에 붙은 which·so·but 절 4곳을 문장으로 나누고 콜론 드러내기 1곳('fixed one gap:')을 보통 문장으로. On-Page 항목(제목·설명 길이·H1·JSON-LD·alt·OG·내부 링크)은 `prepublish_check.py --build`로 확인. searchfit-seo 스킬은 이번 세션에 없음)**
+
+| # | 순서 | 대상 | 바꾼 내용 | 검증 기록 |
+| --- | --- | --- | --- | --- |
+| 1 | 0 콘텐츠 정리 7번 (전환) | `remove-bg-alternative-free` (URL is unknown) + 허브 `free-image-converter-photo-tools` 1문장 | remove.bg 주소 6개가 Canva·Leonardo.ai로 301임을 curl 헤더로 기록, Canva 도움말 'remove.bg officially migrated to Canva'·Background Remover 기능 페이지(FAQ 펼침)·도움말 background-remover를 Chromium으로 저장. 제목 `Free remove.bg Alternatives, Tested Before It Shuts Down` → **`Free remove.bg Alternatives After Its Move to Canva`**(51자, 자동완성 `remove.bg alternative free`·`remove.bg canva`(Google)·`remove.bg shutdown`(YouTube)), 설명 157자, 첫 문단(iLoveIMG가 12-02에도 무가입 원본 크기, remove.bg 종료·Canva 무료 한도), 요약 표(Canva 행 추가·remove.bg '종료' 행 맨 아래), `What happened to remove.bg?`(크레딧 12-01 만료·연간 자동 환불·청구서는 Canva 지원팀·내려받은 이미지 같은 조건으로 계속 사용·API → Leonardo.ai) + 새 절 **`Is Canva's background remover free?`**(기능 페이지 'limited number of free high-resolution downloads' vs 도움말 'included with paid plans'·9MB·10MP 축소, **무가입 시도 2회 모두 결과가 안 뜸**('Something went wrong while downloading your image') → 점수 없음), How we tested에 12-02 재시험(퍼블릭 도메인 고양이 1620×1077: **iLoveIMG 1620×1077 PNG 무가입 그대로, removal.ai 무료 600×398**)·10월 remove.bg 화면, 가격 3곳(iLoveIMG $5·removal.ai $1.89·Pixlr $2.49) December 2026, 상황별 추천(Canva 이미 쓰는 사람·크레딧 있던 사람), FAQ. 그림: Canva 화면(remove.bg 주소로 연 페이지, 로고 줄 잘라냄) 1장 추가 → 본문 7장. 허브는 '12-01 종료 예정' 문장을 종료·Canva 무료 한도로(`updatedAt` 그대로). `updatedAt` 2026-12-02T18:00Z | - (URL is unknown·노출 0이라 `--compare` 불가) |
+| 2 | 5 뉴스 칼럼 후속 (주간 점검 우선순위 1) | `ios-27-2-siri-ai-memory` (URL is unknown) | `source_diff.cjs --slug`: 출처 16개 중 바뀜 8 — **Siri, Dictation & Privacy가 10-26판으로 개정**(9-14판에는 Siri AI·Private Cloud Compute 문장 0), Search & Privacy, 149076(**iOS 27.2.1** 11-09), Gemini 16598469(메뉴 이름만). 설명서 6쪽은 그대로(기억만 끄는 스위치 여전히 없음). 둘째 문단(문서끼리 엇갈렸지만 개정판이 Excluded Apps를 가리킴), 개인정보 문단 다시(Siri AI 요청은 기기 또는 PCC에서 처리·"not stored or made accessible to Apple", Siri 앱 대화는 종단 간 암호화 동기화 "cannot be read by Apple", 요청 데이터 최대 2년·Search 요청 저장 → Help Apple Improve Search, 대화 기록은 Improve Siri 옵트인 때만 수집), 업데이트 단계에 27.2.1, Our take·What to watch(개인정보 페이지는 고쳐졌고 기억 스위치는 없음), How we checked 12-02 줄. 문서 비교 그림 3칸 → **4칸**(개정판 칸 추가, `charts.py doc_changes`). `updatedAt` 2026-12-02T18:00Z | - (정확성 갱신) |
+| 3 | 주간 점검 우선순위 2 (Gemini·Search 후속) | `google-gmail-photos-ads` (Discovered) | Privacy Hub **12-02판**: "**By default**, your Gemini Apps chats are not being used to show you ads"(11-24판부터 'By default') + Gemini 채팅을 AI Mode Personal Intelligence에 연결(coming soon)하면 "may also be used to show you ads", History가 꺼져 있으면 연결 불가 → 비교 표·광고 절·요약 문장. Search 도움말 3쪽이 **'Personalized Recommendations' → 'Search Services Personalization'**으로 이름 변경 → 표·끊기 단계 3번(새 이름 + 옛 이름 1문장)·상황별 추천·그림 2장(메뉴 경로·스위치 4개, `charts.py`). **Search 기록 모델 학습 설정**(11-30 블로그 + 새 도움말 18989250: 'Allow model training with your Search Services History' 상자 해제, 순차 배포, 학습에 고른 기록은 계정과 분리돼 최대 4년) → 끊기 단계 5번. 둘째 문단·How we checked 12-02 줄. `updatedAt` 2026-12-02T18:00Z | - (정확성 갱신) |
+
+- 검증: `prepublish_check.py --slug remove-bg-alternative-free --build` 처음 **FAIL 2**(10-21 사실 확인표 맨 위 제목이 '기획'이라 '작성 전 브리프'를 못 찾음 / 새 출처 사본을 `recheck-2026-12-02/` 하위 폴더에 둬 `source-*.txt`를 못 찾음 — `source_diff.cjs`도 하위 폴더를 안 읽음) → 제목을 '작성 전 브리프 (기획, 2026-10-21)'로, 사본을 글 폴더 맨 위 `source-*-2026-12-03.txt`로 옮겨 **FAIL 0**(WARN: 허브와 같은 문장 1개·10-21 브리프 항목 형식 — 기존). `--slug ios-27-2-siri-ai-memory --build` **FAIL 0**(WARN: 첫 빌드 SecurityFatalError 재실행 통과 / 분량 1,579단어 → How we checked를 줄여 1,561단어(뉴스 칼럼 기준 1,500보다 조금 많음, 정확성 문단이라 유지) / 'by the end of the year'는 Apple 인용이고 아직 오지 않은 날짜 / slug 단어 — 기존). `--slug google-gmail-photos-ads --build` **FAIL 0**(마지막 수정 뒤 실행 — lint·test 38파일 309개·build 통과). `extlink_check.py --slug` 4편 깨짐 0(Canva 3개는 curl 403이라 '확인 불가', Chromium으로 연 페이지. 이동은 My Ad Center 쿠키 안내·Apple 짧은 주소 — 규칙대로 유지)
+- `link_audit.py --only-problems`: 0건 → 0건
+
+**알게 된 것**
+
+- **`source_diff`는 같은 URL도 글 폴더마다 따로 비교함**: 11-29 주간 점검이 'Siri 개인정보 페이지 개정 → `siri-history-on-iphone`·`ios-27-2-siri-ai-memory`'로 묶었지만, 앞 글은 11-09에 이미 반영(사본 11-08)했고 차이는 칼럼의 10-26 사본에만 있었음 → 주간 점검의 '영향 글'은 `source_diff` 결과의 slug별 파일 이름으로 확인
+- **종료된 서비스는 옛 주소의 301 대상이 1차 출처 경로가 됨**: remove.bg `/faq`가 Canva 도움말로 바뀌어 옛 FAQ에만 있던 문장(Photoshop 플러그인·Affinity)은 다시 확인할 수 없음 → 본문에서 뺌. 같은 Canva 안에서도 기능 페이지('limited number of free high-resolution downloads')와 도움말('included with paid plans')이 다르게 말해 둘 다 출처와 함께 씀 → writing-guide 정확성에 1줄
+- Canva 무가입 배경 제거는 headless Chromium에서 업로드(POST 201)까지 되고 결과가 안 뜸(2장 모두). 첫 페이지 열기는 되지만 같은 브라우저로 이어 열면 Cloudflare 확인 화면 → 페이지마다 새 브라우저로 열어 저장
+- Google Search 설정 이름이 11월 말 'Personalized Recommendations' → 'Search Services Personalization'으로 바뀜(도움말 3쪽). 연결 앱 페이지 이름과 같아져 단계 글은 '어느 화면의 어느 스위치'인지 메뉴 경로로 구분해 씀
+
+**다음 할 일**
+
+- **사용자: AdSense 재신청은 조건 충족 전까지 하지 않음** (현재 운영 53일·색인율 29%·주간 클릭 증가 1주/4주). 그 밖의 사용자 할 일 없음
+- Claude(12-06 일 개선 세션): 주간 SEO 점검 먼저 + **V8 판정**(`--compare`가 12-06 이후 가능). 11-29 점검 우선순위 중 남은 것: `gemini-connected-apps` 97개 집계·그림, `chrome-autofill-settings` Chrome 158 + Gemini History, V1~V3 닫힌 글 대표 이미지(`turn-off-ai-in-chrome` 먼저 + Chrome 158)·`turn-off-copilot-in-edge` Edge 158 재확인
+- Claude(개선 세션, 허브 갱신): `free-image-converter-photo-tools`에 영상 소리 뽑기·합치기 2편을 표 행만 넣은 상태 → 설명·첫 두 문단·작업별 그림(11 → 13개 작업)·새 절·상황별 추천
+- Claude: 12-08 월간 업데이트·Chrome 159 뒤 `windows-10-esu-extended`·허브 '11월 업데이트' 절·`office-2021-end-of-support`. 콘텐츠 정리 7번 남은 3편(12-12 Pixel Watch·12-21 Siri 합의·12-22 Arc)
+- Claude: 발행 62편 (허브 5개), 상시 글 전환 5편(누적, 이번 remove.bg 글은 원래 상시 글이라 세지 않음 — 종료 뒤 기준으로 고침), 이번 주 새 글 2/2편(다음 일반 세션 12-07 월)
+- 대시보드: 세션 시작 때 갱신(회차 2026-12-02T17:16:11Z, `stats` 14 + `history` 14, DB 문서 884개), 별도 커밋. 이번 세션 변경은 다음 회차에 반영
+- 배포: 이 세션 PR (CI 통과 후 머지)
+
 ## 2026-12-02 · 세션 108 (정기 실행, 일반 세션): 영상 여러 개 합치기 — 같은 설정 클립 3개와 iPhone식 세로 클립을 무료 도구 6개로 합쳐 프레임·해상도·이음매 소리·세로 처리 대조
 
 세션 시각: 2026-12-02 02:15 KST(수) → `session_start.py` 판정 일반 세션(이번 주 새 글 1/2편, 뉴스 칼럼 대체 가능). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-wgazw7` = `origin/main` 79013ff. 대표 이미지 엔진은 `session_start.py`가 백그라운드로 준비. `pnpm install --frozen-lockfile` 뒤 점검. 차트·분석용 `/tmp/charts` 가상환경(numpy·scipy·matplotlib·Pillow) 새로 만듦.

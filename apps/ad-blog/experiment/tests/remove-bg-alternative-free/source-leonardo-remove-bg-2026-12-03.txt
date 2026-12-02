@@ -1,0 +1,288 @@
+# 가져온 시각: 2026-12-02T17:27:40.424Z
+# 원본: https://docs.leonardo.ai/docs/remove-bg
+# 최종 주소: https://docs.leonardo.ai/docs/remove-bg
+# 상태: 200
+# 제목: Remove bg
+
+Jump to Content
+v2.0
+Guides
+Recipes
+API Reference
+Search
+CTRL-K
+🏁 QUICK START
+Quick Start Guide
+📝 GUIDES
+Audio Generation
+Music v1
+Sound Effects v2
+Sound Effects v3
+Dialogue v3
+Eleven v4
+Seed Audio 1.0
+Remove Background
+Remove bg
+Which photos work best for high-quality background removal?
+Migrate from the remove.bg API to Leonardo.Ai
+Image Generation
+FLUX Dev
+FLUX Schnell
+FLUX.1 Kontext [pro]
+FLUX.1 Kontext Max
+FLUX.2 Pro
+GPT Image-1.5
+GPT Image 2
+GPT Image 2.5 Flare
+GPT Image 2.5 Sunburst
+GPT Image 2.6 Flare
+GPT Image 2.6 Sunburst
+Ideogram 3.0
+Ideogram 4.5
+Ideogram 4.6
+P-Image-Ideogram
+Krea 2 Turbo
+Krea 3
+Lucid Origin
+Lucid Realism
+MAI Image 2.7
+MiniMax H3 Image
+Nano Banana
+Nano Banana Pro
+Nano Banana 2
+Nano Banana 2 Lite
+Nano Banana 2.1
+Phoenix
+Recraft V4.1
+Seedream 4.0
+Seedream 4.5
+Seedream 5.0 Pro
+Seedream 5.0 Flash
+Seedream 5.5
+Video Generation
+FLUX 3 Video
+Grok Imagine 1.5
+Happy Horse 1.1
+Gemini Omni Flash
+Gemini Omni 1.1 Flash
+Kling 2.1 Pro
+Kling 2.5 Turbo
+Kling 2.6
+Kling 3.0
+Kling 3.0 Turbo
+Kling 4.0
+Kling O1
+Kling O3
+MiniMax Hailuo 03
+Motion 2.0
+Motion 2.0 Fast
+Seedance 1.0 Pro
+Seedance 2.0
+Seedance 2.0 Fast
+Seedance 2.0 Mini
+Seedance 2.5
+Seedance 2.5 Flash
+Veo 3.1
+Wan 2.6
+Wan 2.7
+Wan 3.0
+3D Generation
+Meshy 7
+Rodin V2
+Tripo H3.1
+Blueprint Generation
+Blueprints Guide
+Best Practices
+Guide to Get API Code
+Guide to the Webhook Callback Feature
+Guide to Handling Not Safe for Work Image Generation (NSFW)
+Guide to Concurrency, Queue, and Rate Limit
+Usage and Cost
+Pay-As-You-Go (PAYG) Guide
+Plan with the Pricing Calculator
+Upscale Generation
+Pro Upscaler Precise
+Pro Upscaler Creative
+❓TECHNICAL SUPPORT & QUESTIONS
+Frequently Asked Questions
+General FAQs
+Legacy FAQs
+Pricing & Plans FAQs
+API Error Messages
+Special Topics
+How to upload an image using a presigned URL
+Leonardo.Ai Official SDKs
+Need More Support?
+MCP SERVER
+⚙️
+Connect to Leonardo.Ai with the MCP Server
+DEPRECATIONS
+Deprecations & Changes
+Powered by 
+Remove bg
+
+This guide shows how to remove image backgrounds using the Remove bg model via the Leonardo.AI REST API.
+
+Leonardo provides two ways to call this model:
+
+Sync API (recommended for single images). A single request returns the processed image in the response. No polling is required. The request may take up to ~27 seconds before the service times out, so use the Async API for workloads that may exceed this.
+Async API. Submit a job, then retrieve the result when it completes. Suited to batch processing, very large images, and pipelines that should not hold a connection open.
+
+The request body is identical between the two — the same model, parameters, and image reference — except that ephemeral and base64 are only available on the Sync API. Unknown keys under parameters are rejected, not ignored.
+
+
+
+Sample Request
+Sync API
+cURL
+curl --location 'https://cloud.leonardo.ai/api/rest/v2/generationssync' \
+     --header 'authorization: Bearer {api-key}' \
+     --header 'Content-Type: application/json' \
+     --data '{
+       "model": "remove-bg",
+       "public": false,
+       "ephemeral": true,
+       "parameters": {
+         "size": "auto",
+         "type": "auto",
+         "format": "png",
+         "guidances": {
+           "image_reference": [
+             {
+               "image": {
+                 "id": "YOUR_IMAGE_ID",
+                 "type": "UPLOADED"
+               }
+             }
+           ]
+         }
+       }
+     }'
+Async API
+cURL
+curl --location 'https://cloud.leonardo.ai/api/rest/v2/generations' \
+     --header 'authorization: Bearer {api-key}' \
+     --header 'Content-Type: application/json' \
+     --data '{
+       "model": "remove-bg",
+       "public": false,
+       "parameters": {
+         "size": "auto",
+         "type": "auto",
+         "format": "png",
+         "guidances": {
+           "image_reference": [
+             {
+               "image": {
+                 "id": "YOUR_IMAGE_ID",
+                 "type": "UPLOADED"
+               }
+             }
+           ]
+         }
+       }
+     }'
+API Request Endpoint, Headers, Parameters
+Endpoint
+
+Sync API — the response contains the processed image (a url by default, or dataB64 when base64 is true). The request may take up to ~27 seconds before the service times out:
+
+cURL
+https://cloud.leonardo.ai/api/rest/v2/generationssync
+
+Async API — the response returns a generation ID immediately; retrieve the generation by ID when it completes, or configure a webhook callback URL to receive results without polling:
+
+cURL
+https://cloud.leonardo.ai/api/rest/v2/generations
+Headers
+
+Both endpoints use the same headers:
+
+cURL
+--header "accept: application/json" \
+--header "authorization: Bearer <YOUR_API_KEY>" \
+--header "content-type: application/json"
+Body Parameters
+Parameter	Type	Definition
+base64	boolean	Optional. Sync API only. When true, the response returns results[].dataB64 instead of results[].url. The request fails if the encoded payload would exceed the response size limit. Defaults to false.
+ephemeral	boolean	Optional. Sync API only. When true, the result is not persisted to your Leonardo library and the response URL is a 30-minute presigned GET. Defaults to false.
+model	string	Required. Set to remove-bg.
+parameters.bg_color	string	Optional. Adds a solid background colour to the cutout, as a hex code or colour name. The output is no longer transparent — pair with the jpg format when possible.
+parameters.channels	string	Optional. Set to rgba to return the cutout image, or alpha to return only the greyscale alpha mask. Defaults to rgba.
+parameters.crop	boolean	Optional. Set to true to crop the output image to the bounding box of the subject. Defaults to false.
+parameters.crop_margin	string	Optional. Margin to add around the cropped subject, as an absolute value (30px) or relative to the subject size (10%). Accepts one, two, or four values. Only applies when crop is enabled.
+parameters.format	string	Optional. Output image format. Set to png, jpg, or webp. PNG and WebP preserve transparency, JPG does not. PNG output is capped at 10 megapixels, so pair larger size values with webp to keep transparency. Defaults to png.
+parameters.guidances.background_image_reference	array	Optional. Array of exactly 1 image to composite behind the cutout, replacing the removed background. Omit to keep the background transparent (or use a solid colour via bg_color). Each item specifies an image object in the same shape as image_reference.
+parameters.guidances.image_reference	array	Required. Array of exactly 1 image to remove the background from. Each item specifies an image object with a type (UPLOADED, GENERATED, VARIATION, URL, or BASE64) plus the matching source field: id for images already in your Leonardo library, url (an image URL or base64 data URL) when type is URL, or data (base64-encoded image bytes) when type is BASE64. An optional order integer sets the guidance order.
+parameters.position	string	Optional. Position of the subject within the output canvas, as original, center, a single percentage, or two percentages for horizontal and vertical placement.
+parameters.quantity	integer	Optional. Number of outputs to generate. Fixed at 1. Defaults to 1.
+parameters.roi	string	Optional. Region of interest to search for the subject, given as two x/y coordinate pairs in pixels (0px 0px 100px 100px) or percentages (0% 0% 100% 100%). Anything outside this rectangle is treated as background.
+parameters.scale	string	Optional. Scale of the subject relative to the output canvas, as original or a percentage between 10% and 100%.
+parameters.semitransparency	boolean	Optional. Preserves semi-transparent regions such as glass, smoke, and veils. Defaults to true.
+parameters.shadow_opacity	integer	Optional. Opacity of the artificial shadow, from 0 to 100. Only applies when a shadow is enabled.
+parameters.shadow_type	string	Optional. Style of artificial shadow to render under the subject. Set to none, drop, 3d, or car. Defaults to none.
+parameters.size	string	Optional. Maximum output image resolution. Set to auto, preview, full, or 50MP. PNG output is capped at 10 megapixels regardless of this setting. Defaults to auto.
+parameters.type	string	Optional. Foreground type hint to improve cutout quality. Set to auto, person, product, car, animal, graphic, transportation, or other. Defaults to auto.
+parameters.type_level	string	Optional. How specifically the subject should be classified. Set to none to skip classification, 1 for a coarse category, 2 for a specific category, or latest for the most detailed classification available.
+public	boolean	Optional. Set to false to keep result private. Ignored when ephemeral is true.
+Response
+Sync API
+
+The Sync API always returns JSON containing the processed image.
+
+JSON
+{
+  "id": "b3a6c1d2-…",
+  "blockedCount": 0,
+  "cost": { "amount": "0.1047", "unit": "DOLLARS" },
+  "results": [
+    {
+      "url": "https://…",
+      "contentType": "image/png",
+      "width": 1024,
+      "height": 768
+    }
+  ]
+}
+Field	Definition
+id	Generation identifier. Include it when contacting support.
+results	Array of outputs — one entry per output that passed moderation, so it can be empty. Guard your results[0] access.
+results[0].url	CDN URL of the stored image, or a 30-minute presigned URL when ephemeral is true. Omitted when base64 is true.
+results[0].dataB64	Base64-encoded image bytes. Present only when the request set base64 to true.
+results[0].contentType	Media type of the generated image, e.g. image/png.
+results[0].width / results[0].height	Output dimensions in pixels, when reported by the provider.
+cost	Cost charged for this generation (amount plus a unit of CREDITS or DOLLARS). Present for Production API users.
+blockedCount	Number of outputs withheld by content moderation.
+Async API
+
+The Async API returns a generation ID immediately:
+
+JSON
+{
+  "generationId": "b3a6c1d2-…",
+  "apiCreditCost": 1
+}
+Field	Definition
+generationId	The unique identifier for the generation job. Retrieve the generation by this ID when it completes.
+apiCreditCost	API credit cost for the generation. Available for Production API users.
+
+Retrieve the generation by ID when it completes — persisted results include durable CDN URLs — or configure a webhook callback URL to receive real-time generation results instead of polling.
+
+Updated 3 months ago
+
+Seed Audio 1.0
+Which photos work best for high-quality background removal?
+Did this page help you?
+Yes
+No
+Copy Page
+Sample Request
+Sync API
+Async API
+API Request Endpoint, Headers, Parameters
+Endpoint
+Headers
+Body Parameters
+Response
+Sync API
+Async API

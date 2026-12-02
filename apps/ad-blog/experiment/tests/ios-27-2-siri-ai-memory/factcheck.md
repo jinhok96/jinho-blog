@@ -58,3 +58,19 @@
 - Health 앱 개편 누락(AppleInsider 보도): 독자 행동과 무관, 1차 출처 없음
 - Keep Conversations의 세 번째 선택지 이름·기본값: 설명서에 없음
 - 대화를 지우면 Siri가 그 대화에서 기억한 것도 지워지는지: Apple 문서에 없음 → "Apple doesn't say"로만 씀
+
+## 2026-12-02 후속 갱신 (세션 109 개선 세션, 2026-11-29 주간 점검 우선순위 1 — Apple Siri 개인정보 페이지 개정)
+
+`source_diff.cjs --slug ios-27-2-siri-ai-memory`(2026-12-03 KST): 출처 16개 중 바뀜 8 — 개인정보 페이지 2개(ask-siri-dictation +56 −24, siri-suggestions-search +19 −7), 149076(27.2.1 추가), 보안 문서 3개(감사 항목 추가), Newsroom(대소문자), Gemini 16598469(메뉴 'Settings & help' → 'Settings', macOS·Windows 추가). 설명서 6쪽은 그대로. 새 사본은 `-2026-12-03` 붙은 파일(`render.cjs`, 2026-12-02 17:44~17:46 UTC). 같은 개정은 `siri-history-on-iphone`이 11-09에 이미 반영(그 글 출처 21개 바뀜 0)
+
+| 주장 | 출처 | 확인 방법 |
+| --- | --- | --- |
+| 개정판 날짜 2026-10-26 (이전 판 2026-09-14), 이전 판에는 Siri AI·Private Cloud Compute 문장 없음 | apple.com/legal/privacy/data/en/ask-siri-dictation | `source-apple-privacy-ask-siri-dictation-2026-12-03.txt`(끝 줄 2026-10-26) vs `source-apple-privacy-ask-siri-dictation.txt`(2026-09-14, 'Siri AI' 0회) |
+| "If you choose to enable Siri AI … your request may be processed on your device or sent to Private Cloud Compute … The data being processed in Private Cloud Compute is not stored or made accessible to Apple" | 같은 문서 | 같은 파일 |
+| Siri 앱 대화 기록 iCloud 동기화 "using end-to-end encryption, which cannot be read by Apple" | 같은 문서 iCloud Syncing | 같은 파일 |
+| 요청 데이터(category, completed successfully 등) 무작위 식별자로 최대 2년, Search 요청 저장 → Settings > Search > Help Apple Improve Search로 끔 | 같은 문서 | 같은 파일 |
+| Improve Siri and Dictation·Improve Siri & Apple Intelligence에 옵트인하면 "your conversation history with Siri if you use the Siri app" 등 추가 수집 | 같은 문서 머리 | 같은 파일 |
+| 앱 접근 제어 Settings > Siri > Excluded Apps, 앱별 Use with Siri는 "apps built for older versions of Siri"만 (Settings > Siri > Suggestions > [app name] > Use with Siri) | 같은 문서 You Have Choice and Control | 같은 파일, 그림 `apple-siri-docs-before-after.webp` 4칸으로 다시(`charts.py` `doc_changes`) |
+| iOS 27.2.1 2026-11-09, "bug fixes and security updates", 최신 iOS 27.2.1 | support.apple.com/en-us/149076, /100100 | `source-apple-149076-ios27-updates-2026-12-03.txt`, `source-apple-100100-security-releases-2026-12-03.txt` |
+| Gemini Memory 스위치·"Did you use any info from past chats?" 그대로 (Our take 비교 유지) | support.google.com/gemini/answer/16598469 | `source-gemini-16598469-memory-2026-12-03.txt` |
+| 설명서에 기억(recall)만 끄는 스위치 없음 — 2026-12-02에도 같음 | Change Siri settings·Use the Siri app 등 6쪽 | `source_diff.cjs` 결과 'same' |

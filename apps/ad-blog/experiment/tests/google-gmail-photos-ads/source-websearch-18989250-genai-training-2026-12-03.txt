@@ -1,0 +1,123 @@
+# 가져온 시각: 2026-12-02T17:55:02.530Z
+# 원본: https://support.google.com/websearch/answer/18989250?hl=en
+Manage how your Search Services History is used to train Google generative AI models - Google Search Help
+https://support.google.com/websearch/answer/18989250?hl=en
+
+Manage how your Search Services History is used to train Google generative AI models
+
+Important: We’re currently updating settings for Google Search services, which include Search, Maps, Shopping, Flights, Hotels, Translate, and News. These are rolling out gradually over the next few months. If the settings in this article do not match what you see, history and personalized experiences for Search services are still controlled by Web & App Activity. Even if you already have the updated Search Services History and Personalization settings, the settings in this article are also rolling out gradually and may not be available to you yet.
+
+You can choose to opt out of Google using your future Search Services History for generative AI model training without turning off Search Services History or losing personalized experiences. Learn how to find and manage Search Services History.
+
+You can also opt in to allow media saved in your history to be reviewed by humans to help train Google’s generative AI models by turning on your media review setting. For example, trained service providers can verify whether Google Lens accurately identified objects in your photo or transcribe audio to confirm voice search understood what you said.
+
+Search services’ generative AI model training settings apply across Google Search services, which include:
+
+Search
+Maps
+Shopping
+Flights
+Hotels
+Translate
+News
+
+Important:
+
+If your Search Services History setting is turned off, its generative AI model training setting is automatically disabled.
+If you got your Google Account through your educational institution, Google does not use your Search Services History data to train generative AI models.
+If you have a work account, your administrator may disable generative AI model training.
+These generative AI model training settings apply only to your Search Services History. They don’t affect activity saved and managed by other Google services, like Gemini Apps or YouTube, including activity shared when you connect or use Search services with those services.
+How generative AI model training works
+
+When you use Google Search services, your queries, interactions, and results can be saved to your Search Services History. Your history can include media (like images, files, audio and video) from your interactions with Search services if your Save Media setting is on. Learn what data is saved as Search Services History
+
+Activity saved to your Search Services History when your model training setting is on can be used to train Google’s generative AI models. Real-world search queries and interactions help Google’s generative AI models to:
+
+Understand language structures, real-world concepts, and diverse question styles.
+Learn how to follow multi-step or complex instructions.
+Summarize dense topics.
+Interpret nuanced searches like finding local recommendations or comparing complex products.
+
+Data used to train our AI models is disconnected from your Google Account and retained for up to 4 years.
+
+You can also learn more about generative AI and its limitations.
+
+How human review works and what happens when media review is on
+
+As part of this training process, Search Services History, like your search queries and AI responses, may be reviewed by human reviewers. This includes trained reviewers from our service providers. For example, reviewers determine whether Google’s responses were low-quality, inaccurate, or harmful, and suggest better responses. If you choose to turn on your media review setting, reviewers may assess whether objects in images were accurately identified by Google’s visual recognition technologies, suggest better answers to prompts with files, or transcribe audio samples to improve speech recognition in noisy environments, for accented speech, and in diverse languages. Google uses this feedback to help our models respond better in the future. History is also reviewed to help keep Google services safe and secure for everyone. For example, human review helps Google identify violations of the Google Terms of Service, which include the Generative AI Prohibited Use Policy.
+
+How Google protects my privacy
+
+We take your privacy seriously and take steps to protect it when using your Search Services History data to train our AI models. For example, data is disconnected from your Google Account before it is used to train our AI models or reviewed by our trained service providers. If you turn on your media review setting, these reviewers can analyze your saved media to help improve model accuracy and understanding of complex searches. We use filters designed to automatically remove a broad range of identifying info or sensitive personal information. We are constantly working to improve our filtering and safety systems to better protect your privacy. When Search Services History or its generative AI model training setting is off, your future activity won't be used to train Google’s generative AI models, unless you provide feedback or it’s necessary for safety purposes.
+
+How Google uses my feedback
+
+Your feedback, related interactions (like your query and its AI responses) and associated media and content (like audio from your voice inputs, files or your personal content from Connected Apps), and related data are:
+
+Reviewed by specially trained teams: Human review is necessary to help identify, address, and report potential problems raised in feedback. In some cases, this is required by law.
+Used consistent with the Google Privacy Policy: Google uses this data to provide, improve, and develop Google products, services, and machine-learning technologies. This is explained in more detail in the Google Privacy Policy.
+For example, we use this data to make Search services safer. It helps us detect and avoid unsafe requests or responses in the future.
+
+Learn how to send feedback or report a problem with:
+
+AI Overviews in Search
+AI Mode in Search
+Google Finance in Search
+Google Maps
+Turn your generative AI model training settings on or off
+
+Important: You can adjust your generative AI model training settings at any time. Activity saved to your Search Services History when these settings are on can be used to help train Google’s generative AI models.
+
+Go to your Search Services History settings.
+You may be asked to sign in to your Google Account.
+Ensure your Search Services History setting is turned on.
+Check or uncheck the boxes next to:
+Allow model training with your Search Services History
+Allow review of saved media
+
+Tip: In your Google app on your phone, if you tap Google Lens  in the Search bar followed by  , you can turn off media review if the banner says “Media review is on”.
+
+Find history eligible for generative AI training
+Go to your Search Services History timeline.
+On this page, you can find a list of your past history.
+Select Details on any history item to view additional information. In the “About this activity” section:
+Items eligible for generative AI model training will say “This activity is eligible for model training”.
+Media items eligible for review will say “This activity is eligible for model training and media review ”.
+To delete your history:
+Select  next to the specific history item you want to delete.
+
+Note: Deleting a history item removes it from your Google Account and prevents it from being selected for future training. Any history that has already been selected for model training for model training won’t be deleted from Google’s training datasets because it’s no longer connected to your Google Account and is retained for up to 4 years.
+
+What happens when your generative AI model training setting is turned off
+
+When your generative AI model training setting is turned off, your future Search Services History won't be used to train Google’s generative AI models, unless you submit feedback or it’s necessary for safety purposes.
+
+Keep in mind:
+
+History previously saved when this setting was on can still be used to train our generative AI models, unless you delete from your Search Services History. Any history that has already been selected for model training won’t be deleted from Google’s training datasets because it’s no longer connected to your Google Account and is retained for up to 4 years.
+History can still be used and reviewed to improve Google services in other ways and to protect Google, its users, and the public. For example, when your model training setting is off, your history can still be used or reviewed to respond to your feedback, debug issues, monitor quality, improve the safety and reliability of Google, and comply with legal obligations. It can also still be used to train traditional machine learning models that don’t generate new content, like models for spell check, search ranking, query categorization, and fraud detection.
+If you turn this setting off and continue a past AI thread (such as in AI Mode or Ask Maps), your My Activity page may still show that the thread is eligible for model training. However, only history saved while your model training setting was on will be used for this purpose. Any history added to the thread when your model training setting is off will be excluded from training, unless you provide feedback or it’s necessary for safety purposes.
+Turning this setting off applies only to Search Services History. It doesn’t affect data you post or share publicly. It also does not affect activity saved and managed by other Google services, like Gemini Apps or YouTube, including activity shared when you connect or use Search services with those services.
+What happens when media review is off
+
+When your media review setting is off, future media saved to your Search Services History may still be used to train Google’s generative AI models, but won’t be reviewed by humans as part of that process.
+
+Keep in mind:
+
+Media can still be reviewed for limited purposes, such as to respond to your feedback, debug issues, and to protect Google, its users, and the public.
+Media previously saved when this setting was on will still be eligible for the human review process, unless you delete it. Media that has already been selected for model training won’t be deleted from Google’s training datasets because it’s no longer connected to your Google Account and is retained for up to 4 years.
+If you turn this setting off and continue a past AI thread (such as in AI Mode or Ask Maps), your My Activity page may still show that the thread is eligible for media review. However, only media saved while your media review setting was on can be reviewed. Any new media added to the thread when your media review setting is off will be excluded from review, unless you provide feedback or it’s necessary for safety purposes.
+Use of your text-based Search Services History, including transcripts of your audio, for generative AI training is managed by your model training setting, which you can turn off at any time.
+Learn how generative AI training works when you’re signed out
+
+Your activity on Search services while signed out may be used to train Google’s generative AI models. This activity is not associated with any account, and Google takes precautions to protect users’ privacy.
+
+Related resources
+Get started with Search Services History & Search Services Personalization
+Find and manage Search Services History
+Manage Search Services Personalization in Search services
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

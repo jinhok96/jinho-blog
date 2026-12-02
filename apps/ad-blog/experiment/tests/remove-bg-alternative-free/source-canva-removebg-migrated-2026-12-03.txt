@@ -1,0 +1,203 @@
+# 가져온 시각: 2026-12-02T17:28:47.747Z
+# 원본: https://www.remove.bg/faq
+# 최종 주소: https://www.canva.com/help/removebg-migrated-to-canva/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting
+# 상태: 200
+# 제목: remove.bg officially migrated to Canva - Canva Help Center
+
+Skip to main content
+
+Canva home
+Design
+Product
+Plans
+Business
+Education
+Help
+Sign up
+Log in
+Help
+Ask a question
+remove.bg officially migrated to Canva
+
+IN THIS ARTICLE
+
+remove.bg’s standalone website is no longer available
+
+Your remove.bg subscription, credits, and account data
+
+If you used the remove.bg API
+
+If you were a remove.bg affiliate partner
+
+Using images you exported from remove.bg
+
+remove.bg’s standalone website is no longer available
+
+As of 1 December 2026, remove.bg's background removal functionality has migrated to Canva.
+
+remove.bg has been part of Canva since 2021, and its technology now lives on through Canva’s Background Remover and the Leonardo.Ai API for programmatic background removal.
+
+Your remove.bg subscription, credits, and account data
+
+If you had an annual remove.bg subscription, it continued as normal until 1 December 2026, and any unused time was refunded automatically to your original payment method, no action needed.
+
+If you had a monthly remove.bg subscription, it ran until 1 December 2026 and ended automatically from there.
+
+Unused remove.bg credits expired on 1 December 2026.
+
+remove.bg account data, credit usage reports, and invoices are no longer available to download directly. Contact our support team if you need copies of your records.
+
+If you used the remove.bg API
+
+The self-serve API stopped accepting requests on 1 December 2026.
+
+remove.bg's background removal API is now available through Leonardo.ai, also part of Canva, with additional features like upscaling and scene generation. Visit the Leonardo.ai API docs or contact our team to plan your migration.
+
+If you were a remove.bg affiliate partner
+
+The remove.bg affiliate program has ended. If you have outstanding commissions or questions about your affiliate account, please contact our support team.
+
+Using images you exported from remove.bg
+
+Images you exported from remove.bg before closure can continue to be used under the same terms as before.
+
+You are able to
+
+Use them in personal or commercial projects.
+Use them in client work.
+Share them on your website, blog, or social media.
+
+You are not able to:
+
+Use them for AI/machine learning training data, military use, pornography, gambling, terrorism, creating fake news, or content that promotes unlawful violence or discrimination.
+Use them in harmful, abusive, or inappropriate contexts.
+
+If you have any other questions, please contact our support team.
+
+Was this helpful?
+
+Helpful
+
+Unhelpful
+
+People also viewed
+
+Remove photo and video backgrounds
+
+Easily remove photo and video backgrounds with one click. Background remover is included with paid plans. See Understand your AI usage to learn more about AI access and usage limits. Does Background Remover add an AI label to your design? Background Remover uses AI, but it's considered an editing tool. It doesn't add Canva's AI-generated content metadata to your design. Using it on its own shouldn't cause your design to be labelled "AI content" when you post to platforms like Instagram or TikTok. Select the photo you want to edit. From the editor toolbar, select BG Remover . Wait for the background to be processed. Tap the photo you want to edit. From the editor toolbar, tap BG Remover . Wait for the background to be processed. Select the video you want to edit. From the editor toolbar, select BG Remover . Wait for the background to be processed. Tap the video you want to edit. From the editor toolbar, tap BG Remover . Wait for the background to be processed. At the moment, you can only remove backgrounds on videos with an original length that’s less than 10 minutes . If you trimmed the video in Canva, you’d need to download and re-upload it to use this feature. For mobile, you must also upload videos via the Uploads tab, not the Camera Roll or Gallery . If you’re having trouble removing backgrounds from your video, check your internet connection and try again. From the homepage, go to Projects . Go to Images . Hover over the photo you want to edit, then select (More). Select Edit image . Under Tools , select BG Remover . From the homepage, go to Your Designs . Tap Type , then select Images . Select the photo that you want to edit, then tap (More). Tap Edit image . Tap Image Tools , then tap BG Remover . Wait for the background to be processed. Remove photo backgrounds in a folder You can remove the backgrounds from all supported photos in a folder at once, or select multiple photos in a folder to remove their backgrounds in bulk. From the homepage, go to Projects . Hover over the folder you want to edit, then select (More). Select Remove background . From the homescreen, go to Your Designs . Hover over the folder you want to edit, then tap (More). Select Remove background . You’ll see the progress as Canva removes each photo’s background. Once complete, Canva creates a new folder named "[folder name] - Edited" . Your original photos and folder stay unchanged. From the homepage, go to Projects . Open a folder. Hover over the images you want to edit, then tick the checkbox. From the toolbar at the bottom of the screen, select BG Remover . From the homescreen, go to Your Designs . Open a folder. Hover over the folder you want to edit, then tap (More). Select Select items. If you want to add more photos to edit, tap the checkbox next to the image. From the toolbar at the bottom of the screen, select Remove background . You’ll see the progress as Canva removes each photo’s background. Once complete, the edited photos are added to the same folder. Limitations Paid plans only: Background Remover is available with paid plans. See your plan options on our pricing page . Up to 50 images at a time: Folders with more than 50 images can’t use Background Remover. The option appears grayed out. One folder at a time: You can only remove backgrounds from one folder at a time. Uploaded images only: Only uploaded images will be processed. Canva library photos and designs added to a folder will be skipped. The Remove background option is grayed out for a folder. The folder contains more than 50 images. Remove some images from the folder until it contains no more than 50 images. Select another folder that contains 50 images or fewer. Some photos are missing from the new remove background folder. Canva couldn’t detect a clear subject in some uploaded images. Some items in the original folder are Canva library photos or designs. Only uploaded images can be processed. Check the progress for images marked “An error has occurred.” Images that Canva couldn’t process remain in the original folder. Check whether the missing items are Canva library photos or designs. These are skipped during bulk background removal. Check the new "[folder name] - Edited" folder for the images Canva successfully processed. Remove photo backgrounds in Canva Sheets Easily clean up images in your sheet by removing backgrounds with just a few clicks. Select the cells with the image you want to edit. Click Actions in the floating toolbar. Choose Background Remover to remove the background automatically. Wait for the tool to process the image. Click Apply to save the changes. Tap the cell containing the image you want to edit. Tap Actions in the bottom toolbar. Select Background Remover to remove the background automatically. Wait for the tool to process the image. Tap Apply to confirm the changes. Background Remover appears in the toolbar when one or more image cells are selected. From the homepage sidebar, select Canva AI . Select the plus icon . Select Upload to choose a photo from your device. You can also choose a photo from your connected cloud storage app . Enter a prompt such as “Remove background” or “Delete the background” . Press Enter (Windows), return (Mac) on your keyboard, or Submit to send. Wait for Canva AI to reply with the result in the chat. From the homepage, select Canva AI on the bottom navigation. If you can't find it, go to More . Tap the plus icon . Tap Upload to choose a photo from your device. You can also choose a photo from your connected cloud storage app . Enter a prompt such as “Remove background” or “Delete the background” . Tap Submit to send. Wait for Canva AI to reply with the result in the chat. Select the video you want to edit. From the editor toolbar, select BG Remover . Wait for the background to be processed. Tap the video you want to edit. From the editor toolbar, tap BG Remover . Wait for the background to be processed. Once the result is available, you can do the following:  Select the photo then the Use Canva editor button to open it in a design and make more edits. You can also use the erase and restore brushes in the editor to refine the result. Select the download icon to save the photo to your device.  Select the menu icon to copy, rate, or report the result.  Canva AI doesn’t support video background removal yet, but you can still do it in the editor. See Remove video backgrounds section below. Select an image.  From the floating toolbar, select Ask Canva . You’ll be redirected to the Canva AI panel. Enter a prompt such as “Remove background” or “Delete the background” . Press Enter (Windows), return (Mac) on your keyboard, or the arrow icon in the chat to send. Wait for Canva AI to apply the result directly to your image. Select an image.  From the floating toolbar, select Canva AI . Enter a prompt such as “Remove background” or “Delete the background” . Tap the arrow icon to generate results. Wait for Canva AI to apply the results directly to your image. Use the erase and restore brushes After removing the background, use the Pixel Eraser's erase and restore brushes to fine-tune your result. Select the video you want to edit. From the editor toolbar, select BG Remover . Wait for the background to be processed. Tap the video you want to edit. From the editor toolbar, tap BG Remover . Wait for the background to be processed. Reselect BG remover from the editor. Select Erase or Restore brush. You can use the Brush size slider to adjust your brush size. Drag the brush over the parts of the photo you want to erase or restore. To see the original version while editing, select Show original image. Click the Undo or Redo icons to Undo or Redo a brush stroke. For best results, try zooming in and moving around the image when editing. Learn more about mouse and trackpad gestures for brush tools . On the BG Remover tile, tap the Configure button. Select Erase or Restore brush. You can use the Brush size slider to adjust your brush size. Drag the brush over the parts of the photo you want to erase or restore. To see the original version while editing, tap Show original image . To undo a brush stroke, tap the Undo icon. To redo a brush stroke, tap the Redo icon. You can also remove backgrounds on your uploaded photos from Projects . Learn more about uploading and editing photos in bulk . Currently, Background Remover only works for photos under 9MB in size. It's not available for Vector images. Any uploaded photo with a resolution of more than 10MP will also be downscaled to 10MP after removing its background. If the background remover isn’t loading for you, check your internet connection and try again. FAQs Does Background Remover use AI? Yes, Background Remover uses AI technology to detect and remove backgrounds automatically. It's considered an everyday editing tool, and not a content generator. Will using Background Remover get my post flagged as AI-generated on social media? It shouldn't. Canva only adds AI-generated content metadata when a feature creates entirely new content or significantly changes it, like Magic Media or Magic Edit. Background Remover doesn't do either of these, so it doesn't add that metadata to your design. My design was flagged as AI even though I only used Background Remover. What should I do? Contact Canva Support and share your design link and where you posted it. We're actively looking into reports like this.
+
+The Product Photos app is no longer available
+
+What changed We’ve retired the Product Photos app. It’s no longer available at canva.com/product-photos . You can still edit product photos using Canva’s built-in tools in the editor. What this means for you You can no longer use the Product Photos app to: Process or edit new images Edit multiple photos at once Apply built-in templates and effects Alternatives for editing product photos There isn’t an exact replacement for the Product Photos app, but these Canva tools can help you get similar results: Photo editing tools Open your design, select a photo, then adjust brightness, contrast, saturation, and more. Background Remover Open a design, select a photo, then choose Background Remover to remove the background. Learn how to remove photo and video backgrounds . Mockups Drop your product images into realistic scenes. Learn how to create mockup designs . Bulk create Use a spreadsheet to create multiple image versions at once. Learn how to use Bulk create . Why the Product Photos app was retired The Product Photos app stayed in a test version with limited updates for several years. We’re focusing on improving Canva’s core photo editing tools, so everything you need to edit images is in one place. Frequently asked questions What happens to my existing work in the Product Photos app? Anything you downloaded is saved to your device. The app didn’t save projects, so there’s nothing to migrate. Can I still edit photos in Canva? Yes. You can continue editing photos using Canva’s photo editing tools, Background Remover, and other features in the editor. Is there a direct replacement for editing many product photos at once? Not exactly. Using Bulk create with Canva’s editing tools can help you create similar results across multiple products.
+
+Edit photos with Canva photo editor
+
+Canva’s photo editor helps you enhance, transform, and refine images for your designs. You can make quick adjustments, remove distractions, change backgrounds, apply filters, and use AI tools to make anything from subtle touch-ups to bigger creative changes. Go to canva.com and log in. Open the photo editor in one of these ways: From the homepage: Select Photo editor , then upload a photo or choose one from your files. From a design: Open a design, select a photo, then select Edit in the toolbar. From the Quick Create/Create tab: From the homepage, open Quick Create or the Create tab, then choose Photo editor . Learn more in Design from scratch . Explore the different key editing tools, such as: Magic Edit : Add, remove, or replace objects in your photo. Magic Layers : Select and move elements within an image. BG Remover : Erase backgrounds with a single click. BG Generator : Generate or replace the background of your image. Upscale : Improve the quality of low-resolution images. Style Match : Apply ready-made styles to your photos and graphics. Image to Video : Turn a still image into a short video clip with motion. Adjust : Adjust brightness, contrast, and more. Filters : Apply preset looks to your image. Crop : Trim your photo instantly. After editing, add your image to your design or download it directly. Open the Canva app, then open the editor in one of these ways: From the homepage: Select Photo editor , then upload a photo or choose one from your files. From a design: Open a design, then tap the photo you want to edit to open the editor toolbar. Explore the different key editing tools, such as: Magic Edit : Add, remove, or replace objects in your photo. Magic Layers : Select and move elements within an image. BG Remover : Erase backgrounds with a single click. BG Generator : Generate or replace the background of your image. Upscale : Improve the quality of low-resolution images. Style Match : Apply ready-made styles to your photos and graphics. Image to Video : Turn a still image into a short video clip with motion. Adjust : Adjust brightness, contrast, and more. Filters : Apply preset looks to your image. Crop : Trim your photo instantly. When you’re done, add the edited image to your design or save it to your device. Learn more about photo editing features Remove photo and video backgrounds Generate backgrounds for photos Erase or retouch photos Expand images Use Magic Edit to add, replace, and modify photos Make your photo selectable and customizable with Magic Grab Select and change the text in your photos with Grab Text Apply or remove filters from photos or videos in Canva Adjust image and video settings Instantly crop photos Transform your images into videos Upscale low-quality images with AI Copy and match graphic styles Turn images into editable layers with Magic Layer Blur photos Sharpen your photos with Auto Focus Add shadows to photos Retouch photos with Photo Editor Looking for Effects ? Features previously found under Effects have been reorganized across the photo editor. I can't find the effect that I previously used The photo editor no longer has a single Effects section. The features that used to be under Effects are now organized across the editor. Here’s where to find the effects you used before: Blur , Auto Focus , and Face Retouch: Under Tools Duotone: Under Filters (scroll to the end) Shadows: In its own section To get started: Select the image in your design. From the editor toolbar, select Edit . In the side panel, open Tools, Filters, or Shadows. Here’s where to find the effects you used before: Blur , Auto Focus , and Face Retouch: Under Image Tools Duotone: Under Filters Shadows: In its own section To get started: Tap the image in your design. From the editor toolbar, go to Image Tools , Filters , or Shadows . Use photo editing apps in the editor Discover exciting image editing tools right in our photo editor. Scroll through the app sections to find the apps listed below: Mockups Image Upscaler Colorize Pixelify ColorMix Can I revert edits if I make a mistake? Yes! You can use the Undo button at the top of the editor to reverse recent changes or select Reset in the Adjust tab to return to the original photo settings. Why can’t I access certain features? Some advanced features, like Magic Studio , may be limited to specific Canva plans. Check your current plan to see which tools are available. “Edit image” Button Missing  If you don’t see the Edit button, it may be restricted by your team's brand controls. Contact your team admin for assistance. Slow Loading Times  If tools or effects load slowly, ensure your internet connection is stable and consider closing extra browser tabs. BG Remover Not Working  If BG Remover is unavailable, check if your Canva plan includes this feature.
+
+New Canva Photo Editor
+
+As of April 26, 2024, we have an exciting update to enhance your editing experience. Previously, you can switch between the old and new photo editors. But to provide a more streamlined and improved experience, we’ll automatically transition everyone to the new photo editor.  This means the old photo editor will no longer be accessible. What can I do with the new photo editor? Improve and customize your photos easily with this new experience's Magic Studio effects and filters, image color adjustment tools, and cropping features. Learn more about them below: Using Background Remover Erasing or retouching photos Expanding images Using Magic Edit to add, replace, and modify photos Making your photo selectable and customizable with Magic Grab Selecting and editing the text in your photos with Grab Text Applying and removing filters Applying photo effects Adjusting image color settings Crop photos instantly When a photo is selected and the Edit button doesn’t appear, uploading and editing photos may have been disabled by your team’s brand controls. Contact your team administrators if you need access. What happens to my edited photos from the old editor?  Your previously edited photos will be automatically upgraded to the new photo editor. You can continue to access, view, and edit them just like before. When I switch to the new editor, I can’t edit the effects on my photos. To ensure your designs stay as true to your original vision as possible, we've merged old effects used into your photos. This means your photos will look exactly as before when you switch to the new editor, but you won't be able to tweak those specific effects further. If you want to adjust your filters and effects, you'll have two options:  Add new effects on top of your photo. Or, return to your original photo to start fresh with your adjustments. To revert to your original photo, select your photo, then click Edit . You will notice a blue alert at the top of the side panel where you can revert to your original photo. When I switch to the new editor, my photos don't appear the same. If you switched to the new editor before April 26, you might notice the colors in your photos look a bit different. This happens with photos with filters and effects applied in our old editor. Our new technology uniquely handles these filters and effects, leading to the changes you see. Where can I find some of the effects I previously used? I can’t find them.  We've made some changes to the editing apps from the old photo editor. But don't worry! In the new editor, you'll still have access to popular effects like Auto-Focus and Shadows. Additionally, we're always striving to bring you a wider range of captivating and top-notch effects to elevate your photo editing journey. Can I still access and use the editing apps in the old photo editor? Unfortunately, you won't be able to access the editing apps in the old photo editor. However, we've kept some popular effects like Auto-Focus and Shadows in the new photo editor. Plus, we're constantly working on adding more exciting and high-quality effects to enhance the photo editing experience. How are we notified about this change?  You'll see this message when you edit your photos: "This current photo editor and related third-party apps won't be available from 26 April 2024. Upgrade to the new photo editor." Don't worry, the transition will be seamless, and you won't have to do anything. You'll enjoy your favorite features and functionalities in an upgraded environment. As you explore the new Canva Photo Editor, keep an eye out for future updates and additional features that will continue to enhance your editing capabilities.
+
+Skip to end of footer
+
+Download Canva for free
+Windows
+Mac
+Product
+Latest launches
+Visual Suite
+Canva AI
+Brand management
+Social media
+Features
+Print
+Apps Marketplace
+Affinity
+Plans
+Pricing
+Pro
+Business
+Enterprise
+Education
+Higher education
+Nonprofits
+Contact Sales
+About
+About Canva
+Newsroom
+Events
+Canva Originals
+Careers
+Social impact
+Sustainability
+Case studies
+Community
+Canva Communities
+Creators
+Affiliates
+Canva Represents Fund
+Content partners
+Business partner directory
+Canva Developers
+Inspiration
+Design Trends
+AI creativity podcast
+Learn blog
+Templates Marketplace
+Font pairing
+Color wheel
+Colors
+Color palette generator
+Help
+Help Center
+Security
+Trust Center
+Canva Safe AI
+Accessibility
+Enterprise services
+Design School
+Sitemap
+Tools
+QR code generator
+AI logo generator
+Signature generator
+Business name generator
+PDF converter
+PDF to JPG converter
+JPG to PDF converter
+Graph maker
+English (US)
+(opens in a new tab or window)
+(opens in a new tab or window)
+(opens in a new tab or window)
+(opens in a new tab or window)
+(opens in a new tab or window)
+(opens in a new tab or window)
+(opens in a new tab or window)
+Privacy
+Terms
+
+© 2026 All Rights Reserved
+
+Skip to start of footer
+
+Hi! 👋
+I’m AI-powered, and here to help with anything Canva.
+
+By chatting with me, you agree to our Privacy Policy and Terms. This includes collecting the messages you send and other usage data.
+
+Sign up or log in, so I can help you better.
+
+Log in or sign up
+
+Generated by AI. Double-check for accuracy.
+
+Suggestions will appear below the field as you type
+Copy link to heading
+Copy link to heading
+Copy link to heading
+Copy link to heading
+Copy link to heading
+Support history
+Clear & start new
+Chat using voice

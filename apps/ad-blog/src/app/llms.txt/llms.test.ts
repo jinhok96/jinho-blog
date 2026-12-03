@@ -75,12 +75,12 @@ describe('buildLlmsTxt', () => {
     );
 
     expect(sectionItems(text, 'Start here')).toEqual(['- [Title hub](https://my-blog.com/posts/hub): Description hub']);
-    expect(sectionItems(text, 'AI Tools')).toEqual([
+    expect(sectionItems(text, 'AI Privacy & Offline AI')).toEqual([
       '- [Title new](https://my-blog.com/posts/new): Description new',
       '- [Title old](https://my-blog.com/posts/old): Description old',
     ]);
-    expect(text).not.toContain('## Apps & Software');
-    expect(text).not.toContain('## News & Analysis');
+    expect(text).not.toContain('## AI in Browsers');
+    expect(text).not.toContain('## AI Privacy News');
   });
 
   it('소개·편집 원칙 페이지는 About, 나머지 정적 페이지는 Optional', async () => {

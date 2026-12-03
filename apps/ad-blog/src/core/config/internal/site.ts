@@ -29,7 +29,7 @@ export const SITE_INDEXABLE = SITE_URL !== PLACEHOLDER_SITE_URL;
 
 export const SITE_NAME = 'ToolProof';
 export const SITE_DESCRIPTION =
-  'Practical, tested guides to AI and tech tools: how to use new features, fix common errors, and choose the right tool.';
+  'Tested guides to controlling the AI in your apps and devices: turn off built-in AI features, keep your data out of AI, and run AI offline.';
 export const SITE_KEYWORDS: string[] = [];
 export const SITE_LOCALE = 'en_US';
 export const SITE_LANGUAGE = 'en-US';

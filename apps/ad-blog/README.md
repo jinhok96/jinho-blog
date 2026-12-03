@@ -1,6 +1,6 @@
 # ad-blog
 
-광고 수익형 블로그 **ToolProof**(영어권 대상 IT·AI 도구 가이드)의 Next.js 앱 (`@jinho-blog/ad-blog`). 블로그 기능과 검색 노출(SEO)에 필요한 구성을 갖추고 있으며, 운영 실험의 전략·기록·글쓰기 기준은 [experiment/](experiment/README.md)에 있습니다.
+광고 수익형 블로그 **ToolProof**(영어권 대상 AI 통제·프라이버시 가이드)의 Next.js 앱 (`@jinho-blog/ad-blog`). 블로그 기능과 검색 노출(SEO)에 필요한 구성을 갖추고 있으며, 운영 실험의 전략·기록·글쓰기 기준은 [experiment/](experiment/README.md)에 있습니다.
 
 - `output: 'export'` 완전 정적 사이트: 빌드 결과(`out/`)를 정적 호스팅에 그대로 배포 (서버 런타임 없음)
 - MDX 콘텐츠: `content/posts`(글), `content/pages`(소개·문의·개인정보처리방침 등)

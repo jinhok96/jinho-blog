@@ -5,19 +5,19 @@
  */
 export const CATEGORY_MAP = {
   'ai-tools': {
-    name: 'AI Tools',
+    name: 'AI Privacy & Offline AI',
     description:
-      'Guides to ChatGPT, Gemini, Claude, Copilot and other AI tools: new features, settings, limits, and fixes for common problems.',
+      'Turn off Gemini, Copilot, Apple Intelligence and Meta AI, control what AI keeps about you, and run free AI tools offline on your own PC.',
   },
   software: {
-    name: 'Apps & Software',
+    name: 'AI in Browsers',
     description:
-      'How-to guides and fixes for browsers, operating systems, and everyday apps, including the AI features built into them.',
+      "How to turn off or limit the AI built into Chrome, Edge, Firefox, Brave and DuckDuckGo, checked against each browser's own settings.",
   },
   news: {
-    name: 'News & Analysis',
+    name: 'AI Privacy News',
     description:
-      'Analysis of the latest tech and AI news for everyday users: what changed, who it affects, what to do now, and our take.',
+      'Changes to the AI features in everyday apps and what they mean for your privacy: what changed, who it affects, and what to do now.',
   },
 } as const satisfies Record<string, { name: string; description: string }>;
 

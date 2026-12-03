@@ -245,7 +245,7 @@ tags:
 ---
 ```
 
-- `category`: `ai-tools`(AI 도구·AI 기능), `software`(앱·OS·브라우저), `news`(뉴스 칼럼, 표시 이름 News & Analysis. AI·앱 뉴스도 여기에 둠)
+- `category`: `ai-tools`(AI 끄기·AI 개인정보·오프라인 AI, 표시 이름 AI Privacy & Offline AI), `software`(브라우저의 AI, 표시 이름 AI in Browsers), `news`(뉴스 칼럼, 표시 이름 AI Privacy News. 2026-12-03 주제 통합으로 AI 통제·프라이버시 밖 주제는 어느 카테고리에도 쓰지 않음. AI·앱 뉴스도 여기에 둠)
 - `createdAt`: 글을 커밋하는 시점의 **UTC 시각** (`date -u +%Y-%m-%dT%H:%M:00Z`). 화면에는 방문자 시간대 기준 날짜로 표시되고(한국 06:40에 쓴 글은 한국에서 그날, 미국에서 전날 날짜), 목록은 시각까지 비교해 최신순 정렬. 날짜만 쓰지 않음 (UTC 자정으로 저장되어 시간대와 무관하게 고정 표시되고, 그날 가장 오래된 글로 정렬됨)
 - `tags`: 3~6개, 제품명·주제 (관련 글 계산에 사용). 같은 대상은 기존 글의 태그 표기를 그대로 씀 (`Chrome`과 `Google Chrome`처럼 나뉘면 관련 글이 끊김). `link_audit.py`의 태그 항목에서 기존 태그·비슷한 태그 확인
 - `hub: true`: 클러스터 허브 글에만 씀 ([clusters.md](clusters.md) 표의 `허브` 칸과 같게). 홈 상단 "Start here"에 항상 고정됨 (2026-10-24). 빠지거나 허브가 아닌 글에 있으면 `link_audit.py`가 "허브 표시" 문제로 알림

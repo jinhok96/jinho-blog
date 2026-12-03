@@ -70,7 +70,7 @@ describe('buildRssFeed', () => {
         '      <guid isPermaLink="true">https://my-blog.com/posts/a</guid>',
         '      <pubDate>Wed, 04 Mar 2026 05:06:07 GMT</pubDate>',
         '      <description>설명 a</description>',
-        '      <category>AI Tools</category>',
+        '      <category>AI Privacy &amp; Offline AI</category>',
         '      <media:content url="https://my-blog.com/t/a.webp" medium="image" />',
         '    </item>',
       ].join('\n'),

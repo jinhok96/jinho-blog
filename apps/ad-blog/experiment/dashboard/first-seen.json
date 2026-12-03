@@ -1,33 +1,7 @@
 {
- "updatedAt": "2026-12-02T17:16:11Z",
+ "updatedAt": "2026-12-03T17:16:00Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
-  "apple-mail-exchange-not-syncing": {
-   "firstSeenLinkAt": "2026-11-22T00:35:55Z"
-  },
-  "apple-siri-settlement-claim": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-19T22:06:52Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-19T22:06:52Z",
-   "crawledAt": "2026-10-19T22:06:52Z"
-  },
-  "arc-browser-shutting-down": {
-   "firstSeenLinkAt": "2026-10-28T23:14:36Z",
-   "discoveredAt": "2026-11-04T21:54:53Z",
-   "feedSeenAt": "2026-11-04T21:54:53Z",
-   "sitemapSeenAt": "2026-11-04T21:54:53Z"
-  },
-  "best-free-pdf-tools": {
-   "firstSeenLinkAt": "2026-10-20T21:59:51Z",
-   "discoveredAt": "2026-11-16T18:16:26Z",
-   "feedSeenAt": "2026-11-16T18:16:26Z",
-   "sitemapSeenAt": "2026-11-16T18:16:26Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
   "check-if-image-is-ai-generated": {
    "indexedAt": "2026-10-12",
    "firstCrawlAt": "2026-10-11T16:44:14Z",
@@ -43,71 +17,6 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "chrome-http-warning-default": {
-   "firstSeenLinkAt": "2026-11-30T00:30:39Z"
-  },
-  "combine-videos-into-one": {
-   "discoveredAt": "2026-12-02T17:16:11Z",
-   "feedSeenAt": "2026-12-02T17:16:11Z",
-   "sitemapSeenAt": "2026-12-02T17:16:11Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "compress-image-to-100kb": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-19T12:27:20Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-19T12:27:20Z",
-   "crawledAt": "2026-10-19T12:27:20Z"
-  },
-  "compress-pdf-free": {
-   "firstSeenLinkAt": "2026-10-20T21:59:51Z"
-  },
-  "compress-video-for-discord-email": {
-   "firstSeenLinkAt": "2026-10-20T21:59:51Z"
-  },
-  "convert-heic-to-jpg-free": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-19T17:01:30Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-19T17:01:30Z",
-   "crawledAt": "2026-10-19T17:01:30Z"
-  },
-  "convert-iphone-video-to-mp4": {
-   "firstSeenLinkAt": "2026-11-19T21:36:24Z",
-   "discoveredAt": "2026-11-11T18:06:29Z",
-   "feedSeenAt": "2026-11-11T18:06:29Z",
-   "sitemapSeenAt": "2026-11-11T18:06:29Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "convert-publisher-file-to-pdf": {
-   "indexedAt": "2026-11-22T17:16:13Z",
-   "firstCrawlAt": "2026-11-22T02:34:22Z",
-   "firstImpressionAt": "2026-11-22",
-   "firstSeenLinkAt": "2026-11-19T21:36:24Z",
-   "discoveredAt": "2026-11-18T17:16:48Z",
-   "feedSeenAt": "2026-11-18T17:16:48Z",
-   "sitemapSeenAt": "2026-11-18T17:16:48Z",
-   "crawledAt": "2026-11-22T02:34:22Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "convert-webp-to-jpg-free": {
-   "firstSeenLinkAt": "2026-11-21T16:21:05Z"
-  },
-  "customize-right-click-menu-windows-11": {
-   "firstSeenLinkAt": "2026-11-01T22:38:55Z",
-   "discoveredAt": "2026-11-04T21:54:53Z",
-   "feedSeenAt": "2026-11-04T21:54:53Z",
-   "sitemapSeenAt": "2026-11-04T21:54:53Z"
-  },
   "duckduckgo-no-ai": {
    "firstSeenLinkAt": "2026-11-01T22:38:55Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
@@ -116,21 +25,6 @@
    "discoveredVia": [
     "/sitemap.xml"
    ]
-  },
-  "extract-audio-from-video": {
-   "discoveredAt": "2026-11-30T17:16:18Z",
-   "feedSeenAt": "2026-11-30T17:16:18Z",
-   "sitemapSeenAt": "2026-11-30T17:16:18Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "free-image-converter-photo-tools": {
-   "firstSeenLinkAt": "2026-10-28T23:14:36Z",
-   "discoveredAt": "2026-11-04T21:54:53Z",
-   "feedSeenAt": "2026-11-04T21:54:53Z",
-   "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
   "free-offline-ai-tools": {
    "indexedAt": "2026-10-15",
@@ -145,15 +39,6 @@
    "discoveredAt": "2026-11-20T17:16:46Z",
    "feedSeenAt": "2026-11-21T17:15:46Z",
    "sitemapSeenAt": "2026-11-20T17:16:46Z",
-   "discoveredVia": [
-    "/sitemap.xml"
-   ]
-  },
-  "gemini-free-flash-lite": {
-   "firstSeenLinkAt": "2026-11-30T00:30:39Z",
-   "discoveredAt": "2026-11-04T21:54:53Z",
-   "feedSeenAt": "2026-11-06T09:44:48Z",
-   "sitemapSeenAt": "2026-11-04T21:54:53Z",
    "discoveredVia": [
     "/sitemap.xml"
    ]
@@ -187,138 +72,11 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "iphone-duo-sold-out": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-20T01:06:32Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-20T01:06:32Z",
-   "feedSeenAt": "2026-11-07T09:49:23Z",
-   "sitemapSeenAt": "2026-11-07T09:49:23Z",
-   "crawledAt": "2026-10-20T01:06:32Z"
-  },
-  "iphone-handoff-verizon-cost": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-19T20:16:45Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-19T20:16:45Z",
-   "crawledAt": "2026-10-19T20:16:45Z"
-  },
-  "jpg-to-pdf-free": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-19T20:30:38Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-19T20:30:38Z",
-   "crawledAt": "2026-10-19T20:30:38Z"
-  },
-  "make-pdf-searchable-free": {
-   "firstSeenLinkAt": "2026-11-16T04:41:31Z",
-   "discoveredAt": "2026-11-17T18:47:00Z",
-   "feedSeenAt": "2026-11-17T18:47:00Z",
-   "sitemapSeenAt": "2026-11-17T18:47:00Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "merge-pdf-files-free": {
-   "indexedAt": "2026-10-21",
-   "firstCrawlAt": "2026-10-20T21:59:51Z",
-   "firstImpressionAt": "2026-10-21",
-   "discoveredAt": "2026-10-20T21:59:51Z",
-   "crawledAt": "2026-10-20T21:59:51Z"
-  },
-  "microsoft-365-family-storage-2tb": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-19T18:39:54Z",
-   "firstImpressionAt": "2026-10-21",
-   "discoveredAt": "2026-10-19T18:39:54Z",
-   "crawledAt": "2026-10-19T18:39:54Z"
-  },
-  "microsoft-end-of-support-dates": {
-   "indexedAt": "2026-11-22T17:16:13Z",
-   "firstCrawlAt": "2026-11-22T00:35:55Z",
-   "firstImpressionAt": "2026-11-22",
-   "firstSeenLinkAt": "2026-11-19T21:36:24Z",
-   "discoveredAt": "2026-11-18T17:16:48Z",
-   "feedSeenAt": "2026-11-18T17:16:48Z",
-   "sitemapSeenAt": "2026-11-18T17:16:48Z",
-   "crawledAt": "2026-11-22T00:35:55Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "office-2021-end-of-support": {
-   "firstSeenLinkAt": "2026-10-21T08:37:25Z",
-   "discoveredAt": "2026-11-17T18:47:00Z",
-   "feedSeenAt": "2026-11-17T18:47:00Z",
-   "sitemapSeenAt": "2026-11-17T18:47:00Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "pdf-to-jpg-free": {
-   "firstSeenLinkAt": "2026-10-21T08:37:25Z"
-  },
-  "pdf-to-word-free": {
-   "firstSeenLinkAt": "2026-10-21T08:37:25Z"
-  },
-  "pixel-watch-safety-signal-ending": {
-   "firstSeenLinkAt": "2026-10-19T20:16:45Z",
-   "discoveredAt": "2026-11-04T21:54:53Z",
-   "feedSeenAt": "2026-11-06T09:44:48Z",
-   "sitemapSeenAt": "2026-11-04T21:54:53Z",
-   "discoveredVia": [
-    "/sitemap.xml"
-   ]
-  },
-  "remove-audio-from-video": {
-   "firstSeenLinkAt": "2026-11-29T08:45:47Z",
-   "discoveredAt": "2026-11-27T17:15:44Z",
-   "feedSeenAt": "2026-11-27T17:15:44Z",
-   "sitemapSeenAt": "2026-11-27T17:15:44Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "remove-bg-alternative-free": {
-   "firstSeenLinkAt": "2026-10-21T08:37:25Z"
-  },
-  "remove-metadata-from-photos": {
-   "firstSeenLinkAt": "2026-11-21T16:21:05Z"
-  },
-  "remove-phone-number-from-google-account": {
-   "firstSeenLinkAt": "2026-10-28T23:14:36Z",
-   "discoveredAt": "2026-11-04T21:54:53Z",
-   "feedSeenAt": "2026-11-04T21:54:53Z",
-   "sitemapSeenAt": "2026-11-04T21:54:53Z"
-  },
-  "rotate-video-without-losing-quality": {
-   "firstSeenLinkAt": "2026-11-29T08:45:47Z",
-   "discoveredAt": "2026-11-24T17:16:33Z",
-   "feedSeenAt": "2026-11-25T17:15:43Z",
-   "sitemapSeenAt": "2026-11-24T17:16:33Z",
-   "discoveredVia": [
-    "/sitemap.xml"
-   ]
-  },
   "siri-history-on-iphone": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
-  },
-  "split-pdf-free": {
-   "firstSeenLinkAt": "2026-10-20T21:59:51Z"
-  },
-  "spotify-family-qr-code-verification": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-20T01:25:28Z",
-   "firstImpressionAt": "2026-10-20",
-   "discoveredAt": "2026-10-20T01:25:28Z",
-   "crawledAt": "2026-10-20T01:25:28Z"
   },
   "transcribe-audio-offline-free": {
    "indexedAt": "2026-10-12",
@@ -327,16 +85,6 @@
    "discoveredAt": "2026-10-11T15:47:35Z",
    "sitemapSeenAt": "2026-11-07T09:49:23Z",
    "crawledAt": "2026-10-11T15:47:35Z"
-  },
-  "trim-video-without-losing-quality": {
-   "firstSeenLinkAt": "2026-11-19T21:36:24Z",
-   "discoveredAt": "2026-11-11T18:06:29Z",
-   "feedSeenAt": "2026-11-11T18:06:29Z",
-   "sitemapSeenAt": "2026-11-11T18:06:29Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
   },
   "turn-off-ai-features": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
@@ -414,35 +162,6 @@
    "discoveredAt": "2026-11-04T21:54:53Z",
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
-  },
-  "upscale-image-without-losing-quality": {
-   "firstSeenLinkAt": "2026-11-19T21:36:24Z",
-   "discoveredAt": "2026-11-16T18:16:26Z",
-   "feedSeenAt": "2026-11-16T18:16:26Z",
-   "sitemapSeenAt": "2026-11-16T18:16:26Z",
-   "discoveredVia": [
-    "/rss.xml",
-    "/sitemap.xml"
-   ]
-  },
-  "windows-10-esu-extended": {
-   "indexedAt": "2026-10-12",
-   "firstCrawlAt": "2026-10-11T21:45:19Z",
-   "firstImpressionAt": "2026-10-24",
-   "firstSeenLinkAt": "2026-10-19T18:39:54Z",
-   "discoveredAt": "2026-10-11T21:45:19Z",
-   "feedSeenAt": "2026-11-27T17:15:44Z",
-   "sitemapSeenAt": "2026-11-07T09:49:23Z",
-   "crawledAt": "2026-10-11T21:45:19Z"
-  },
-  "windows-11-24h2-end-of-support": {
-   "indexedAt": "2026-10-20",
-   "firstCrawlAt": "2026-10-20T01:51:54Z",
-   "firstImpressionAt": "2026-10-23",
-   "discoveredAt": "2026-10-20T01:51:54Z",
-   "feedSeenAt": "2026-11-07T09:49:23Z",
-   "sitemapSeenAt": "2026-11-07T09:49:23Z",
-   "crawledAt": "2026-10-20T01:51:54Z"
   }
  }
 }

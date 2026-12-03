@@ -44,7 +44,7 @@ describe('getCategoryBreadcrumbs', () => {
 
     expect(getCategoryBreadcrumbs('ai-tools', 1)).toEqual([
       { name: 'Home', path: '/' },
-      { name: 'AI Tools', path: '/categories/ai-tools' },
+      { name: 'AI Privacy & Offline AI', path: '/categories/ai-tools' },
     ]);
   });
 
@@ -64,7 +64,7 @@ describe('buildCategoryMetadata', () => {
 
     const metadata = buildCategoryMetadata('ai-tools', 1);
 
-    expect(metadata.title).toBe('AI Tools');
+    expect(metadata.title).toBe('AI Privacy & Offline AI');
     expect(metadata.description).toBe(CATEGORY_MAP['ai-tools'].description);
     expect(metadata.alternates?.canonical).toBe('https://my-blog.com/categories/ai-tools');
   });
@@ -74,7 +74,7 @@ describe('buildCategoryMetadata', () => {
 
     const metadata = buildCategoryMetadata('ai-tools', 2);
 
-    expect(metadata.title).toBe('AI Tools (Page 2)');
+    expect(metadata.title).toBe('AI Privacy & Offline AI (Page 2)');
     expect(metadata.description).toBe(`${CATEGORY_MAP['ai-tools'].description} (Page 2)`);
     expect(metadata.alternates?.canonical).toBe('https://my-blog.com/categories/ai-tools/page/2');
   });

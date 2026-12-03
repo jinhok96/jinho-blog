@@ -197,6 +197,17 @@ To undo a policy:
 
 Chrome treats the browser as managed once a machine-wide policy is set, so its menu may show "Managed by your organization," and blocked features show "This feature is disabled by your organization" in Settings. That's expected, even on a personal computer. `chrome://policy` lists every policy Chrome found and whether it applied. Delete the values to return to normal.
 
+## Turning off AI in other browsers and on your phone
+
+Chrome isn't the only browser that adds AI by default, and each one hides its switches in a different place:
+
+- **Microsoft Edge:** hiding the Copilot button in Settings also removed Summarize with Copilot and its shortcut in our Edge 157 test. See [how to turn off Copilot in Microsoft Edge](/posts/turn-off-copilot-in-edge).
+- **Firefox:** Firefox 160 has one switch under **Settings > AI controls**. Our guide to [turning off AI in Firefox](/posts/turn-off-ai-in-firefox) shows what it removes and what stays on.
+- **Brave:** five switches hid every Leo button in our tests, but Leo still opened until we changed one flag. See [how to turn off AI in Brave](/posts/turn-off-ai-in-brave).
+- **DuckDuckGo:** its AI settings reset when you clear cookies. Our guide to [using DuckDuckGo with no AI](/posts/duckduckgo-no-ai) covers a setup that stays AI-free.
+
+Chrome's form filling has its own Gemini option under **Autofill and passwords**, which our test of [Chrome autofill settings](/posts/chrome-autofill-settings) explains switch by switch. If Gemini also opens on your Android phone when you hold the power button, see [how to turn off Gemini on an Android phone](/posts/turn-off-gemini-on-android-phone).
+
 ## How we checked
 
 - **Chrome version:** Google's [VersionHistory API](https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions/all/releases?filter=endtime=none) listed 155.0.8059.40 as the stable release on Windows and Mac, serving since October 6, 2026. A Chrome 156 build was going to a small early group. On October 21, 2026, the same API listed 156.0.8078.48 as the stable release.

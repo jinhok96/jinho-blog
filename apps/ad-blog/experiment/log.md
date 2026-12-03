@@ -2,6 +2,56 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-03 · 세션 110 (수동 실행, 주제 통합 개편): 사이트 주제를 AI 통제·프라이버시로 통합 — 주제 밖 39편 삭제, 새 글 주 1편·개선 주 1회
+
+사용자가 Search Console 내보내기 3개(색인·크롤링 통계·실적, 2026-12-03)와 다른 AI와 나눈 분석을 주고 "너의 권장안대로 toolproof 내부를 잘 정리해줘. 주제도 통일시켜보고. 필요없는 글은 과감히 정리하고. 너 맘대로 해보는거야"라고 맡김. 사용자는 다른 성격의 신규 블로그를 비교군으로 따로 만들 예정. 근거·판단·판정 기준은 [README 주제 통합](README.md#주제-통합-2026-12-03), 검증 기록 V11.
+
+**진단 요약 (Search Console 내보내기, 2026-10-10 ~ 12-01)**
+
+- 색인 25에서 10-20부터 멈춤, 미색인 47(`Discovered` 42·`Crawled` 1·리디렉트 4)
+- 크롤링 요청 10-10~10-30 하루 약 70건 → 10-31 이후 하루 약 8건(목적 '발견' 3.5%). 호스트 문제 없음·200 응답 96.6% → 기술 차단 아님, 사이트 단위 크롤링 수요 하락
+- 사이트맵 글 62편 중 실적 노출이 있는 글 19편, 없는 43편은 거의 모두 10-17 이후 발행
+- 실시간 확인: robots·sitemap(70 URL)·canonical·JSON-LD 정상. 컨테이너 IP에서는 Vercel Security Checkpoint(403)가 뜸 — Googlebot은 크롤링 통계상 막히지 않음(11-17 사용자 Firewall 확인과 같음)
+
+**한 일**
+
+| 구분 | 내용 |
+| --- | --- |
+| 남긴 글 23편 | `ai-settings` 20편(허브 `turn-off-ai-features`·상시 글 17·칼럼 `gemini-connected-apps`·`ios-27-2-siri-ai-memory`) + `offline-ai` 3편(허브 `free-offline-ai-tools`·상시 글 2) |
+| 지운 글 39편 | `apple-mail-exchange-not-syncing` `apple-siri-settlement-claim` `arc-browser-shutting-down` `best-free-pdf-tools` `chrome-http-warning-default` `combine-videos-into-one` `compress-image-to-100kb` `compress-pdf-free` `compress-video-for-discord-email` `convert-heic-to-jpg-free` `convert-iphone-video-to-mp4` `convert-publisher-file-to-pdf` `convert-webp-to-jpg-free` `customize-right-click-menu-windows-11` `extract-audio-from-video` `free-image-converter-photo-tools` `gemini-free-flash-lite` `iphone-duo-sold-out` `iphone-handoff-verizon-cost` `jpg-to-pdf-free` `make-pdf-searchable-free` `merge-pdf-files-free` `microsoft-365-family-storage-2tb` `microsoft-end-of-support-dates` `office-2021-end-of-support` `pdf-to-jpg-free` `pdf-to-word-free` `pixel-watch-safety-signal-ending` `remove-audio-from-video` `remove-bg-alternative-free` `remove-metadata-from-photos` `remove-phone-number-from-google-account` `rotate-video-without-losing-quality` `split-pdf-free` `spotify-family-qr-code-verification` `trim-video-without-losing-quality` `upscale-image-without-losing-quality` `windows-10-esu-extended` `windows-11-24h2-end-of-support` |
+| 리디렉트 | 지운 글은 같은 주제 대체 글이 없어 404. 지운 글을 대상으로 하던 308 8개 삭제, 남긴 글 대상 3개(`free-offline-text-to-speech`·`chrome-enhanced-autofill-gmail`·`gemini-android-auto-personal-intelligence`) 유지 |
+| 링크 | 남긴 글 → 지운 글 링크 18곳은 그 문장만 삭제(`updatedAt` 그대로). `turn-off-ai-in-chrome`에 '다른 브라우저·휴대폰' 절을 넣어 미색인 6편(`turn-off-copilot-in-edge`·`turn-off-ai-in-firefox`·`turn-off-ai-in-brave`·`duckduckgo-no-ai`·`chrome-autofill-settings`·`turn-off-gemini-on-android-phone`)으로 링크(각 글 설명의 시험 결과만 인용, `updatedAt` 그대로) |
+| 사이트 | 사이트 설명, 카테고리 이름·설명(slug 그대로: `ai-tools` AI Privacy & Offline AI · `software` AI in Browsers · `news` AI Privacy News), 소개 페이지 범위·`updatedAt`, 편집 정책의 칼럼 이름 |
+| 운영 | `session_start.py` 월 일반 · 일 개선 · 화~토 지표, 주 1편. README·clusters·routine-prompt·backlog·user-todos·traffic-playbook(V10 판단 불가, V11 추가)·`.claude/ad-blog.md` |
+| 검증 자료 | 지운 글의 `experiment/tests/{slug}/`는 기록으로 남김 |
+
+**지운 글 중 6개월 실적이 있던 글** (지우기 전 기록, 내보내기 '지난 6개월' = 사이트 시작 10-10 ~ 12-01, 웹 검색)
+
+| 글 | 클릭 | 노출 | 평균 순위 |
+| --- | --- | --- | --- |
+| `spotify-family-qr-code-verification` | 0 | 280 | 18.6 |
+| `microsoft-end-of-support-dates` | 2 | 241 | 17.2 |
+| `merge-pdf-files-free` | 0 | 119 | 62.9 |
+| `jpg-to-pdf-free` | 0 | 117 | 53.7 |
+| `windows-11-24h2-end-of-support` | 0 | 87 | 60.7 |
+| `iphone-duo-sold-out` | 2 | 75 | 10.4 |
+| `convert-publisher-file-to-pdf` | 1 | 63 | 44.9 |
+| `convert-heic-to-jpg-free` | 0 | 52 | 16.4 |
+| `microsoft-365-family-storage-2tb` | 0 | 42 | 16.4 |
+| `iphone-handoff-verizon-cost` | 0 | 33 | 13.1 |
+| `compress-image-to-100kb` | 0 | 31 | 17.7 |
+| `windows-10-esu-extended` | 2 | 26 | 12.5 |
+| `apple-siri-settlement-claim` | 0 | 13 | 14.2 |
+
+합계(리디렉트된 옛 주소 포함 15개 URL) 노출 1,252·클릭 8. 남긴 23편은 노출 918·클릭 19.
+
+**다음 할 일**
+
+- 다음 개선 세션(일요일): 색인된 6편(`turn-off-ai-in-chrome`·`free-offline-ai-tools`·`image-to-text-offline-free`·`transcribe-audio-offline-free`·`gemini-gems-to-skills`·`check-if-image-is-ai-generated`)에서 미색인 글로 가는 링크 보강 (`free-offline-ai-tools` → `turn-off-ai-features` 같은 클러스터 간 연결 포함), `image to text offline`(6위)·`offline ai assistant for pc free download`(9.7위) 보강
+- 다음 일반 세션(월): backlog 주제 통합 후보(학습 데이터 사용 끄기·Galaxy AI 끄기 등)에서 1편
+- 2026-12-31 V11 판정 (크롤링 통계는 사용자 내보내기 필요)
+- **사용자:** 루틴 프롬프트를 2026-12-03 판으로 교체 ([user-todos.md](user-todos.md))
+
 ## 2026-12-03 · 세션 109 (정기 실행, 개선 세션): 콘텐츠 정리 7번 `remove-bg-alternative-free` 전환(remove.bg 종료 뒤) + Apple Siri 개인정보 페이지 개정을 칼럼 `ios-27-2-siri-ai-memory`에 반영 + `google-gmail-photos-ads` 11월 말 Google 설정 개정(광고 '기본값'·Search 기록 학습 설정·스위치 이름)
 
 세션 시각: 2026-12-03 02:15 KST(목) → `session_start.py` 판정 개선 세션(이번 주 새 글 2/2편). 열린 PR 없음. 작업 브랜치 `claude/serene-ptolemy-hmyvk8` = `origin/main` 515d11f. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-02T17:16:11Z, batch 28건 성공·버전 `versions-after.json`과 일치, DB 문서 884개, 별도 커밋). `pnpm install --frozen-lockfile` 뒤 점검(첫 `next build` SecurityFatalError 재실행 통과, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 되돌림). 차트·이미지용 `/tmp/charts` 가상환경(scikit-image·matplotlib·numpy·Pillow) 새로 만듦.

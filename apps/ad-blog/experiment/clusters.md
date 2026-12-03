@@ -11,14 +11,17 @@
 
 | ID | 클러스터 | 우선순위 | 허브 | 상시 글 | 뉴스 칼럼 |
 | --- | --- | --- | --- | --- | --- |
-| `ai-settings` | AI 기능 설정·개인정보 (끄기·옵트아웃·AI 이미지 판별) | 1 | `turn-off-ai-features` | `turn-off-ai-in-chrome` `check-if-image-is-ai-generated` `gemini-gems-to-skills` `turn-off-gemini-in-gmail` `turn-off-copilot-in-word` `turn-off-apple-intelligence-iphone` `turn-off-ai-in-windows-11` `turn-off-meta-ai-instagram` `remove-phone-number-from-google-account` `turn-off-gemini-apps-activity` `siri-history-on-iphone` `turn-off-ai-in-firefox` `chrome-autofill-settings` `turn-off-copilot-in-edge` `duckduckgo-no-ai` `turn-off-ai-in-brave` `turn-off-gemini-on-android-phone` `google-gmail-photos-ads` | `gemini-free-flash-lite` `chrome-http-warning-default` `gemini-connected-apps` `arc-browser-shutting-down` `ios-27-2-siri-ai-memory` |
-| `photo-video` | 무료 사진·영상 도구 (변환·압축·배경·메타데이터) | 2 | `free-image-converter-photo-tools` | `convert-heic-to-jpg-free` `convert-webp-to-jpg-free` `compress-image-to-100kb` `remove-bg-alternative-free` `remove-metadata-from-photos` `compress-video-for-discord-email` `trim-video-without-losing-quality` `convert-iphone-video-to-mp4` `upscale-image-without-losing-quality` `rotate-video-without-losing-quality` `remove-audio-from-video` `extract-audio-from-video` `combine-videos-into-one` | - |
-| `pdf` | 무료 PDF 도구 | 3 | `best-free-pdf-tools` | `split-pdf-free` `merge-pdf-files-free` `jpg-to-pdf-free` `pdf-to-jpg-free` `pdf-to-word-free` `compress-pdf-free` `make-pdf-searchable-free` | - |
-| `offline-ai` | 무료 오프라인 AI 도구 | 4 | `free-offline-ai-tools` | `transcribe-audio-offline-free` `image-to-text-offline-free` | - |
-| `windows-microsoft` | Windows·Microsoft 365 변경 대응 | 5 | `microsoft-end-of-support-dates` | `windows-10-esu-extended` `windows-11-24h2-end-of-support` `office-2021-end-of-support` `convert-publisher-file-to-pdf` | `microsoft-365-family-storage-2tb` `apple-mail-exchange-not-syncing` `customize-right-click-menu-windows-11` |
-| `phones-subscriptions` | 휴대폰·구독 서비스 변경 대응 | 6 | - | `iphone-duo-sold-out` | `iphone-handoff-verizon-cost` `pixel-watch-safety-signal-ending` `apple-siri-settlement-claim` `spotify-family-qr-code-verification` |
+| `ai-settings` | AI 기능 설정·개인정보 (끄기·옵트아웃·AI 이미지 판별) | 1 | `turn-off-ai-features` | `turn-off-ai-in-chrome` `check-if-image-is-ai-generated` `gemini-gems-to-skills` `turn-off-gemini-in-gmail` `turn-off-copilot-in-word` `turn-off-apple-intelligence-iphone` `turn-off-ai-in-windows-11` `turn-off-meta-ai-instagram` `turn-off-gemini-apps-activity` `siri-history-on-iphone` `turn-off-ai-in-firefox` `chrome-autofill-settings` `turn-off-copilot-in-edge` `duckduckgo-no-ai` `turn-off-ai-in-brave` `turn-off-gemini-on-android-phone` `google-gmail-photos-ads` | `gemini-connected-apps` `ios-27-2-siri-ai-memory` |
+| `offline-ai` | 무료 오프라인 AI 도구 | 2 | `free-offline-ai-tools` | `transcribe-audio-offline-free` `image-to-text-offline-free` | - |
 
-## 우선순위 (2026-10-22)
+## 주제 통합 (2026-12-03)
+
+사이트 주제를 **AI 통제·프라이버시**(AI 끄기·AI가 쓰는 데이터 관리·오프라인 AI) 하나로 좁혔습니다 (근거: [README 주제 통합](README.md#주제-통합-2026-12-03)). 클러스터는 `ai-settings`(1순위)·`offline-ai`(2순위) 2개뿐이고, `photo-video`·`pdf`·`windows-microsoft`·`phones-subscriptions` 클러스터 글은 모두 지웠습니다(404). **새 클러스터는 이 주제 안에서만** 만듭니다 (예: AI 앱 데이터 삭제·학습 옵트아웃). 아래 2026-10-22 우선순위 표는 기록으로 남깁니다.
+
+- `ai-settings`: 허브 `turn-off-ai-features`, 상시 글 17편 중 실적 노출이 있는 글은 `turn-off-ai-in-chrome`·`gemini-gems-to-skills`·`check-if-image-is-ai-generated` 3편뿐 (2026-12-03). 새 글보다 **색인된 글 → 미색인 글 링크**가 먼저
+- `offline-ai`: 허브 `free-offline-ai-tools`, 상시 글 2편 모두 노출 있음. `image-to-text-offline-free`(`image to text offline` 6위)·허브(`offline ai assistant for pc free download` 9.7위)의 8~20위 검색어 보강이 다음 일
+
+## 우선순위 (2026-10-22, 기록)
 
 content-strategy 우선순위 매트릭스(경쟁 × 사업 가치)에 우리 Search Console 데이터(2026-09-24 ~ 10-22)를 넣어 정했습니다. 새 데이터가 쌓이면 개선 세션에서 다시 정합니다.
 
@@ -54,6 +57,8 @@ AdSense "가치가 별로 없는 콘텐츠" 거절 대응([README](README.md#ads
 - 판정 중인 검증 기록(traffic-playbook V1~V7) 대상 글은 판정 날짜 뒤에 처리. 노출이 있는 글을 지울 때는 지우기 전 28일 검색어를 log.md에 남김
 - 새 칼럼은 같은 클러스터의 상시 글로 이어질 때만 쓰고, 이 목록에 있는 글과 겹치면 새로 쓰지 않고 기존 글을 고침
 - **색인됐다가 빠진 글** (2026-11-26 세션 105): URL 검사에서 색인돼 있던 글이 재크롤링 뒤 `Crawled - currently not indexed`로 바뀌면 이 목록 맨 아래에 올려 다음 개선 세션이 먼저 처리 (Google이 다시 보고 가치가 낮다고 판단한 신호. 대시보드 `first-seen.json`의 `indexedAt`이 있는데 지금 미색인인 글)
+
+**2026-12-03: 주제 통합으로 아래 목록 종료.** 남은 항목(7번 칼럼 3편, 지운 클러스터 글)은 글을 지워 처리할 것이 없음. 앞으로 이 절에는 '색인됐다가 빠진 글'만 올림.
 
 **목록** (위에서부터. 각 세션이 처리 전 Search Console 값으로 남길 글을 다시 판단)
 

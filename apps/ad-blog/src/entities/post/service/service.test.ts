@@ -2,8 +2,9 @@ import type { Post } from '@/entities/post/types';
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('@/core/content', () => ({
+vi.mock('@/core/content', async () => ({
   contentReader: { getEntries: vi.fn() },
+  isPublicEntry: (await import('@/core/content/internal/visibility')).isPublicEntry,
 }));
 
 vi.mock('@/core/config', async importOriginal => ({

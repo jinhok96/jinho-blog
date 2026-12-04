@@ -361,6 +361,16 @@
    "refAvg": 34.45,
    "refMax": 100
   },
+  "opt out of ai training": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-04",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 31.09,
+   "refMax": 100
+  },
   "pdf to jpg": {
    "avg": 12.06,
    "max": 34.0,

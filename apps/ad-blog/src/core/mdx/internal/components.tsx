@@ -6,10 +6,11 @@ import Link from 'next/link';
 
 import { AdSlot } from '../../ads';
 import { CONTACT_EMAIL } from '../../config';
+import { contentReader, isPublicEntry } from '../../content';
 import { CONTENT_AD_COMPONENTS } from './contentAds';
 import { resolveHeadingLevel } from './heading';
 import { isVideoSrc, resolveImageSize } from './image';
-import { isExternalHref, isInternalPageLink } from './link';
+import { isExternalHref, isInternalPageLink, postSlugFromHref } from './link';
 
 /**
  * 본문 제목: `#`만 h2로 바꿔 렌더링 (페이지 `<h1>`은 글 제목)
@@ -31,7 +32,21 @@ function createHeading(level: HeadingLevel) {
  * - 외부 링크 → 새 탭 + `rel="noopener noreferrer"`, 스크린 리더에 새 탭 안내
  * - 앵커·mailto 등 → 일반 `<a>`
  */
+/**
+ * 아직 공개되지 않은 글(예약·초안)로 가는 링크 여부
+ * - 예약 글의 역링크를 미리 넣어도 공개 전 배포에서 404 링크가 생기지 않게 글자만 남김 → 공개 시각 뒤 재배포에서 링크가 됨
+ */
+function isUnpublishedPostLink(href: string): boolean {
+  const slug = postSlugFromHref(href);
+  if (!slug) return false;
+
+  const post = contentReader.getEntries('posts').find(entry => entry.slug === slug);
+  return post !== undefined && !isPublicEntry(post);
+}
+
 function MdxLink({ href = '', children, ...props }: ComponentPropsWithoutRef<'a'>) {
+  if (isUnpublishedPostLink(href)) return <>{children}</>;
+
   if (isInternalPageLink(href)) {
     return (
       <Link

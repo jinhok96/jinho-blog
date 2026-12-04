@@ -5,7 +5,15 @@ import { notFound } from 'next/navigation';
 import { CATEGORY_MAP } from '@/core/config';
 import { renderMdx } from '@/core/mdx';
 import { categoryPath, HOME_BREADCRUMB } from '@/core/routes';
-import { blogPostingJsonLd, breadcrumbJsonLd, buildMetadata, extractFaq, faqJsonLd, JsonLd, selectOgImage } from '@/core/seo';
+import {
+  blogPostingJsonLd,
+  breadcrumbJsonLd,
+  buildMetadata,
+  extractFaq,
+  faqJsonLd,
+  JsonLd,
+  selectOgImage,
+} from '@/core/seo';
 import { withEmptyStaticParam } from '@/core/utils';
 
 import { getAdjacentPosts, getPost, getPosts, getRelatedPosts } from '@/entities/post';

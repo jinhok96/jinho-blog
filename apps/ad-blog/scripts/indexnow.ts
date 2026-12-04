@@ -5,13 +5,12 @@ import { SITE_INDEXABLE, SITE_URL } from '../src/core/config';
 import { contentConfig } from '../src/core/content';
 import { absoluteUrl } from '../src/core/seo';
 import {
-  buildPayloads,
   contentFileToPath,
   findPreviousDeploymentSha,
-  INDEXNOW_ENDPOINT,
   parseNameStatus,
   parseSitemapUrls,
   selectUrls,
+  submitIndexNow,
   type UrlChange,
 } from './lib/indexnow';
 
@@ -85,22 +84,6 @@ async function collectChangedUrls(): Promise<string[]> {
   }
 }
 
-async function submit(urls: string[]) {
-  for (const payload of buildPayloads(SITE_URL, urls)) {
-    const response = await fetch(INDEXNOW_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json; charset=utf-8' },
-      body: JSON.stringify(payload),
-    });
-
-    // 200: 접수, 202: 접수(키 파일 검증 대기)
-    if (response.status !== 200 && response.status !== 202) {
-      throw new Error(`IndexNow 제출 실패 (${response.status}): ${await response.text()}`);
-    }
-    console.log(`[indexnow] ${payload.urlList.length}건 제출 완료 (${response.status})`);
-  }
-}
-
 /**
  * IndexNow 제출 (Bing 등)
  * - INDEXNOW_MODE=changed(기본): 직전 성공 배포 이후 추가·수정·삭제된 글 (GitHub Actions deployment_status)
@@ -126,7 +109,7 @@ async function main() {
     return;
   }
 
-  await submit(urls);
+  await submitIndexNow(SITE_URL, urls);
 }
 
 main().catch(error => {

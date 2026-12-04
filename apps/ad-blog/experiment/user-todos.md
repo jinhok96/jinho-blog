@@ -11,6 +11,7 @@ Claude가 직접 할 수 없어 사용자가 해야 하는 일입니다 (외부 
 
 | 구분 | 할 일 | 방법·이유 | 올린 날 | 올린 세션 |
 | ---- | ----- | --------- | ------- | --------- |
+| 필수 | Vercel 배포 훅을 GitHub secret으로 등록 | 하루 1편을 매일 다른 시각에 공개하는 장치. Vercel > 프로젝트 ad-blog > Settings > Git > Deploy Hooks에서 이름 `scheduled-publish`, 브랜치 `main`으로 만들고 URL 복사 → GitHub `jinhok96/jinho-blog` > Settings > Secrets and variables > Actions > New repository secret, 이름 `VERCEL_DEPLOY_HOOK_AD_BLOG`, 값에 URL. 없으면 예약 글이 공개 시각이 지나도 나타나지 않고 매시간 워크플로 `Scheduled publish`가 실패로 알림 | 2026-12-04 | 111 |
 | 필수 | AdSense 전면 광고(vignette) 켜기 | AdSense > 광고 > 사이트 `tool-proof.com` > 자동 광고 설정에서 '전면 광고' 켜고, 자동 최적화 실험 차단 목록에서 vignette 빼기. 블로그 강의 스킬 '행동 링크 → 전면 광고' 적용 (README 결정사항 2026-12-04) | 2026-12-04 | 111 |
 | 선택 | 메인 도메인 2개 더 사서 사이트 3개 동시 운영 | 스킬 승인 방식: "3개 중 하나만 걸려라". 도메인 구입·Vercel 연결은 결제·계정 작업이라 사용자. 사면 Claude가 같은 주제로 사이트를 나눠 세팅 | 2026-12-04 | 111 |
 | 선택 | 영어권 Q&A에 답변·링크 달기 | 스킬 외부유입(지식인 대응): 새 글과 같은 검색어 질문이 있는 Quora·Reddit·Microsoft Community에 답변하고 글 링크. 게시는 사용자 계정 (README '외부 홍보' 결정을 2026-12-04 결정이 대체) | 2026-12-04 | 111 |

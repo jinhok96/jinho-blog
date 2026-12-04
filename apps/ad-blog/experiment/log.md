@@ -26,6 +26,8 @@
 
 **같은 세션 후속 — 사용자 결정 "빼지 말고 있는 대로" (스킬 전면 적용)**: 처음 판은 정책 위험이 있는 팁을 뺐으나, 사용자가 전부 적용하라고 정함 → README 결정사항 '블로그 강의 스킬 전면 적용' 행(위 결정과 충돌하면 우선), `session_start.py` 매일 일반 세션·하루 20편(`DAILY_POSTS`), FAQPage JSON-LD(`extractFaq`·`faqJsonLd`, 테스트 3개), `prepublish_check.py --no-hero`, writing-guide '블로그 강의 스킬 규칙'·'키워드 6종', 루틴 지시 2026-12-04 줄, user-todos 4행(전면 광고 켜기·도메인 2개·Q&A 답변·낙장 도메인), 검수 문서 분류표 다시 씀. Claude가 하지 않는 것 2가지: 남의 기사 재각색·번역(저작권), 리뷰 없는 글의 Review 스키마(별점 조작)
 
+**같은 세션 후속 2 — 사용자 정정 "하루 1편, 올라가는 시각에 편차" + "승인 전에는 전문 주제"**: '하루 20편'은 강의의 "처음 10편 등록 후 하루 1편씩 예약 발행, 시간은 조금씩 변경"을 잘못 읽은 것 → 기존 23편이 첫 묶음, 이후 하루 1편. 공개 시각 편차 장치: ① post service `isVisible`이 `createdAt`이 빌드 시각보다 미래인 글을 운영 빌드에서 뺌(목록·글 페이지·sitemap·RSS, 테스트 2개) ② `session_start.py` `DAILY_POSTS = 1`, 판정 기준을 '공개 대기 예약 글이 있는가'로 바꾸고 새 글 `createdAt`(그날 07:00~22:59 KST 임의, 직전 글과 다른 시·분)을 출력 ③ `scripts/publish-due.ts` + `.github/workflows/scheduled-publish.yml`(매시 17분): 공개 시각이 지났는데 배포된 sitemap에 없는 글이 있으면 Vercel 배포 훅으로 재배포 → sitemap 반영 확인 뒤 IndexNow 제출(재배포는 git 변경이 없어 `indexnow.yml`이 제출하지 않으므로). 라이브 사이트 dry run: 대상 0건(오탐 없음). IndexNow 제출 함수는 `scripts/lib/indexnow.ts` `submitIndexNow`로 옮겨 함께 씀. 승인 전 주제: 상업적(행동 유발·오타·사이트 주소) 글보다 원리·차이를 설명하는 전문 정보 글 우선 → README 결정사항 ①·①-1, writing-guide, 루틴 지시, 검수 문서 표 수정. 사용자 할 일: Vercel 배포 훅 secret 등록(필수)
+
 **측정값**: 지표 수집 없음 (수동 세션, 지표는 정기 지표 세션이 갱신)
 
 **다음 할 일**

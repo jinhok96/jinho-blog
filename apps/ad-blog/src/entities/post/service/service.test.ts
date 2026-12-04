@@ -84,6 +84,33 @@ describe('getPosts', () => {
     expect(getPosts()[0].slug).toBe('draft');
   });
 
+  describe('예약 글 (createdAt이 미래)', () => {
+    beforeEach(() => {
+      vi.useFakeTimers();
+      vi.setSystemTime(new Date('2026-06-01T12:00:00.000Z'));
+      mockGetEntries.mockReturnValue([
+        makePost({ slug: 'past', createdAt: '2026-06-01T11:59:00.000Z' }),
+        makePost({ slug: 'now', createdAt: '2026-06-01T12:00:00.000Z' }),
+        makePost({ slug: 'future', createdAt: '2026-06-01T12:01:00.000Z' }),
+      ]);
+    });
+
+    afterEach(() => {
+      vi.useRealTimers();
+    });
+
+    it('공개 시각이 지난 글만 노출', () => {
+      expect(getPosts().map(post => post.slug)).toEqual(['now', 'past']);
+      expect(getPost('future')).toBeNull();
+    });
+
+    it('개발 서버에서는 예약 글 포함', () => {
+      vi.stubEnv('NODE_ENV', 'development');
+
+      expect(getPosts()[0].slug).toBe('future');
+    });
+  });
+
   it('카테고리 필터', () => {
     expect(getPosts({ category: 'software' as Post['category'] }).map(post => post.slug)).toEqual(['d']);
   });

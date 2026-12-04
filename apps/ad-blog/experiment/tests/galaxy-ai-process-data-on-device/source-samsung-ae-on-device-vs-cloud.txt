@@ -1,0 +1,42 @@
+# 가져온 시각: 2026-12-04T17:27:46.159Z
+# 원본: https://www.samsung.com/ae/support/mobile-devices/how-to-distinguish-between-on-device-functions-and-cloud-based-functions-among-new-ai-features/
+How to Tell On-Device and Cloud Galaxy AI Features Apart | Samsung Gulf
+https://www.samsung.com/ae/support/mobile-devices/how-to-distinguish-between-on-device-functions-and-cloud-based-functions-among-new-ai-features/
+
+How to Distinguish Between On-Device and Cloud-Based AI Functions on Samsung Galaxy Devices?
+
+Discover the difference between on-device and cloud-based AI features on Samsung Galaxy phones, including translation, Magic Compose, Auto Format, and image editing tools.
+
+On-device AI functions operate directly on your Samsung Galaxy device, ensuring privacy and offline functionality, while cloud-based AI functions require internet connectivity and rely on remote servers for processing. Understanding this distinction helps optimize performance and data usage.
+
+1. What Are On-Device AI Functions?
+
+On-device AI functions process data locally on your Samsung Galaxy phone, offering enhanced privacy and faster response times without requiring an internet connection. These functions are ideal for users who prioritize data security and offline accessibility.
+
+- Examples of on-device AI functions include translation, Time/Weather wallpaper (Lab), and Google Messages features like Magic Compose (message suggestions and rewrite suggestions).
+
+2. What Are Cloud-Based AI Functions?
+
+Cloud-based AI functions rely on remote servers to process data, often providing more advanced capabilities but requiring a stable internet connection. These functions are useful for tasks that demand extensive computational power.
+
+- Examples of cloud-based AI functions include Auto Format, summary generation, false correction detection, and image editing tools.
+
+3. Why Does This Distinction Matter?
+
+Understanding whether an AI feature operates on-device or in the cloud helps you manage expectations regarding performance, privacy, and connectivity requirements. For instance, on-device functions ensure faster responses and better privacy, while cloud-based functions offer more sophisticated features but depend on internet availability.
+
+4. Supported Samsung Galaxy Devices
+
+These AI functionalities are available across various Samsung Galaxy devices, including the Galaxy S24, Galaxy S25, Galaxy Z Fold, Galaxy Z Flip, and Galaxy A series. Ensure your device is updated to the latest software version for optimal performance.
+
+5. Additional Things to Check
+Verify your device's internet connection for cloud-based functions.
+Ensure sufficient storage space for on-device AI features.
+Update your device to the latest software version for access to all AI functionalities.
+Related Samsung Support Topics
+
+- How to enable AI features on Samsung Galaxy devices
+
+- How to optimize storage for AI functions on Samsung Galaxy phones
+
+- How to troubleshoot AI feature connectivity issues on Samsung Galaxy devices

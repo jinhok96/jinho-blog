@@ -1,0 +1,134 @@
+---
+title: What Galaxy AI Process Data Only on Device Turns Off
+description: "Samsung's Process data only on device switch keeps Galaxy AI off the cloud. See which features still work, which stop, where it is, and what it doesn't cover."
+category: ai-tools
+createdAt: 2026-12-05T05:51:00Z
+updatedAt: 2026-12-05T05:51:00Z
+tags:
+  - Galaxy AI
+  - Samsung
+  - Android
+  - privacy
+  - settings
+---
+
+![Illustration of a generic smartphone with a blank screen leaning inside a clear glass dome on a mint base, with a small chip and a sparkle beside it, while a mint cloud with a closed gold padlock floats outside the dome, on a peach background](./images/galaxy-ai-process-data-on-device/on-device-ai-phone-hero.webp)
+
+**Samsung's instructions: [Use features with Galaxy AI](https://www.samsung.com/us/support/answer/ANS10000753/) · [AT&T's Galaxy S26 Ultra steps](https://www.att.com/device-support/article/139921/samsung/galaxy-s26-ultra/)**
+
+**Process data only on device** is Samsung's one switch that stops Galaxy AI features from sending your data to online servers. It's off by default. When you turn it on, features Samsung runs on the phone keep working, such as live call translation, Interpreter and Audio eraser, while the features Samsung lists as cloud-based stop or ask you to turn the switch back off: Generative edit in Gallery, summaries in Samsung Notes, Voice Recorder and Samsung Internet, auto formatting and auto corrections.
+
+On a Galaxy S26, and in Samsung's current US instructions, the switch is at the bottom of **Settings > Galaxy AI**. It only covers Samsung's Galaxy AI features. Circle to Search needs an internet connection, and both it and the Gemini app save what you do in your Google account, which this switch doesn't manage.
+
+We read Samsung's US and Gulf support pages, two Samsung Newsroom articles, Samsung's US privacy policy, Samsung and Google Cloud's 2024 announcement and AT&T's Galaxy S26 Ultra help page on December 4, 2026, and saved copies of each. We don't have a Galaxy phone in our test setup, so the menu names and feature behavior below come from those documents and one press test, not from our own screens.
+
+| Process data only on device | What happens |
+| --- | --- |
+| Off (default) | Galaxy AI uses the phone for what it can and online servers for the rest, such as summaries and Generative edit |
+| On | Only on-device features run. Cloud features stop, give lower-quality results or ask you to turn the switch off |
+| Either way | Circle to Search and the Gemini app are Google services, and what they save is managed in your Google account |
+
+## What does Process data only on device mean?
+
+Process data only on device means your Galaxy phone does all Galaxy AI work itself and never sends the text, audio or photo you're working on to a server. Samsung calls Galaxy AI a "hybrid approach": some features run on the phone's own AI models, and heavier jobs go to remote servers.
+
+The switch's own description on a Galaxy S26 Ultra, shown in AT&T's step-by-step help, reads: "For added privacy, you can prevent collection and processing of your data for Galaxy AI's advanced intelligence features. Online processing provides the best results and is required for some advanced intelligence features." Samsung's [US support page](https://www.samsung.com/us/support/answer/ANS10000753/) calls it a "master switch" that turns off "all cloud-based processing for the Galaxy AI features."
+
+Where the online part happens is less obvious. When Samsung announced the Galaxy S24 in January 2024, [Samsung and Google Cloud announced](https://www.googlecloudpresscorner.com/2024-01-17-Samsung-and-Google-Cloud-Join-Forces-to-Bring-Generative-AI-to-Samsung-Galaxy-S24-Series) that Google's Gemini Pro model on Google Cloud would power the summaries in Notes, Voice Recorder and Keyboard, that Google's Imagen 2 model would power Generative Edit in Gallery, and that the S24 would also use Gemini Nano, a model that runs on the phone. We didn't find a newer Samsung statement on which cloud models current phones use.
+
+![Galaxy AI process data only on device image 1: diagram of where a Galaxy AI request goes. With the switch off, the default, requests the phone can't handle go to online processing on remote servers, which Samsung and Google said in 2024 used Gemini Pro and Imagen 2 on Google Cloud for summaries and Generative edit. With the switch on, cloud features stop or ask you to turn it off, and translation, Interpreter and Audio eraser keep running on the phone](./images/galaxy-ai-process-data-on-device/where-galaxy-ai-requests-go.webp)
+
+## Which Galaxy AI features keep working with it on?
+
+Translation and a few photo and audio tools keep working with Process data only on device turned on, because Samsung runs them on the phone. Samsung's support pages and its September 2025 [Newsroom article on Galaxy AI privacy](https://news.samsung.com/global/your-privacy-secured-how-galaxy-ai-empowers-you-to-take-control-of-your-data) name these as on-device:
+
+- **Live translation in phone calls (Call assist)** and **Interpreter** for face-to-face conversations. Samsung's Gulf support page says Live Translate "makes use of on-device AI only." Interpreter comes with English and Spanish installed, and other languages are a free download.
+- **Most text translation.** Samsung says "most translations are handled on the device itself."
+- **Audio eraser**, which removes wind, voices and other background sound from videos.
+- **Edit suggestions** in Gallery, which suggests edits for a photo.
+- **Time and weather Ambient wallpapers**, which animate a photo to match the weather.
+- **Magic Compose and suggested replies in Google Messages**, which Samsung lists as on-device features.
+
+When Android Authority [tested the switch in October 2024](https://www.androidauthority.com/samsung-galaxy-ai-on-device-only-3488445/) on a phone running One UI 6.1, the Samsung Keyboard's writing style and spelling suggestions also kept working, and Voice Recorder still made transcripts of recordings. Gallery's simpler fixes, such as removing reflections, shadows and moiré patterns, kept working too.
+
+![Galaxy AI process data only on device image 2: three columns. Keeps working on the phone: Call assist live translation, Interpreter, text translation, Audio eraser, Gallery edit suggestions, time and weather wallpapers. Needs the cloud, stops or asks: Generative edit in Gallery, summaries in Notes, Voice Recorder and Samsung Internet, auto format in Samsung Notes, auto corrections. Google services with their own settings: Circle to Search, which needs the internet, and the Gemini app, with history saved in your Google account](./images/galaxy-ai-process-data-on-device/on-device-vs-cloud-features.webp)
+
+## Which features stop working?
+
+Summaries, auto formatting, auto corrections and generative photo editing stop working when Process data only on device is on, because Samsung lists them as cloud-based. AT&T's S26 Ultra help puts it plainly: turning the switch on "will lower the quality or certain AI tools will not be available."
+
+- **Generative edit** in Gallery, which moves or erases objects and fills in the gap. Samsung's support page says it "requires an internet connection" and resizes the photo to 12MP. Samsung's Newsroom adds that Generative Edit has some on-device ability and uses the cloud "as needed," and Android Authority found it didn't work at all with the switch on.
+- **Summaries** in Samsung Notes (Note assist), Voice Recorder (Transcript assist) and Samsung Internet (Browsing assist). Samsung's page says these Notes features need a Samsung account, an internet connection and 200 to 4,000 characters of text.
+- **Auto format** of notes and **auto corrections**, both on Samsung's cloud-based list.
+
+In Android Authority's test, Samsung Notes showed a pop-up asking to turn off on-device-only processing when a summary, auto format or spelling correction was requested, instead of failing silently. That makes the switch easy to undo for one task: turn it off, use the feature, and turn it back on.
+
+## How to turn on Process data only on device
+
+On a Galaxy S26 and the other phones in Samsung's current instructions, the switch sits at the end of the Galaxy AI list:
+
+1. Open **Settings** and tap **Galaxy AI**.
+2. Scroll to the bottom of the list, below the individual features such as Note assist and Now brief.
+3. Turn on **Process data only on device**.
+
+![Galaxy AI process data only on device image 3: AT&T's Galaxy S26 Ultra help page, step 3 of 4, with the steps From the Settings app, tap Galaxy AI; Scroll to Process data only on device; Tap or slide the switch to On, next to a picture of the Galaxy AI settings screen with a blue box around the Process data only on device switch, shown turned off, and its description](./images/galaxy-ai-process-data-on-device/galaxy-s26-ultra-process-data-only-on-device-switch.webp)
+
+The menu has moved over time, so on some phones the first two taps differ. Samsung's support page says some models need **Settings > Advanced features** first, then **Galaxy AI** or **Awesome Intelligence**. In a May 2024 [Newsroom article](https://news.samsung.com/us/knox-control-your-security-privacy-settings-data/), Samsung gave the path as **Settings > Advanced features > Advanced intelligence**, the menu on Galaxy AI phones at the time. If you can't find it, search Settings for "Process data."
+
+![Galaxy AI process data only on device image 4: three menu paths to the switch. Samsung US instructions, shown on a Galaxy S26 Ultra: Settings, Galaxy AI, Process data only on device. Some models, per Samsung US support: Settings, Advanced features, Galaxy AI or Awesome Intelligence. 2024 phones on One UI 6.1, per Samsung Newsroom: Settings, Advanced features, Advanced intelligence](./images/galaxy-ai-process-data-on-device/where-to-find-the-switch.webp)
+
+You can also leave the master switch off and turn off single features instead. In the same **Galaxy AI** menu, tap a feature such as Call assist and turn off its switches. Samsung notes that some features live in each app's own settings, that "some AI features may be integrated into the system and cannot be disabled," and that you should restart the phone after turning features off.
+
+## Does Samsung keep or train on your Galaxy AI data?
+
+Samsung says it doesn't keep or train on what you send to Galaxy AI, whether the switch is on or off. Its September 2025 Newsroom article says, "No matter what feature or what settings you choose, personal data is never stored long-term or used for AI training — whether processed on-device or on the cloud." A 2024 Samsung article puts it more directly: "Regardless of server access, Samsung does not save user input or output data."
+
+Samsung's [US privacy policy](https://www.samsung.com/us/account/privacy-policy/) is broader. Its US Supplement, effective July 20, 2026, says Samsung "may also use personal information about United States residents for other purposes, such as to develop and train our artificial intelligence algorithms and models." The policy covers all Samsung services and doesn't mention Galaxy AI by name, so it doesn't directly contradict the Newsroom article, but it doesn't repeat that promise either.
+
+![Galaxy AI process data only on device image 5: Samsung's US support page FAQ listing on-device functions (translation, time and weather Ambient wallpapers, Google Messages Magic Compose, message suggestions and rewrite suggestions) and cloud-based functions (auto formatting, auto summarizing, auto corrections and image editing), with a blue box around the answer that a master switch disables all cloud-based processing for Galaxy AI features under Settings, Galaxy AI, Process data only on device](./images/galaxy-ai-process-data-on-device/samsung-support-master-switch-answer.webp)
+
+The switch is the only part of this you control. Turning it on keeps Galaxy AI requests off Samsung's servers in the first place, so the retention promises matter less.
+
+## What Process data only on device doesn't cover
+
+Process data only on device covers Samsung's Galaxy AI features and nothing else. Its description on the S26 Ultra limits it to "Galaxy AI's advanced intelligence features," and three kinds of AI on a Galaxy phone work outside that promise:
+
+- **Circle to Search with Google.** Samsung lists it with Galaxy AI, but its page says Circle to Search "requires an internet connection" and that your searches "are saved along with other Google searches and can be managed with Google." It can't run on the phone alone, and Samsung doesn't say whether the switch blocks it.
+- **The Gemini app.** Gemini is Google's assistant, and what it saves is controlled by your Google account's [Gemini History setting](/posts/turn-off-gemini-apps-activity). To stop it opening from the side button or "Hey Google," see [how to turn off Gemini on an Android phone](/posts/turn-off-gemini-on-android-phone).
+- **Third-party AI features.** Samsung says its basic Galaxy AI features are free, while "Samsung enhanced AI features and all third party AI features are subject to different terms and may be subject to fees."
+
+Whether a chatbot trains on your chats is also a separate setting in each service, which our guide to [opting out of AI training in ChatGPT, Gemini and Claude](/posts/opt-out-of-ai-training) covers. For the same kind of on-device AI on a computer, Chrome also downloads Gemini Nano, which our guide to [turning off AI in Chrome](/posts/turn-off-ai-in-chrome) shows how to remove. The full list of AI switches across apps is in our guide to [turning off AI in Chrome, Gmail, Word and more](/posts/turn-off-ai-features).
+
+## Should Process data only on device be on or off?
+
+Turn Process data only on device on if you mainly use translation and want nothing sent to a server, and leave it off if you rely on summaries or Generative edit:
+
+- **If you use Galaxy AI mostly for calls and travel:** turn it on. Call assist, Interpreter and text translation keep working, and nothing you say or type leaves the phone for Galaxy AI.
+- **If you summarize recordings, notes or web pages:** leave it off, or turn it on and switch it off only for the moments you need a summary.
+- **If you edit photos with Generative edit:** leave it off. The feature depends on the cloud, and Samsung adds a visible watermark when you save a Generative edit result.
+- **If you want Galaxy AI gone, not just kept local:** turn off the individual features in **Settings > Galaxy AI** and in each app, and remember Samsung says some can't be turned off.
+- **If you mostly use Gemini or Circle to Search:** this switch won't help. Change those in Google's settings instead.
+
+## How we checked
+
+- **Samsung pages**: [Use features with Galaxy AI on your Galaxy phone and tablet](https://www.samsung.com/us/support/answer/ANS10000753/) (US support), Samsung Gulf support pages on [on-device and cloud-based functions](https://www.samsung.com/ae/support/mobile-devices/how-to-distinguish-between-on-device-functions-and-cloud-based-functions-among-new-ai-features/) and [how your data is protected](https://www.samsung.com/ae/support/mobile-devices/how-is-my-data-protected-can-samsung-readlisten-to-my-calls-notes-and-messages-when-using-ai-features/), two Samsung Newsroom articles (May 2024 and September 2025) and the US Supplement of Samsung's privacy policy, all opened December 4, 2026
+- **Other sources**: AT&T's [Galaxy S26 Ultra help page](https://www.att.com/device-support/article/139921/samsung/galaxy-s26-ultra/), whose step pictures show the switch's on-screen description, Samsung and Google Cloud's January 2024 announcement, and Android Authority's October 2024 test of the switch
+- **Not checked**: we didn't turn the switch on and try each feature on a Galaxy phone ourselves. Samsung says available features vary by model and software version, and Android Authority's test predates One UI 7 and 8, so a feature on your phone may behave differently
+
+## FAQ
+
+### Does Process data only on device make Galaxy AI work offline?
+
+Only for features that already run on the phone. Samsung runs call translation, Interpreter and most text translation on the phone, and Android Authority's 2024 test found they kept working offline once the language packs were downloaded. Turning the switch on doesn't make cloud features such as summaries work offline. They simply stop.
+
+### Is Process data only on device on by default?
+
+No. AT&T's Galaxy S26 Ultra pictures show the switch turned off, and Samsung says signing in with a Samsung account turns on all Galaxy AI features automatically, so cloud processing is allowed until you change it.
+
+### Does turning it on turn off Galaxy AI completely?
+
+No. On-device features keep running. To turn features off, use each feature's switch in **Settings > Galaxy AI** or in the app's own settings.
+
+### Which phones have Process data only on device?
+
+Phones that run Galaxy AI have it. Samsung's US support page lists the Galaxy S22 series and newer, the Z Fold4 and Z Flip4 and newer, several Galaxy Tab models and some A series phones, such as the A17 5G, A26 5G and A56 5G. The S22, S23, Z Fold4 and Z Flip4 generations need a software update to One UI 6.1 or later first.

@@ -11,6 +11,7 @@
 | 클러스터·역할 | [clusters.md](clusters.md)의 클러스터 ID와 역할(허브·상시 글·뉴스 칼럼). 어디에도 안 맞으면 README 주제 선정 기준 7번 |
 | 주 검색어 | `demand_check.py suggest` 결과 중 자동완성 3곳(Google·Bing·YouTube)에 나오는 **가장 구체적인 변형** (`turn off copilot`보다 `turn off copilot in word`). 근거(자동완성 출처, Trends 상대량)를 함께 적음 |
 | 하위 검색어 | 3~8개. 소제목·FAQ로 다룰 것 |
+| 변형 점검 | (2026-12-04, 블로그 강의 스킬 '키워드 6종'을 영어권에 맞춤 → [adsense-audit-2026-12.md](adsense-audit-2026-12.md#블로그-강의-스킬-팁-분류)) 주 검색어의 **동의어**(turn off·disable·remove·get rid of·stop), **주소형**(설정 페이지 주소 자체를 검색하는 경우: `myactivity.google.com gemini`·`chrome://settings/ai`), **다음 판**(iOS 27.3·Chrome 160처럼 곧 나올 판), **관련 질문**(Google·Bing 'People also ask')을 `demand_check.py suggest`로 확인. 나오는 변형은 새 글이 아니라 같은 글의 소제목·FAQ·본문 표현으로 다룸 (같은 질문에 답하는 글을 새로 쓰지 않음). 오타형은 쓰지 않음 (검색엔진이 교정하고, 본문 품질을 떨어뜨림) |
 | 검색 의도 | 정보형(How-to·Fix·설명) / 비교형(vs·best·alternative) / 뉴스. 의도에 맞는 글 유형([글 유형](#글-유형))을 고름 |
 | 채널 | 검색형 / 피드형 ([traffic-playbook.md](traffic-playbook.md) 1번). 뉴스 칼럼은 피드형 |
 | 상위 결과 | WebSearch로 주 검색어 상위 5개의 유형(도구 사이트·대형 매체·공식 문서·포럼·작은 블로그)과 공통으로 다루는 것·빠진 것. 5개가 모두 도구 사이트·공식 문서면 더 구체적인 변형으로 바꿈 |

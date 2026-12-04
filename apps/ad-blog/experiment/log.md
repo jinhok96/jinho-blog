@@ -2,6 +2,37 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-04 · 세션 111 (수동 실행, PC 세션): 블로그 강의 스킬 적용 검토 + AdSense 승인 기준 전면 검수
+
+사용자 요청: 블로그 강의 스킬(`blog-revenue-playbook`, 사용자 PC 로컬 스킬)에서 쓸 수 있는 팁을 적용하되 영어권·Google·Bing 기준, 주제 통합 뒤 방향에 맞춰 글 전체를 AdSense 승인 수준으로 검수. 이전 클라우드 세션은 스킬 파일을 못 가져와 중단 → 이번엔 사용자 Windows PC에서 실행(저장소를 PC에 받아 작업).
+
+**결과 문서**: [adsense-audit-2026-12.md](adsense-audit-2026-12.md) — 스킬 팁 분류표(적용·이미 적용·제외-엔진·제외-정책), 사이트 단위 검수, 글별 검수표 23편, 우선순위 P1~P3, 사용자 결정 2개
+
+**핵심 판단**
+
+- 글 한 편의 품질(분량·출처·How we tested·구조)은 약점이 아님. 약점은 직접 경험 깊이(조사형 10편·일부 3편)와 신선도(브라우저 글 시험 판 1~3판 뒤처짐, 본문 재확인 약속 2곳 미이행, Gems 글 결론이 지난 날짜)
+- 스킬의 승인 요령 대부분(하루 20~50편 AI 발행, 기사 재각색·번역 붙여넣기, FAQ·리뷰 스키마 일괄, alt 키워드)은 지난 거절 사유·스팸 정책과 충돌해 제외. 적용한 것은 키워드 변형 점검(오타 제외)과 검색엔진별 유입 비중 주간 점검 2가지
+- 기술 SEO(Google·Bing)는 사이트 쪽 문제 없음: sitemap 31 URL·robots·`index, follow`·`ads.txt` 200, IndexNow 12-03 제출 성공·키 파일 200
+
+**한 일**
+
+| 구분 | 내용 |
+| --- | --- |
+| `gemini-gems-to-skills` | Google 문서 3개 12-04 재확인(사본 `tests/gemini-gems-to-skills/sources-2026-12-04/`). 바뀐 사실: skills는 Keep Activity 꺼도 됨(Connected Apps 제외), Gem 공유 권한이 skill로 이어짐(공유는 웹만·노트북 첨부 skill 불가), Workspace 앱 skills 배포 11-09 시작. 결론을 '12월 17일 전에 할 일'로 바꾸고 `updatedAt` 12-04 |
+| `check-if-image-is-ai-generated` | 제목 콜론 부제 `: SynthID and C2PA` 제거 (제목만, `updatedAt` 그대로) |
+| 편집 정책 | 주제 예시 한 줄을 통합 뒤 주제로 ("convert a file"·"support end date" → AI 끄기·AI가 아는 것·오프라인 작업) |
+| 규칙 | writing-guide 브리프 '변형 점검' 행, README 주간 SEO 점검 '검색엔진별 유입 비중' |
+| 사용자 할 일 | 결정 2개(실행 환경·작성자 공개) |
+
+**측정값**: 지표 수집 없음 (수동 세션, 지표는 정기 지표 세션이 갱신)
+
+**다음 할 일**
+
+1. P1 브라우저 재시험: `turn-off-ai-in-chrome`·`chrome-autofill-settings`(Chrome 159), `turn-off-copilot-in-edge`(최신 Edge) — 실행 환경은 사용자 결정 ① 뒤
+2. P1 `transcribe-audio-offline-free` 앱 실제 설치 시험·이미지·대표 이미지
+3. P1 12-17 Gems 삭제 뒤 `gemini-gems-to-skills` 다시 갱신 (12-20 개선 세션)
+4. **사용자:** AdSense 검수 결정 2개 답하기 (user-todos)
+
 ## 2026-12-03 · 세션 110 (수동 실행, 주제 통합 개편): 사이트 주제를 AI 통제·프라이버시로 통합 — 주제 밖 39편 삭제, 새 글 주 1편·개선 주 1회
 
 사용자가 Search Console 내보내기 3개(색인·크롤링 통계·실적, 2026-12-03)와 다른 AI와 나눈 분석을 주고 "너의 권장안대로 toolproof 내부를 잘 정리해줘. 주제도 통일시켜보고. 필요없는 글은 과감히 정리하고. 너 맘대로 해보는거야"라고 맡김. 사용자는 다른 성격의 신규 블로그를 비교군으로 따로 만들 예정. 근거·판단·판정 기준은 [README 주제 통합](README.md#주제-통합-2026-12-03), 검증 기록 V11.

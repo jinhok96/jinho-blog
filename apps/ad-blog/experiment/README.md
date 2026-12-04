@@ -252,6 +252,7 @@ log.md 세션 제목에는 `개선 세션`을 적고, 바꾼 글·바꾼 내용�
   - `searchfit-seo:internal-linking` + `link_audit.py`: 허브 필요 클러스터, 받는 링크 2개 미만 글, 칼럼 → 상시 글 링크
   - `searchfit-seo:ai-visibility`: 지난 7일 새 글이 AI 답변에 인용되기 쉬운 구조인지 (소제목 첫 문장이 답, 측정값이 조건과 함께 한 문장, 비교는 표, 제품 이름·버전을 정확히) — [writing-guide.md](writing-guide.md#ai-답변-인용) 기준
   - Search Console(`gsc_report.py`, 서비스 계정 키가 있을 때): 7일 전 대비 노출·클릭·색인 편수, 새로 10위 안에 든 검색어, `URL is unknown` 7일 이상 글
+  - **검색엔진별 유입 비중** (2026-12-04, 블로그 강의 스킬 §6을 Google·Bing에 맞춤 → [adsense-audit-2026-12.md](adsense-audit-2026-12.md)): 대시보드 '유입 경로'(GA4)의 최근 28일 Google 검색·Bing 검색 세션을 기록. Bing 세션이 Google 세션의 절반을 넘으면 다음 새 글의 주 검색어는 Bing 자동완성(`demand_check.py suggest` Bing 칸)에서 가장 구체적인 변형을 고르고 log.md에 적음 (기본은 Google 자동완성 3곳 기준)
 - 기록: log.md 맨 위에 `## {날짜} · 주간 SEO 점검` 섹션 (심각도 치명·높음·보통별 문제 + 대상 URL + 다음 개선 세션 할 일 우선순위 3개 + 사용자가 할 일. 색인 요청 URL은 2026-11-05부터 당분간 올리지 않음). 같은 세션의 개선 작업과 한 PR로 머지 (세션 기록은 주간 점검 섹션 아래에 따로)
 - 개선 세션은 가장 최근 주간 점검의 우선순위 목록을 [개선 세션](#개선-세션) 1~6번보다 먼저 확인하고(일요일 세션은 방금 쓴 점검), 처리한 항목을 세션 기록에 적음
 

@@ -75,3 +75,20 @@
 - 11-05 규칙: .docx 유지(지원 목록), .csv·.md 유지, .DS_Store 제거 → 3/4 유지, 폴더 37,495바이트(37 KB), zip 최상위 SKILL.md, `agentskills validate` → `Valid skill` (`results/convert-report-2026-11-05.json`·`validate-2026-11-05.txt`·`SKILL-2026-11-05.md`: Reference files에 `style-guide.docx` 추가)
 - 그림: `charts_2026_11_05.py`(chart_style 토큰·Inter)로 `gems-to-skills-timeline.webp`(개인 계정 4개 날짜 + 업무·학교 계정 패널)·`gem-converted-to-skill.webp`(10-13 vs 11-05 규칙 표 + 결과 4줄) 다시 만듦. 이전 그림의 터미널 모양 패널은 뺌(writing-guide 터미널 화면 금지). `skill-name-check.webp`는 이름 규칙이 그대로라 유지
 - 직접 확인 못 한 것: Gemini 로그인 화면(계정 로그인 불가) → Add 버튼·Drive 연결·11-17 뒤 화면은 Google 문서 기준으로 "Google's help page describes/says"로 표기
+
+
+## 2026-12-04 재확인 (세션 111)
+
+출처 사본: `sources-2026-12-04/` (curl HTML 태그 제거본, 머리말에 가져온 시각·원본 URL). Workspace 관리자 문서 'Last updated: November 9, 2026'.
+
+| 바뀐 사실 | 11-05 글 | 12-04 출처 문장 | 출처 파일 |
+| --- | --- | --- | --- |
+| Keep Activity | 필수 조건 | "Skills work with Keep Activity off, but features that require it, like Connected Apps, won't be available. For example, skills can't access Google Workspace services like Google Calendar and Google Drive while Keep Activity is off." | `gemini-help-17094296-create-manage-skills.txt` |
+| 공유 | "Not yet; coming weeks" | FAQ "Do I need to reshare my Gems after they transition to skills? No, you don't need to reshare them. Sharing permissions automatically carry over from your Gem to the new skill." / "Gems that were shared with you will appear on your Skills page under 'All' as inactive." / 도움말 "For now, you can only share and manage access to skills in the Gemini web app" · "skills with a notebook attached can't be shared" · "If your skill includes files, you'll also need to share access to those files." | FAQ·도움말 |
+| Drive 파일 | 출처끼리 다름 | 그대로 다름: 도움말 Add → Google Drive·Photos·Notebooks / FAQ "In the coming weeks, skills will have ... add files from Google Drive" | 두 파일 |
+| Workspace 앱 skills | 10-13 보류, 새 일정 없음 | "November 9, 2026 Skills begin rolling out across Google Workspace Studio and Google Workspace apps (Gmail, Google Docs, Google Slides, Google Drive, and Google Chat on the web, plus ... mobile app)" | `workspace-admin-transition-to-skills.txt` |
+| 유지 확인 | 11-17 읽기 전용·12-17 삭제·12-17 전 파일 내려받기·빠지는 파일 목록·100MB·18세 미만 나중·업무 2027-03·학교 2027-06·Opal·Labs Gems 11월 종료·단축키 `/`(또는 `@`) | 모두 그대로 | FAQ·도움말·관리자 문서 |
+
+- 글 변경: 첫 두 문단(지난 날짜 → 과거형, 12-17 전 할 일), 일정 표 기준일, 유료 플랜 절 요구 조건(Keep Activity 행 삭제·설명 문장), 이전 안 되는 것 표(기준일·공유 행), '모두 옮겨야 하나' 절 → 'What to do before December 17' 단계 목록, FAQ 공유 답, Connected Apps 링크 앵커에서 '83' 삭제(칼럼은 90개로 갱신됨)
+- 측정은 다시 돌리지 않음 (이름·파일 규칙 그대로). 직접 확인 못 한 것은 그대로: Gemini 로그인 화면
+- 12-17 삭제 뒤 다시 갱신 필요 (log.md 세션 111 다음 할 일)

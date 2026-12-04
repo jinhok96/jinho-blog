@@ -20,8 +20,8 @@ slug: `opt-out-of-ai-training` (2026-12-04, 사용자 요청 수동 세션)
 | 차별점 | 서비스별 '끈 뒤에도 학습에 쓰이는 것' 칸, 새 Copilot 앱에 학습 스위치가 없다는 문서 확인, Meta 12-16 변경을 학습과 개인화로 구분 |
 | 내부 링크 계획 | → `turn-off-gemini-apps-activity`·`turn-off-meta-ai-instagram`·`turn-off-copilot-in-edge`·허브 `turn-off-ai-features`. 역링크: 허브·Gemini 글 |
 | 개요 | 요약 답 → 표 → 학습이 덮는 범위 → ChatGPT → Gemini → Claude → Copilot → LinkedIn → Meta → 회사·학교 계정 → FAQ |
-| 이미지 | 공식 도움말 캡처 3장 (Claude 설정 단계·Copilot 새 앱 제어 목록·LinkedIn 설정 설명), 대표 이미지 없음(`--no-hero`) |
-| 직접 실행 | 계정 없음 → 메뉴 이름은 회사 문서 기준이라고 본문에 밝힘. 캡처는 공식 도움말 페이지 3장(agent-browser, 2026-12-04). OpenAI 도움말은 Cloudflare 봇 확인 화면이라 캡처 안 함(우회하지 않음) |
+| 이미지 | 공식 도움말 캡처 4장 (ChatGPT Data controls·Claude 설정 단계·Copilot 새 앱 제어 목록·LinkedIn 설정 설명), 대표 이미지 없음(`--no-hero`) |
+| 직접 실행 | 계정 없음 → 메뉴 이름은 회사 문서 기준이라고 본문에 밝힘. 캡처는 공식 도움말 페이지 3장(agent-browser, 2026-12-04). OpenAI 도움말은 헤드리스 브라우저에 Cloudflare 봇 확인이 떠서(우회하지 않음) 사용자가 직접 받은 전체 페이지 캡처(Desktop PNG 3818×12966)에서 'Web (signed in)'·Data controls 그림 부분을 잘라 씀 — 캡처 4장 |
 | 공개 시각 | `createdAt` 2026-12-04T10:46:00Z (19:46 KST, 임의 시각) |
 
 ## 1차 출처 (사본 `source-*.txt`, curl 2026-12-04)

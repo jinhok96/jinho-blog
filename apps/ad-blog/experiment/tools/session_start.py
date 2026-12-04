@@ -6,9 +6,9 @@
 실행: python3 -I apps/ad-blog/experiment/tools/session_start.py --log-dir {스크래치패드} [--now 2026-11-18T02:15:00+09:00] [--no-setup]
 
 판정 규칙 (README 결정사항 '정기 실행', 2026-12-03 주제 통합 개편):
-- 한국 시간 00:00~07:59에 시작한 세션 = 02시 정기 실행 → 그날 요일로: 월 일반 · 일 개선(주간 SEO 점검 먼저) · 화~토 지표
+- 한국 시간 00:00~07:59에 시작한 세션 = 02시 정기 실행 → 매일 일반 세션(새 글 하루 20편), 일요일은 주간 SEO 점검 먼저 (2026-12-04. 그 전: 월 일반 · 일 개선 · 화~토 지표)
 - 그 밖의 시각(수동 실행 등) = 개선 세션
-- 일반 세션이라도 이번 주(월~일, 한국 날짜)에 이미 새 글 1편(허브 제외)이면 발행하지 않고 개선 세션으로
+- 일반 세션이라도 오늘(한국 날짜) 이미 새 글 20편(허브 제외)이면 발행하지 않고 개선 세션으로
 - 지난주(월~일)에 `news` 칼럼이 없으면 이번 일반 세션 1편을 영향 뉴스 칼럼으로 대신 쓸 수 있음 (선택)
 
 환경 준비 (`--no-setup`이면 건너뜀):
@@ -29,8 +29,8 @@ EXPERIMENT = ROOT / 'apps/ad-blog/experiment'
 POSTS = ROOT / 'apps/ad-blog/content/posts'
 TOOLS = EXPERIMENT / 'tools'
 KST = dt.timezone(dt.timedelta(hours=9))
-WEEKLY_POSTS = 1  # 새 글 주 1편 (2026-12-03 사용자 위임 결정, 그 전 11-18 주 2편)
-WEEKDAY_TYPE = {0: '일반', 1: '지표', 2: '지표', 3: '지표', 4: '지표', 5: '지표', 6: '개선'}  # 2026-12-03: 월 일반 · 일 개선(주간 점검) · 나머지 지표
+DAILY_POSTS = 20  # 새 글 하루 20편 (2026-12-04 사용자 결정: 블로그 강의 스킬 전면 적용 '하루 20~50개 이상'. 그 전 12-03 주 1편)
+WEEKDAY_TYPE = {0: '일반', 1: '일반', 2: '일반', 3: '일반', 4: '일반', 5: '일반', 6: '일반'}  # 2026-12-04: 매일 일반(하루 20편), 일요일은 주간 점검 먼저. 그 전 12-03 월 일반 · 일 개선 · 나머지 지표
 NAMES = '월화수목금토일'
 
 
@@ -98,19 +98,19 @@ def main() -> None:
     reasons = [f"{now:%Y-%m-%d %H:%M} KST({NAMES[now.weekday()]}) 시작 → " + (f'02시 정기 실행, {NAMES[now.weekday()]}요일 = {session} 세션' if scheduled else '정기 시각(00:00~07:59) 밖 → 개선 세션')]
 
     rows = posts()
-    this_week = [r for r in rows if not r['hub'] and week_start(r['created'].date()) == week_start(today) and r['created'] <= now]
+    this_week = [r for r in rows if not r['hub'] and r['created'].date() == today and r['created'] <= now]  # 2026-12-04부터 '오늘' 발행분 (변수 이름은 그대로)
     last_week_start = week_start(today) - dt.timedelta(days=7)
     last_week_news = [r for r in rows if r['category'] == 'news' and last_week_start <= r['created'].date() < week_start(today)]
-    if session == '일반' and len(this_week) >= WEEKLY_POSTS:
+    if session == '일반' and len(this_week) >= DAILY_POSTS:
         session = '개선'
-        reasons.append(f"이번 주 새 글 {len(this_week)}편({', '.join(r['slug'] for r in this_week)})으로 주 {WEEKLY_POSTS}편 한도 → 발행하지 않고 개선 세션")
-    weekly_check = session == '개선' and scheduled and now.weekday() == 6  # 일요일 주간 SEO 점검
+        reasons.append(f"오늘 새 글 {len(this_week)}편으로 하루 {DAILY_POSTS}편 한도 → 발행하지 않고 개선 세션")
+    weekly_check = scheduled and now.weekday() == 6  # 일요일 주간 SEO 점검 (2026-12-04부터 일반 세션 앞에)
     news_ok = session == '일반' and not last_week_news
 
     print(f'## 세션 유형: **{session} 세션**' + (' (주간 SEO 점검 먼저)' if weekly_check else ''))
     for r in reasons:
         print(f'- {r}')
-    print(f"- 이번 주(월 {week_start(today):%m-%d}~) 새 글 {len(this_week)}/{WEEKLY_POSTS}편: " + (', '.join(f"`{r['slug']}`" for r in this_week) or '없음'))
+    print(f"- 오늘({today:%m-%d}) 새 글 {len(this_week)}/{DAILY_POSTS}편: " + (', '.join(f"`{r['slug']}`" for r in this_week) or '없음'))
     if session == '일반':
         print('- 뉴스 칼럼 대체: ' + ('가능 (지난주 `news` 칼럼 없음, 영향이 오래 가는 뉴스만)' if news_ok else f"불가 (지난주 칼럼 {', '.join(r['slug'] for r in last_week_news)})"))
 

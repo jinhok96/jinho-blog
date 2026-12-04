@@ -1,4 +1,4 @@
-import type { BlogPosting, BreadcrumbList, Organization, Person, WebSite, WithContext } from 'schema-dts';
+import type { BlogPosting, BreadcrumbList, FAQPage, Organization, Person, WebSite, WithContext } from 'schema-dts';
 
 import { AUTHOR_NAME, AUTHOR_SAME_AS, AUTHOR_TYPE, SITE_DESCRIPTION, SITE_LANGUAGE, SITE_NAME } from '../../config';
 import { absoluteUrl } from './url';
@@ -97,6 +97,55 @@ export function breadcrumbJsonLd(items: BreadcrumbItem[]): WithContext<Breadcrum
       position: index + 1,
       name: item.name,
       item: absoluteUrl(item.path),
+    })),
+  };
+}
+
+export type FaqItem = {
+  question: string;
+  answer: string;
+};
+
+/** 마크다운 인라인 표기(링크·굵게·기울임·코드)를 일반 텍스트로 */
+function plainText(markdown: string): string {
+  return markdown
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/<[^>]+>/g, '')
+    .replace(/(\*\*|__|\*|_|`)/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * MDX 본문의 `## FAQ` 절에서 질문(`###`)과 답(다음 `###`·`##` 전까지의 문단)을 뽑음
+ * - 2026-12-04 사용자 결정(블로그 강의 스킬 전면 적용): FAQ 스키마 생성
+ */
+export function extractFaq(content: string): FaqItem[] {
+  const section = content.split(/\r?\n## /).find(part => /^FAQ\s*(\r?\n|$)/.test(part));
+  if (!section) return [];
+
+  return section
+    .split(/\r?\n### /)
+    .slice(1)
+    .map(block => {
+      const [heading, ...rest] = block.split(/\r?\n/);
+      return { question: plainText(heading), answer: plainText(rest.join(' ')) };
+    })
+    .filter(item => item.question && item.answer);
+}
+
+/**
+ * FAQ 구조화 데이터
+ */
+export function faqJsonLd(items: FaqItem[]): WithContext<FAQPage> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map(item => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
     })),
   };
 }

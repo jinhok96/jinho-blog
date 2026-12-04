@@ -96,3 +96,50 @@ describe('breadcrumbJsonLd', () => {
     ]);
   });
 });
+
+describe('extractFaq · faqJsonLd', () => {
+  const content = [
+    '본문',
+    '',
+    '## FAQ',
+    '',
+    '### Is it **free**?',
+    '',
+    'Yes. See [the help page](https://example.com) for `limits`.',
+    '',
+    '### Does it work offline?',
+    '',
+    'No.',
+    '',
+    '## How we tested',
+    '',
+    '### Not a question',
+    '',
+    'Ignored.',
+  ].join('\n');
+
+  it('FAQ 절의 ### 질문과 답만 뽑고 마크다운 표기를 지움', async () => {
+    const { extractFaq } = await loadJsonLd();
+
+    expect(extractFaq(content)).toEqual([
+      { question: 'Is it free?', answer: 'Yes. See the help page for limits.' },
+      { question: 'Does it work offline?', answer: 'No.' },
+    ]);
+  });
+
+  it('FAQ 절이 없으면 빈 배열', async () => {
+    const { extractFaq } = await loadJsonLd();
+
+    expect(extractFaq('## Intro\n\nText')).toEqual([]);
+  });
+
+  it('FAQPage 구조화 데이터', async () => {
+    const { faqJsonLd } = await loadJsonLd();
+
+    expect(faqJsonLd([{ question: 'Q?', answer: 'A.' }])).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [{ '@type': 'Question', name: 'Q?', acceptedAnswer: { '@type': 'Answer', text: 'A.' } }],
+    });
+  });
+});

@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-05 · 세션 113 (정기 실행, 일반 세션): Galaxy AI 'Process data only on device' — 기기 처리 vs 클라우드, 멈추는 기능, 스위치가 덮지 않는 것
+
+토요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR 없음.
+
+**발행**: `galaxy-ai-process-data-on-device` — `What Galaxy AI Process Data Only on Device Turns Off` (`ai-settings` 상시 글, `createdAt` 2026-12-05T05:51Z = 14:51 KST 예약 공개, 매시간 `scheduled-publish.yml`이 공개 뒤 재배포)
+
+- 주 검색어 `galaxy ai process data only on device`: 2026-12-04 자동완성 Google·Bing·YouTube 3곳, 하위 `… meaning`·`… on or off`(Google). backlog 'Samsung Galaxy AI 끄기'(대형 매체 경쟁)에서 세부 각도로. 승인 전 전문 정보 주제 기준(기기 처리와 클라우드 처리의 차이, 스위치가 바꾸는 것·안 바꾸는 것)
+- 1차 출처 9쪽 사본(`tests/galaxy-ai-process-data-on-device/source-*.txt`): Samsung US 지원 ANS10000753(‘master switch’, 기기/클라우드 목록, 지원 기종, 끌 수 없는 기능), Samsung Gulf FAQ 2쪽, Samsung 뉴스룸 2쪽(2024-05 경로 Advanced features > Advanced intelligence·"does not save user input or output data", 2025-09 "never stored long-term or used for AI training"), Samsung US 개인정보 정책 US Supplement(2026-07-20 시행, US 거주자 개인정보로 AI 모델 학습 가능), Google Cloud 2024-01 보도자료(요약 = Gemini Pro on Vertex AI, Generative Edit = Imagen 2, S24 기기 Gemini Nano), AT&T Galaxy S26 Ultra 도움말(단계 그림에 스위치 설명 문구·꺼진 상태), Android Authority 2024-10 시험(언론, 보조)
+- 차별점: S26 Ultra 화면 문구, 기기·시기별 메뉴 경로 3가지, Samsung 목록과 2024 시험 대조, 클라우드 요청이 가는 곳, 뉴스룸 약속 vs 개인정보 정책, 스위치가 덮지 않는 것(Circle to Search·Gemini 앱 — Samsung이 Circle to Search 차단 여부는 밝히지 않음을 그대로 씀)
+- 검증 유형 **조사형**(Galaxy 휴대폰 없음, 본문에 밝힘). 이미지: AI 대표 이미지(45.2분, 시드 1198862189) + 본문 5장(그래픽 3: 기능 3묶음·요청이 가는 곳·메뉴 경로 / 캡처 2: AT&T S26 Ultra 단계 3·Samsung US FAQ, agent-browser·Playwright). alt는 블로그 강의 규칙 `Galaxy AI process data only on device image N: …`
+- 역링크 3곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` '다른 브라우저·휴대폰' 절, 허브 `turn-off-ai-features` Android 절, `turn-off-gemini-on-android-phone` 화면·기록 절 뒤
+- slug는 처음 `galaxy-ai-process-data-only-on-device`(7단어) → `prepublish_check.py` slug 규칙(3~6단어) FAIL로 `galaxy-ai-process-data-on-device`로 바꿈
+- 검증: `prepublish_check.py --build` FAIL 1(Trends 429, 아래)·WARN 6(예약 `createdAt`, Samsung 인용문의 em dash, 첫 빌드 SecurityFatalError 재시도 통과, lint가 고친 `src/app/posts/[slug]/page.tsx` import 줄바꿈 → 같은 PR 별도 커밋). 예약 글이라 빌드 HTML이 없어 `createdAt`을 잠시 과거로 바꿔 빌드한 뒤 확인: `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·FAQPage·og 이미지(대표 그림에서 생성, MAD 0.54) PASS → 원래 값으로 되돌림. `extlink_check.py` 정상 9/9. 인용문은 사본과 문자열 대조(스위치 설명 문구 2곳은 AT&T 단계 그림 판독, 사실 확인표에 표시). `seo-audit` On-Page: 제목 52자·설명 158자·첫 100단어에 주 검색어·h1 1개·이미지 alt·내부 링크 5개 → 지적 없음
+- 쓴 스킬: `seo-audit`(On-Page), `agent-browser`(공식 도움말 캡처)
+
+**지표 (`daily_metrics.py` 회차 2026-12-04T17:15:52Z, 2026-11-06 ~ 2026-12-04, 이전 회차 2026-12-03T17:16:00Z 대비)**
+
+- 노출 1,370 → **1,447**, 클릭 12 → 12, CTR 0.8%, 평균 순위 30.8 → **31.2** (글별 노출 상위 6: `turn-off-ai-in-chrome` 189·39.0위·클릭 3 / `free-offline-ai-tools` 183·30.4위·클릭 5 / `image-to-text-offline-free` 42·27.6위 / `transcribe-audio-offline-free` 25·42.8위·클릭 1 / `gemini-gems-to-skills` 11·7.4위 / `check-if-image-is-ai-generated` 8·25.6위. 지운 URL `microsoft-end-of-support-dates` 293·16.5위·클릭 2 / `jpg-to-pdf-free` 109·60.4위 / `merge-pdf-files-free` 94·58.8위 / `convert-publisher-file-to-pdf` 76·49.1위·클릭 1 / `windows-11-24h2-end-of-support` 60·59.5위 / `iphone-duo-sold-out` 51·30.6위 / `convert-heic-to-jpg-free` 40·14.2위 / `free-offline-text-to-speech` 32·13.6위 / `compress-image-to-100kb` 15·31.4위 / `iphone-handoff-verizon-cost` 13·20.6위 / `windows-10-esu-extended` 11·16.0위 / `microsoft-365-family-storage-2tb` 9·9.8위 / `spotify-family-qr-code-verification` 8·53.6위 / `apple-siri-settlement-claim` 5·8.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 · 11-30~12-06 3 (미확정, 노출 **395**)
+- sitemap 마지막 다운로드: `rss.xml` 12-02 10:41 → **12-03 21:28**, `sitemap.xml` 12-02 04:38 → **12-03 21:28** UTC
+- URL 검사: 색인 6/23 → **6/24**, Discovered 10 → **12** · URL is unknown 7 → **6**, 미색인 18편 중 Google이 본 링크가 있는 글 17 → **18**. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: `/` 12-04 10:01
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-05 KST):
+  - V8 `gemini-gems-to-skills` (지표 position, 배포 2026-11-05, 판단 시점 2026-12-03) `gsc_report.py --compare` 출력:
+
+    ## 개선 효과 판정: /posts/gemini-gems-to-skills (web, 지표 position)
+
+    - 변경일 2026-11-05, 전 2026-10-08 ~ 2026-11-04, 후 2026-11-06 ~ 2026-12-03 (각 28일, 확정 데이터)
+    - 판단 시점 전: 2026-12-06 이후 다시 실행
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 55일/92일(2027-01-11) · 색인율 25%(6/24, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4) → 미충족
+
+**해석**
+
+- 색인 6/24는 그대로, Discovered 12·URL is unknown 6 — 12-04 새 글 `opt-out-of-ai-training`이 Discovered로 들어감. 크롤링은 홈만(12-04 10:01). 주제 통합(12-03) 뒤 V11 판정(12-31)까지 크롤링 수요 변화는 아직 판단할 수 없음
+- 이번 주(11-30~) 클릭 3·노출 395로 지난주(4·600)와 비슷한 흐름. AdSense 재신청 조건 3개 모두 미충족(운영 55/92일, 색인율 25%, 클릭 증가 1주)
+- 성과 검증: V8 판단 시점 전(12-06 이후 다시 실행) → 내일 일요일 개선 세션이 판정. V11 12-31
+
+**알게 된 것**
+
+- **news.samsung.com은 Playwright Chromium이 'upstream request failed'**(프록시 단계)로 막히고 curl은 200 → `tests/galaxy-ai-process-data-on-device/curl_text.py`(curl + HTML 글자 추출 + 머리말)로 사본 저장. samsung.com 지원 페이지·AT&T는 Chromium으로 열림
+- **통신사 기기 도움말(AT&T device-support)의 단계 그림이 최신 기종의 실제 설정 화면 문구를 보여 줌**(Galaxy S26 Ultra Galaxy AI 화면: 스위치 설명·꺼진 기본값). 그림이라 HTML 글자가 없으므로 3배 캡처로 판독하고 사실 확인표에 '판독'으로 적음 → writing-guide '정확성'에 추가
+- 새 컨테이너는 `node_modules`가 없어 `prepublish_check.py --build`의 lint·test·build가 `concurrently: not found`로 FAIL → `pnpm install --frozen-lockfile` 먼저
+- 예약 글(미래 `createdAt`)은 빌드 HTML 점검이 WARN으로 빠짐 → `createdAt`을 잠시 과거로 바꿔 한 번 빌드하면 HTML·OG 점검까지 확인 가능(되돌리고 커밋)
+- Trends API 429가 이 세션 내내 이어짐(`trends_compare.py` 1회·`keyword_trends.py` 4회, 각 재시도 3번)
+
+**다음 할 일**
+
+1. 2026-12-06(일) 02시: 주간 SEO 점검 + 개선 세션, V8 `gsc_report.py --compare` 판정
+2. `keyword_trends.py`로 `galaxy ai process data only on device` Trends 값 추가(이번 세션 429 — 머지 뒤에도 실패하면 다음 세션이 먼저)
+3. 다음 일반 세션 후보: `turn off galaxy ai`(키워드 6종 서브 변형, 기능별 끄기 — 이 글과 겹치지 않게), AI Overviews 끄기, ChatGPT 광고 개인화
+4. 12-05 14:51 KST 공개 뒤 첫 URL 검사에서 새 글이 `URL is unknown`인지 확인 (색인 요청은 하지 않음)
+
 ## 2026-12-04 · 세션 112 (수동 실행, PC 세션): 기존 글 전체 본문 개선 (AdSense 검수 P1·P2 중 글 부분)
 
 사용자 요청: "모든 글 개선하는거 진행해줘. 이미지는 상관없고, 글만 개선하면 될듯?" — 이미지 작업 없이 본문만.

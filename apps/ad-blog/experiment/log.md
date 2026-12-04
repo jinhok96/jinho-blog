@@ -14,7 +14,7 @@
 - 검증 유형 **조사형**(Galaxy 휴대폰 없음, 본문에 밝힘). 이미지: AI 대표 이미지(45.2분, 시드 1198862189) + 본문 5장(그래픽 3: 기능 3묶음·요청이 가는 곳·메뉴 경로 / 캡처 2: AT&T S26 Ultra 단계 3·Samsung US FAQ, agent-browser·Playwright). alt는 블로그 강의 규칙 `Galaxy AI process data only on device image N: …`
 - 역링크 3곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` '다른 브라우저·휴대폰' 절, 허브 `turn-off-ai-features` Android 절, `turn-off-gemini-on-android-phone` 화면·기록 절 뒤
 - slug는 처음 `galaxy-ai-process-data-only-on-device`(7단어) → `prepublish_check.py` slug 규칙(3~6단어) FAIL로 `galaxy-ai-process-data-on-device`로 바꿈
-- 검증: `prepublish_check.py --build` FAIL 1(Trends 429, 아래)·WARN 6(예약 `createdAt`, Samsung 인용문의 em dash, 첫 빌드 SecurityFatalError 재시도 통과, lint가 고친 `src/app/posts/[slug]/page.tsx` import 줄바꿈 → 같은 PR 별도 커밋). 예약 글이라 빌드 HTML이 없어 `createdAt`을 잠시 과거로 바꿔 빌드한 뒤 확인: `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·FAQPage·og 이미지(대표 그림에서 생성, MAD 0.54) PASS → 원래 값으로 되돌림. `extlink_check.py` 정상 9/9. 인용문은 사본과 문자열 대조(스위치 설명 문구 2곳은 AT&T 단계 그림 판독, 사실 확인표에 표시). `seo-audit` On-Page: 제목 52자·설명 158자·첫 100단어에 주 검색어·h1 1개·이미지 alt·내부 링크 5개 → 지적 없음
+- 검증: `prepublish_check.py --build` FAIL 1(Trends 429 → PR #404 생성 뒤 재시도 성공, `keyword-trends.json` 0.0 = 롱테일, 기준 평균 31.39 → FAIL 0)·WARN 6(예약 `createdAt`, Samsung 인용문의 em dash, 첫 빌드 SecurityFatalError 재시도 통과, lint가 고친 `src/app/posts/[slug]/page.tsx` import 줄바꿈 → 같은 PR 별도 커밋). 예약 글이라 빌드 HTML이 없어 `createdAt`을 잠시 과거로 바꿔 빌드한 뒤 확인: `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·FAQPage·og 이미지(대표 그림에서 생성, MAD 0.54) PASS → 원래 값으로 되돌림. `extlink_check.py` 정상 9/9. 인용문은 사본과 문자열 대조(스위치 설명 문구 2곳은 AT&T 단계 그림 판독, 사실 확인표에 표시). `seo-audit` On-Page: 제목 52자·설명 158자·첫 100단어에 주 검색어·h1 1개·이미지 alt·내부 링크 5개 → 지적 없음
 - 쓴 스킬: `seo-audit`(On-Page), `agent-browser`(공식 도움말 캡처)
 
 **지표 (`daily_metrics.py` 회차 2026-12-04T17:15:52Z, 2026-11-06 ~ 2026-12-04, 이전 회차 2026-12-03T17:16:00Z 대비)**
@@ -47,14 +47,13 @@
 - **통신사 기기 도움말(AT&T device-support)의 단계 그림이 최신 기종의 실제 설정 화면 문구를 보여 줌**(Galaxy S26 Ultra Galaxy AI 화면: 스위치 설명·꺼진 기본값). 그림이라 HTML 글자가 없으므로 3배 캡처로 판독하고 사실 확인표에 '판독'으로 적음 → writing-guide '정확성'에 추가
 - 새 컨테이너는 `node_modules`가 없어 `prepublish_check.py --build`의 lint·test·build가 `concurrently: not found`로 FAIL → `pnpm install --frozen-lockfile` 먼저
 - 예약 글(미래 `createdAt`)은 빌드 HTML 점검이 WARN으로 빠짐 → `createdAt`을 잠시 과거로 바꿔 한 번 빌드하면 HTML·OG 점검까지 확인 가능(되돌리고 커밋)
-- Trends API 429가 이 세션 내내 이어짐(`trends_compare.py` 1회·`keyword_trends.py` 4회, 각 재시도 3번)
+- Trends API 429가 약 1시간 이어짐(`trends_compare.py` 1회·`keyword_trends.py` 4회, 각 재시도 3번) → PR을 만든 뒤 다섯 번째 시도에서 성공. 세션 초반 `trends_compare.py` 비교는 생략
 
 **다음 할 일**
 
 1. 2026-12-06(일) 02시: 주간 SEO 점검 + 개선 세션, V8 `gsc_report.py --compare` 판정
-2. `keyword_trends.py`로 `galaxy ai process data only on device` Trends 값 추가(이번 세션 429 — 머지 뒤에도 실패하면 다음 세션이 먼저)
-3. 다음 일반 세션 후보: `turn off galaxy ai`(키워드 6종 서브 변형, 기능별 끄기 — 이 글과 겹치지 않게), AI Overviews 끄기, ChatGPT 광고 개인화
-4. 12-05 14:51 KST 공개 뒤 첫 URL 검사에서 새 글이 `URL is unknown`인지 확인 (색인 요청은 하지 않음)
+2. 다음 일반 세션 후보: `turn off galaxy ai`(키워드 6종 서브 변형, 기능별 끄기 — 이 글과 겹치지 않게), AI Overviews 끄기, ChatGPT 광고 개인화
+3. 12-05 14:51 KST 공개 뒤 첫 URL 검사에서 새 글이 `URL is unknown`인지 확인 (색인 요청은 하지 않음)
 
 ## 2026-12-04 · 세션 112 (수동 실행, PC 세션): 기존 글 전체 본문 개선 (AdSense 검수 P1·P2 중 글 부분)
 

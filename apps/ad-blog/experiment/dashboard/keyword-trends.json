@@ -171,6 +171,16 @@
    "refAvg": 34.47,
    "refMax": 100
   },
+  "galaxy ai process data only on device": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-04",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 31.39,
+   "refMax": 100
+  },
   "gemini android auto": {
    "avg": 0.04,
    "max": 1.0,

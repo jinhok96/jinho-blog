@@ -71,4 +71,4 @@ slug: `galaxy-ai-process-data-on-device` (2026-12-05 KST 정기 일반 세션 11
 
 - Galaxy 휴대폰·Samsung 계정 없음 → 스위치를 켜고 기능을 직접 써 보지 못함. 기능별 동작은 Samsung 문서 + Android Authority 2024 시험으로만 씀
 - Samsung Galaxy S26 사용 설명서 PDF는 찾지 못함 (doc.samsungmobile.com S26 모델 주소 403)
-- Google Trends 비교는 429로 실패 → `keyword_trends.py`로 다시 시도
+- `trends_compare.py` 후보 비교는 429로 생략. `keyword_trends.py`는 다섯 번째 시도에서 성공: `galaxy ai process data only on device` 0.0 (기준 `remove background` 평균 31.39, 미국 3개월) → 롱테일

@@ -1,0 +1,308 @@
+# 가져온 시각: 2026-12-04 KST (curl, Chrome UA)
+# 원본: https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls
+
+Skip to main content 
+
+ Support 
+
+ Microsoft 365 
+
+ Office 
+
+ Microsoft 365 
+ Outlook 
+ Microsoft Teams 
+ OneDrive 
+ Microsoft Copilot 
+ OneNote 
+ Windows 
+ more ... 
+
+ Surface 
+ PC Accessories 
+ Xbox 
+ PC Gaming 
+ HoloLens 
+ Surface Hub 
+ Hardware warranties 
+
+ Account & billing 
+
+ Community forums 
+ Microsoft 365 Admins 
+ Developer 
+ Education 
+ Report a support scam 
+ Product safety 
+
+ Buy Microsoft 365
+
+ Sign in with Microsoft
+
+ Sign in or create an account.
+
+ Hello,
+
+ Select a different account.
+
+ You have multiple accounts
+
+ Choose the account you want to sign in with.
+
+ Related topics 
+
+ Related topics 
+
+ × 
+
+ Microsoft Copilot data and privacy (for individuals) 
+
+- Overview 
+
+- Privacy controls 
+
+- Activity history 
+
+- Providing feedback 
+
+- Copilot for young people 
+
+- Transparency Note 
+
+# Microsoft Copilot for individuals: your privacy controls and choices
+
+ Important
+
+ An updated version of the Microsoft Copilot app for web, desktop, and mobile devices is available as of August 18, 2026. If you haven't updated to or downloaded the new version of the Microsoft Copilot app, this article does not apply to you. Instead, see Microsoft Copilot privacy controls .
+
+ Note
+
+- This article applies only when you sign in with a Microsoft account, such as a personal email address, when using the Microsoft Copilot app on web, desktop, or mobile. If you're using Copilot in Microsoft 365 apps, see Copilot in Microsoft 365 apps for home: your data and privacy .
+
+- This article does not apply when you sign in to the Microsoft Copilot app or use Copilot in Microsoft 365 apps with a work, school, or organizational (Microsoft Entra) account. For more information, see Data protection when using Microsoft Copilot for work or school .
+
+ In Microsoft Copilot, we give you control over how your data is used. For example, for the following areas:
+
+- Memory 
+
+- Shared experiences 
+
+- Chat history 
+
+- Web search 
+
+- Personalized advertising 
+
+ You can review the privacy controls and change your choices at any time.
+
+ Note
+
+ For information about importing browser data from Microsoft Edge, see Import browser data from Microsoft Edge into the Microsoft Copilot app .
+
+## Memory
+
+ Microsoft Copilot can offer you tailored experiences by remembering key details and preferences from your conversations. Over time, it can recall useful information like your communication style, favorite topics, goals, and recurring tasks to help make conversations more relevant. Learn more about how personalization and memory works in Copilot. 
+
+ To delete specific memories or all memories that Copilot has saved:
+
+- Open Microsoft Copilot and sign in with your Microsoft account.
+
+- Open Settings , and then select Personalization .
+
+- Select Manage next to the Saved memories toggle.
+
+- Select the Delete icon next to any memory to remove it from Copilot Memory.
+
+- If you want to delete all memories that Copilot has saved, select the Delete all memories button.
+
+ To turn off the ability for Copilot to save memories:
+
+- Open Microsoft Copilot and sign in with your Microsoft account.
+
+- Open Settings , and then select Personalization .
+
+- Turn off the Saved memories toggle.
+
+ Turning off Copilot Memory doesn't automatically delete already saved memories. If you want to delete all memories, go to Manage > Delete all memories .
+
+## Shared experiences
+
+ When you use your Microsoft account with other products like Bing, Edge, and MSN, your experiences with those products can be used to give you a more relevant and personalized experience in Microsoft Copilot.
+
+ For example, Copilot can help you discover information and opportunities about your existing interests and hobbies. Similarly, your Copilot chats can be used to help personalize your interactions on Bing, Edge, and MSN. For example, if you chat with Copilot about future vacation ideas, Bing and MSN can show you content tailored to your upcoming plans.
+
+ To turn off the shared experience functionality in Copilot:
+
+- Open Microsoft Copilot and sign in with your Microsoft account.
+
+- Open Settings , and then select Personalization .
+
+- Turn off the One shared experience toggle.
+
+ To turn off shared experience functionality in Edge, see Microsoft Edge browsing activity for personalized advertising and experiences . You can manage some of the interests used for shared experience functionality across Bing and MSN using settings on the Microsoft privacy dashboard .
+
+ Note
+
+ The shared experiences setting doesn't control whether you're shown personalized ads in Copilot, which is a separate choice you can make. For more information, see the Personalized advertising section later in this article.
+
+## Chat history
+
+ Microsoft Copilot keeps your prior conversations with Copilot so you can revisit them or continue them at any time. Learn more about how Copilot chat history works. 
+
+ To delete individual conversations from your chat history:
+
+- Open Microsoft Copilot and sign in with your Microsoft account.
+
+- In the Chats list on the left-side navigation, select the conversation you want to manage.
+
+- Next to the chat, select ...More , and then select Delete in the drop-down menu to delete the conversation from your chat history.
+
+ To delete your entire Copilot chat history, see Manage your Copilot activity history in the privacy dashboard .
+
+## Web search
+
+ Copilot can search the web to improve the quality of its responses by referencing the latest publicly available information. This helps Copilot provide more complete, current, and relevant answers. Learn more about how web search works in Copilot. 
+
+ To turn off web search:
+
+- Open Microsoft Copilot and sign in with your Microsoft account.
+
+- Open Settings , and then select Personalization .
+
+- Turn off the Web search toggle.
+
+## Personalized advertising
+
+ If you use Microsoft Copilot and don't have a Microsoft 365 subscription, you might see advertising in Copilot.
+
+ To control whether the ads you see in Copilot are personalized for you:
+
+- Open Microsoft Copilot and sign in with your Microsoft account.
+
+- Open Settings , and then select Personalization .
+
+- Turn off the Allow ads personalization toggle.
+
+ Generic ads are selected based on the most recent content of your current conversation and don't use your past chat history. Personalized ads might use your chat history, saved memories, and other Microsoft data you've chosen to share to tailor ads and offers to your interests over time.
+
+ You can also turn off personalized advertising across all Microsoft services by changing your personalized ad settings on the Microsoft privacy dashboard. Under See ads and offers that interest you , turn off the toggle.
+
+ Note
+
+ Regardless of your settings, Copilot doesn't show personalized advertising to users under the age of 18.
+
+ Was this information helpful? 
+
+ Yes 
+ No 
+
+ Thank you! Any more feedback for Microsoft? 
+
+ Can you help us improve? (Send feedback to Microsoft so we can help.)
+
+ What affected your experience? 
+
+ Resolved my issue 
+
+ Clear instructions 
+
+ Easy to follow 
+
+ No jargon 
+
+ Pictures helped 
+
+ Other 
+
+ Didn't match my screen 
+
+ Incorrect instructions 
+
+ Too technical 
+
+ Not enough information 
+
+ Not enough pictures 
+
+ Other 
+
+ Any additional feedback? (Optional) 
+
+ Submit feedback 
+
+ By pressing submit, your feedback will be used to improve Microsoft products and services. 
+ Your IT admin will be able to collect this data. 
+ Privacy Statement. 
+
+## Thank you for your feedback!
+
+ × 
+
+ Surface Laptop Ultra 
+ Surface Pro 
+ Surface Laptop 
+ Surface RTX Spark Dev Box 
+ Explore Copilot 
+ Explore Microsoft products 
+ Windows 11 apps 
+
+ Account profile 
+ Download Center 
+ Microsoft Store support 
+ Returns 
+ Order tracking 
+ Certified Refurbished 
+ Why buy from Microsoft Store 
+ Flexible Payments 
+
+ Microsoft in education 
+ Devices for education 
+ Microsoft Teams for Education 
+ Microsoft 365 Education 
+ How to buy for your school 
+ Educator training and development 
+ Deals for students and parents 
+ AI for education 
+
+ Microsoft AI 
+ Microsoft Security 
+ Dynamics 365 
+ Microsoft 365 
+ Microsoft Power Platform 
+ Microsoft Teams 
+ Microsoft Copilot 
+ Small Business 
+
+ Azure 
+ Microsoft Developer 
+ Microsoft Learn 
+ Support for AI marketplace apps 
+ Microsoft Tech Community 
+ Microsoft Marketplace 
+ Software companies 
+ Visual Studio 
+
+ Careers 
+ About Microsoft 
+ Company news 
+ Privacy at Microsoft 
+ Investors 
+ Diversity and inclusion 
+ Accessibility 
+ Sustainability 
+
+ English (United States) 
+
+ Your Privacy Choices 
+
+ Consumer Health Privacy 
+
+ Sitemap 
+ Contact Microsoft 
+ Privacy 
+ Manage cookies 
+ Terms of use 
+ Trademarks 
+ Safety & eco 
+ Recycling 
+ About our ads

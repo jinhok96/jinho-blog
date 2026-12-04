@@ -2,6 +2,35 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-04 · 세션 112 (수동 실행, PC 세션): 기존 글 전체 본문 개선 (AdSense 검수 P1·P2 중 글 부분)
+
+사용자 요청: "모든 글 개선하는거 진행해줘. 이미지는 상관없고, 글만 개선하면 될듯?" — 이미지 작업 없이 본문만.
+
+**한 일** (글 23편 중 22편 수정, `gemini-gems-to-skills`는 같은 날 갱신돼 제외)
+
+| 구분 | 글 |
+| --- | --- |
+| 실제 브라우저 재시험 (Chrome 158·Edge 158·Brave 1.100, Windows, 새 프로필) | `turn-off-ai-in-chrome`·`chrome-autofill-settings`·`turn-off-copilot-in-edge`·`turn-off-ai-in-brave`·허브 `turn-off-ai-features` |
+| 바뀐 1차 출처 반영 | `turn-off-gemini-apps-activity`·`opt-out-of-ai-training`(Gemini History)·`gemini-connected-apps`·`google-gmail-photos-ads`·`ios-27-2-siri-ai-memory`·`turn-off-gemini-in-gmail`·`turn-off-ai-in-firefox`(161)·`turn-off-apple-intelligence-iphone`·`check-if-image-is-ai-generated`·`transcribe-audio-offline-free`·`image-to-text-offline-free`·`free-offline-ai-tools`·`turn-off-gemini-on-android-phone` |
+| 재확인 문장만 (출처 그대로) | `turn-off-ai-in-windows-11`·`turn-off-copilot-in-word`·`duckduckgo-no-ai`·`siri-history-on-iphone`·`turn-off-meta-ai-instagram` |
+| 리디렉션 주소를 최종 주소로 | `check-if-image-is-ai-generated`·`image-to-text-offline-free`·`siri-history-on-iphone`·`turn-off-ai-in-firefox` |
+
+- 기록: `tests/{slug}/recheck-2026-12-04.md`(브라우저 4편), 출처 사본 `source-*-2026-12-04.txt`(헤더 포함 → 다음 `source_diff.cjs` 기준)
+- 도구: `agent-browser`(실제 Chrome·Edge·Brave를 `--executable-path`로, `chrome://` 주소), `source_diff.cjs`(로컬은 playwright-core 심 + 시스템 Chrome), `app_versions.py`, `prepublish_check.py`, `link_audit.py`, `dup_check.py`, Chromium 158 태그 소스 문자열(`gh api`)
+- 개인정보: Windows 설정 앱 자동 읽기에서 사용자 계정 정보가 보여 즉시 중단·기록 안 함. Windows 글은 Microsoft 문서 기준 유지
+
+**알게 된 것**
+
+- 렌더 사본은 접힌 단락(아코디언)이 빠져 옛 사본보다 짧게 저장될 수 있음 → 문장이 '사라짐'으로 보여도 바로 고치지 말고 펼친 사본·curl 사본으로 확인. 잘린 Instagram 사본 3개는 지움
+- support.microsoft.com은 playwright에서 'Navigation interrupted'가 나는 페이지가 있음 → curl + `<main>` 추출이 안정적
+- Chrome 158은 로그아웃 상태 AI innovations에 3항목(Skills in Chrome·Search AI Mode and connected apps·On-device AI)만 보임
+
+**다음 할 일**
+
+1. P1 `transcribe-audio-offline-free` 앱 실제 설치·화면·대표 이미지 (이미지 작업 허락 뒤)
+2. P1 12-17 Gems 삭제 뒤 `gemini-gems-to-skills` 갱신
+3. P2 대표 이미지 3편, 실제 화면 검증형 전환
+
 ## 2026-12-04 · 세션 111 (수동 실행, PC 세션): 블로그 강의 스킬 적용 검토 + AdSense 승인 기준 전면 검수
 
 사용자 요청: 블로그 강의 스킬(`blog-revenue-playbook`, 사용자 PC 로컬 스킬)에서 쓸 수 있는 팁을 적용하되 영어권·Google·Bing 기준, 주제 통합 뒤 방향에 맞춰 글 전체를 AdSense 승인 수준으로 검수. 이전 클라우드 세션은 스킬 파일을 못 가져와 중단 → 이번엔 사용자 Windows PC에서 실행(저장소를 PC에 받아 작업).

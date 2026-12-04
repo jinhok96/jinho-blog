@@ -1,9 +1,9 @@
 ---
 title: How to Turn Off AI in Chrome, Including the On-Device Model
-description: Turn off Gemini in Chrome, Help me write, AI history search, and the on-device AI model, with Chrome 156 menu names and policies for a hard off switch.
+description: Turn off Gemini in Chrome, Help me write, AI history search and the on-device AI model, checked in Chrome 158 on Windows, plus policies for a hard off switch.
 category: software
 createdAt: 2026-10-11T04:31:00Z
-updatedAt: 2026-10-17
+updatedAt: 2026-12-04T14:00:00Z
 thumbnail: ./images/turn-off-ai-in-chrome/chrome-ai-off-switches.webp
 tags:
   - Google Chrome
@@ -13,11 +13,11 @@ tags:
   - settings
 ---
 
-To turn off AI in Chrome, open **Settings > AI innovations**. In Chrome 156, the stable version since October 20, 2026, that page lets you hide Gemini in Chrome, stop "Help me write" from popping up, turn off AI history search, and switch off **On-device AI**, which also deletes the AI model Chrome downloaded to your computer. Gemini in Chrome and AI Mode in the address bar have no full off switch in Settings, so for those, or for a switch that can't be flipped back by accident, you set a Chrome policy on a Windows PC with Registry Editor, a tool built into Windows.
+To turn off AI in Chrome, open **Settings > AI innovations**. In Chrome 158, the stable version since November 17, 2026, that page lets you hide Gemini in Chrome, stop "Help me write" from popping up, turn off AI history search, and switch off **On-device AI**, which also deletes the AI model Chrome downloaded to your computer. Gemini in Chrome and AI Mode in the address bar have no full off switch in Settings, so for those, or for a switch that can't be flipped back by accident, you set a Chrome policy on a Windows PC with Registry Editor, a tool built into Windows.
 
-We checked every Chrome menu name and policy below against Chrome 155's source code, the Chromium release tagged [155.0.8059.40](https://github.com/chromium/chromium/tree/155.0.8059.40). Chrome only shows settings for AI features that are available to your account, language, and country, so your list may be shorter than ours.
+On December 4, 2026, we opened Google Chrome 158.0.8127.89 for Windows on a new profile, signed out, in US English. Its **AI innovations** page showed only three items: **Skills in Chrome**, **Google Search AI Mode and connected apps**, and the **On-device AI** switch, which was on. Gemini in Chrome, Help me write and AI history search had no rows, because Chrome only shows settings for AI features that are available to your account, language and country. So your list may be longer or shorter than ours.
 
-We rechecked the same files in Chrome 156 (tag [156.0.8078.48](https://github.com/chromium/chromium/tree/156.0.8078.48)) on October 21, 2026. None of the menu names, switches or policies in this guide changed, so where the steps below say Chrome 155, the same applies to Chrome 156.
+For the settings we couldn't see, we checked every menu name and policy below against Chrome's source code, first at Chromium tag [155.0.8059.40](https://github.com/chromium/chromium/tree/155.0.8059.40), then at [156.0.8078.48](https://github.com/chromium/chromium/tree/156.0.8078.48) and [158.0.8127.89](https://github.com/chromium/chromium/tree/158.0.8127.89), the Windows build we ran. The menu names and policies in this guide are the same in all three.
 
 ## Quick reference
 
@@ -28,6 +28,7 @@ We rechecked the same files in Chrome 156 (tag [156.0.8078.48](https://github.co
 | AI history search | **History search, powered by AI** | `HistorySearchSettings` = 2 |
 | AI Mode in the address bar | No switch | `AIModeSettings` = 1 |
 | On-device AI model | **On-device AI** (removes the model) | `GenAILocalFoundationalModelSettings` = 1 |
+| Skills in Chrome | **Enable Skills in Chrome** | None (turn off Gemini in Chrome instead) |
 
 ![Chart of how to turn off each AI feature in Chrome: AI history search and the on-device AI model can be fully turned off in Settings; Gemini in Chrome and Help me write can only be limited there; AI Mode in the address bar has no switch; each has a Windows policy that turns it off completely, such as GeminiSettings set to 1](./images/turn-off-ai-in-chrome/chrome-ai-off-switches.webp)
 
@@ -38,20 +39,25 @@ Tab Organizer, the AI tab-grouping tool, is already gone. Chrome's policy defini
 1. Click the three-dot menu in the top-right corner of Chrome and choose **Settings**. You can also type `chrome://settings/ai` in the address bar.
 2. In the left menu, click **AI innovations**.
 
-Chrome 155's code also has a second name for this page, **AI in Chrome**, used when a redesigned settings layout is turned on. If you see that name instead, it's the same page.
+Chrome's code also has a second name for this page, **AI in Chrome**, used when a redesigned settings layout is turned on. If you see that name instead, it's the same page.
 
 ## How to turn off Gemini in Chrome
 
-Gemini in Chrome is the assistant you open from the top of the browser window. Chrome 155's settings page for it has no single off switch, but you can remove its shortcuts and limit what it can see.
+Gemini in Chrome is the assistant you open from the top of the browser window. Its settings page has no single off switch in Chrome 155 through 158, but you can remove its shortcuts and limit what it can see and do.
 
 1. Go to **Settings > AI innovations > Gemini in Chrome**.
 2. Under **Preferences**, turn off **Show Gemini at the top of the browser**.
 3. Turn off **Show Gemini in Chrome in system tray and turn on keyboard shortcut** (Windows) or **Show Gemini in Chrome in Mac menu bar and turn on keyboard shortcut** (Mac).
 4. Under **Permissions**, turn off the tab-sharing switch (**Page content sharing** or **Share current tab by default**, depending on your version), and **Precise Location** and **Microphone** if you see them.
+5. Under **Auto Browse**, turn off **Let Chrome browse for you** and **Let other Gemini apps browse remotely from any device** if you see them. Chrome's own text for the second one warns that "Anybody with access to your Gemini apps could control your Chrome browser."
 
 To remove Gemini in Chrome completely, set the `GeminiSettings` policy to 1 using the steps in the policy section below. The policy's description says that value means "Gemini integration will not be available for users." The separate `GeminiActOnWebSettings` policy (value 1) blocks only Gemini's ability to take actions on web pages for you.
 
 These switches only affect Chrome. Your Gemini chats and saved instructions live in the Gemini app, where Gems are being replaced by skills; see [what changes when Gemini Gems become skills](/posts/gemini-gems-to-skills).
+
+## How to turn off Skills in Chrome
+
+Skills are saved prompts you can rerun in Gemini in Chrome. On our signed-out Chrome 158, **Settings > AI innovations > Skills in Chrome** had one switch, **Enable Skills in Chrome**, which was on. The page says "Tab titles and URLs are sent to Google when you use skill" and "Skills are saved to your Google Account." Under **When on**, it says you can "Build your own or add from the skills library" and use skills "alongside other Gemini features in Chrome." Turn the switch off if you don't want that; the **Skills Gallery** link on the same page is where you view and manage skills you already have. There's no separate policy for skills, but `GeminiSettings` = 1 removes Gemini in Chrome and skills with it.
 
 ## How to stop "Help me write"
 
@@ -73,7 +79,7 @@ The matching policy is `HistorySearchSettings`, set to 2.
 
 ## AI Mode and AI Overviews: Chrome or Google Search?
 
-**AI Mode in the address bar and New Tab page** is a Chrome feature, but Chrome 155's settings code has no switch for it. The off switch is the `AIModeSettings` policy set to 1. The policy text also says this AI Mode integration needs Google as your default search engine, so switching to another search engine removes it too. `SearchContentSharingSettings` set to 1 stops Chrome from sharing page or file content with AI Mode and Lens.
+**AI Mode in the address bar and New Tab page** is a Chrome feature, but Chrome's settings code, through Chrome 158, has no switch for it. The **Google Search AI Mode and connected apps** row on the AI innovations page is different: it manages which Google apps, like Google Drive, Search's AI Mode can read, not whether AI Mode appears in Chrome. The off switch is the `AIModeSettings` policy set to 1. The policy text also says this AI Mode integration needs Google as your default search engine, so switching to another search engine removes it too. `SearchContentSharingSettings` set to 1 stops Chrome from sharing page or file content with AI Mode and Lens.
 
 **AI Overviews**, the AI summaries at the top of Google Search results, come from Google Search, not Chrome. None of the Chrome AI settings or policies we read mention them, so nothing in this guide changes them. Our [guide to turning off AI in Chrome, Gmail, Word and more](/posts/turn-off-ai-features) explains what Google Search itself lets you do about AI Overviews and AI Mode.
 
@@ -84,7 +90,7 @@ Chrome can also download an AI model that runs on your own computer, which Googl
 1. Go to **Settings > AI innovations**.
 2. Scroll to **On-device AI** and turn it off.
 
-In Chrome 155 there's also an **On-device AI** row under **Settings > System**, which takes you to the same switch.
+Chrome 155 also had an **On-device AI** row under **Settings > System**. Our Chrome 158 for Windows didn't show that row, so use the AI innovations page.
 
 What happens next, per Chrome 155's [model manager code](https://github.com/chromium/chromium/blob/155.0.8059.40/components/optimization_guide/core/model_execution/manifest_broker/manifest_monitor.cc): when the switch is off, Chrome uninstalls the model and stops downloading it. It does the same on its own if your device isn't capable of running the model or free disk space gets too low.
 
@@ -103,7 +109,7 @@ Don't just delete the folder while **On-device AI** is still on. Chrome manages 
 
 Policies are the settings IT departments use to manage Chrome, and you can set them on your own Windows PC. They override the matching switches in Settings, so nobody can turn the feature back on from the Settings page. This guide covers policies on Windows only, so on a Mac, use the Settings switches shown in the quick reference above.
 
-These are the policies that matter for home users, from Chrome 155's [generative AI policy definitions](https://github.com/chromium/chromium/tree/155.0.8059.40/components/policy/resources/templates/policy_definitions/GenerativeAI):
+These are the policies that matter for home users, from Chrome's [generative AI policy definitions](https://github.com/chromium/chromium/tree/158.0.8127.89/components/policy/resources/templates/policy_definitions/GenerativeAI). All of them are unchanged in Chrome 158:
 
 | Policy | Value for off | What it turns off | Since Chrome |
 | --- | --- | --- | --- |
@@ -201,8 +207,8 @@ Chrome treats the browser as managed once a machine-wide policy is set, so its m
 
 Chrome isn't the only browser that adds AI by default, and each one hides its switches in a different place:
 
-- **Microsoft Edge:** hiding the Copilot button in Settings also removed Summarize with Copilot and its shortcut in our Edge 157 test. See [how to turn off Copilot in Microsoft Edge](/posts/turn-off-copilot-in-edge).
-- **Firefox:** Firefox 160 has one switch under **Settings > AI controls**. Our guide to [turning off AI in Firefox](/posts/turn-off-ai-in-firefox) shows what it removes and what stays on.
+- **Microsoft Edge:** hiding the Copilot button in Settings also removed Summarize with Copilot and its shortcut in our Edge 157 test, and Edge 158 adds its own **On-device AI** switch. See [how to turn off Copilot in Microsoft Edge](/posts/turn-off-copilot-in-edge).
+- **Firefox:** Firefox 160 and 161 have one switch under **Settings > AI controls**. Our guide to [turning off AI in Firefox](/posts/turn-off-ai-in-firefox) shows what it removes and what stays on.
 - **Brave:** five switches hid every Leo button in our tests, but Leo still opened until we changed one flag. See [how to turn off AI in Brave](/posts/turn-off-ai-in-brave).
 - **DuckDuckGo:** its AI settings reset when you clear cookies. Our guide to [using DuckDuckGo with no AI](/posts/duckduckgo-no-ai) covers a setup that stays AI-free.
 
@@ -210,10 +216,11 @@ Chrome's form filling has its own Gemini option under **Autofill and passwords**
 
 ## How we checked
 
+- **Chrome 158 on Windows:** on December 4, 2026, we started Google Chrome 158.0.8127.89 for Windows 11 with a new, empty profile, signed out, with the interface set to US English, and recorded the **AI innovations**, **Skills in Chrome**, **System** and **Autofill and passwords** pages. Google's VersionHistory API dates Chrome 158's stable release on Windows to November 17, 2026. Our computer is outside the US, which may be one reason Gemini in Chrome didn't appear.
 - **Chrome version:** Google's [VersionHistory API](https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions/all/releases?filter=endtime=none) listed 155.0.8059.40 as the stable release on Windows and Mac, serving since October 6, 2026. A Chrome 156 build was going to a small early group. On October 21, 2026, the same API listed 156.0.8078.48 as the stable release.
-- **Source code:** We read the Chromium source at tag 155.0.8059.40 on October 11, 2026: the policy definitions, the settings page code and its English text, and the on-device model manager. Chrome labels in this guide are copied from that code. On October 21, 2026, we compared the same policy definitions, settings pages, English text and model installer at tag 156.0.8078.48: the policies were identical, and the only settings changes touched features this guide doesn't cover.
+- **Source code:** We read the Chromium source at tag 155.0.8059.40 on October 11, 2026: the policy definitions, the settings page code and its English text, and the on-device model manager. Chrome labels in this guide are copied from that code. On October 21, 2026, we compared the same files at tag 156.0.8078.48, and on December 4, 2026 we checked the Gemini in Chrome and AI settings text and the seven policy files in the table at tag 158.0.8127.89: the labels and policy values were the same.
 - **Policy test:** We ran Chromium 141 (the open-source browser Chrome is built on, not Chrome) on Linux with a policy file. `chrome://policy` showed `GeminiSettings`, `AIModeSettings`, `HelpMeWriteSettings`, `HistorySearchSettings`, and `GenAILocalFoundationalModelSettings` as OK, and rejected `GenAiDefaultSettings` as cloud-only.
-- **Not tested:** We didn't click through Google Chrome itself, Chromium can't show Gemini features, and we couldn't reach Google's help pages from our test environment. This guide relies on Chrome's source instead. We also didn't run the Registry Editor steps on a Windows PC; the menu names follow Microsoft's Registry Editor documentation.
+- **Not tested:** We couldn't see Gemini in Chrome, Help me write or AI history search in our signed-out copy, so those steps rely on Chrome's source. We didn't add the registry values on our Windows PC either, because they would have changed the browser we use every day; the Registry Editor menu names follow Microsoft's documentation, and the policy test above was in Chromium.
 
 ## FAQ
 
@@ -223,7 +230,7 @@ Chrome's own description says features "like scam detection" might not work. The
 
 ### Will Chrome download the model again?
 
-Not while **On-device AI** is off or `GenAILocalFoundationalModelSettings` is set to 1; Chrome 155's code removes the model in both cases. If you only delete the folder and leave the switch on, Chrome can download it again.
+Not while **On-device AI** is off or `GenAILocalFoundationalModelSettings` is set to 1; Chrome's code removes the model in both cases. If you only delete the folder and leave the switch on, Chrome can download it again.
 
 ### Is there one switch that turns off all AI in Chrome?
 

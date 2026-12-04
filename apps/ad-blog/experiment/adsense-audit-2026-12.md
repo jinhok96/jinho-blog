@@ -118,6 +118,14 @@
 
 **P3**: 정기 개선 세션의 `source_diff.cjs`·`stale_check.py` 순환으로 충분
 
+**진행 (2026-12-04 2차 PR `content/refresh-all-posts`, 글 본문만 — 이미지는 사용자 지시로 제외)**
+
+- P1-1 완료: 실제 Chrome 158·Edge 158(Windows, 새 프로필, `agent-browser`)·Chromium 158 소스로 `turn-off-ai-in-chrome`(Skills in Chrome 절·Auto Browse)·`chrome-autofill-settings`(158 새 스위치 5개)·`turn-off-copilot-in-edge`('What changed in Edge 158?' 절) 재확인. 지난 재확인 약속 문장 정리, 허브 `turn-off-ai-features` 같이 갱신. 시험 판은 159가 아닌 158(로컬 설치판·Stable 기준)
+- P2 새 판: Firefox 161(AI 변경 없음)·Brave 1.100.62 확인, NAPS2 8.6.1(재측정은 안 함, 본문에 밝힘)
+- P2 출처 재확인: 남은 글 전부 `source_diff.cjs`·렌더 사본·curl 사본으로 대조. 바뀐 사실 반영 — Gemini 'Gemini History' 메뉴 이름(컴퓨터), Privacy Hub 12-02, Google 개인정보처리방침 11-30, Apple 보안 노트 추가·iOS 27.2.1, Gmail 무료 기능 8개 언어·지역 제한, Mac 가이드 'Siri AI (Beta)', SynthID 파트너에 Apple, ChatGPT 오디오 6분 제한, Chrome for Android 언어 조건. 바뀐 것이 없는 글(Windows 11·Word·DuckDuckGo·Siri 기록·Instagram)은 How we checked에 12-04 재확인 문장
+- 문장 정리: "계정·기기가 없다" 반복 문장을 "로그인·실기기로 확인하지 않았다"로 바꿈(사실은 같음)
+- 남은 것: P1-2(받아쓰기 앱 실제 설치·이미지), P1-3(12-17 뒤 Gems 글), 이미지 P2(대표 이미지 3편), 실제 화면 검증형 전환(Windows 11·Word·Snipping Tool·LM Studio). `prepublish_check.py`의 옛 글 FAIL(코드 표시·브리프 제목·대표 이미지)은 작성 당시 규칙 이전 항목이라 그대로 둠
+
 ## 사용자 결정 (2026-12-04 답함)
 
 1. **실행 환경 → 클라우드 세션**: 시험·캡처는 지금처럼 클라우드 컨테이너에서, `agent-browser` 스킬(Chrome 자동 조작·접근성 트리·스크린샷, 클라우드 설치 절차 포함)로 함. 공개 페이지·로그인 없이 되는 설정 화면·웹 도구는 직접 실행해 검증형으로 바꾸고, 개인 계정(Google·Instagram 등)·Windows 앱·iPhone 화면처럼 클라우드에서 볼 수 없는 것은 1차 문서 기준으로 두고 본문에 그렇게 밝힘

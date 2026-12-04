@@ -1,9 +1,9 @@
 ---
 title: Chrome Autofill Settings and What Each Switch Does
-description: "We tested Chrome autofill settings in Chrome 156 and 157 on a real form: what each switch does, how to stop Gmail suggestions, and how to delete saved info."
+description: "We tested Chrome autofill on a real form and rechecked it in Chrome 158: what each switch does, how to stop Gmail suggestions, and how to delete saved info."
 category: software
 createdAt: 2026-10-29T16:47:00Z
-updatedAt: 2026-11-07T22:10:00Z
+updatedAt: 2026-12-04T14:00:00Z
 tags:
   - Google Chrome
   - autofill
@@ -17,11 +17,11 @@ tags:
 
 Chrome autofill settings are in **Settings > Autofill and passwords**, or you can type chrome://settings/autofill in the address bar. Each kind of saved info, from addresses and cards to passports, has its own **Save and fill** switch. Turning a switch off stops Chrome from suggesting and saving that info, but it doesn't delete what you already saved. To remove it, use **Delete browsing data** with **Autofill form data** ticked, or delete items one at a time. A separate switch, **Find and fill with Gemini**, controls whether Chrome fills forms with order and flight details from your Gmail.
 
-We ran Google Chrome 156.0.8078.73 on October 29, 2026, with a new profile and no Google account, and filled in a test shipping form and a test payment form we made for this check. With **Save and fill addresses** off, Chrome offered nothing in the name field or in a free-text delivery note field, and our saved address was still listed in settings. When we saved a card, Chrome's prompt said it would save "your card and encrypted security code," and the **Save security codes** switch behind that was already on in a new profile. On November 3, 2026, the day Chrome 157 reached the stable channel, we opened the same settings pages in Chrome 157 and found the same switches in the same on and off states.
+We ran Google Chrome 156.0.8078.73 on October 29, 2026, with a new profile and no Google account, and filled in a test shipping form and a test payment form we made for this check. With **Save and fill addresses** off, Chrome offered nothing in the name field or in a free-text delivery note field, and our saved address was still listed in settings. When we saved a card, Chrome's prompt said it would save "your card and encrypted security code," and the **Save security codes** switch behind that was already on in a new profile. On November 3, 2026, the day Chrome 157 reached the stable channel, we opened the same settings pages in Chrome 157 and found the same switches in the same on and off states. On December 4, 2026, we opened them again in Chrome 158 for Windows: the nine switches below were all still there, joined by a few new verification and payment switches that we cover after the table.
 
 ## Chrome autofill settings at a glance
 
-Nine switches decide what Chrome autofill saves and fills in Chrome 156 and Chrome 157, and the table lists where each one is. The third column is what our signed-out copy showed. Google's help page says the Save and fill switches are on by default for every type, but three switches were off and greyed out in our signed-out copy.
+Nine main switches decide what Chrome autofill saves and fills in Chrome 156 to 158, and the table lists where each one is. The third column is what our signed-out copy showed. Google's help page says the Save and fill switches are on by default for every type, but three switches were off and greyed out in our signed-out copy.
 
 | Setting | Where in Chrome | In our signed-out copy | Turn it off to |
 | --- | --- | --- | --- |
@@ -34,6 +34,20 @@ Nine switches decide what Chrome autofill saves and fills in Chrome 156 and Chro
 | Find and fill with Gemini | Autofill settings > Enhanced autofill | Not shown | Stop suggestions pulled from Gmail |
 | Offer to save passwords and passkeys | Google Password Manager > Settings | On | Stop the save-password prompt |
 | Sign in automatically | Google Password Manager > Settings | On | Get asked before Chrome signs you in |
+
+### New switches in Chrome 158
+
+Our signed-out Chrome 158.0.8127.89 for Windows showed five more switches than the nine above. None of them stops Chrome from saving your info, but they're worth knowing:
+
+| Setting | Where in Chrome | In our signed-out copy | What it does |
+| --- | --- | --- | --- |
+| Verify it's you to autofill sensitive info | Autofill settings | On, greyed out | Asks you to verify before showing sensitive fields, such as passport numbers, that smarter form understanding saved (Chrome's code) |
+| Verify it's you to autofill payment methods | Payments | Off | "Always use your fingerprint, face, or other screen lock when you pay using autofill" (Chrome's description) |
+| Card benefits | Payments | On | Shows "available card benefits and rewards at checkout" (Chrome's description) |
+| Allow sites to check if you have payment methods saved | Payments | On | Lets checkout pages ask whether you have a saved payment method |
+| Automatically verify your email | Contact info > Verified email | On | Confirms your email address automatically on supported sites (Chrome's code) |
+
+If you share your computer, turning on **Verify it's you to autofill payment methods** is the one change we'd make here: Chrome then asks for your fingerprint, face or screen lock before it fills a card. On Windows, Google Password Manager's settings page also has **Use Windows Hello when filling passwords**, which was off.
 
 ## Where are Chrome's autofill settings?
 
@@ -175,7 +189,7 @@ Email addresses are part of **Contact info**, controlled by **Save and fill addr
 
 ### Why is enhanced autofill missing from Chrome settings?
 
-Google's help page offers **Enhanced autofill** only to eligible US users, so most people won't see the item. In our signed-out copies of Chrome 156 and Chrome 157, the Autofill settings section had only Smarter form understanding and no Enhanced autofill item. If you're signed in, check the conditions in the Gmail section above, and keep in mind that Google is rolling the feature out gradually in the US.
+Google's help page offers **Enhanced autofill** only to eligible US users, so most people won't see the item. In our signed-out copies of Chrome 156, 157 and 158, the Autofill settings section had no Enhanced autofill item. If you're signed in, check the conditions in the Gmail section above, and keep in mind that Google is rolling the feature out gradually in the US.
 
 ### Why won't Chrome autofill my credit card?
 
@@ -189,4 +203,4 @@ Chrome won't fill cards on pages without a secure connection, which is the messa
 - **Chrome 157:** on November 3, 2026, the regular Linux download was still version 156, so we used Chrome for Testing 157.0.8103.38, the Linux build of Chrome 157 that Google publishes for testing. In a new signed-out profile, the Autofill and passwords, Contact info, Payments, Identity docs, Travel and Password Manager settings pages showed the same switches in the same states as Chrome 156. We also checked that the quoted Chrome text is still in Chrome 157's English language file. One shortcut line changed to "Press Ctrl twice anywhere on the web to find and fill more info."
 - **Gmail suggestions:** we couldn't sign in, so we didn't see Gmail suggestions, the Enhanced autofill page, or whether Find and fill with Gemini starts on or off. Those details come from Google's [announcement](https://blog.google/products-and-platforms/products/chrome/enhanced-autofill-gmail/), the Chrome help page for computers, Android and iPhone, Gemini's Personal Intelligence help page and the Chrome Enterprise page, first read October 28, 2026 and read again November 3, 2026 with no changes to the steps. On November 7, 2026, we opened the Computer, Android and iPhone versions of Gemini's Personal Intelligence page again: the web steps now say **Settings** and **More options > Disconnect**, and we updated the Connected Apps step above to match.
 - **Phones:** Android and iPhone steps are from Google's [Chrome autofill help page](https://support.google.com/chrome/answer/142893?hl=en), read October 29 and November 3, 2026. Password settings are from Google's [help page on managing passwords in Chrome](https://support.google.com/chrome/answer/95606?hl=en).
-- **Next check:** Chrome 158 reaches the stable channel on November 17, 2026, according to Google's [Chrome release schedule](https://chromiumdash.appspot.com/schedule), and we'll recheck these pages then.
+- **Chrome 158:** on December 4, 2026, we opened Google Chrome 158.0.8127.89 for Windows, the stable version since November 17, with a new signed-out profile in US English, and recorded every switch on the Autofill and passwords, Contact info, Payments, Identity docs, Travel and Password Manager settings pages. The nine switches in the first table were in the same places and states. We didn't repeat the form tests.

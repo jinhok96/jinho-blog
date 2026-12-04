@@ -3,7 +3,7 @@ title: Turn Off AI in Brave With Five Switches or One Flag
 description: In our Brave 1.98 and 1.99 tests, five switches hid every Leo AI button but Leo still opened. One brave://flags setting removed it. Brave Search AI is separate.
 category: software
 createdAt: 2026-11-03T16:45:00Z
-updatedAt: 2026-11-07T15:50:00Z
+updatedAt: 2026-12-04T14:00:00Z
 tags:
   - Brave
   - Leo
@@ -97,6 +97,10 @@ Brave's [release notes](https://brave.com/latest/) for 1.99.55 list four Leo cha
 
 ![Table comparing Brave's 1.99.55 release notes with our November 7, 2026 retest. Leo's clarification choices added no new switch, three model names changed in Settings > Leo, and the security fix isn't visible on screen. The five Leo switches had the same names and results as in 1.98, and the Brave AI Chat flag and policy still removed every part of Leo](./images/turn-off-ai-in-brave/brave-199-leo-changes.webp)
 
+### What about Brave 1.100?
+
+Brave 1.100.58, released November 18, 2026, lists one Leo change in its [release notes](https://brave.com/latest/), "Updated AI Chat models," and 1.100.59 and 1.100.62 only update Chromium. On December 4, 2026, we opened Brave 1.100.62 for Windows on a new profile. **Settings > Leo** had the same three switches, all on, **Settings > Appearance** still had the **Leo AI Assistant** box checked, and **brave://flags/#brave-ai-chat** still offered **Disabled** for Windows, Mac, Linux and Android. So the steps above still apply. We didn't repeat the switch-by-switch test on the test page.
+
 ## Do you need Brave Origin to remove Leo?
 
 You don't need Brave Origin to remove Leo: the free Brave browser removed it with one flag in our test. Brave Origin is a paid version that lets you manage or remove built-in features, Leo among them. It costs a one-time $59.99 in the US on Windows, Mac, Android and iPhone and is free on Linux, according to Brave's [Brave Origin page](https://brave.com/origin/). The same page says that on other platforms, Brave users "are still able to hide or disable unwanted features for free in the non-Origin version of Brave."
@@ -149,6 +153,7 @@ Brave says its search AI is "built in-house and powered by our own models and al
 
 - **Browser**: Brave 1.98.63 (Chromium 156.0.8078.80) for Linux, downloaded from Brave's official Linux package server on November 3, 2026 and checked against the file's published checksum. Brave's [release notes](https://brave.com/latest/) list 1.98.63 as the October 30, 2026 desktop release.
 - **Retest**: Brave 1.99.55 (Chromium 157.0.8103.39) for Linux, the November 5, 2026 desktop release, from the same package server on November 7, 2026, checksum checked. We repeated the switch-by-switch run, the flag run and the policy run with the same test page and steps on new profiles. We didn't repeat the Brave Search test, because Answer with AI is a website setting.
+- **Brave 1.100 check**: on December 4, 2026, we started Brave 1.100.62 (Chromium 158.0.8127.108) for Windows 11, already installed on our computer, with a new, empty profile in US English and read the Leo, Appearance and flags pages. We didn't rerun the test page steps.
 - **Profiles**: a new profile with no account and no Brave Rewards for each run, English (US) interface, 1280×900 window.
 - **Method**: on the same local test page (a heading, two paragraphs and a text box), we checked the toolbar, the sidebar, a plain right-click, a right-click on selected text, a right-click in a text box with text selected, a question typed in the address bar, and the tab search box. We turned off one switch at a time, closed and reopened Brave, and checked again. We then disabled the Brave AI Chat flag on a second new profile, and set the BraveAIChatEnabled policy to off on a third.
 - **Brave Search**: we opened search.brave.com in the same Brave build with a new profile, ran one search with Answer with AI on, turned it off, and read the cookies the site saved. A second search was stopped by a bot check, so we don't show results with the setting off.

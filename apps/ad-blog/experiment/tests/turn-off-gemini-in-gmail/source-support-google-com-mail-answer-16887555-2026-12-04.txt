@@ -1,0 +1,58 @@
+# 가져온 시각: 2026-12-04T07:27:56.734Z
+# 원본: https://support.google.com/mail/answer/16887555
+Proofread your drafts with Gemini in Gmail
+
+To improve your drafts, you can use Gemini in Gmail to proofread and get advanced grammar, tone, and style suggestions.
+
+What you need
+For personal Google Accounts:
+You must have an eligible Google AI plan:
+Google AI Plus
+Google AI Pro
+Google AI Ultra
+Proofread is also available if your account is enrolled in Google Workspace Experiments, a trusted tester program for new AI features. Learn how to get started with Google Workspace Experiments.
+For work or school accounts: You need an eligible Google Workspace plan. Learn more about Gemini features and plans.
+Additional requirements
+You can proofread your drafts on the web in:
+English
+German
+Spanish
+If you are in Google Workspace Experiments or Gemini Beta, you also get early access to proofread drafts on the web in:
+French
+Japanese
+Korean
+Portuguese
+Computer Android phone & tabletiPhone & iPad
+Accept suggestions in a draft
+In your draft, click an underlined word or phrase to open the suggestion card.
+Review the change:
+To use the suggestion, click it.
+To dismiss the suggestion, click Ignore .
+Optional: To give feedback on a suggestion, click Report an issue .
+
+Tips:
+
+When you ignore a suggestion, it doesn’t reappear for the same word or phrase unless you change the text.
+To undo a change:
+On Windows: Press Ctrl + Z.
+On Mac: Press Cmd + Z.
+On screen readers:
+To find underlined words, use your arrow keys.
+Select Tab  Enter.
+Turn off Proofread
+
+Important: When you turn off “Proofread,” you won't get grammar suggestions.
+
+On your computer, open Gmail.
+At the top right, click Settings   See all settings.
+At the top, click General.
+Next to “Grammar,” click Grammar suggestions off.
+Learn about Gemini feature suggestions
+Gemini feature suggestions don’t represent Google’s views, and should not be attributed to Google.
+Don’t rely on Gemini features as medical, legal, financial or other professional advice.
+Gemini features may suggest inaccurate or inappropriate information. Your feedback makes Gemini more helpful and safe.
+Enterprise end users can submit feedback about their experience using this feature. End users are informed before they submit feedback that the feedback data shouldn’t contain personal, sensitive, or confidential information.
+Related resources
+Format your messages
+Get started with Google Workspace with Gemini
+Give feedback about this article

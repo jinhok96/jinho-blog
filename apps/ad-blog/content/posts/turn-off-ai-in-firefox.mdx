@@ -1,6 +1,6 @@
 ---
 title: How to Turn Off AI in Firefox on Desktop and Mobile
-description: "To turn off AI in Firefox 160, use one switch in Settings > AI controls. We tested what it removes, voice input on websites, and what stays on."
+description: "To turn off AI in Firefox 160 and 161, use one switch in Settings > AI controls. We tested what it removes, voice input on websites, and what stays on."
 category: software
 createdAt: 2026-10-28T17:46:00Z
 updatedAt: 2026-11-11T18:20:00Z
@@ -48,7 +48,7 @@ There's a faster way to the same page: type **disable ai** in the address bar, p
 
 ![Firefox address bar with disable ai typed in and a box around the Manage AI controls button offered below the search suggestion](./images/turn-off-ai-in-firefox/firefox-disable-ai-address-bar.webp)
 
-After you click **Block**, every feature on the page shows **Blocked**, and Firefox adds a note: "New and current AI enhancements are blocked by default." Mozilla's [guide to AI controls](https://blog.mozilla.org/en/firefox/how-to-use-ai-controls/) says the switch blocks "current and future AI-enhanced features," so a new AI feature added in a later update starts out blocked too.
+After you click **Block**, every feature on the page shows **Blocked**, and Firefox adds a note: "New and current AI enhancements are blocked by default." Mozilla's [guide to AI controls](https://www.firefox.com/en-US/blog/how-to-use-ai-controls/) says the switch blocks "current and future AI-enhanced features," so a new AI feature added in a later update starts out blocked too.
 
 ![Firefox's Block AI enhancements confirmation window listing Translations, Speech recognition, Image alt text in Firefox PDF viewer, Tab group suggestions, Key points in link previews, Smart Window and Chatbot providers in sidebar, with a box around Smart Window, plus a note that blocking also affects extensions that use AI provided by Firefox](./images/turn-off-ai-in-firefox/firefox-block-ai-confirmation.webp)
 
@@ -97,6 +97,10 @@ We tested this on November 11, 2026 with a local test page that asks Firefox to 
 ![Two Firefox 160 screenshots of the same test page asking to start voice input: with Speech recognition set to Available, a box marks the Set up speech recognition? window that says Firefox runs speech recognition locally after a download of about 141 MB, with Not Now and Continue buttons; with Block AI enhancements on, no window appears and the request is refused](./images/turn-off-ai-in-firefox/firefox-160-speech-recognition-websites.webp)
 
 So if a website's voice input stops working in Firefox after you block AI, you can set only **Speech recognition** back to **Available** and keep everything else blocked. We didn't let Firefox download the speech model, so we didn't test how well it transcribes. Firefox 160's other new features, such as Mini Window, which keeps a tab or part of a page in a small always-on-top window, aren't AI features and don't appear on the **AI controls** page. The release notes also say Smart Window's tab grouping now works in French, which matters only if Smart Window has reached your copy.
+
+### Firefox 161 left AI controls alone
+
+Firefox 161, released November 24, 2026, doesn't touch AI controls. Its [release notes](https://www.firefox.com/en-US/firefox/161.0/releasenotes/) list a keyboard shortcut for copying a tab's address, tab groups in the menu, classic themes, per-site control of the built-in VPN, a "fire button" for deleting browsing data, and saved card security codes, but nothing about AI features, the **AI controls** page or Smart Window. So the steps in this guide are the same in Firefox 161. If you're on 160, the setting carries over when you update, as it did from 159 to 160 in our test.
 
 ## What doesn't Block AI enhancements turn off?
 
@@ -157,6 +161,6 @@ On October 28, 2026, we downloaded Firefox 159.0 for Linux from Mozilla, started
 
 On November 11, 2026, we repeated the test on Firefox 160.0 for Linux with a new profile: the **AI controls** page, the confirmation window and the right-click menu after blocking. We also opened a local test page that asks to start speech recognition, once with **Block AI enhancements** on and once with only **Speech recognition** set to **Available**. To check what an update does to the setting, we turned on the switch in Firefox 159.0 on a second new profile and opened that profile in Firefox 160.0.
 
-We also read Firefox's release notes for desktop versions 148 to 160 and for Android and iPhone versions 148 to 159, Mozilla's February 24, 2026, guide to AI controls, and Mozilla's Smart Window page. The Android menu labels come from the text built into the Firefox for Android 159 app.
+We also read Firefox's release notes for desktop versions 148 to 161 (161 on December 4, 2026) and for Android and iPhone versions 148 to 159, Mozilla's February 24, 2026, guide to AI controls, and Mozilla's Smart Window page. The Android menu labels come from the text built into the Firefox for Android 159 app.
 
 Not tested: Firefox on Windows or Mac (the same version, but we checked the Linux build), Smart Window itself, the chatbot and link previews in use, speech recognition after the model download, and the Android and iPhone apps on a real phone.

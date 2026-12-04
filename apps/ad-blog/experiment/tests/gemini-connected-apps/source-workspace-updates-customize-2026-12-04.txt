@@ -1,0 +1,52 @@
+# 가져온 시각: 2026-12-04T07:15:56.328Z
+# 원본: https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html
+Google Workspace Updates: An easier way to customize how Gemini works for you
+https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html
+
+arrow_back
+Back
+
+October 21, 2026
+
+An easier way to customize how Gemini works for you
+Gemini 
+Gemini App 
+Rapid Release 
+Scheduled Release
+// <![CDATA[ (function () { // This script uses older, more compatible JavaScript (ES5) to avoid Blogger parsing errors. // On a single post page, the URL to share is always the current page's URL. function getShareableUrl() { var canonicalLink = document.querySelector("link[rel='canonical']"); var url = canonicalLink ? canonicalLink.href : window.location.href; return encodeURIComponent(url.split('?')[0]); } // XML-safe ampersand var ampersand = '&'; function shareFacebook(event) { event.preventDefault(); var url = getShareableUrl(); window.open( 'https://www.facebook.com/sharer/sharer.php?u=' + url, 'pop', 'width=600, height=400, scrollbars=no' ); } function shareTwitter(event) { event.preventDefault(); var blogTitleEl = document.querySelector('.blog-post-full__title'); var blogTitle = blogTitleEl ? blogTitleEl.innerText.trim() : 'Google Workspace Updates'; var description = 'Google Workspace Updates: ' + blogTitle; var url = getShareableUrl(); window.open( 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(description) + ampersand + 'url=' + url, 'pop', 'width=600, height=400, scrollbars=no' ); } function shareLinkedin(event) { event.preventDefault(); var url = getShareableUrl(); window.open( 'https://www.linkedin.com/sharing/share-offsite?url=' + url, 'pop', 'width=600, height=400, scrollbars=no' ); } function shareLink(event) { event.preventDefault(); var url = decodeURIComponent(getShareableUrl()); if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function() { var linkElement = event.currentTarget; var originalIconHTML = linkElement.innerHTML; linkElement.innerHTML = '<span class="material-icons" style="color:#1E8E3E; vertical-align: middle;">done</span>'; setTimeout(function() { linkElement.innerHTML = originalIconHTML; }, 2500); }); } } function shareEmail(event) { event.preventDefault(); var url = getShareableUrl(); // Correctly formatted mailto link window.open( 'mailto:?subject=' + encodeURIComponent('The Google Workspace Updates Blog') + ampersand + 'body=' + decodeURIComponent(url), 'pop', 'width=600, height=400, scrollbars=no' ); } // Since this only runs on a single post page, we can safely use getElementById document.getElementById('social-link-facebook').addEventListener('click', shareFacebook); document.getElementById('social-link-linkedin').addEventListener('click', shareLinkedin); document.getElementById('social-link-link').addEventListener('click', shareLink); document.getElementById('social-link-mail').addEventListener('click', shareEmail); document.getElementById('social-link-twitter').addEventListener('click', shareTwitter); })(); // ]]>
+
+We’ve introduced a centralized ”customize” hub in the Gemini app, providing a single place to tailor how Gemini responds and connects with your tools. Users can discover apps and add skills to automate repetitive workflows such as adapting to your personal writing style or adhering to specific formatting guidelines. 
+
+Bringing custom skills and connected apps together into a unified space makes it easy to discover and manage how you customize your experience when using Gemini.
+
+The new hub includes:
+
+Skills: Configure custom skills and prompt preferences to tackle repetitive tasks, preserve tone and voice, or enforce specific response structures.
+Connected apps: Add more than 40 external services, as well as Google apps. You choose which apps to connect, and permissions can be audited or disconnected at any time.
+
+Platform & regional availability:
+
+The ”customize” menu is rolling out globally across web, mobile, and the Gemini desktop app on Windows and macOS for all user tiers.
+Most connected apps are currently available in English in the U.S., with select apps available in additional English-speaking regions, Brazil, and India.
+
+Getting started
+
+Admins: 
+Connected Google apps for Gemini can be reviewed and managed in the Admin console under Generative AI > Gemini app > Apps. Third-party tool integrations can be reviewed and managed in the Admin console under Apps > Google Workspace Marketplace apps > Apps list.
+End users: In Gemini (web, mobile, or desktop app), open the left navigation menu and select Customize to add skills, explore apps, and manage connected services.
+
+Rollout pace
+
+Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) started on October 13, 2026
+
+Availability
+
+Available to all Google Workspace customers, Google Workspace Individual subscribers, and users with personal Google Accounts.
+
+Resources
+
+Google Help: Customize how Gemini works and manage connected apps
+Google Workspace Admin Help: Control Gemini App access to Workspace services
+Google Workspace Admin Help: Manage the Marketplace app allowlist for your organization
+
+(function() { var videoEls = document.querySelectorAll('.YOUTUBE-iframe-video'); [].forEach.call(videoEls, function(el) { var wrapper = document.createElement('div'); wrapper.classList.add('youtube-container'); el.parentNode.insertBefore(wrapper, el); wrapper.appendChild(el); }); // <![CDATA[ if (window && window.FiberUtils && window.FiberUtils.processPost) { window.FiberUtils.processPost({ postBodyEl: document.currentScript.previousElementSibling, authorPlacementEl: document.currentScript.previousElementSibling.parentNode.parentNode.querySelector('.blog-post-full__author__content'), isBlogsListView: false }); } // ]]> })()

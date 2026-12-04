@@ -1,0 +1,62 @@
+# 가져온 시각: 2026-12-04 (agent-browser read)
+# 원본: https://brave.com/latest/
+### Release Notes v1.100.62 (Dec 2, 2026)
+- Upgraded Chromium to 158.0.8127.108. (#62371) (Changelog for 158.0.8127.108)
+### Release Notes v1.100.59 (Nov 24, 2026)
+- Upgraded Chromium to 158.0.8127.92. (#62129) (Changelog for 158.0.8127.92)
+### Release Notes v1.100.58 (Nov 19, 2026)
+### Leo
+- Updated AI Chat models. (#59884)
+### General
+- [Security] Updated various sync &ldquodatatype&rdquo values to &ldquoEncryptableUserTypes&rdquo. (#61788)
+- Improved onboarding screen illustrations on foldable devices in portrait orientation. (#60094)
+- Fixed unreachable controls on &ldquoAdd a custom search engine&rdquo page in landscape orientation. (#59982)
+- Fixed Brave Talk audio cutting out after backgrounding Brave or locking phone. (#60346)
+- Upgraded Chromium to 158.0.8127.42. (#61954) (Changelog for 158.0.8127.42)
+Download Brave for Android
+## iOS
+### Release Notes v1.98.64 (Nov 4, 2026)
+- Added Brave shortcuts to the custom controls area. (#58091)
+- Added a &ldquoNew Tab&rdquo button to the toolbar for iPad. (#59312)
+- [Security] Fixed CSP meta tag parsing in Reader Mode as reported on HackerOne by miauuu. (#59269)
+- Enabled new Shields panel UI by default. (#59147)
+- Updated Night Mode to exclude WebUI screens. (#59117)
+- Updated AI Chat models. (#58477)
+- Fixed automatically closed tabs not being shred when Auto Shred is set to &ldquoSite Tabs Closed&rdquo. (#59461)
+- Fixed site data not being shred for &ldquoSite Tabs Closed” option when terminating the app. (#59578)
+- Upgraded Chromium to 156.0.8078.80. (#60306)(Changelog for 156.0.8078.80)
+Download Brave for iOS
+## Help improve Brave Beta
+Beta is a stable preview version of Brave that includes soon-to-be-released features. This build showcases the newest advances and is ready for daily use.
+Brave Beta automatically sends us crash reports when things go wrong. We value your feedback and help in testing this preview version of Brave.
+Downloads of Brave Beta for desktop are available for Linux, macOS, and Windows. You can also try Brave Origin Beta for a streamlined, premium browser experience.
+Brave is always open source. Review on GitHub or visit community.brave.app for support.
+## Brave build channels
+Brave has a fast iterative development cycle, split into three stages. New features are typically first introduced in the Nightly channel. After we’ve polished a bit, we&rsquoll move those features into the Beta build. Then, after final testing, we&rsquoll merge to the Release version of Brave. This is the version that most users access on a daily basis.
+#### Brave Nightly
+Brave Nightly is our testing and development version of Brave. The releases are updated every night and may contain bugs that can result in data loss.
+Learn more about Brave Nightly
+#### Brave Beta
+Brave Beta is an early preview for new versions of Brave. This build showcases the newest advances that we’re bringing to our browser. We encourage more technical users to test this channel and help report any problems to us early.
+Learn more about Brave Beta
+#### Brave Release
+This is our official release version of Brave, with new releases landing approximately every four weeks.
+Learn more about Brave Release
+## Brave Browser for mobile
+Brave is available as a fast, free, secure web browser for your mobile devices. Complete with a built-in ad blocker that prevents tracking, and optimized for mobile data and battery life savings. Get the Brave Browser (mobile) for Android or iOS.
+Get Brave
+#### User resources
+- Help center
+- Community
+- What's new in Brave?
+- Release notes
+- Status
+- FAQs
+- Transparency report
+- Merch store
+#### Privacy policy
+- Brave Browser
+- Brave Search
+- Brave Search RTBF
+- Website & email
+- Publishers & creators

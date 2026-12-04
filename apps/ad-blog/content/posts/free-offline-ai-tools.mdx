@@ -4,7 +4,7 @@ description: 'We ran free AI tools fully offline on a 4-core PC with no GPU: 7 c
 category: ai-tools
 hub: true
 createdAt: 2026-10-14T09:44:00Z
-updatedAt: 2026-10-17
+updatedAt: 2026-12-04T14:00:00Z
 thumbnail: ./images/free-offline-ai-tools/offline-chatbot-speed-accuracy.webp
 tags:
   - offline AI
@@ -25,7 +25,7 @@ This page collects what we measured. For the chatbot, we ran seven free models t
 | --- | --- | --- | --- | --- | --- |
 | Chatbot (ChatGPT-style) | Qwen3.5 2B or Gemma 4 E2B | LM Studio, Jan | About 10 s to summarize a 250-word email | 2.7–4.2 GB | Below |
 | Speech to text | Parakeet TDT (v2 for English) or Whisper turbo | Vibe, Buzz, Handy | 1 min 45 s for a 22-minute call | 1.3 GB | [8 transcription models tested](/posts/transcribe-audio-offline-free) |
-| Image to text (OCR) | Snipping Tool (Windows) or Live Text (Mac, iPhone) | Built in; NAPS2 for scans | Not measured | Not measured | [Steps for built-in OCR tools](/posts/image-to-text-offline-free) |
+| Image to text (OCR) | Snipping Tool (Windows) or Live Text (Mac, iPhone) | Built in; NAPS2 for scans | Not measured (NAPS2 found 99.8% of the words on scanned pages) | Not measured | [Steps and our NAPS2 test](/posts/image-to-text-offline-free) |
 
 The speed column comes from different test days. The chatbot ran on a 2.3 GHz server and the transcription test on a 2.8 GHz one, so compare models within a row, not across rows. A recent laptop, especially one with a graphics card or an Apple silicon chip, will usually be faster.
 
@@ -88,7 +88,7 @@ For free offline transcription, use **Parakeet TDT 0.6B v2** if your audio is En
 
 ## Offline image to text (OCR)
 
-To copy text out of a screenshot or photo without uploading it, start with the tools already on your computer: Windows Snipping Tool's Text actions, or Live Text on a Mac or iPhone. For a folder of scans, the free NAPS2 app can add searchable text to scanned pages and PDFs. We didn't measure these tools; our [guide to image to text offline](/posts/image-to-text-offline-free) has the steps from Microsoft's, Apple's and NAPS2's documentation.
+To copy text out of a screenshot or photo without uploading it, start with the tools already on your computer: Windows Snipping Tool's Text actions, or Live Text on a Mac or iPhone. For a folder of scans, the free NAPS2 app can add searchable text to scanned pages and PDFs. In our October 25, 2026 test of NAPS2 8.5.1 on 50 images, it found 99.8% of the words on scanned pages and 98.4% in screenshots, but only 61.5% in phone photos of a page. We didn't measure the built-in tools. Our [guide to image to text offline](/posts/image-to-text-offline-free) has the full NAPS2 results and the steps for each tool.
 
 ## How much RAM you need for offline AI
 
@@ -112,6 +112,7 @@ Your browser and other apps need memory too, so on an 8 GB computer, close what 
 - **20 questions:** 8 math word problems, 6 general-knowledge facts and 6 instruction or extraction tasks (for example, returning a JSON object or answering only YES or NO), all with answers we could check automatically. We reviewed every answer marked wrong by hand and accepted equivalent forms such as 1 7/8 for 1.875.
 - **Memory:** the peak resident memory of the process, which includes the model file and the conversation cache.
 - **Machine:** a Linux cloud server with 4 Intel Xeon cores at 2.3 GHz, 16 GB of RAM and no graphics card, October 14, 2026. The transcription test ran on October 11 on a 2.8 GHz 4-core server; see its article for the method.
+- **App pages:** on December 4, 2026, we checked LM Studio's system requirements and offline guide again; the platforms and offline notes in the table above were unchanged.
 
 ## FAQ
 

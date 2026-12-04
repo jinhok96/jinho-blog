@@ -1,0 +1,120 @@
+# 가져온 시각: 2026-12-04 (agent-browser read)
+# 원본: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel
+## Version 158.0.4370.61: December 03, 2026 (Stable) - Update 2
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#december-03-2026). |
+### Fixes
+- Fixed an issue which caused some customers with the [ClearBrowsingDataOnExit](/en-us/deployedge/microsoft-edge-policies/clearbrowsingdataonexit) policy configured to see a notification popup when closing the browser.
+## Version 158.0.4370.45: November 25, 2026 (Stable) - Update 1
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#november-25-2026). |
+### Fixes
+- Fixed an issue where the **Apps** option under **Settings and more (...) &gt; More tools** appeared grayed out and couldn't be selected.
+Back to top
+## Version 156.0.4314.42: October 22, 2026 (Stable) - Main Release
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Announcements | Announcements about XSLT, tracing, sign-in migration, and Copilot redirects in Microsoft Edge. |
+| Feature Updates | Updates to permissions, autofill, credentials, and managed startup in Microsoft Edge. |
+| Fixes | Fixes in this release of Microsoft Edge. |
+| Policy Updates | New and updated policies in Microsoft Edge. |
+| Security | Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#october-22-2026). |
+### Announcements
+- **Microsoft Edge and WebView2 mitigations for eMudhra Certificate Authority key compromise.** Microsoft has published mitigations in Microsoft Edge and WebView2 in response to the eMudhra Certificate Authority key compromise. Microsoft published an emergency CRLSet update blocking the affected TLS intermediate CA keys. The update was released across Microsoft Edge channels and is distributed automatically through the Microsoft Edge component update mechanism. For details about the incident, Microsoft mitigations, and customer verification steps, see [Microsoft Response to eMudhra Certificate Authority Key Compromise](https://www.microsoft.com/en-us/msrc/blog/2026/10/microsoft-response-to-compromised-emudhra-certificate-authority-keys).
+- **Retiring legacy sign-in implementation on Windows**. Microsoft Edge plans to retire its legacy direct-WAM sign-in implementation on Windows in version 157, completing the transition to OneAuth. OneAuth continues to use Windows Web Account Manager (WAM) internally; WAM itself is not being deprecated.
+    The vast majority of users have already transitioned automatically with no interruption. For remaining profiles that have not yet migrated, the transition will complete upon updating to version 157. In rare cases, some users may need to sign in to Microsoft Edge again.
+    **Action recommended for administrators:**
+    - Check `edge://signin-internals` under Edge Auth Library Information → Library to see if any managed profiles still show WAM.
+    - Organizations wishing to validate early or test profiles that previously disabled the transition can launch `msedge.exe --enable-features=msForceOneAuthWAM`. Close all Microsoft Edge processes, including background processes, because the flag does not take effect if Microsoft Edge is already running.
+    - Report any sign-in issues to Microsoft Support prior to the Microsoft Edge 157 release.
+- **Update allow lists to \*.cloud.microsoft before the Copilot URL redirect**. Review your organization's allow/block list configurations for Microsoft 365 Copilot Chat in Edge. Tenant admins can find additional details in the Message Center section of the Microsoft 365 Admin Center under MC1462915.
+- **Microsoft Edge is deprecating browser-native Extensible Stylesheet Language Transformations (XSLT)**. Microsoft Edge will disable the `XSLTProcessor` JavaScript API and XML processing instructions that reference XSLT stylesheets by default. XML processing instructions that reference CSS stylesheets are not affected.
+    **Rollout timeline**
+    - **Microsoft Edge 157:** Browser-native XSLT will be off by default in the Canary, Dev, and Beta channels.
+    - **Microsoft Edge 159:** Browser-native XSLT will be off by default in the Stable channel.
+    The existing [XSLTEnabled](/en-us/deployedge/microsoft-edge-policies/xsltenabled) policy can explicitly enable or disable XSLT regardless of the browser default. If the policy is not configured, XSLT follows the browser default behavior. Site owners can temporarily use the [XSLT deprecation origin trial](https://developer.chrome.com/origintrials/#/view_trial/1902207892610613249) to keep browser-native XSLT enabled for a registered origin. Both mitigations are temporary and are planned to stop functioning in Microsoft Edge 176.
+    **Action recommended for administrators:**
+    - Identify internal and business-critical applications that use the `XSLTProcessor` JavaScript API or XML processing instructions that reference XSLT stylesheets.
+    - Test affected applications with browser-native XSLT disabled.
+    - Migrate browser-side transformations to server-side transformation, JavaScript-based transformation, or another supported implementation.
+    - Update internal development guidance, support documentation, and test plans.
+    - Inform application owners, helpdesk teams, and affected users about application-specific changes.
+    - If migration cannot be completed before the deadline, administrators can temporarily enable the [XSLTEnabled](/en-us/deployedge/microsoft-edge-policies/xsltenabled) policy. Third-party polyfills and browser extensions are also available.
+    Tenant admins can find additional details in the Message Center section of the Microsoft 365 Admin Center under MC1509789.
+- `edge://tracing` no longer supports collecting a trace and requires the use of [Perfetto UI](https://ui.perfetto.dev).
+### Feature Updates
+- **Improvements to site permissions user interfaces**. Site permissions are changing to better align with user expectations. They now look and work consistently both on websites that request permissions and in Settings. On a website that is requesting permissions, there are changes to the Omnibox and the Page Info dialog, and permissions are easier to see and modify in Settings.
+- **Enhanced Autofill**. For desktop users, Microsoft Edge can now autofill additional document types—including passports, driver's licenses, and other specialized forms—on top of your saved addresses.
+- **Enhanced Key Icon with Credential Details, Copy Actions, and Notes**. The key icon in Edge's address bar now lets users select any saved credential to view a detailed panel. From there, users can copy a username, reveal and copy a password, and add personal notes to each login. Keep track of security questions, account purpose, or recovery details alongside credentials without opening Settings or the full password manager.
+- **Autolaunch opt-in experience for managed devices**. Microsoft Edge will introduce an opt-in experience that allows users on managed devices to choose whether Edge launches automatically when Windows starts. Administrators can also manage this behavior through the [LaunchEdgeOnWindowsStartupEnabled](/en-us/deployedge/microsoft-edge-policies/launchedgeonwindowsstartupenabled) policy with opt-in, opt-out, and user-choice configurations. **Note:** This is a controlled feature rollout. If you don't see this change, check back as we continue the rollout.
+- **PDF Viewer NewPDFReaderEnabled Enterprise Policy Deprecation**. As part of the transition to the new PDF viewer experience, Microsoft Edge version 156 marks the [NewPDFReaderEnabled](/en-us/deployedge/microsoft-edge-policies/newpdfreaderenabled) enterprise policy as deprecated. The policy becomes obsolete at the earliest with Microsoft Edge version 162. For more information, refer to the [FAQ](https://techcommunity.microsoft.com/blog/microsoftedgeinsider/microsoft-edge-and-adobe-partner-to-improve-the-pdf-experience/3733481).
+### Fixes
+- Fixed an issue that prevented some users with existing browser profiles from launching Microsoft Edge after a scheduled update restart from the Microsoft Edge management service.
+### Policy Updates
+#### New policies
+- **[RemixAvailability](/en-us/deployedge/microsoft-edge-policies/remixavailability)** - Control Remix availability
+#### Deprecated policies
+- **[AutofillAddressEnabled](/en-us/deployedge/microsoft-edge-policies/autofilladdressenabled)** - Enable AutoFill for addresses (deprecated)
+- **[AutofillCreditCardEnabled](/en-us/deployedge/microsoft-edge-policies/autofillcreditcardenabled)** - Enable AutoFill for payment instruments (deprecated)
+- **[NewPDFReaderEnabled](/en-us/deployedge/microsoft-edge-policies/newpdfreaderenabled)** - Microsoft Edge built-in PDF reader powered by Adobe Acrobat enabled (deprecated)
+Note
+For the latest web platform features and updates, see the [Microsoft Edge 156 web platform release notes (Oct. 22, 2026)](/en-us/microsoft-edge/web-platform/release-notes/156).
+## Version 156.0.4314.127: December 03, 2026 (Extended Stable) - Update 9
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Extended Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#december-03-2026). |
+## Version 156.0.4314.110: November 25, 2026 (Extended Stable) - Update 8
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Extended Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#november-25-2026). |
+## Version 156.0.4314.98: November 19, 2026 (Extended Stable) - Update 7
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#november-19-2026). |
+## Version 156.0.4314.84: November 12, 2026 (Extended Stable) - Update 6
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+## Version 156.0.4314.80: November 10, 2026 (Extended Stable) - Update 5
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Extended Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#november-10-2026). |
+## Version 156.0.4314.70: November 05, 2026 (Extended Stable) - Update 4
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+## Version 156.0.4314.58: October 30, 2026 (Stable) - Update 3
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#october-30-2026). |
+## Version 156.0.4314.56: October 29, 2026 (Stable) - Update 2
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+| Security | Stable channel security updates are listed [here](/en-us/deployedge/microsoft-edge-relnotes-security#october-29-2026). |
+## Version 156.0.4314.50: October 26, 2026 (Stable) - Update 1
+### Release Summary
+| Category | Description |
+| --- | --- |
+| Fixes | Fixed various bugs and performance issues. |
+Back to top

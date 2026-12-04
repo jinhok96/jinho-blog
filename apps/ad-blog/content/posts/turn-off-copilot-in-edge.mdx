@@ -1,9 +1,9 @@
 ---
 title: How to Turn Off Copilot in Microsoft Edge
-description: To turn off Copilot in Microsoft Edge, hide the Copilot button in Settings. In our Edge 157 test, that also removed Summarize with Copilot and its shortcut.
+description: To turn off Copilot in Microsoft Edge, hide the Copilot button in Settings. In our tests, that also removed Summarize with Copilot. Rechecked in Edge 158.
 category: software
 createdAt: 2026-10-30T17:39:00Z
-updatedAt: 2026-11-06T15:50:00Z
+updatedAt: 2026-12-04T14:00:00Z
 tags:
   - Microsoft Edge
   - Copilot
@@ -15,16 +15,17 @@ tags:
 
 To turn off Copilot in Microsoft Edge, click **Settings and more** (the three dots in the top-right corner), choose **Settings**, select **Copilot and AI**, and turn off **Show Copilot button in toolbar**. In our tests of Edge 156 and Edge 157, that one switch did more than its name says. It also removed **Summarize with Copilot** from the right-click menu, took the Copilot icon off the small menu that pops up when you select text, and stopped the **Ctrl+Shift+.** shortcut from opening Copilot. Edge has no switch that removes Copilot completely.
 
-We ran Microsoft Edge 156.0.4314.56, the version Microsoft released on October 29, 2026, on a new signed-out profile on October 30, 2026. On the same test page, we checked six places where Copilot can show up, before and after each switch. On November 6, 2026, we repeated every step in Edge 157.0.4341.42, released the day before, and got the same results. One Copilot feature survived every switch we tried: **Help me rewrite** in the right-click menu of text boxes stayed even after we also turned off **Use writing assistance**. Our test computer ran Linux, and Microsoft's help pages give the same **Settings > Copilot and AI** path without separate steps for Windows or Mac.
+We ran Microsoft Edge 156.0.4314.56, the version Microsoft released on October 29, 2026, on a new signed-out profile on October 30, 2026. On the same test page, we checked six places where Copilot can show up, before and after each switch. On November 6, 2026, we repeated every step in Edge 157.0.4341.42, released the day before, and got the same results. One Copilot feature survived every switch we tried: **Help me rewrite** in the right-click menu of text boxes stayed even after we also turned off **Use writing assistance**. Those tests ran on Linux. On December 4, 2026, we opened the same settings in Edge 158 for Windows: the Copilot button switch was in the same place, the Cowork switch had a new name, and a new **On-device AI** switch had appeared, as we explain below.
 
 | Switch | Where | Default on our copy | What turning it off does |
 | --- | --- | --- | --- |
 | Show Copilot button in toolbar | Settings > Copilot and AI | On | Hid the Copilot button, Summarize with Copilot, the mini menu icon and Ctrl+Shift+. (we tested) |
 | Allow Copilot to read context clues on the web | Settings > Copilot and AI | Off | Copilot can't use the current page, your open tabs or your browsing history (Microsoft) |
 | Copilot new tab page | Settings > Copilot and AI | Off | Keeps the regular new tab page (we tested) |
-| Allow Cowork to take actions on your behalf | Settings > Copilot and AI | Off | Copilot can't create tabs, take screenshots or work in web pages for you (Edge's description) |
+| Allow Copilot to use your Edge browser (Allow Cowork to take actions on your behalf before Edge 158) | Settings > Copilot and AI | Off | Copilot can't create tabs, take screenshots or work in web pages for you (Edge's description) |
+| On-device AI (Edge 158) | Settings > Copilot and AI | On | Stops Edge downloading and running AI models on your computer (Edge's description) |
 | Use writing assistance | Settings > Languages | On | Stops the helper that appears at the blinking cursor; Help me rewrite stayed (we tested) |
-| Use text prediction | Settings > Languages | On | Stops sending what you type in some text boxes to Microsoft for predictions (Edge's description) |
+| Use text prediction | Settings > Languages | On (off on our Edge 158 for Windows) | Stops sending what you type in some text boxes to Microsoft for predictions (Edge's description) |
 
 ## How to turn off Copilot in Edge
 
@@ -33,7 +34,7 @@ Turning off Copilot in Edge takes one switch on the **Copilot and AI** page, plu
 1. Click **Settings and more** (**...**) in the top-right corner of Edge, then click **Settings**. You can also type **edge://settings/ai** in the address bar and press **Enter**.
 2. Select **Copilot and AI** in the left menu.
 3. Turn off **Show Copilot button in toolbar**.
-4. Check that **Allow Copilot to read context clues on the web**, **Copilot new tab page** and **Allow Cowork to take actions on your behalf** are off. They were off on our new profile, but they may be on if you have used Copilot while signed in.
+4. Check that **Allow Copilot to read context clues on the web**, **Copilot new tab page** and **Allow Copilot to use your Edge browser** (called **Allow Cowork to take actions on your behalf** before Edge 158) are off. They were off on our new profile, but they may be on if you have used Copilot while signed in.
 5. To stop the writing helper, select **Languages** in the left menu, scroll to **Writing assistance**, and turn off **Use writing assistance**. Turn off **Use text prediction** too if you don't want what you type sent to Microsoft.
 
 ![Edge 157 Settings, Copilot and AI page with the Show Copilot button in toolbar switch outlined. A side panel lists the defaults on a new signed-out profile: the Copilot button switch on, and context clues, the Copilot new tab page and Cowork off](./images/turn-off-copilot-in-edge/edge-copilot-and-ai-settings.webp)
@@ -63,17 +64,17 @@ We also typed a question into the address bar with the button on and off. Both t
 
 Edge describes **Use writing assistance** as help "by hovering over the blinking cursor or selecting text in supported text fields," and turning it off also grays out **Show writing hints**, the occasional blue dot at the cursor that points you to the feature. The right-click item and its shortcut are not covered by that description, and none of the six Microsoft help pages about Copilot in Edge that we read mention Help me rewrite or a switch for it. We couldn't test what Help me rewrite does for a signed-in profile with the switch off.
 
-**Use text prediction** sits in the same section and is on by default. Edge's description says that when it's on, "typed characters in certain text boxes on the web are sent to Microsoft Cloud to provide text prediction services." It isn't labeled Copilot, but turn it off if your goal is to keep what you type away from Microsoft's AI services.
+**Use text prediction** sits in the same section. It was on by default in our Edge 156 and 157 tests on Linux, but off on our new Edge 158 profile on Windows, so check it either way. Edge's description says that when it's on, "typed characters in certain text boxes on the web are sent to Microsoft Cloud to provide text prediction services." It isn't labeled Copilot, but turn it off if your goal is to keep what you type away from Microsoft's AI services.
 
 ## The other Copilot switches in Edge
 
-The **Copilot and AI** page has three more switches, and all three were off on our new profile:
+The **Copilot and AI** page has three more Copilot switches, and all three were off on our new profiles:
 
 - **Allow Copilot to read context clues on the web.** Microsoft's [context clues help page](https://support.microsoft.com/en-us/edge/copilot/how-context-clues-work-copilot-edge) says this lets Copilot use the page address, page title, page content or screenshots, and your browsing history. With it off, Copilot "won't answer questions or perform requests based on your websites or browsing data." Microsoft also says Edge tells you or asks permission, depending on your region, the first time you open Copilot, so check this switch if you have used Copilot before.
 - **Copilot new tab page.** When we turned it on, new tabs became a Copilot box that says "Type a link or ask anything." The same switch also appears under **Settings > Start, home, and new tab page**.
-- **Allow Cowork to take actions on your behalf.** Edge's description says Cowork "may perform tasks such as creating tabs, taking screenshots, and interact with web pages." Microsoft's help pages we read don't use the name Cowork. They describe a similar agent, [Browse with Copilot](https://support.microsoft.com/en-us/edge/copilot/browse-with-copilot), that clicks, types and moves between tabs for you. Microsoft says it's rolling out to Microsoft 365 Premium subscribers in the US and keeps screenshots of its work for up to 30 days.
+- **Allow Copilot to use your Edge browser.** Edge 158 moved this switch under a new **Copilot browser access** heading and renamed it from **Allow Cowork to take actions on your behalf**. Its description now says Copilot "may browse and interact with web pages in Edge to complete tasks, such as creating tabs and taking screenshots. It may also use existing browsing information from Edge." In Edge 157 it said Cowork "may perform tasks such as creating tabs, taking screenshots, and interact with web pages." Microsoft's help pages we read don't use the name Cowork. They describe a similar agent, [Browse with Copilot](https://support.microsoft.com/en-us/edge/copilot/browse-with-copilot), that clicks, types and moves between tabs for you. Microsoft says it's rolling out to Microsoft 365 Premium subscribers in the US and keeps screenshots of its work for up to 30 days.
 
-Microsoft's [Copilot Journeys page](https://support.microsoft.com/en-us/edge/copilot/copilot-journeys) describes one more switch, **Journeys**, which groups your browsing history into topic cards on the Copilot new tab page. Microsoft says it's off by default, can only be turned on after the Copilot new tab page, and that turning it off "stops data collection right away and deletes information previously stored." It didn't appear on our signed-out copy, even with the Copilot new tab page on.
+Microsoft's [Copilot Journeys page](https://support.microsoft.com/en-us/edge/copilot/copilot-journeys) describes one more switch, **Journeys**, which groups your browsing history into topic cards on the Copilot new tab page. Microsoft says it's off by default, can only be turned on after the Copilot new tab page, and that turning it off "stops data collection right away and deletes information previously stored." It didn't appear on our signed-out Edge 156 or 157, even with the Copilot new tab page on. Edge 158 shows a **Journeys** row with an **Explore Journeys** button instead of a switch, and its description says "Data from journeys isn't used for AI training or advertising."
 
 ## Where did Copilot Mode go?
 
@@ -90,6 +91,16 @@ Microsoft's [Edge 157 release notes](https://learn.microsoft.com/en-us/deployedg
 On our signed-out copy of Edge 157, the Chat button icon looked the same as in Edge 156, and the Copilot pane showed the same sign-in message. The Copilot new tab page showed the same "Type a link or ask anything" box, with no suggested actions. Copilot asked us to sign in before it would do anything, so we couldn't try Voice or Vision. None of these changes added, renamed or moved a switch, so the steps above work in both versions.
 
 ![Comparison table. Left: the Copilot changes in Microsoft's Edge 157 release notes, a new Copilot icon, a simplified side pane, Copilot Voice and Vision, and an upgraded Copilot new tab page. Right: what we saw on a new signed-out profile on November 6, the same Chat button icon, the same sign-in pane, no Voice or Vision without sign-in, the same new tab box, and the same four switches with the same results](./images/turn-off-copilot-in-edge/edge-157-copilot-changes.webp)
+
+## What changed in Edge 158?
+
+Edge 158, which Microsoft released on November 19, 2026, changed the **Copilot and AI** page in three ways. We opened it in Edge 158.0.4370.45 for Windows on a new signed-out profile on December 4, 2026:
+
+- **A new On-device AI switch.** It was on. Edge's description: "Allow Edge to download and run generative AI models on your device for more private, local processing. If off, some features and sites may not work as expected." Turn it off if you don't want AI models stored on your computer. It's the same idea as Chrome's switch of the same name, which our guide to [turning off AI in Chrome](/posts/turn-off-ai-in-chrome) covers.
+- **Cowork got a new name.** The switch is now **Allow Copilot to use your Edge browser**, under **Copilot browser access**, and it was still off. Microsoft's [Edge 158 release notes](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) also replaced the "Browsing with Copilot" allow and block policies for organizations with new "Copilot browser use" ones.
+- **Journeys has a row.** It's a button that opens Journeys, not an on/off switch.
+
+The release notes also introduce **Remix**, which lets you restyle supported web pages "with built-in appearance controls or natural-language requests." The other switches, **Show Copilot button in toolbar**, **Allow Copilot to read context clues on the web** and **Copilot new tab page**, kept their names and defaults. We didn't repeat the right-click and shortcut tests in Edge 158.
 
 ## Why a Copilot switch is grayed out
 
@@ -127,10 +138,9 @@ No. Copilot is built into Edge, and Settings has no option to remove it, only th
 
 - **Browser:** Microsoft Edge 156.0.4314.56 for Linux, Stable channel, which Microsoft's [release notes](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) date to October 29, 2026. We started each run from a new profile, signed out, in US English, on October 30, 2026.
 - **Edge 157 recheck:** on November 6, 2026, we ran the same steps and states in Microsoft Edge 157.0.4341.42 for Linux, released November 5, again on new signed-out profiles. The Copilot and AI, Languages, Appearance and new tab settings pages listed the same settings, with the same descriptions, as in Edge 156. We also reread the Microsoft help pages and the Edge blog post linked in this guide, and none of them had changed since October 30.
+- **Edge 158 recheck:** on December 4, 2026, we opened Microsoft Edge 158.0.4370.45 for Windows 11, released November 25, on a new signed-out profile in US English, and recorded the Copilot and AI and Languages settings pages. We didn't rerun the test page steps.
 - **Test page:** a page we made with two paragraphs and a text box, opened on the same computer.
 - **Steps, the same in every state:** right-click the page, select a sentence, press **Ctrl+Shift+.**, type a sentence in the text box and right-click it, then press **Alt+I** in the text box. We also typed a question in the address bar.
 - **States:** default; **Show Copilot button in toolbar** off; that switch plus **Use writing assistance** off; and the button switched off and back on. To check that the changes stick, we repeated the first three with Edge closed and reopened after each change.
-- **What we couldn't test:** anything that needs a Microsoft account, including chatting with Copilot, Journeys, context clues in use, Cowork and what Help me rewrite does after sign-in. We also didn't test Edge on Windows, Mac or phones.
+- **What we couldn't test:** anything that needs a Microsoft account, including chatting with Copilot, Journeys, context clues in use, Cowork and what Help me rewrite does after sign-in. We also didn't run the test page steps on Windows or Mac, or test the phone apps.
 - **What we left out:** Group Policy and registry changes. Microsoft's Copilot policies are meant for IT admins managing work or school profiles.
-
-Microsoft plans to release Edge 158 in the week of November 19, 2026, according to its [release schedule](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-release-schedule). We'll check these switches again after it ships.

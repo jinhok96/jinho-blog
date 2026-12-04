@@ -1,0 +1,68 @@
+# 가져온 시각: 2026-12-04T07:28:13.868Z
+# 원본: https://support.google.com/mail/answer/15464729
+Use Suggested Replies in Gmail
+
+If you’re short on time or need to find the right words, Gemini in Gmail can review an email that you receive and suggest a relevant response. With Suggested Replies, you get a personalized message that matches the tone and style of your past written emails.
+
+What you need
+
+Important: Even if you meet the requirements, a suggested reply may not always be available.
+
+To get a suggested reply, make sure:
+
+Your Google Account is eligible. You can select a suggested reply if you have:
+A personal Google Account in the US.
+An eligible Google Workspace or Google AI plan. Learn more about Gemini features and plans.
+Workspace smart features are on in your Gmail settings. Learn more about smart features.
+
+Suggested Replies are also available if your account is enrolled in Google Workspace Experiments, which is a trusted tester program for users to try new AI features. Learn how to get started with Google Workspace Experiments.
+
+Computer Android phone & tabletiPhone & iPad
+Select a suggested reply
+On your computer, go to Gmail.
+Open an email.
+At the bottom of the email, click the suggested reply.
+Before you send a response, you can edit it.
+Click Send.
+
+Tips:
+
+For multilingual email threads, Gmail automatically detects the language of the most recent email message in the thread. It then generates the suggested reply draft in that language. Learn more about supported languages for Suggested Replies.
+You won't get a suggested reply if you:
+Use a delegated account.
+Forward an email.
+Use plaintext mode.
+Turn on Client-Side Encryption.
+Turn on confidential mode.
+Learn how Gmail personalizes Suggested Replies
+
+Important: Personalized responses require an eligible Google Workspace plan, a Google AI plan, or enrollment in Google Workspace Experiments. They're not available for personal Google Accounts without a Google AI plan. Learn about Gemini features and plans.
+
+To improve your response, Suggested Replies use details from your emails, such as flight times, soccer schedules, or hotel booking codes. Gemini in Gmail drafts a personalized response with relevant details and matches your tone and style.
+
+To find the emails Gemini in Gmail users to personalize the draft, select Sources above a suggestion. If Gemini in Gmail can't find relevant emails, or they weren't needed to personalize the response, you won't find an option to view sources. You can't edit the list of sources that Gemini in Gmail uses to personalize the response.
+
+Give feedback about a suggested reply
+
+Google Workspace with Gemini is constantly learning and may not be able to support your request. Because feedback may be human readable, please do not submit data that contains personal, confidential, or sensitive information.
+
+If you get a suggestion that’s inaccurate or that you feel is unsafe, you can submit feedback.
+
+At the top of the suggested reply, click Send feedback .
+Write your feedback.
+Click Submit.
+
+Important:
+
+To send feedback with screenshots, at the top right, click Help   Send feedback to Google. Learn more about sending feedback in Gmail.
+To report a legal issue, create a request.
+Learn about Gemini feature suggestions
+Gemini feature suggestions don’t represent Google’s views, and should not be attributed to Google.
+Don’t rely on Gemini features as medical, legal, financial or other professional advice.
+Gemini features may suggest inaccurate or inappropriate information. Your feedback makes Gemini more helpful and safe.
+Enterprise end users can submit feedback about their experience using this feature. End users are informed before they submit feedback that the feedback data shouldn’t contain personal, sensitive, or confidential information.
+Related resources
+Get started with Google Workspace with Gemini
+Draft emails with Gemini in Gmail
+Collaborate with Gemini in Gmail
+Give feedback about this article

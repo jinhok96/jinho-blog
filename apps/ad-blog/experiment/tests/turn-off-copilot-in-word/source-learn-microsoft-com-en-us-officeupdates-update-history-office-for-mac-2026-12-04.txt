@@ -1,0 +1,649 @@
+# 가져온 시각: 2026-12-04T07:27:35.953Z
+# 원본: https://learn.microsoft.com/en-us/officeupdates/update-history-office-for-mac
+LearnMicrosoft 365
+Ask Learn
+Update history for Office for Mac
+Summarize this article for me
+
+Office for Mac that comes with a Microsoft 365 subscription is updated on a regular basis to provide new features, security updates, and non-security updates. The following information is primarily intended for IT professionals who are deploying Office for Mac to the users in their organizations.
+
+ Note
+
+Starting with Version 16.21, Microsoft Teams will be installed by default for new installations if you're using the Office suite install package. For more information, see Microsoft Teams installations on a Mac.
+The information below also applies to Office LTSC 2021 and 2024 and Office 2021 and 2024, which are available as a one-time purchase from a retail store or through a volume licensing agreement.
+For information about the features, security updates, and non-security updates that are included in a given release of Office for Mac, see Release notes for Office for Mac.
+For early access to new releases, join the Microsoft 365 Insider program.
+A minimum of macOS Monterey is required to install versions 16.78 or later. Learn more.
+Office 2019 for Mac reached the end of support on October 10, 2023 and will no longer receive updates.
+Most current packages for Office for Mac
+
+The following table lists the most current packages for the Office suite and for the individual applications. The Office suite includes all the individual applications, such as Word, PowerPoint, and Excel. All packages are 64-bit only. The build date is listed in parentheses, in a YYMMDD format, after the version number. The install package is used if you don't have the application already installed, while the update package is used to update an existing installation.
+
+To view release notes, see Release notes.
+
+December 01, 2026
+
+Version 16.115.3 (26112915)
+
+Expand table
+Application	Download links
+Word	Update package
+Excel	Update package
+PowerPoint	Update package
+Outlook	Update package
+OneNote	Update package
+Release history for Office for Mac
+
+The following table provides release history information and download links for Office for Mac. The table is ordered by release date, with the most recent release date listed first. The build date is listed in parentheses, in a YYMMDD format, after the version number. All releases after August 22, 2016 are 64-bit only. All releases prior to August 22, 2016 are 32-bit only.
+
+ Note
+
+Download links are only provided for the most recent releases.
+Only the most recently released version listed below is supported.
+Expand table
+Release date	Version	Install package	Update packages
+December 01, 2026	16.115.3 (26112915)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 24, 2026	16.115.2 (26112215)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 17, 2026	16.115.1 (26111533)		Word, PowerPoint, Outlook, OneNote
+November 10, 2026	16.115 (26110837)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 04, 2026	16.114.4 (26110224)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 27, 2026	16.114.3 (26102720)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 26, 2026	16.114.2 (26102345)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 22, 2026	16.114.1 (26102031)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 14, 2026	16.114 (26101123)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 06, 2026	16.113.4 (26100421)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 29, 2026	16.113.3 (26092714)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 22, 2026	16.113.2 (26092012)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 18, 2026	16.113.1 (26091740)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 16, 2026	16.113 (26091433)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 10, 2026	16.112.4 (26090911)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 01, 2026	16.112.3 (26083020)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 25, 2026	16.112.2 (26082125)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 18, 2026	16.112.1 (26081720)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 11, 2026	16.112 (26081010)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 4, 2026	16.111.3 (26080215)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 28, 2026	16.111.2 (26072617)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 21, 2026	16.111.1 (26071913)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 14, 2026	16.111 (26071325)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 7, 2026	16.110.3 (26070318)		Word, Excel, PowerPoint, Outlook, OneNote
+June 30, 2026	16.110.2 (26062818)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 23, 2026	16.110.1 (26062112)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 16, 2026	16.110 (26061317)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 02, 2026	16.109.3 (26053122)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 26, 2026	16.109.2 (26052523)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 19, 2026	16.109.1 (26051717)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 12, 2026	16.109 (26051019)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 05, 2026	16.108.3 (26050324)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 28, 2026	16.108.2 (26042616)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 21, 2026	16.108.1 (26041915)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 14, 2026	16.108 (26041219)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 07, 2026	16.107.4 (26040410)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 31, 2026	16.107.3 (26032814)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 24, 2026	16.107.2 (26032211)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 17, 2026	16.107.1 (26031524)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 10, 2026	16.107 (26030937)		Outlook
+March 10, 2026	16.107 (26030819)		Word, Excel, PowerPoint, OneNote
+March 03, 2026	16.106.3 (26030211)		Word, Excel, PowerPoint, Outlook, OneNote
+February 24, 2026	16.106.2 (26022219)		Word, Excel, PowerPoint, Outlook, OneNote
+February 17, 2026	16.106.1 (26021521)		Word, Excel, PowerPoint, Outlook, OneNote
+February 10, 2026	16.106 (26020821)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 03, 2026	16.105.3 (26020123)		Word, Excel, PowerPoint, Outlook, OneNote
+January 27, 2026	16.105.2 (26012530)		Word, Excel, PowerPoint, Outlook, OneNote
+January 20, 2026	16.105.1 (26011816)		Word, Excel, Outlook, OneNote
+January 13, 2026	16.105 (26011018)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 06, 2026	16.104.1 (26010228)		Word, Excel, PowerPoint, Outlook, OneNote
+December 16, 2025	16.104 (25121423)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 09, 2025	16.103.4 (25120717)		Word, Excel, PowerPoint, Outlook, OneNote
+December 02, 2025	16.103.3 (25113013)		Word, Excel, PowerPoint, Outlook, OneNote
+November 25, 2025	16.103.2 (25112216)		Word, Excel, PowerPoint, Outlook, OneNote
+November 18, 2025	16.103.1 (25111719)		PowerPoint
+November 18, 2025	16.103.1 (25111624)		Excel, OneNote
+November 14, 2025	16.103.1 (25111410)		Word
+November 11, 2025	16.103 (25110922)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 04, 2025	16.102.3 (25110228)		Word, Excel, Outlook, OneNote
+October 28, 2025	16.102.2 (25102623)		Word, Excel, PowerPoint, Outlook, OneNote
+October 20, 2025	16.102.1 (25101829)		Word, Excel, PowerPoint, Outlook, OneNote
+October 14, 2025	16.102 (25101223)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 07, 2025	16.101.3 (25100321)		Word, Excel, PowerPoint, Outlook, OneNote
+September 30, 2025	16.101.2 (25092825)		Word, Excel, PowerPoint, Outlook, OneNote
+September 23, 2025	16.101.1 (25092124)		Word, Excel, PowerPoint, Outlook, OneNote
+September 16, 2025	16.101 (25091314)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 09, 2025	16.100.4 (25090553)		Word, Excel, PowerPoint, Outlook, OneNote
+September 02, 2025	16.100.3 (25083017)		Word, Excel, PowerPoint, OneNote
+August 26, 2025	16.100.2 (25082415)		Word, Excel, PowerPoint, Outlook, OneNote
+August 19, 2025	16.100.1 (25081721)		Word, Excel, PowerPoint, Outlook, OneNote
+August 12, 2025	16.100 (25081015)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 29, 2025	16.99.2 (25072714)		Word, Excel, PowerPoint, Outlook, OneNote
+July 22, 2025	16.99.1 (25072013)		Word, Excel, PowerPoint, Outlook, OneNote
+July 15, 2025	16.99 (25071321)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 01, 2025	16.98.3 (25062733)		OneNote
+June 17, 2025	16.98.1 (25061520)		Outlook
+June 10, 2025	16.98 (25060824)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 27, 2025	16.97.2 (25052611)		Word, Excel, PowerPoint, Outlook
+May 20, 2025	16.97.1 (25051816)		Word, Outlook
+May 13, 2025	16.97 (25051114)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 30, 2025	16.96.2 (25042933)		Word
+April 29, 2025	16.96.2 (25042730)		Outlook
+April 22, 2025	16.96.1 (25042021)		Word, Excel, PowerPoint, Outlook
+April 15, 2025	16.96 (25041326)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 03, 2025	16.95.4 (25040241)		Word, Excel, PowerPoint
+April 01, 2025	16.95.3 (25032931)		Word, Excel, PowerPoint, Outlook
+March 25, 2025	16.95.2 (25032416)		Outlook
+March 18, 2025	16.95.1 (25031528)		Word, Excel, PowerPoint, Outlook, OneNote
+March 11, 2025	16.95 (25030928)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 25, 2025	16.94.2 (25022327)		Outlook
+February 18, 2025	16.94.1 (25021618)		Outlook
+February 11, 2025	16.94 (25020927)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 28, 2025	16.93.2 (25012611)		PowerPoint, Outlook
+January 21, 2025	16.93.1 (25011917)		Excel, Outlook
+January 14, 2025	16.93 (25011212)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 10, 2024	16.92 (24120731)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 19, 2024	16.91.1 (24111613)		Outlook, OneNote
+November 12, 2024	16.91 (24111020)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 2, 2024	16.90.3 (24110120)		Outlook
+October 29, 2024	16.90.2 (24102719)		Word, Excel, PowerPoint, Outlook
+October 22, 2024	16.90.1 (24102013)		Outlook
+October 15, 2024	16.90 (24101387)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 1, 2024	16.89.3 (24092813)		Outlook
+September 24, 2024	16.89.2 (24092212)		Outlook
+September 17, 2024	16.89.1 (24091630)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 10, 2024	16.89 (24090815)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 27, 2024	16.88.1 (24082514)		PowerPoint, Outlook
+August 13, 2024	16.88 (24081116)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 30, 2024	16.87.2 (24072822)		Outlook
+July 16, 2024	16.87 (24071426)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 2, 2024	16.86.3 (24063014)		Outlook
+June 25, 2024	16.86.2 (24062313)		Outlook
+June 18, 2024	16.86.1 (24061443)		Outlook
+June 11, 2024	16.86 (24060916)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 28, 2024	16.85.2 (24052614)		Outlook
+May 27, 2024	16.85.2 (24052614)		Word
+May 21, 2024	16.85.1 (24051916)		Outlook
+May 14, 2024	16.85 (24051214)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 30, 2024	16.84.2 (24042814)		Outlook
+April 24, 2024	16.84.1 (24042223)		PowerPoint
+April 23, 2024	16.84.1 (24042118)		Outlook
+April 16, 2024	16.84 (24041420)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 2, 2024	16.83.3 (24033013)		Outlook
+March 26, 2024	16.83.2 (24032318)		Outlook
+March 19, 2024	16.83.1 (24031813)		Outlook
+March 12, 2024	16.83 (24031120)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 20, 2024	16.82.1 (24021813)		Outlook
+February 13, 2024	16.82 (24021116)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 30, 2024	16.81.2 (24012814)		Outlook
+January 23, 2024	16.81.1 (24012117)		Outlook
+January 16, 2024	16.81 (24011420)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 12, 2023	16.80 (23121017)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 12, 2023	16.79.3 (23120117)		Outlook
+November 28, 2023	16.79.2 (23112723)		Word, Excel, PowerPoint, Outlook
+November 21, 2023	16.79.1 (23111718)		Outlook
+November 17, 2023	16.79.1 (23111614)		Word, Excel, PowerPoint
+November 14, 2023	16.79 (23111019)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 31, 2023	16.78.3 (23102801)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook
+October 24, 2023	16.78.2 (23102103)		Outlook
+October 17, 2023	16.78.1 (23101305)		Outlook
+October 10, 2023	16.78 (23100802)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 19, 2023	16.77.1 (23091703)		Word, Excel, PowerPoint, Outlook
+September 12, 2023	16.77 (23091003)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 29, 2023	16.76.2 (23082700)		Outlook
+August 24, 2023	16.76.1 (23082301)		Word, PowerPoint
+August 22, 2023	16.76.1 (23081800)		Outlook
+August 15, 2023	16.76 (23081101)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 25, 2023	16.75.2 (23072301)		Outlook
+July 24, 2023	16.75.2 (23071901)		Excel
+July 18, 2023	16.75.1 (23071400)		Outlook
+July 11, 2023	16.75 (23070901)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 27, 2023	16.74.2 (23062500)		Outlook
+June 20, 2023	16.74.1 (23061800)		Outlook
+June 13, 2023	16.74 (23061100)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 30, 2023	16.73.2 (23052700)		Outlook
+May 23, 2023	16.73.1 (23052000)		Outlook
+May 16, 2023	16.73 (23051401)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 2, 2023	16.72.3 (23043001)		Outlook
+April 25, 2023	16.72.2 (23042300)		Outlook
+April 18, 2023	16.72.1 (23041401)		Outlook
+April 11, 2023	16.72 (23040900)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 28, 2023	16.71.2 (23032500)		Outlook
+March 21, 2023	16.71.1 (23031800)		Outlook
+March 14, 2023	16.71 (23031200)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 14, 2023	16.70 (23021201)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 19, 2023	16.69.1 (23011802)		Outlook
+January 17, 2023	16.69.1 (23011600)		Word, Excel, PowerPoint
+January 10, 2023	16.69 (23010700)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 13, 2022	16.68 (22121100)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 15, 2022	16.67 (22111300)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 31, 2022	16.66.2 (22102801)		Outlook
+October 12, 2022	16.66.1 (22101101)		Word, Excel, PowerPoint, Outlook, OneNote
+October 11, 2022	16.66 (22100900)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 13, 2022	16.65 (22091101)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 16, 2022	16.64 (22081401)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 15, 2022	16.63.1 (22071401)
+16.63.1 (22071301)
+		PowerPoint
+Word, Excel, OneNote
+July 12, 2022	16.63 (22070801)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 14, 2022	16.62 (22061100)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 23, 2022	16.61.1 (22052000)		Excel
+May 10, 2022	16.61 (22050700)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 12, 2022	16.60 (22041000)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 15, 2022	16.59 (22031300)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 16, 2022	16.58 (22021501)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 13, 2022	16.57 (22011101)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 14, 2021	16.56 (21121100)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 16, 2021	16.55 (21111400)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 12, 2021	16.54 (21101001)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 16, 2021	16.53.1 (21091502)		OneNote
+September 14, 2021	16.53 (21091200)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 10, 2021	16.52 (21080801)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 13, 2021	16.51 (21071101)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 15, 2021	16.50 (21061301)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 11, 2021	16.49 (21050901)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 13, 2021	16.48 (21041102)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+March 23, 2021	16.47.1 (21032301)		Excel
+March 16, 2021	16.47 (21031401)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 16, 2021	16.46 (21021202)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 13, 2021	16.45 (21011103)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 15, 2020	16.44 (20121301)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+November 10, 2020	16.43 (20110804)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+October 13, 2020	16.42 (20101102)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+September 15, 2020	16.41 (20091302)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+August 11, 2020	16.40 (20081000)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+July 14, 2020	16.39 (20071300)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+June 16, 2020	16.38 (20061401)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+May 12, 2020	16.37 (20051002)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+April 21, 2020	16.36 (20041300)	Office suite (with Teams)
+
+Office suite (without Teams)	
+April 14, 2020	16.36 (20041300)		Word, Excel, PowerPoint, Outlook, OneNote
+March 10, 2020	16.35 (20030802)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+February 11, 2020	16.34 (20020900)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+January 14, 2020	16.33 (20011301)	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+December 10, 2019
+	16.32 (19120802)
+	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+
+November 12, 2019
+	16.31 (19111002)
+	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+
+October 15, 2019
+	16.30 (19101301)
+	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+
+September 18, 2019
+	16.29.1 (19091700)
+		Word, Excel, PowerPoint
+
+September 10, 2019
+	16.29 (19090802)
+	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+
+August 13, 2019
+	16.28 (19081202)
+	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+
+July 16, 2019
+	16.27 (19071500)
+	Office suite (with Teams)
+
+Office suite (without Teams)	Word, Excel, PowerPoint, Outlook, OneNote
+
+June 11, 2019
+	16.26 (19060901)
+	
+	
+May 14, 2019
+	16.25 (19051201)
+	
+	
+April 16, 2019
+	16.24 (19041401)
+	
+	
+March 27, 2019
+	16.23.1 (19032603)
+		
+March 12, 2019
+	16.23.0 (19030902)
+	
+	
+February 20, 2019
+	16.22 (19022000)
+	
+	
+
+January 24, 2019
+	16.21 (19011700)
+		
+January 16, 2019
+	16.21 (19011500)
+		
+December 11, 2018
+	16.20 (18120801)
+		
+November 13, 2018
+	16.19 (18110915)
+		
+October 16, 2018
+	16.18 (18101400)
+		
+September 11, 2018
+	16.17 (18090901)
+		
+August 14, 2018
+	16.16 (18081201)
+		
+July 10, 2018
+	16.15 (18070902)
+		
+June 13, 2018
+	16.14.1 (18061302)
+		
+June 12, 2018
+	16.14.0 (18061000)
+		
+May 24, 2018
+	16.13.1 (18052304)
+		
+May 23, 2018
+	16.13.1 (18052203)
+		
+May 15, 2018
+	16.13.0 (18051301)
+		
+April 11, 2018
+	16.12.0 (18041000)
+		
+March 19, 2018
+	16.11.1 (18031900)
+		
+March 13, 2018
+	16.11.0 (18031100)
+		
+February 13, 2018
+	16.10.0 (18021001)
+		
+January 26, 2018
+	16.9.1 (18012504)
+		
+January 18, 2018
+	16.9.0 (18011602)
+		
+December 12, 2017
+	15.41.0 (17120500)
+		
+November 14, 2017
+	15.40.0 (17110800)
+		
+October 10, 2017
+	15.39.0 (17101000)
+		
+September 12, 2017
+	15.38.0 (17090200)
+		
+August 15, 2017
+	15.37.0 (17081500)
+		
+July 21, 2017
+	15.36.1 (17072101)
+		
+July 11, 2017
+	15.36.0 (17070200)
+		
+June 16, 2017
+	15.35.0 (17061600)
+		
+June 13, 2017
+	15.35.0 (17061000)
+		
+May 16, 2017
+	15.34.0 (17051500)
+		
+April 11, 2017
+	15.33.0 (17040900)
+		
+March 14, 2017
+	15.32.0 (17030901)
+		
+February 16, 2017
+	15.31.0 (17021600)
+		
+January 11, 2017
+	15.30.0 (17010700)
+		
+Reading mode disabled
+Last updated on 12/01/2026

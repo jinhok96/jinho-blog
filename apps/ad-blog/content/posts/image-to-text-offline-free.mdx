@@ -3,7 +3,7 @@ title: Image to Text Offline for Free on Windows and Mac
 description: 'Copy text from screenshots, scans and photos on your own device for free: Windows Snipping Tool, Live Text on Mac and iPhone, and the NAPS2 app for scans.'
 category: ai-tools
 createdAt: 2026-10-14T22:01:00Z
-updatedAt: 2026-10-25
+updatedAt: 2026-12-04T14:00:00Z
 tags:
   - OCR
   - image to text
@@ -27,12 +27,12 @@ If you only need text from one image now and then, you don't need to install any
 2. In the Snipping Tool window, select the **Text actions** button.
 3. Select the text you want and copy it, or choose **Copy all text**. **Quick redact** hides email addresses and phone numbers before you share the snip.
 
-Microsoft's [Snipping Tool guide](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b) says "all text recognition processes are performed locally on your device," so the image isn't uploaded. If you have PowerToys, its [Text Extractor](https://learn.microsoft.com/en-us/windows/powertoys/text-extractor) (default shortcut **Win + Shift + T**) copies text from any part of the screen straight to the clipboard, although Microsoft now recommends Snipping Tool instead.
+Microsoft's [Snipping Tool guide](https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots) says "all text recognition processes are performed locally on your device," so the image isn't uploaded. If you have PowerToys, its [Text Extractor](https://learn.microsoft.com/en-us/windows/powertoys/text-extractor) (default shortcut **Win + Shift + T**) copies text from any part of the screen straight to the clipboard, although Microsoft now recommends Snipping Tool instead.
 
 ### Mac and iPhone: Live Text
 
-- **Mac:** open the image in Preview, drag across the text, Control-click your selection and choose **Copy Text**. If you can't select text, choose **Tools > Text Selection**, according to Apple's [Preview guide](https://support.apple.com/guide/preview/prvw625a5b2c/mac).
-- **iPhone:** point the Camera at the text, wait for the yellow frame, tap the text button, then touch and hold to **Copy** or **Select All** ([Apple's iPhone guide](https://support.apple.com/guide/iphone/iphcf0b71b0e/ios)).
+- **Mac:** open the image in Preview, drag across the text, Control-click your selection and choose **Copy Text**. If you can't select text, choose **Tools > Text Selection**, according to Apple's [Preview guide](https://support.apple.com/guide/preview/interact-with-text-in-a-photo-prvw625a5b2c/mac).
+- **iPhone:** point the Camera at the text, wait for the yellow frame, tap the text button, then touch and hold to **Copy** or **Select All** ([Apple's iPhone guide](https://support.apple.com/guide/iphone/use-live-text-iphcf0b71b0e/ios)).
 
 Apple says Live Text isn't available in all regions or languages, and its guides don't say whether it works without an internet connection.
 
@@ -40,7 +40,7 @@ These built-in tools are made for one image at a time. For a folder of scans, us
 
 ## For a folder of scans: NAPS2
 
-[NAPS2](https://www.naps2.com/), a free and open-source scanning app for Windows, Mac and Linux, turns scans and images into searchable PDFs, and in our test it read scanned pages and screenshots almost perfectly but missed much of the text in phone photos and receipts. The app has no ads or usage limits, according to its website, and version 8.5.1 was current as of October 2026.
+[NAPS2](https://www.naps2.com/), a free and open-source scanning app for Windows, Mac and Linux, turns scans and images into searchable PDFs, and in our test it read scanned pages and screenshots almost perfectly but missed much of the text in phone photos and receipts. The app has no ads or usage limits, according to its website. We tested version 8.5.1 in October 2026; the current version on December 4, 2026 is 8.6.1, released November 19, which updates its OCR engine to Tesseract 5.5.4 and moves the settings into one combined window. NAPS2's [OCR guide](https://www.naps2.com/doc/ocr) still gives the same steps as below.
 
 ### How to make a searchable PDF in NAPS2
 
@@ -79,6 +79,8 @@ So use NAPS2 for scanned documents and screenshots, and don't trust a NAPS2 PDF 
 ### How we tested NAPS2
 
 We installed NAPS2 8.5.1 for Linux on October 25, 2026, downloaded English, imported 50 test images and saved a searchable PDF three times: with the default Fast mode, with Best, and with Best plus Fix white balance and remove noise. NAPS2's [project page](https://github.com/cyanfish/naps2) says its OCR uses the open-source Tesseract engine. We ran the Linux version, not the Windows or Mac version.
+
+We haven't rerun the test on NAPS2 8.6.1. Because it uses a newer Tesseract version, its word counts may differ slightly from ours.
 
 The images are a set we made for this guide: 10 each of web page screenshots, screenshots with 11px text, simulated scans (tilted up to 2 degrees, with noise and blur), phone-style photos (angled, unevenly lit) and receipts with made-up items and prices. The page text comes from public-domain books on Project Gutenberg. We pulled the text from each page of the saved PDF and counted how many of the original words appeared, in any order, plus how many prices matched exactly on the receipts.
 

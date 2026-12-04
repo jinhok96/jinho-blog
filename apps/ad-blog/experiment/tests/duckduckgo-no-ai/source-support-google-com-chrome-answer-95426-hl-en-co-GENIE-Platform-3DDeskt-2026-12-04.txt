@@ -1,0 +1,50 @@
+# 가져온 시각: 2026-12-04T07:29:23.367Z
+# 원본: https://support.google.com/chrome/answer/95426?hl=en&co=GENIE.Platform%3DDesktop
+Set default search engine and site search shortcuts
+
+You can use the address bar (omnibox) to search the web. In some countries, Google Search is Chrome's default search engine. In others, you may be asked to choose your default search engine. You can change your default search engine anytime.
+
+If you notice unexpected changes in your search engine, you might have malware. Learn how to remove malware.
+
+Computer Android phone & tabletiPhone & iPad
+Set your default search engine
+On your computer, open Chrome.
+At the top right, select More   Settings.
+Select Search engine.
+Under "Search engine," select Change.
+Select a new default search engine.
+
+Tips:
+
+A Chrome feature might not be available if your search engine doesn't support it.
+If you've tried to set your search engine but it doesn't work, you may have malware. Learn how to restore your Chrome settings.
+If you use Chrome at work or school, your network admin may choose a default search engine or manage your search engines for you. Learn more about a managed Chrome organization or check if your Chromebook is managed.
+Manage search engines and site shortcuts
+You can add, edit, or remove site search shortcuts and set a default search engine. In some countries, custom site searches aren't able to be set as default for Guest profiles.
+On your computer, open Chrome.
+At the top right, select More   Settings.
+On the left, select Search engine  Manage search engines and site search.
+To change site search shortcuts:
+Add: To the right of "Site search," select Add. After you fill out the text fields, select Add.
+Edit: To the right of a site search shortcut, select Edit .
+Set as default: To the right of a site search shortcut, select More   Make default.
+Deactivate: To the right of a site search shortcut, select More   Deactivate.
+Delete: To the right of a site search shortcut, select More   Delete.
+
+Tips:
+
+You can set up shortcuts to search specific sites.
+You can edit or turn off the shortcuts for open tabs, bookmarks, and browsing history in site searches. But they can't be deleted.
+You can’t edit, delete, or set Gemini as your default search engine. Learn how to use the Gemini web app to get answers in Chrome.
+When you deactivate a site search shortcut, it moves to the section "Inactive shortcuts."
+You can also find other suggested sites listed in the section "Inactive shortcuts." To add them to your site search shortcuts, select Activate.
+For some search sites, the site appears in the "Inactive shortcuts" section only after you search on that site.
+Fill out text fields
+"Search engine" field
+"Shortcut" field
+"URL with %s in place of query" field
+Related resources
+Reset Chrome settings to default
+Remove unwanted ads, pop-ups and malware
+Give feedback about this article
+Was this helpful?YesNo

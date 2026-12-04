@@ -1,0 +1,57 @@
+# 가져온 시각: 2026-12-04T07:28:10.406Z
+# 원본: https://support.google.com/mail/answer/16561387
+Catch up on email threads with AI Overview conversation summaries
+
+To catch up on long email threads, Gemini in Gmail can:
+
+Generate an AI Overview at the top of the thread that synthesizes key points and replies in the conversation.
+Suggest reminders for tasks with a due date.
+What you need
+A work, school, or personal Google Account: This feature is available to all Gmail users globally.
+A supported language: AI Overview conversation summaries support only some languages. Learn more about supported languages in Google Workspace with Gemini.
+Additional requirement
+In Gmail settings, turn on Smart features in Gmail, Chat, and Meet and Smart features in Google Workspace. Learn more about smart features in Google Workspace.
+If you do not want AI Overview conversation summaries, you can turn off smart features. However, this also disables other tools, such as AI-assisted writing and proofreading, across Gmail and other Workspace apps.
+Computer Android phone & tabletiPhone & iPad
+Summarize an email thread
+On your computer, go to Gmail.
+In Gmail, open an email thread.
+At the top of the thread, click Summarize this email.
+
+Tips:
+
+To hide the AI Overview, click Minimize .
+If you notice anything incorrect about the AI Overview, below the card, click Bad suggestion .
+Set a reminder for tasks
+
+If an email thread mentions a due date with a task required from you, you can create a reminder from the AI Overview.
+
+On your computer, go to Gmail.
+Open a thread with an AI Overview and a task with a deadline.
+At the top of your email, next to the task with a deadline, click Remind me.
+To edit the date, click Edit reminder.
+
+After you create a task:
+
+To find your task, go to:
+Google Tasks
+Google Calendar
+In the AI Overview, to:
+Change reminder details: Click Edit reminder.
+Complete the reminder: Click Mark complete.
+Reopen the reminder: Click Mark incomplete.
+
+Tips:
+
+When the due date arrives, the reminder shows at the top of the Gmail inbox.
+The card remains visible for 4 days or until dismissed.
+Learn about Gemini feature suggestions
+Gemini feature suggestions don't represent Google's views, and should not be attributed to Google.
+Don't rely on Gemini features as medical, legal, financial or other professional advice.
+Gemini features may suggest inaccurate or inappropriate information. Your feedback makes Gemini more helpful and safe.
+Enterprise end users can submit feedback about their experience using this feature. End users are informed before they submit feedback that the feedback data shouldn't contain personal, sensitive, or confidential information.
+Related resources
+Collaborate with Gemini in Gmail
+Learn about smart features & controls for Google Workspace & other Google products
+Use summary cards in Gmail
+Give feedback about this article

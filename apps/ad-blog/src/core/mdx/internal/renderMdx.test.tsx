@@ -6,6 +6,17 @@ vi.mock('../../ads', () => ({
   AdSlot: ({ placement }: { placement: string }) => <div data-ad-placement={placement} />,
 }));
 
+vi.mock('../../content', async importOriginal => ({
+  ...(await importOriginal<object>()),
+  contentReader: {
+    getEntries: () => [
+      { slug: 'live', createdAt: '2026-01-01T00:00:00.000Z', draft: false },
+      { slug: 'scheduled', createdAt: '2999-01-01T00:00:00.000Z', draft: false },
+      { slug: 'draft', createdAt: '2026-01-01T00:00:00.000Z', draft: true },
+    ],
+  },
+}));
+
 import { CONTACT_EMAIL } from '../../config';
 import { renderMdx } from './renderMdx';
 
@@ -61,5 +72,17 @@ describe('renderMdx 연락처 이메일', () => {
     const { html } = await render('Email us at <ContactEmail />.');
 
     expect(html).toContain(`<a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`);
+  });
+});
+
+describe('renderMdx 글 링크', () => {
+  it('공개된 글은 링크, 예약 글·초안은 글자만 (공개 전 404 방지)', async () => {
+    const { html } = await render('[A](/posts/live) [B](/posts/scheduled#faq) [C](/posts/draft) [D](/posts/unknown)');
+
+    expect(html).toContain('<a href="/posts/live">A</a>');
+    expect(html).not.toContain('/posts/scheduled');
+    expect(html).toContain(' B ');
+    expect(html).not.toContain('/posts/draft');
+    expect(html).toContain('<a href="/posts/unknown">D</a>');
   });
 });

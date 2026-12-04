@@ -4,15 +4,13 @@ import type { PaginatedResult } from '@jinho-blog/shared';
 import { paginateContentWithMeta, sortContent } from '@jinho-blog/mdx-handler';
 
 import { CATEGORIES, POSTS_PER_PAGE } from '@/core/config';
-import { contentReader } from '@/core/content';
+import { contentReader, isPublicEntry } from '@/core/content';
 
 /**
- * 초안·예약 글은 개발 서버에서만 노출 (빌드 결과·sitemap·RSS에서 제외)
- * - 예약 글: createdAt이 빌드 시각보다 미래인 글 → 그 시각 이후 배포(.github/workflows/scheduled-publish.yml)에 나타남
+ * 초안·예약 글은 개발 서버에서만 노출 (빌드 결과·sitemap·RSS에서 제외, 규칙은 core/content isPublicEntry)
  */
 function isVisible(post: Post): boolean {
-  if (process.env.NODE_ENV === 'development') return true;
-  return !post.draft && new Date(post.createdAt).getTime() <= Date.now();
+  return isPublicEntry(post);
 }
 
 /**

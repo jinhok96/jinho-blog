@@ -15,6 +15,13 @@ export function isInternalPath(href: string): boolean {
 }
 
 /**
+ * 글 링크의 slug (`/posts/{slug}`, 뒤의 `/`·`?`·`#` 무시). 글 링크가 아니면 null
+ */
+export function postSlugFromHref(href: string): string | null {
+  return /^\/posts\/([^/?#]+)\/?(?:[?#].*)?$/.exec(href)?.[1] ?? null;
+}
+
+/**
  * 사이트 내부 페이지 링크 여부 (next/link 적용 대상)
  * - 확장자가 있는 파일 경로(`/rss.xml`, `/_static/...pdf`)는 페이지가 아니므로 제외 (일반 `<a>`)
  */

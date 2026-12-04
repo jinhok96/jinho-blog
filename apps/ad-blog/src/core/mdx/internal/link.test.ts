@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { isExternalHref, isInternalPageLink, isInternalPath } from './link';
+import { isExternalHref, isInternalPageLink, isInternalPath, postSlugFromHref } from './link';
 
 describe('isExternalHref', () => {
   it.each(['https://example.com', 'http://example.com/path', 'HTTPS://EXAMPLE.COM', '//cdn.example.com/a.js'])(
@@ -37,6 +37,24 @@ describe('isInternalPageLink', () => {
     '%s → 페이지 아님 (일반 <a>)',
     href => {
       expect(isInternalPageLink(href)).toBe(false);
+    },
+  );
+});
+
+describe('postSlugFromHref', () => {
+  it.each([
+    ['/posts/hello', 'hello'],
+    ['/posts/hello/', 'hello'],
+    ['/posts/hello#faq', 'hello'],
+    ['/posts/hello?x=1', 'hello'],
+  ])('%j → %j', (href, slug) => {
+    expect(postSlugFromHref(href)).toBe(slug);
+  });
+
+  it.each(['/posts', '/posts/', '/posts/a/b', '/categories/ai-tools', 'https://x.com/posts/a', '#faq'])(
+    '%j → null',
+    href => {
+      expect(postSlugFromHref(href)).toBeNull();
     },
   );
 });

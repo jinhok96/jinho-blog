@@ -1,0 +1,44 @@
+name: Scheduled publish
+
+# ad-blog(tool-proof.com) 예약 글 공개: createdAt이 지났는데 배포된 sitemap에 없는 글이 있으면 재배포 + IndexNow 제출
+# 글마다 createdAt 시각이 달라 매일 공개 시각이 바뀜 (정각 혼잡을 피해 매시 17분)
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '재배포하지 않고 대상 글만 출력'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scheduled-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+
+      - run: pnpm install
+
+      - name: Publish due posts
+        run: pnpm --filter @jinho-blog/ad-blog publish-due
+        env:
+          NEXT_PUBLIC_SITE_URL: https://tool-proof.com
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_AD_BLOG }}
+          PUBLISH_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}

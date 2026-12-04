@@ -13,6 +13,7 @@ routine-prompt.md '검증' 단계 중 기계적으로 판정할 수 있는 항�
         빌드가 바꾼 packages/nextjs-routes/dist/cli.js는 되돌림
   ... --extlinks          본문 외부 링크도 점검 (extlink_check.py --slug, 네트워크 사용)
   ... --allow-thumbnail   대표 이미지 생성 실패로 frontmatter thumbnail을 임시로 쓴 경우 (FAIL → WARN)
+  ... --no-hero           대표 이미지 없이 발행 (2026-12-04: 공개 시각 전에 생성 못 한 글, 제목 자동 썸네일. 대표 이미지 FAIL → WARN)
   python3 -I apps/ad-blog/experiment/tools/prepublish_check.py --compare-images 대표.webp og.jpg
       → og 이미지가 대표 이미지에서 만들어졌는지 판정하는 값(MAD·상관)만 출력 (임계값 확인용)
 
@@ -624,8 +625,10 @@ class Checker:
         rep, slug = self.rep, self.slug
         rep.section('이미지')
         hero = self.hero
+        no_hero = getattr(self.args, 'no_hero', False)  # 2026-12-04: 공개 시각 전에 생성 못 한 글 (제목 자동 썸네일)
         rep.check(hero is not None, '대표 이미지 위치', '본문 첫 줄이 이미지',
-                  f'본문 첫 줄이 이미지가 아님: {self.first_line[:80]}')
+                  f'본문 첫 줄이 이미지가 아님: {self.first_line[:80]}' + (' (--no-hero: 제목 자동 썸네일)' if no_hero else ''),
+                  level='WARN' if no_hero else 'FAIL')
         hero_name = None
         if hero:
             m = re.fullmatch(rf'\./images/{re.escape(slug)}/([\w.-]+\.webp)', hero['src'])
@@ -650,7 +653,10 @@ class Checker:
                       f'"{hero["alt"][:60]}…" (그림 장면을 `Illustration of …`로)', level='WARN')
         log = TESTS / slug / 'hero-image.md'
         if not log.exists():
-            rep.fail('hero-image.md', f'{rel(log)} 없음 (hero_image.py 생성 기록)')
+            if no_hero and hero is None:
+                rep.warn('hero-image.md', '대표 이미지 없이 발행 (--no-hero)')
+            else:
+                rep.fail('hero-image.md', f'{rel(log)} 없음 (hero_image.py 생성 기록)')
         else:
             text = log.read_text(encoding='utf-8')
             if hero_name and hero_name not in text:
@@ -1055,6 +1061,7 @@ def main() -> int:
     ap.add_argument('--build', action='store_true', help='lint → test → build를 먼저 실행 (3~5분)')
     ap.add_argument('--extlinks', action='store_true', help='본문 외부 링크 점검 (extlink_check.py, 네트워크)')
     ap.add_argument('--allow-thumbnail', action='store_true', help='대표 이미지 생성 실패로 thumbnail을 임시로 쓴 경우')
+    ap.add_argument('--no-hero', action='store_true', help='대표 이미지 없이 발행 (2026-12-04: 공개 시각 전에 생성 못 한 글은 제목 자동 썸네일, FAIL → WARN)')
     ap.add_argument('--compare-images', nargs=2, metavar=('SOURCE', 'OG'), help='두 그림의 og 판정 값만 출력')
     args = ap.parse_args()
     if not args.slug and not args.compare_images:

@@ -2,6 +2,41 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-04 · 세션 111 (수동 실행, PC 세션): 블로그 강의 스킬 적용 검토 + AdSense 승인 기준 전면 검수
+
+사용자 요청: 블로그 강의 스킬(`blog-revenue-playbook`, 사용자 PC 로컬 스킬)에서 쓸 수 있는 팁을 적용하되 영어권·Google·Bing 기준, 주제 통합 뒤 방향에 맞춰 글 전체를 AdSense 승인 수준으로 검수. 이전 클라우드 세션은 스킬 파일을 못 가져와 중단 → 이번엔 사용자 Windows PC에서 실행(저장소를 PC에 받아 작업).
+
+**결과 문서**: [adsense-audit-2026-12.md](adsense-audit-2026-12.md) — 스킬 팁 분류표(적용·이미 적용·제외-엔진·제외-정책), 사이트 단위 검수, 글별 검수표 23편, 우선순위 P1~P3, 사용자 결정 2개
+
+**핵심 판단**
+
+- 글 한 편의 품질(분량·출처·How we tested·구조)은 약점이 아님. 약점은 직접 경험 깊이(조사형 10편·일부 3편)와 신선도(브라우저 글 시험 판 1~3판 뒤처짐, 본문 재확인 약속 2곳 미이행, Gems 글 결론이 지난 날짜)
+- 스킬의 승인 요령 대부분(하루 20~50편 AI 발행, 기사 재각색·번역 붙여넣기, FAQ·리뷰 스키마 일괄, alt 키워드)은 지난 거절 사유·스팸 정책과 충돌해 제외. 적용한 것은 키워드 변형 점검(오타 제외)과 검색엔진별 유입 비중 주간 점검 2가지
+- 기술 SEO(Google·Bing)는 사이트 쪽 문제 없음: sitemap 31 URL·robots·`index, follow`·`ads.txt` 200, IndexNow 12-03 제출 성공·키 파일 200
+
+**한 일**
+
+| 구분 | 내용 |
+| --- | --- |
+| `gemini-gems-to-skills` | Google 문서 3개 12-04 재확인(사본 `tests/gemini-gems-to-skills/sources-2026-12-04/`). 바뀐 사실: skills는 Keep Activity 꺼도 됨(Connected Apps 제외), Gem 공유 권한이 skill로 이어짐(공유는 웹만·노트북 첨부 skill 불가), Workspace 앱 skills 배포 11-09 시작. 결론을 '12월 17일 전에 할 일'로 바꾸고 `updatedAt` 12-04 |
+| `check-if-image-is-ai-generated` | 제목 콜론 부제 `: SynthID and C2PA` 제거 (제목만, `updatedAt` 그대로) |
+| 편집 정책 | 주제 예시 한 줄을 통합 뒤 주제로 ("convert a file"·"support end date" → AI 끄기·AI가 아는 것·오프라인 작업) |
+| 규칙 | writing-guide 브리프 '변형 점검' 행, README 주간 SEO 점검 '검색엔진별 유입 비중' |
+| 사용자 할 일 | 결정 2개(실행 환경·작성자 공개) |
+
+**같은 세션 후속 — 사용자 결정 "빼지 말고 있는 대로" (스킬 전면 적용)**: 처음 판은 정책 위험이 있는 팁을 뺐으나, 사용자가 전부 적용하라고 정함 → README 결정사항 '블로그 강의 스킬 전면 적용' 행(위 결정과 충돌하면 우선), `session_start.py` 매일 일반 세션·하루 20편(`DAILY_POSTS`), FAQPage JSON-LD(`extractFaq`·`faqJsonLd`, 테스트 3개), `prepublish_check.py --no-hero`, writing-guide '블로그 강의 스킬 규칙'·'키워드 6종', 루틴 지시 2026-12-04 줄, user-todos 4행(전면 광고 켜기·도메인 2개·Q&A 답변·낙장 도메인), 검수 문서 분류표 다시 씀. Claude가 하지 않는 것 2가지: 남의 기사 재각색·번역(저작권), 리뷰 없는 글의 Review 스키마(별점 조작)
+
+**같은 세션 후속 2 — 사용자 정정 "하루 1편, 올라가는 시각에 편차" + "승인 전에는 전문 주제"**: '하루 20편'은 강의의 "처음 10편 등록 후 하루 1편씩 예약 발행, 시간은 조금씩 변경"을 잘못 읽은 것 → 기존 23편이 첫 묶음, 이후 하루 1편. 공개 시각 편차 장치: ① post service `isVisible`이 `createdAt`이 빌드 시각보다 미래인 글을 운영 빌드에서 뺌(목록·글 페이지·sitemap·RSS, 테스트 2개) ② `session_start.py` `DAILY_POSTS = 1`, 판정 기준을 '공개 대기 예약 글이 있는가'로 바꾸고 새 글 `createdAt`(그날 07:00~22:59 KST 임의, 직전 글과 다른 시·분)을 출력 ③ `scripts/publish-due.ts` + `.github/workflows/scheduled-publish.yml`(매시 17분): 공개 시각이 지났는데 배포된 sitemap에 없는 글이 있으면 Vercel 배포 훅으로 재배포 → sitemap 반영 확인 뒤 IndexNow 제출(재배포는 git 변경이 없어 `indexnow.yml`이 제출하지 않으므로). 라이브 사이트 dry run: 대상 0건(오탐 없음). IndexNow 제출 함수는 `scripts/lib/indexnow.ts` `submitIndexNow`로 옮겨 함께 씀. 승인 전 주제: 상업적(행동 유발·오타·사이트 주소) 글보다 원리·차이를 설명하는 전문 정보 글 우선 → README 결정사항 ①·①-1, writing-guide, 루틴 지시, 검수 문서 표 수정. 사용자 할 일: Vercel 배포 훅 secret 등록(필수) → 사용자 등록 완료. **검수 결정 2개 사용자 답**: 시험·캡처는 클라우드 세션 + `agent-browser` 스킬, 작성자는 `ToolProof` 유지 → 검수 문서·writing-guide·user-todos 반영
+
+**측정값**: 지표 수집 없음 (수동 세션, 지표는 정기 지표 세션이 갱신)
+
+**다음 할 일**
+
+1. P1 브라우저 재시험: `turn-off-ai-in-chrome`·`chrome-autofill-settings`(Chrome 159), `turn-off-copilot-in-edge`(최신 Edge) — 실행 환경은 사용자 결정 ① 뒤
+2. P1 `transcribe-audio-offline-free` 앱 실제 설치 시험·이미지·대표 이미지
+3. P1 12-17 Gems 삭제 뒤 `gemini-gems-to-skills` 다시 갱신 (12-20 개선 세션)
+4. **사용자:** AdSense 검수 결정 2개 답하기 (user-todos)
+
 ## 2026-12-03 · 세션 110 (수동 실행, 주제 통합 개편): 사이트 주제를 AI 통제·프라이버시로 통합 — 주제 밖 39편 삭제, 새 글 주 1편·개선 주 1회
 
 사용자가 Search Console 내보내기 3개(색인·크롤링 통계·실적, 2026-12-03)와 다른 AI와 나눈 분석을 주고 "너의 권장안대로 toolproof 내부를 잘 정리해줘. 주제도 통일시켜보고. 필요없는 글은 과감히 정리하고. 너 맘대로 해보는거야"라고 맡김. 사용자는 다른 성격의 신규 블로그를 비교군으로 따로 만들 예정. 근거·판단·판정 기준은 [README 주제 통합](README.md#주제-통합-2026-12-03), 검증 기록 V11.

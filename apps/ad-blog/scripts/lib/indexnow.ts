@@ -149,3 +149,19 @@ export function buildPayloads(siteUrl: string, urls: string[]): IndexNowPayload[
 
   return payloads;
 }
+
+/** IndexNow 제출 (200: 접수, 202: 접수·키 파일 검증 대기 → 그 밖은 오류) */
+export async function submitIndexNow(siteUrl: string, urls: string[]): Promise<void> {
+  for (const payload of buildPayloads(siteUrl, urls)) {
+    const response = await fetch(INDEXNOW_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify(payload),
+    });
+
+    if (response.status !== 200 && response.status !== 202) {
+      throw new Error(`IndexNow 제출 실패 (${response.status}): ${await response.text()}`);
+    }
+    console.log(`[indexnow] ${payload.urlList.length}건 제출 완료 (${response.status})`);
+  }
+}

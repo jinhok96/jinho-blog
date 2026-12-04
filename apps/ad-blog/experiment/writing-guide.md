@@ -2,6 +2,20 @@
 
 글 작성·수정 시 이 기준을 따릅니다. 새로 알게 된 규칙(성과 데이터로 확인된 것 포함)은 이 문서에 추가합니다. 대형 블로그 분석에서 뽑은 트래픽 노하우(채널별 제목, 허브 글, 반복 일정, 이미지 수 등)와 근거는 [traffic-playbook.md](traffic-playbook.md)에 있습니다.
 
+## 블로그 강의 스킬 규칙 (2026-12-04, 우선 적용)
+
+사용자 결정("빼지 말고 있는 대로")으로 `blog-revenue-playbook` 스킬 방법을 Google·Bing 기준으로 전부 씁니다. **아래 규칙이 이 문서의 다른 규칙과 충돌하면 아래가 우선**입니다 (README 결정사항 '블로그 강의 스킬 전면 적용', 분류 근거 [adsense-audit-2026-12.md](adsense-audit-2026-12.md#블로그-강의-스킬-팁-분류)).
+
+- **분량·공개 시각**: 하루 1편 (매일 02시 일반 세션). `createdAt`은 `session_start.py`가 출력한 값(그날 07:00~22:59 KST 임의 시각)을 그대로 씀 → 빌드는 지난 `createdAt`만 내보내고, 매시간 `scheduled-publish.yml`이 재배포해 그 시각 뒤 1시간 안에 공개. 매일 공개 시각이 달라야 함(사용자 결정). `updatedAt`도 같은 값
+- **주제 (AdSense 승인 전)**: 상업적인 글보다 **전문 정보 글** 우선 — AI 기능·앱이 데이터를 어떻게 다루는지, 설정이 실제로 무엇을 바꾸는지, 방식 간 차이(온디바이스·클라우드 등)를 1차 문서로 설명. 행동 유발형(다운로드·바로가기·가입)·오타·사이트 주소 키워드 글은 승인 뒤 (2026-12-04 사용자 결정)
+- **제목**: 주 검색어(자동완성·연관 검색어 조합) 그대로. 포커스 키워드 = 제목. 사이트 주소 키워드면 `Google My Activity https://myactivity.google.com/` 형식
+- **행동 링크**: 공식 신청·다운로드·설정 페이지 링크를 첫 소제목 전에 굵게 한 줄(`**Open the setting: [myactivity.google.com/product/gemini](…)**`). 링크 주소는 직접 열어 확인. 광고 문구·광고처럼 보이는 모양은 쓰지 않음(AdSense 정책)
+- **이미지**: 공식 페이지·설정 화면 캡처 3장 정도. alt는 `{주 검색어} image 1`, `{주 검색어} image 2` … (영어). 대표 이미지는 AI 생성(1장 약 47분), 공개 시각 전에 못 만들면 frontmatter 없이 제목 자동 썸네일 (발행 전 점검은 `prepublish_check.py --slug {slug} --build --no-hero`)
+- **스키마**: `## FAQ` 절이 있으면 FAQPage JSON-LD가 자동으로 붙음 → 모든 글에 실제 하위 검색어로 FAQ 2~5개. Article은 `BlogPosting`으로 이미 붙음. Review 스키마는 실제로 평가한 글이 아니면 넣지 않음
+- **AI 글쓰기**: 초안은 AI로 빠르게 쓰되 메뉴 이름·주소·날짜는 1차 출처로 확인(스킬도 "내용이 틀리면 직접 고침", "홈페이지 주소는 직접 들어가 확인"). 남의 기사 문장을 재각색·번역해 붙이지 않음(저작권)
+- **시험·캡처 (2026-12-04 사용자 결정)**: 클라우드 세션에서 `agent-browser` 스킬로 공개 페이지·로그인 없는 설정 화면·웹 도구를 직접 실행하고 캡처. 개인 계정·Windows 앱·iPhone 화면은 1차 문서 기준이라고 본문에 밝힘. 작성자는 `ToolProof`
+- **변하지 않는 것**: 비개발자 방법만, 가상 체험담·지어낸 수치 금지, "we tested"는 직접 실행한 것만
+
 ## 작성 전 브리프
 
 쓰기 전에 `tests/{slug}/factcheck.md` 맨 위에 아래 브리프를 씁니다 (2026-10-22, searchfit-seo `content-brief` 형식을 우리 규칙에 맞춰 줄임). 발행 후 Search Console의 실제 검색어·순위와 비교하는 기준이 됩니다.
@@ -11,6 +25,7 @@
 | 클러스터·역할 | [clusters.md](clusters.md)의 클러스터 ID와 역할(허브·상시 글·뉴스 칼럼). 어디에도 안 맞으면 README 주제 선정 기준 7번 |
 | 주 검색어 | `demand_check.py suggest` 결과 중 자동완성 3곳(Google·Bing·YouTube)에 나오는 **가장 구체적인 변형** (`turn off copilot`보다 `turn off copilot in word`). 근거(자동완성 출처, Trends 상대량)를 함께 적음 |
 | 하위 검색어 | 3~8개. 소제목·FAQ로 다룰 것 |
+| 키워드 6종 | (2026-12-04 사용자 결정, 블로그 강의 스킬 전면 적용 → README 결정사항) 주제마다 **메인·서브(자동완성·연관 아래쪽)·오타·동의어(turn off·disable·remove·get rid of)·사이트 주소(`https://www.…/` 형식, 설정 주소 `myactivity.google.com/product/gemini` 등)·미래(다음 판 iOS 27.3·Chrome 160)** + 관련 질문(Google·Bing 'People also ask')을 `demand_check.py suggest`로 찾아 **각각 따로 글로** 씀. 브리프에 이 글이 몇 번째 변형인지 적음 |
 | 검색 의도 | 정보형(How-to·Fix·설명) / 비교형(vs·best·alternative) / 뉴스. 의도에 맞는 글 유형([글 유형](#글-유형))을 고름 |
 | 채널 | 검색형 / 피드형 ([traffic-playbook.md](traffic-playbook.md) 1번). 뉴스 칼럼은 피드형 |
 | 상위 결과 | WebSearch로 주 검색어 상위 5개의 유형(도구 사이트·대형 매체·공식 문서·포럼·작은 블로그)과 공통으로 다루는 것·빠진 것. 5개가 모두 도구 사이트·공식 문서면 더 구체적인 변형으로 바꿈 |

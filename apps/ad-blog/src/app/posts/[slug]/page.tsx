@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import { CATEGORY_MAP } from '@/core/config';
 import { renderMdx } from '@/core/mdx';
 import { categoryPath, HOME_BREADCRUMB } from '@/core/routes';
-import { blogPostingJsonLd, breadcrumbJsonLd, buildMetadata, JsonLd, selectOgImage } from '@/core/seo';
+import { blogPostingJsonLd, breadcrumbJsonLd, buildMetadata, extractFaq, faqJsonLd, JsonLd, selectOgImage } from '@/core/seo';
 import { withEmptyStaticParam } from '@/core/utils';
 
 import { getAdjacentPosts, getPost, getPosts, getRelatedPosts } from '@/entities/post';
@@ -49,6 +49,7 @@ export default async function PostPage({ params }: Props) {
 
   const { content, toc } = await renderMdx(post.content, post.path, { ads: true });
   const categoryName = CATEGORY_MAP[post.category].name;
+  const faq = extractFaq(post.content);
   const breadcrumbs = [
     HOME_BREADCRUMB,
     { name: categoryName, path: categoryPath(post.category) },
@@ -70,6 +71,7 @@ export default async function PostPage({ params }: Props) {
         })}
       />
       <JsonLd jsonLd={breadcrumbJsonLd(breadcrumbs)} />
+      {faq.length > 0 && <JsonLd jsonLd={faqJsonLd(faq)} />}
       <PostView
         post={post}
         content={content}

@@ -6,9 +6,10 @@
 실행: python3 -I apps/ad-blog/experiment/tools/session_start.py --log-dir {스크래치패드} [--now 2026-11-18T02:15:00+09:00] [--no-setup]
 
 판정 규칙 (README 결정사항 '정기 실행', 2026-12-03 주제 통합 개편):
-- 한국 시간 00:00~07:59에 시작한 세션 = 02시 정기 실행 → 그날 요일로: 월 일반 · 일 개선(주간 SEO 점검 먼저) · 화~토 지표
+- 한국 시간 00:00~07:59에 시작한 세션 = 02시 정기 실행 → 매일 일반 세션(새 글 하루 1편, 예약 공개), 일요일은 주간 SEO 점검 먼저 (2026-12-04. 그 전: 월 일반 · 일 개선 · 화~토 지표)
 - 그 밖의 시각(수동 실행 등) = 개선 세션
-- 일반 세션이라도 이번 주(월~일, 한국 날짜)에 이미 새 글 1편(허브 제외)이면 발행하지 않고 개선 세션으로
+- 일반 세션이라도 공개를 기다리는 예약 글(createdAt이 지금보다 미래, 허브 제외)이 이미 있으면 쓰지 않고 개선 세션으로
+- 새 글의 createdAt = 스크립트가 뽑은 그날 임의 시각 (한국 07:00~22:59, 02시 세션 기준, 직전 글과 다른 시·분). 그 시각이 지나면 매시간 워크플로(`.github/workflows/scheduled-publish.yml`)가 재배포해 공개 → 매일 공개 시각이 다름 (2026-12-04 사용자 결정 "하루 1편, 올라가는 시각에 편차")
 - 지난주(월~일)에 `news` 칼럼이 없으면 이번 일반 세션 1편을 영향 뉴스 칼럼으로 대신 쓸 수 있음 (선택)
 
 환경 준비 (`--no-setup`이면 건너뜀):
@@ -19,6 +20,7 @@
 import argparse
 import datetime as dt
 import json
+import random
 import re
 import subprocess
 import sys
@@ -29,8 +31,9 @@ EXPERIMENT = ROOT / 'apps/ad-blog/experiment'
 POSTS = ROOT / 'apps/ad-blog/content/posts'
 TOOLS = EXPERIMENT / 'tools'
 KST = dt.timezone(dt.timedelta(hours=9))
-WEEKLY_POSTS = 1  # 새 글 주 1편 (2026-12-03 사용자 위임 결정, 그 전 11-18 주 2편)
-WEEKDAY_TYPE = {0: '일반', 1: '지표', 2: '지표', 3: '지표', 4: '지표', 5: '지표', 6: '개선'}  # 2026-12-03: 월 일반 · 일 개선(주간 점검) · 나머지 지표
+DAILY_POSTS = 1  # 새 글 하루 1편, 예약 공개 (2026-12-04 사용자 결정: 하루 1편씩 올라가되 시각에 편차. 그 전 12-03 주 1편)
+PUBLISH_WINDOW_KST = (7, 23)  # 예약 공개 시각 범위 [07:00, 23:00) 한국 시간
+WEEKDAY_TYPE = {0: '일반', 1: '일반', 2: '일반', 3: '일반', 4: '일반', 5: '일반', 6: '일반'}  # 2026-12-04: 매일 일반(하루 1편), 일요일은 주간 점검 먼저. 그 전 12-03 월 일반 · 일 개선 · 나머지 지표
 NAMES = '월화수목금토일'
 
 
@@ -56,6 +59,19 @@ def posts() -> list[dict]:
         created = dt.datetime.fromisoformat(fm['createdAt'].replace('Z', '+00:00')).astimezone(KST)
         rows.append({'slug': p.stem, 'category': fm.get('category'), 'hub': fm.get('hub') == 'true', 'created': created})
     return rows
+
+
+def pick_publish_time(now: dt.datetime, rows: list[dict]) -> dt.datetime:
+    """공개 시각: 한국 07:00~22:59 중 임의 시각 (직전 글과 시·분이 같지 않게)
+    - 02시 정기 세션이면 그날, 07시 이후 시작이면 다음 날 → 매일 세션이 1편씩, 다음 세션 전에 공개됨
+    """
+    last = max((r['created'] for r in rows if not r['hub']), default=None)
+    day = now.date() if now.hour < PUBLISH_WINDOW_KST[0] else now.date() + dt.timedelta(days=1)
+    while True:
+        hour = random.randrange(*PUBLISH_WINDOW_KST)
+        minute = random.randrange(60)
+        if not last or (hour, minute) != (last.hour, last.minute):
+            return dt.datetime(day.year, day.month, day.day, hour, minute, tzinfo=KST)
 
 
 def week_start(day: dt.date) -> dt.date:
@@ -98,20 +114,22 @@ def main() -> None:
     reasons = [f"{now:%Y-%m-%d %H:%M} KST({NAMES[now.weekday()]}) 시작 → " + (f'02시 정기 실행, {NAMES[now.weekday()]}요일 = {session} 세션' if scheduled else '정기 시각(00:00~07:59) 밖 → 개선 세션')]
 
     rows = posts()
-    this_week = [r for r in rows if not r['hub'] and week_start(r['created'].date()) == week_start(today) and r['created'] <= now]
+    queued = [r for r in rows if not r['hub'] and r['created'] > now]  # 공개를 기다리는 예약 글
     last_week_start = week_start(today) - dt.timedelta(days=7)
     last_week_news = [r for r in rows if r['category'] == 'news' and last_week_start <= r['created'].date() < week_start(today)]
-    if session == '일반' and len(this_week) >= WEEKLY_POSTS:
+    if session == '일반' and len(queued) >= DAILY_POSTS:
         session = '개선'
-        reasons.append(f"이번 주 새 글 {len(this_week)}편({', '.join(r['slug'] for r in this_week)})으로 주 {WEEKLY_POSTS}편 한도 → 발행하지 않고 개선 세션")
-    weekly_check = session == '개선' and scheduled and now.weekday() == 6  # 일요일 주간 SEO 점검
+        reasons.append(f"예약 글 {len(queued)}편이 공개를 기다림 → 새 글을 쓰지 않고 개선 세션")
+    weekly_check = scheduled and now.weekday() == 6  # 일요일 주간 SEO 점검 (2026-12-04부터 일반 세션 앞에)
     news_ok = session == '일반' and not last_week_news
 
     print(f'## 세션 유형: **{session} 세션**' + (' (주간 SEO 점검 먼저)' if weekly_check else ''))
     for r in reasons:
         print(f'- {r}')
-    print(f"- 이번 주(월 {week_start(today):%m-%d}~) 새 글 {len(this_week)}/{WEEKLY_POSTS}편: " + (', '.join(f"`{r['slug']}`" for r in this_week) or '없음'))
+    print('- 예약 글: ' + (', '.join(f"`{r['slug']}` {r['created']:%m-%d %H:%M} KST" for r in queued) or '없음'))
     if session == '일반':
+        publish_at = pick_publish_time(now, rows)
+        print(f"- **새 글 createdAt: `{publish_at.astimezone(dt.timezone.utc):%Y-%m-%dT%H:%M:00Z}`** ({publish_at:%m-%d %H:%M} KST 공개 예정, 그대로 frontmatter에 씀)")
         print('- 뉴스 칼럼 대체: ' + ('가능 (지난주 `news` 칼럼 없음, 영향이 오래 가는 뉴스만)' if news_ok else f"불가 (지난주 칼럼 {', '.join(r['slug'] for r in last_week_news)})"))
 
     if not args.no_setup:
@@ -144,7 +162,7 @@ def main() -> None:
         print(f'{i}. {s}')
 
     if args.json:
-        print(json.dumps({'session': session, 'weeklyCheck': weekly_check, 'newsAllowed': news_ok, 'thisWeek': [r['slug'] for r in this_week], 'now': now.isoformat()}, ensure_ascii=False))
+        print(json.dumps({'session': session, 'weeklyCheck': weekly_check, 'newsAllowed': news_ok, 'queued': [r['slug'] for r in queued], 'now': now.isoformat()}, ensure_ascii=False))
 
 
 if __name__ == '__main__':

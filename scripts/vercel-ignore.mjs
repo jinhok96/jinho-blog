@@ -5,9 +5,11 @@
  * - 비교 기준: 해당 프로젝트·브랜치의 마지막 성공 배포 커밋(VERCEL_GIT_PREVIOUS_SHA) → 현재 커밋
  * - Vercel 규칙: exit 0 = 빌드 건너뜀, exit 1 = 빌드 진행
  * - 판단할 수 없으면(첫 배포, 기준 커밋이 shallow clone에 없음, git 오류) 항상 빌드
+ * - 예약 공개 글(--scheduled 폴더): 변경이 없어도 createdAt이 기준 커밋 시각 뒤 ~ 지금 사이인 글이 있으면 빌드
+ *   (배포 훅의 같은 커밋 재배포가 '변경 없음'으로 취소되어 예약 글이 공개되지 않던 문제, 2026-12-06)
  *
- * 사용: apps/{app}/vercel.json → "ignoreCommand": "node ../../scripts/vercel-ignore.mjs [추가 감시 경로...]"
- * (추가 감시 경로는 저장소 루트 기준, 예: content/mdx)
+ * 사용: apps/{app}/vercel.json → "ignoreCommand": "node ../../scripts/vercel-ignore.mjs [추가 감시 경로...] [--scheduled 글 폴더]"
+ * (경로는 저장소 루트 기준, 예: content/mdx · --scheduled apps/ad-blog/content/posts)
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -79,10 +81,54 @@ function collectWatchPaths(packages, appDir, extraPaths) {
   return [...dirs, ...ROOT_WATCH_PATHS, ...extraPaths];
 }
 
+/**
+ * 인자 → 추가 감시 경로 + 예약 공개 글 폴더(--scheduled)
+ */
+function parseArgs(argv) {
+  const extraPaths = [];
+  const scheduledDirs = [];
+
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === '--scheduled' && argv[i + 1]) {
+      scheduledDirs.push(argv[++i]);
+      continue;
+    }
+    extraPaths.push(argv[i]);
+  }
+
+  return { extraPaths, scheduledDirs };
+}
+
+/**
+ * createdAt이 (sinceMs, nowMs]인 글 (draft 제외): 이전 빌드에 없었을 수 있는 예약 글
+ */
+function findDueScheduled(rootDir, scheduledDirs, sinceMs, nowMs) {
+  const due = [];
+
+  for (const dir of scheduledDirs) {
+    const absDir = path.join(rootDir, dir);
+    if (!existsSync(absDir)) continue;
+
+    for (const fileName of readdirSync(absDir)) {
+      if (!/\.mdx?$/.test(fileName)) continue;
+
+      const frontmatter = readFileSync(path.join(absDir, fileName), 'utf8').split(/^---\s*$/m)[1] ?? '';
+      if (/^draft:\s*true\s*$/m.test(frontmatter)) continue;
+
+      const match = frontmatter.match(/^createdAt:\s*['"]?([^'"\s]+)['"]?\s*$/m);
+      const createdAt = match ? Date.parse(match[1]) : NaN;
+      if (createdAt > sinceMs && createdAt <= nowMs) due.push(`${dir}/${fileName}`);
+    }
+  }
+
+  return due;
+}
+
 function main() {
   const rootDir = git(process.cwd(), ['rev-parse', '--show-toplevel']);
   const appDir = path.relative(rootDir, process.cwd()).split(path.sep).join('/');
-  const watchPaths = collectWatchPaths(readWorkspacePackages(rootDir), appDir, process.argv.slice(2));
+  const { extraPaths, scheduledDirs } = parseArgs(process.argv.slice(2));
+  const watchPaths = collectWatchPaths(readWorkspacePackages(rootDir), appDir, extraPaths);
 
   const base = process.env.VERCEL_GIT_PREVIOUS_SHA;
   const head = process.env.VERCEL_GIT_COMMIT_SHA || 'HEAD';
@@ -103,6 +149,15 @@ function main() {
 
   const changed = git(rootDir, ['diff', '--name-only', base, head, '--', ...watchPaths]);
   if (!changed) {
+    if (scheduledDirs.length > 0) {
+      const baseTime = Date.parse(git(rootDir, ['show', '-s', '--format=%cI', base]));
+      const due = findDueScheduled(rootDir, scheduledDirs, baseTime, Date.now());
+      if (due.length > 0) {
+        console.log(`[vercel-ignore] 기준 커밋 뒤 공개 시각이 지난 예약 글:\n${due.join('\n')}\n→ 빌드`);
+        return BUILD;
+      }
+    }
+
     console.log(`[vercel-ignore] ${base.slice(0, 7)}..${head.slice(0, 7)} 변경 없음 → 빌드 건너뜀`);
     return SKIP;
   }

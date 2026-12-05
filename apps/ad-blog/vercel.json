@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "ignoreCommand": "node ../../scripts/vercel-ignore.mjs",
+  "ignoreCommand": "node ../../scripts/vercel-ignore.mjs --scheduled apps/ad-blog/content/posts",
   "redirects": [
     {
       "source": "/posts/free-offline-text-to-speech",

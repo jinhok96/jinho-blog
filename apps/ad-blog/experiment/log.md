@@ -2,6 +2,115 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-06 · 주간 SEO 점검
+
+점검 시각: 2026-12-06 02:21 KST (일요일 02시 세션이 먼저 하는 점검. 2026-12-04 결정으로 일요일도 일반 세션이라 점검 뒤 새 글). 기준 `origin/main` 20d5b31. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(11-29 ~ 12-05) `main`에 머지된 글·코드 — 세션 109(콘텐츠 정리 7번·Siri·Gmail 광고 개정), 110(주제 통합, 39편 삭제), 111·112(블로그 강의 스킬 적용·글 22편 본문 개선·예약 공개 장치), 새 글 2편(`opt-out-of-ai-training` 12-04, `galaxy-ai-process-data-on-device` 12-05 예약), 대시보드 지표 커밋. 데이터: `weekly_checks.py`(6개 도구 모두 종료 코드 0, source_diff 606초) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검(curl: robots·sitemap·리디렉트·canonical·JSON-LD) + GitHub Actions·커밋 상태 API. searchfit-seo 스킬은 이번 세션에 없음 → README '주간 SEO 점검' 항목(저장소 `seo-audit` 기술·On-Page, `ai-seo` 인용 구조와 같은 내용)을 직접 확인. Skill 도구로 스킬을 불러오지는 않음.
+
+**문제 (심각도별)**
+
+- 치명
+  - **예약 글이 공개되지 않음**: `/posts/galaxy-ai-process-data-on-device`(`createdAt` 12-05 05:51 UTC)가 12시간 뒤(17:30 UTC)에도 **404**, sitemap 글 24편(저장소 공개 대상 25편). `scheduled-publish.yml` 실행 2회(12-04 15:03, 12-05 14:24 UTC)가 모두 "재배포 후에도 sitemap에 나타나지 않음"으로 실패. 원인: 배포 훅이 같은 커밋(20d5b31)을 다시 배포하면 Vercel Ignored Build Step(`scripts/vercel-ignore.mjs`)이 마지막 성공 배포 커밋과 비교해 '변경 없음'으로 빌드를 취소함 — 커밋 상태 `Vercel – ad-blog: Canceled by Ignored Build Step`(12-05 14:25:30Z, 훅 호출 1분 뒤). 12-04 새 글 `opt-out-of-ai-training`은 18:23 PR #404 머지 빌드 덕에 공개됐을 뿐 → **이번 세션에 고침**(아래 세션 기록)
+  - 함께 본 것: cron `17 * * * *`(매시)인데 지난 36시간 실제 예약 실행은 4회(15:03·22:32·04:24·14:24 UTC, 6~10시간 간격). GitHub가 예약 실행을 늦추거나 건너뜀 → 고친 뒤에도 공개가 `createdAt`보다 몇 시간 늦을 수 있음
+- 높음
+  - **색인 정체 계속**: 색인 6/25(24%), 이전 회차 뒤 새 크롤링 없음(가장 최근 12-04 10:01 UTC `/`). 허브 `turn-off-ai-features` Discovered → URL is unknown(응답 흔들림). sitemap은 12-03 21:28, rss는 12-05 14:59에 다시 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 보통
+  - **주간 검색 클릭**: 확정 주 … 2 → 2 → 4(11-23~29), 11-30~12-06(미확정) 클릭 3·노출 501. 28일 노출 1,540·클릭 11·평균 31.4위(지운 URL 노출이 아직 창에 남음)
+  - **낡은 상대 시점 문장**(stale_check 12문장 중 고칠 것 2): `/posts/gemini-gems-to-skills` Drive 파일 "in the coming weeks"(12-17 Gems 삭제 뒤 갱신 때 함께) · `/posts/ios-27-2-siri-ai-memory` "by the end of the year"(연말 뒤). 나머지 10문장은 날짜를 밝힌 사실
+  - **앱 새 판**(app_versions): Firefox 161.0.1(`turn-off-ai-in-chrome` 다른 브라우저 절 '160 and 161', 주 버전 같아 그대로) · NAPS2 8.6.1(`free-offline-ai-tools` 시험 판 8.5.1)
+  - **외부 링크**: 깨짐 0, 이동 4는 모두 로그인·쿠키 리디렉트(My Activity·My Ad Center·LinkedIn·Microsoft 계정) → 규칙대로 유지. 확인 불가 37(claude.ai·Meta·GitHub 등, 기존과 같음)
+  - **1차 출처 비교 오탐**(source_diff, 살아 있는 글 출처): 바뀜으로 잡힌 것 대부분이 12-04 사본(접힌 단락이 빠진 렌더링·curl 추출)과 오늘 렌더링(단락 펼침)의 차이. 표본 6개(Gemini in Docs 14206696·Connected Apps 13695044·Gmail 스마트 기능 15604322·Messages 14599070·Gemini in Chrome 16283624·전원 버튼 16938321) 모두 펼친 단계 문장이 더해진 것뿐 내용 개정 없음. OpenAI 사본(`opt-out-of-ai-training` −71·−35)은 Chromium이 Cloudflare 403이라 비교 불가 → 기준 사본을 펼친 렌더링으로 다시 저장하면 다음 점검 오탐이 줄어듦
+  - 같은 문장 반복(dup_check): 2편 이상 반복 4개(같은 메뉴 경로·소제목), 글별 겹침 최대 허브 6.1% — 문제 없음
+
+**통과한 항목**
+
+- robots.txt 200(`Allow: /` + sitemap 위치). sitemap `<loc>` **32 = 글 24 + 고정 페이지·홈·카테고리 8**(빠진 1편은 위 치명 문제), `lastmod` 최신 2026-12-04T14:00Z. RSS 20개
+- `vercel.json` 리디렉트 3개 모두 308 한 번에 대상 글. `http://` → 308 → `https://`, `www` → 308 → 루트
+- 지난 7일 글 라이브 HTML(`opt-out-of-ai-training`·`turn-off-ai-in-chrome`): 자기 참조 canonical, `index, follow`, h1 1개, BlogPosting·BreadcrumbList·FAQPage JSON-LD
+- `link_audit.py`: 문제 없음
+- AI 답변 인용(`ai-seo`): 새 글 2편 첫 문단이 답, 질문형 소제목의 첫 문장이 답, 비교 표 있음(서비스별 학습 스위치 표·Galaxy 스위치 표)
+- **검색엔진별 유입**(GA4 28일 11-07 ~ 12-05): Google 검색 11세션 · Bing 검색 0 → Bing이 Google의 절반 미만이라 다음 글 주 검색어도 기본(자동완성 3곳) 그대로. 가장 큰 유입은 `chatgpt.com`(AI 답변) 37세션, 직접 28
+
+**목표 지표 현재값** (`session_report.py`, 2026-11-07 ~ 12-05)
+
+| 지표 | 현재 (12-06) | 11-29 점검 | 비고 |
+| --- | --- | --- | --- |
+| 색인율 | 6/25 (24%) | 18/60 (30%) | 12-03 주제 통합으로 분모가 바뀜 |
+| 28일 노출 | 1,540 (클릭 11, CTR 0.7%, 평균 31.4위) | 1,088 (클릭 13) | 지운 URL 노출 포함 |
+| 허브가 있는 클러스터 | 2/2 | 5/5 | 클러스터 2개로 통합 |
+| 받는 링크 2개 미만 글 | 0편 | 0편 | |
+
+**다음 세션 할 일 (우선순위)**
+
+1. **예약 공개 확인**: 이 세션 PR 머지 빌드로 `galaxy-ai-process-data-on-device`가 공개되는지, 새 글 `chatgpt-reference-chat-history`(12-05 22:55 UTC)가 다음 `scheduled-publish` 실행에서 '배포 완료'로 빌드되는지(커밋 상태·sitemap) 확인. 예약 실행 간격이 계속 6~10시간이면 지연 대책 검토
+2. **색인된 글 → 미색인 글 링크 보강** 계속(`link_seen.py`로 Google이 본 판 확인) + V8 `--compare` 판정(12-06 이후 확정 데이터)
+3. **source_diff 기준 사본 다시 저장**(살아 있는 25편, 펼친 렌더링 `--save`) + 낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)
+
+**사용자가 할 일**
+
+- 없음 (색인 요청은 2026-11-05 결정대로 올리지 않음. AdSense 재신청 조건 미충족: 운영 56일·색인율 24%·주간 클릭 증가 1주)
+
+## 2026-12-06 · 세션 114 (정기 실행, 일반 세션): 주간 SEO 점검 + ChatGPT Reference chat history — 뜻, 끄면 지워지는 것, 안 보일 때 + 예약 글 공개 실패 수정
+
+일요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편, 일요일은 주간 SEO 점검 먼저). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션의 PR이 아니라 건드리지 않음.
+
+**예약 공개 장치 수정** (주간 점검 치명 문제)
+
+- 증상: `galaxy-ai-process-data-on-device`(`createdAt` 12-05 05:51 UTC)가 12시간 뒤에도 404. `scheduled-publish.yml` 2회 실패("재배포 후에도 sitemap에 나타나지 않음")
+- 원인: 배포 훅 = 같은 커밋 재배포 → `scripts/vercel-ignore.mjs`가 `VERCEL_GIT_PREVIOUS_SHA`..현재 커밋 diff가 비어 빌드 취소(커밋 20d5b31 상태 `Canceled by Ignored Build Step` 14:25:30Z). 세션 111이 예약 공개를 만들 때 dry run(대상 0건)만 해서 실제 재배포 경로를 못 봄
+- 수정: `vercel-ignore.mjs`에 `--scheduled {글 폴더}` — 변경이 없어도 `createdAt`이 기준 커밋 시각 뒤 ~ 지금 사이인 글(draft 제외)이 있으면 빌드. `apps/ad-blog/vercel.json` ignoreCommand에 `--scheduled apps/ad-blog/content/posts`. 로컬 모의 실행 4가지: 같은 커밋 + 공개 시각 지난 글 → 빌드(exit 1, galaxy 글 출력) / 옵션 없음 → 건너뜀(기존 동작) / web 앱(`content/mdx`) → 건너뜀 그대로 / 미래 글만 → 건너뜀. `.claude/monorepo.md` 배포 절에 한 줄
+- 이 PR 머지 빌드에서 galaxy 글은 `createdAt`이 지나 바로 공개되고, 새 글은 07:55 KST 뒤 첫 예약 실행의 훅 재배포가 이제 빌드됨. 단 GitHub 예약 실행이 6~10시간 간격으로만 돌아(지난 36시간 4회) 공개가 몇 시간 늦을 수 있음 → 다음 세션 확인
+
+**발행**: `chatgpt-reference-chat-history` — `How ChatGPT Reference Chat History Works` (`ai-settings` 상시 글, `createdAt` 2026-12-05T22:55Z = 12-06 07:55 KST 예약 공개)
+
+- 주 검색어 `chatgpt reference chat history`: 2026-12-05 자동완성 Google·Bing·YouTube 3곳, 하위 `meaning`·`missing`·`not available`·`not working`·`on or off`·`setting`·`turn off`·`chatgpt.business`(Google). Trends 0.0(롱테일). 승인 전 전문 정보 주제 기준(설정이 쓰는 데이터 — 지난 대화 vs 저장된 기억 vs 맞춤 지시, 끄면 지워지는 것·남는 것, 개인화와 학습·광고의 경계). 후보 비교: `turn off chatgpt memory`(3곳이지만 변형별로 흩어짐 → 다음 변형 후보로 backlog), `turn off ai overviews`(대형 매체 경쟁), `turn off galaxy ai`(어제 Galaxy 글 직후라 보류), Search Services History 학습 설정(자동완성 없음)
+- 1차 출처 11쪽 curl 사본(`tests/chatgpt-reference-chat-history/source-*.txt`): OpenAI 도움말 8쪽(Memory in ChatGPT·Temporary chat·Data controls·Projects·Chat and file retention·Ads·dot·Custom instructions, 모두 12-01~12-04 갱신), OpenAI 블로그 Memory(2025-04-10·06-03 갱신 문단), 릴리스 노트 발췌(2025-08 ~ 2026-10 memory 항목), OpenAI 커뮤니티 포럼 글 1개(보조, 'RCH 스위치가 사라짐' 사용자 보고)
+- 차별점: 두 가지 설정 화면(별도 스위치 vs Memory 하나 — Projects 도움말 'Enable memory' 문장으로 확인), 끄면 30일 안에 지워지는 것과 남는 것, saved memories와 삭제 관계, 안 보일 때 원인 5가지 + 포럼 보고, 임시 채팅·프로젝트 전용 메모리·잠긴 채팅·dot, 학습 스위치와 분리, **Free·Go 광고 선택에 메모리·최근 채팅이 쓰일 수 있음과 Ads controls 'Past chats and memory' 스위치**, 날짜별 변화
+- 검증 유형 **조사형**(ChatGPT 계정 없음, 본문에 밝힘). OpenAI 도움말·블로그·chatgpt.com은 Playwright Chromium에 Cloudflare 403('Just a moment...') → 캡처 대신 직접 만든 그래픽 4장(출처와 스위치·두 가지 설정 화면·끄면 바뀌는 것·날짜 타임라인, `charts.py`). 그래픽 첫 판의 '맞춤 지시도 Memory 스위치로 꺼짐'·'끄면 맞춤 지시는 그대로 쓰임'은 출처에 없는 추론이라 뺌
+- 역링크 3곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` 'AI history search' 절(비슷한 이름 구분 1문장), 허브 `turn-off-ai-features` 'What turning off AI doesn't do' 목록(ChatGPT 줄), `opt-out-of-ai-training` '4. Personalization' 줄. 새 글 → 허브·`opt-out-of-ai-training`·`turn-off-gemini-apps-activity`
+- 이미지: AI 대표 이미지(55.7분, 시드 2146897466 — 쌓인 빈 말풍선 더미 → 점선 → 새 말풍선, 귤색 토글, 하늘색 배경, 정면) + 본문 그래픽 4장. alt는 블로그 강의 규칙 `ChatGPT reference chat history image N: …`
+- 검증: `prepublish_check.py --build` PASS 63·WARN 4·**FAIL 0**(WARN: 예약 `createdAt`, 첫 빌드 SecurityFatalError 재시도 통과, 내부 링크 3개 — Explainer라 2개 이상 기준 충족, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: PASS 72·WARN 2·FAIL 0 — `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·FAQPage(질문 4개)·og 이미지(대표 그림에서 생성, MAD 0.68) → 원래 값으로 되돌림. `extlink_check.py --slug` 정상 11/11. 인용문 7개는 사본과 문자열 대조
+- 쓴 스킬: 없음 (Skill 도구 호출 없이 README 주간 점검 항목과 writing-guide 발행 전 체크리스트로 `seo-audit` On-Page·`ai-seo` 인용 구조 항목을 확인)
+
+**지표 (`daily_metrics.py` 회차 2026-12-05T17:15:58Z, 2026-11-07 ~ 2026-12-05, 이전 회차 2026-12-04T17:15:52Z 대비)**
+
+- 노출 1,447 → **1,540**, 클릭 12 → **11**, CTR 0.7%, 평균 순위 31.2 → **31.4** (글별 노출 상위 6: `turn-off-ai-in-chrome` 202·40.5위·클릭 3 / `free-offline-ai-tools` 194·29.8위·클릭 4 / `image-to-text-offline-free` 43·27.1위 / `transcribe-audio-offline-free` 26·46.4위·클릭 1 / `gemini-gems-to-skills` 12·7.5위 / `check-if-image-is-ai-generated` 10·38.6위. 지운 URL `microsoft-end-of-support-dates` 320·17.0위·클릭 2 / `jpg-to-pdf-free` 108·59.8위 / `merge-pdf-files-free` 96·58.9위 / `convert-publisher-file-to-pdf` 86·50.1위·클릭 1 / `iphone-duo-sold-out` 68·32.5위 / `windows-11-24h2-end-of-support` 58·59.4위 / `convert-heic-to-jpg-free` 40·14.2위 / `free-offline-text-to-speech` 32·13.6위 / `compress-image-to-100kb` 17·36.2위 / `iphone-handoff-verizon-cost` 14·19.9위 / `windows-10-esu-extended` 11·16.0위 / `microsoft-365-family-storage-2tb` 8·9.6위 / `apple-siri-settlement-claim` 5·8.0위 / `spotify-family-qr-code-verification` 5·45.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 · 11-30~12-06 3 (미확정, 노출 **501**)
+- sitemap 마지막 다운로드: `rss.xml` 12-03 21:28 → **12-05 14:59**, `sitemap.xml` 12-03 21:28 UTC
+- URL 검사: 색인 6/24 → **6/25**, Discovered 12 → **13** · URL is unknown 6 → 6, 미색인 19편 중 Google이 본 링크가 있는 글 18 → 18. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered → **URL is unknown**·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-06 KST):
+  - V8 `gemini-gems-to-skills` (지표 position, 배포 2026-11-05, 판단 시점 2026-12-03) `gsc_report.py --compare` 출력:
+
+    ## 개선 효과 판정: /posts/gemini-gems-to-skills (web, 지표 position)
+
+    - 변경일 2026-11-05, 전 2026-10-08 ~ 2026-11-04, 후 2026-11-06 ~ 2026-12-03 (각 28일, 확정 데이터)
+    - 판단 시점 전: 2026-12-06 이후 다시 실행
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 56일/92일(2027-01-11) · 색인율 24%(6/25, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4) → 미충족
+
+**해석**
+
+- 색인 6/25·Discovered 13·URL is unknown 6, 새 크롤링 없음 — 12-05 공개 예정이던 galaxy 글은 배포되지 않아 Google이 볼 수 없었음(12-04 `opt-out-of-ai-training`만 Discovered로 들어감). 주제 통합(12-03) 뒤 크롤링 수요 변화는 V11(12-31)까지 판단 보류
+- 이번 주(11-30~) 클릭 3·노출 501로 지난주(4·600)와 비슷. AdSense 재신청 조건 3개 모두 미충족(운영 56/92일, 색인율 24%, 클릭 증가 1주)
+- 성과 검증: V8은 12-06(UTC 날짜) 이후 확정 데이터가 필요해 아직 판단 시점 전 → 다음 세션. V11 12-31
+- GA4 28일 유입 1위가 `chatgpt.com`(AI 답변 37세션, Google 검색 11) — AI 답변 인용 구조(writing-guide 'AI 답변 인용')가 실제 유입 경로가 되고 있음. 글별 수치는 방문이 적어 판단하지 않음(README 결정사항 '체류 측정')
+
+**알게 된 것**
+
+- **Vercel 배포 훅은 Ignored Build Step을 거침**: 같은 커밋을 다시 배포하면 `VERCEL_GIT_PREVIOUS_SHA`가 같은 커밋이라 diff가 비고 빌드가 취소됨(커밋 상태 'Canceled by Ignored Build Step'). 빌드 시각에 따라 결과가 바뀌는 앱(예약 공개)은 ignore 스크립트가 시간 조건을 알아야 함 → `--scheduled`
+- **GitHub 예약 실행은 '매시'를 지키지 않음**: cron `17 * * * *`인데 36시간 동안 4회(6~10시간 간격). 예약 공개 시각 편차(07:00~22:59 KST)는 유지되지만 실제 공개는 그 뒤 첫 실행 때
+- **OpenAI 도움말·블로그·chatgpt.com은 Playwright Chromium에 Cloudflare 403**(curl은 200) → 사본은 `curl_text.py`, 그림은 직접 만든 그래픽으로. 옛 도움말 주소(8590148-memory-faq·8983136-what-is-memory·11146739-how-does-reference-saved-memories-work)는 모두 'Memory in ChatGPT'로 이동
+- OpenAI 도움말이 2026-12 초에 한꺼번에 개정됨(8쪽 모두 'Updated 2~4 days ago'): 'improved memory'·memory summary·dot·locked chats·Library/Space 같은 새 이름이 많음 → `opt-out-of-ai-training`의 OpenAI 사본(12-04)도 다음 점검에서 문장 대조
+- source_diff '바뀜'의 대부분은 12-04 사본이 접힌 단락을 빼고 저장된 탓(세션 112와 같은 현상) → 기준 사본을 펼친 렌더링으로 다시 저장해야 다음 주간 점검이 실제 개정만 보여 줌
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `galaxy-ai-process-data-on-device`·`chatgpt-reference-chat-history`가 sitemap에 있는지, `scheduled-publish` 실행이 성공했는지(커밋 상태 '배포 완료') 확인. 실패하면 Actions 로그와 Vercel 커밋 상태로 원인부터
+2. V8 `gemini-gems-to-skills` `--compare` 판정(12-06 UTC 이후 확정 데이터), 12-17 Gems 삭제 뒤 같은 글 갱신
+3. 다음 일반 세션 후보: `turn off chatgpt memory`(Memory 전체·메모리 요약 각도, 이 글과 겹치지 않게), `turn off galaxy ai`(기능별), AI Overviews 끄기
+4. 주간 점검 우선순위 3번: source_diff 기준 사본 다시 저장 + 낡은 문장 2개
+
 ## 2026-12-05 · 세션 113 (정기 실행, 일반 세션): Galaxy AI 'Process data only on device' — 기기 처리 vs 클라우드, 멈추는 기능, 스위치가 덮지 않는 것
 
 토요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR 없음.

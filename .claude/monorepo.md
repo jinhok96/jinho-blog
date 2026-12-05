@@ -63,6 +63,7 @@ pnpm --filter @jinho-blog/web dev
 - 영향 없는 커밋은 빌드 건너뜀: 앱별 `vercel.json`의 `ignoreCommand` → [scripts/vercel-ignore.mjs](scripts/vercel-ignore.mjs)
   - 감시 경로: 앱 폴더 + workspace 의존 패키지(`package.json`의 `workspace:*`, 재귀) + 루트 공통 파일(`package.json`, `pnpm-lock.yaml`, `pnpm-workspace.yaml`, `turbo.json`, 스크립트 자신) + `ignoreCommand` 인자
   - 비교 기준: 마지막 성공 배포 커밋(`VERCEL_GIT_PREVIOUS_SHA`), 판단 불가 시 항상 빌드
+  - 예약 공개 글: `--scheduled {글 폴더}`(ad-blog `apps/ad-blog/content/posts`)를 주면, 변경이 없어도 `createdAt`이 기준 커밋 시각 뒤 ~ 지금 사이인 글이 있으면 빌드 (배포 훅의 같은 커밋 재배포가 '변경 없음'으로 취소되던 문제, 2026-12-06)
 - 앱이 앱 폴더·workspace 패키지 밖 경로를 새로 읽으면 해당 앱 `vercel.json`의 `ignoreCommand` 인자에 추가 (예: web의 `content/mdx`) — 누락 시 그 경로만 바뀐 커밋이 배포되지 않음
 
 ---

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:15:52Z",
+ "updatedAt": "2026-12-05T17:15:58Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "check-if-image-is-ai-generated": {
@@ -31,9 +31,11 @@
    "firstCrawlAt": "2026-10-14T19:12:53Z",
    "firstImpressionAt": "2026-10-24",
    "discoveredAt": "2026-10-14T19:12:53Z",
+   "feedSeenAt": "2026-12-05T17:15:58Z",
    "sitemapSeenAt": "2026-11-07T09:49:23Z",
    "crawledAt": "2026-10-14T19:12:53Z"
   },
+  "galaxy-ai-process-data-on-device": {},
   "gemini-connected-apps": {
    "firstSeenLinkAt": "2026-11-30T00:30:39Z",
    "discoveredAt": "2026-11-20T17:16:46Z",
@@ -73,7 +75,12 @@
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
   "opt-out-of-ai-training": {
-   "firstSeenLinkAt": "2026-12-04T10:01:16Z"
+   "firstSeenLinkAt": "2026-12-04T10:01:16Z",
+   "discoveredAt": "2026-12-05T17:15:58Z",
+   "feedSeenAt": "2026-12-05T17:15:58Z",
+   "discoveredVia": [
+    "/rss.xml"
+   ]
   },
   "siri-history-on-iphone": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",

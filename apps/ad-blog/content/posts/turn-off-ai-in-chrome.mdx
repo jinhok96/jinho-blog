@@ -77,6 +77,8 @@ With this on, Chrome lets you search your history in everyday language, using pa
 
 The matching policy is `HistorySearchSettings`, set to 2.
 
+Despite the similar name, this isn't ChatGPT's **Reference chat history**, which reuses your past ChatGPT conversations in new answers. Our guide to [how ChatGPT Reference chat history works](/posts/chatgpt-reference-chat-history) covers that setting and what turning it off deletes.
+
 ## AI Mode and AI Overviews: Chrome or Google Search?
 
 **AI Mode in the address bar and New Tab page** is a Chrome feature, but Chrome's settings code, through Chrome 158, has no switch for it. The **Google Search AI Mode and connected apps** row on the AI innovations page is different: it manages which Google apps, like Google Drive, Search's AI Mode can read, not whether AI Mode appears in Chrome. The off switch is the `AIModeSettings` policy set to 1. The policy text also says this AI Mode integration needs Google as your default search engine, so switching to another search engine removes it too. `SearchContentSharingSettings` set to 1 stops Chrome from sharing page or file content with AI Mode and Lens.

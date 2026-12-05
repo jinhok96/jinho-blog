@@ -1,0 +1,401 @@
+# 가져온 시각: 2026-12-05T17:23:55Z
+# 원본: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+# 방법: curl + HTML 글자 추출
+# 발췌: 날짜 블록 중 memory·chat history·temporary chat·personaliz 문단만 (전체 원문 약 242436자)
+
+October 30, 2026
+
+Account switching is rolling out to the ChatGPT iOS and Android apps. You can stay signed in to up to 2 ChatGPT accounts at a time and switch between them without signing out. Each account keeps its own chats, memory, settings, and subscriptions.
+
+---
+
+October 28, 2026
+
+To get started, open your dot’s profile in ChatGPT and select Texting. Make sure iMessage is enabled on your iPhone or RCS is enabled on your Android phone. Texting your dot shares the same memory and plugins as your dot in the ChatGPT app, so context carries over. 
+
+---
+
+October 20, 2026
+
+Locked chats let you keep selected conversations in your account while hiding them from regular chat history, pinned chats, and search. Open them with your 4-digit account PIN or supported device authentication. Your retention and model-improvement settings stay unchanged.
+
+---
+
+September 29, 2026
+
+Pages follow Space’s availability and sharing settings. Sharing a Page does not give other people access to your private chats or memory; information added to the Page is visible to people who can view it.
+
+We’re making it easier to bring meeting context into ChatGPT so you can act on next steps faster. The Meetings plugin takes notes for you based on what’s said in the meeting and saves personalized summaries with action items in ChatGPT Space. You can keep them private or share them with your team, then ask ChatGPT to update a project plan or draft a follow-up.
+
+You can use your ChatGPT account to sign in to participating products without creating another password. The product receives your name, email address, and profile picture if you have one. Signing in does not share your ChatGPT conversations or memory; you approve any additional access separately.
+
+---
+
+September 21, 2026
+
+You can now track your credit score in ChatGPT. Securely connect your Experian® credit report and VantageScore® 3.0 credit score to get personalized insights into what’s affecting your score and how it relates to your finances and goals.
+
+Privacy Center is rolling out to signed-in ChatGPT Free, Go, Plus, and Pro users. It brings together information about chat privacy, memory, personalization, data use, connected apps, and account security, with links to the settings that manage them. Your privacy controls remain in ChatGPT Settings.
+
+---
+
+August 27, 2026
+
+More controls in temporary chat
+
+We’re rolling out new controls in temporary chat. You can now choose to personalize responses in a temporary chat with memory, plugins, and custom instructions from your regular chat settings. You can also choose to save a temporary chat.
+
+Personalized: When you create a temporary chat, you can choose to have personalized responses. Personalized temporary chats can use your memories, custom instructions, and plugins to tailor responses. They do not create new memories and remain out of your chat history unless you save them. Personalization can be set only when you start a temporary chat and cannot be changed after the conversation begins.
+
+Non-personalized: By default, temporary chats are not personalized. Non-personalized temporary chats do not use memory, custom instructions, or plugins, and they do not create new memories.
+
+Saving a temporary chat: When a conversation becomes useful for the future, you can add it to your chat history. Saving converts it into a regular chat, so it then follows your account-level personalization settings and model-improvement preferences. For example, if you have memory enabled and save a temporary chat, this will become part of your chat history and can be referenced to personalized future responses. 
+
+
+---
+
+August 20, 2026
+
+Use Computer History in more regions. Computer History is now available in the EEA, Switzerland, and the United Kingdom for Pro users in the ChatGPT desktop app on macOS. It is off by default and requires Memories. Learn more about Computer History.
+
+---
+
+August 14, 2026
+
+We’ve made it easier to study with interactive quizzes, manage project memory, and move between typing, dictation, and desktop work.
+
+Learning, Projects, and personalized suggestions
+
+Change an existing project’s memory setting. For eligible unshared projects, switch between default and project-only memory without starting a new project. Shared projects remain project-only.
+
+Edit memory settings for existing projects
+
+You can now change a project’s memory setting after you create it. Open the project, select the three-dot menu, choose Project settings, and select Default memory or Project-only memory under Memory.
+
+With project-only memory, ChatGPT can use conversations from the same project for context, but it won’t reference memories or conversations from outside the project. Information from the project is also kept out of memory used in chats outside the project.Changes may take a few hours to take effect.
+
+This update is available on all ChatGPT plans. Shared projects continue to use project-only memory and cannot be switched to default memory. ChatGPT Work is not available in projects using project-only memory.
+
+---
+
+July 8, 2026
+
+GPT-Live-1 works inside a ChatGPT chat, with spoken responses appearing alongside streamed text. It can use web search and memory, show visual results through supported widgets, and work with text and images in the same conversation.
+
+---
+
+June 12, 2026
+
+Additional controls for memory summary
+
+You can now delete the memories shown on your memory summary page and turn memory off by selecting “Delete and turn off memory” from the three-dot menu. This does not delete your past chats. If you turn memory back on later, ChatGPT may create new memories from chats that remain in your chat history. This control is available to all ChatGPT users on the web and rolling out on mobile soon.
+
+To make changes to your memory summary, you can:
+
+Type what you want changed into the text box at the bottom of the memory summary, and it will update accordingly.
+
+Highlight any text in the memory summary to make a specific correction.
+
+If you don’t want information from a chat to be used to personalize responses, you can turn off memory or use Temporary Chat. Temporary Chats don’t use existing memories or create new memories.
+
+Memory updates, including memory summary, are still rolling out across ChatGPT plans and countries. You’ll be notified in ChatGPT when memory updates are available to you.
+
+
+---
+
+June 4, 2026
+
+Memory that stays more up to date
+
+We’ve upgraded memory so ChatGPT can better keep your context up to date, helping responses stay more relevant. This makes memory more useful by reducing stale or contradictory saved memories and helps ChatGPT better understand your preferences, goals, and ongoing work. You can review the memories that ChatGPT may use to personalize responses through sources or in your memory summary.
+
+Memories are now updated automatically, with ChatGPT keeping track of the details it determines are most important so it can continue building on the context you’ve already shared. If you prefer to revert to the legacy saved memories system, go to Settings > Memory > Saved memories.
+
+This update is rolling out to Plus and Pro users in the US today. To access it on iOS or Android, update your ChatGPT app to the latest version. We’ll expand to Free and Go plans and additional countries over the next few weeks. Users will receive an in-product notice when the update becomes available to them. For Plus and Pro users, ChatGPT can also remember more useful context, with twice as much memory capacity.
+
+---
+
+May 14, 2026
+
+Files remain in your Library until you delete them. Files uploaded in Temporary Chat aren’t saved to Library.
+
+---
+
+May 5, 2026
+
+Memory sources and more personalized responses in ChatGPT
+
+Starting today, we’re rolling out memory improvements to ChatGPT Plus and Pro users that make responses more personalized, useful, and continuous over time. ChatGPT can now better pull in relevant context from your past chats, saved memories, and, where available, files and connected Gmail app to offer more tailored ideas, recommendations, and next steps. It is also faster at searching past conversations to find the right context, so you don’t have to repeat yourself as often.
+
+We’re also introducing memory sources across all ChatGPT consumer plans, so you can see what information helped personalize a response and make edits if something is no longer relevant. Tap the Sources icon below the response to view relevant saved memories, past chats, and custom instructions. Plus and Pro users may also see files in their library and referenced emails from a connected Gmail account. If something is outdated or no longer relevant, you can correct it, delete it, or mark it as not relevant. Memory sources may not show every factor that shaped a response, and we’ll keep improving this view to make it more comprehensive over time. Memory sources are rolling out on the web and coming to mobile soon.
+
+These updates are designed to make personalization more useful while keeping you in control. Memory sources are only shown within your account experience, and if you share a chat, those sources are not shown in the shared chat. You can delete chats, use temporary chats that do not use or update memory or appear in history, turn off memory, disconnect apps anytime, and manage whether your content is used to help improve our models.
+
+---
+
+April 22, 2026
+
+When your question doesn’t require a personalized response and ChatGPT has a high-confidence answer ready, it can now respond faster while still providing a useful, in-depth answer. Fast answers do not reference your past chats or memory. 
+
+Fast answers are available globally on web, iOS, and Android for logged in and logged out users across plans. If you prefer ChatGPT to always generate personalized answers, you can turn Fast answers off anytime in Personalization settings.
+
+---
+
+March 26, 2026
+
+ChatGPT deletes precise location data after it’s used to provide a more relevant response. If ChatGPT’s response includes information related to your specific location, such as the names of nearby restaurants or maps, that information becomes part of your conversation like any other response and will remain in your chat history unless you delete the conversation.
+
+---
+
+March 23, 2026
+
+Files remain in your Library until you delete them. Files uploaded in Temporary Chat are not saved to your Library.
+
+---
+
+February 9, 2026
+
+Ads are shown using information that stays within ChatGPT and is not shared with advertisers. This includes what you’re discussing, how you interact with ads (such as ads you hide or engage with), and your past chats and memories, if you have ads personalization enabled. You’re in control of this experience: you can dismiss ads, share feedback, learn how and why you’re being shown an ad, delete your ad data with one tap, and manage ad personalization at any time.
+
+---
+
+January 15, 2026
+
+Improved memory for finding details from past chats (Plus & Pro)
+
+When reference chat history is enabled, ChatGPT can now more reliably find specific details from your past chats when you ask. Any past chat used to answer your question now appears as a source so you can open and review the original context.
+
+This memory improvement is now available for Plus and Pro users globally.
+
+
+---
+
+January 7, 2026
+
+We’re starting to roll out Health, a dedicated space in ChatGPT for health and wellness conversations. You can securely connect medical records, Apple Health and supported wellness apps so answers can be grounded in your own data. Health is designed to help you navigate medical care, not replace it. Health conversations, memory, and files are kept separate from the rest of ChatGPT and are not used to train our foundation models.
+
+---
+
+December 22, 2025
+
+Today we’re rolling out Your Year with ChatGPT, an optional, personalized end-of-year experience that reflects on how you interacted with ChatGPT in 2025. It highlights high-level themes from your conversations and includes summary statistics about your usage over the year.
+
+To see Your Year with ChatGPT, Memory and Reference Chat History must be turned on, and you must meet a minimum activity threshold. If you have very limited activity, you’ll only see basic chat statistics.
+
+---
+
+November 24, 2025
+
+Shopping research is a new interactive experience that helps you find the right products without doing all the research yourself. Describe what you need—like a quiet cordless vacuum for a small apartment, a gift for a four‑year‑old who loves art, or a way to choose between three bikes—and ChatGPT will ask clarifying questions, research deeply across the internet, review quality sources, and build on ChatGPT’s understanding of you from past conversations and memory to return a personalized buyer’s guide with options, tradeoffs, and links to buy.
+
+---
+
+October 30, 2025
+
+Longer memory for more personalized responses
+
+---
+
+October 29, 2025
+
+With Pulse, ChatGPT can do asynchronous research on your behalf once a day based on your past chats, memory, and feedback to help you get things done. The research is delivered to you proactively the next day as a series of visual summaries that you can scan at a glance, expand for more detail, save for later, or ask follow up questions.
+
+
+---
+
+October 28, 2025
+
+Longer memory for more personalized responses
+
+---
+
+October 15, 2025
+
+ChatGPT can now automatically manage saved memories so it’s even better at remembering what’s important to you.
+
+ChatGPT now manages saved memories automatically by keeping the most relevant details prioritized and moving less important ones to the background. This helps prevent saved memories from reaching capacity and helps avoid “memory full” state in your ChatGPT account.
+
+To decide which memories stay top of mind, ChatGPT considers factors such as how recent a detail is and how often you talk about a topic. You can now also search your saved memories more easily and sort them by newest or oldest.
+
+You’re always in control: you can turn off automatic memory management at any time, and you can see which memories are currently top of mind and choose to prioritize or deprioritize any specific memory yourself in settings. You can also view and restore prior versions of saved memories.
+
+These updates are designed to make saved memory feel seamless, reliable, and easy to manage. We’re beginning to roll this out to Plus and Pro users globally on the web.
+
+
+---
+
+October 14, 2025
+
+Longer memory for more personalized responses
+
+---
+
+October 8, 2025
+
+Longer memory for more personalized responses
+
+---
+
+September 29, 2025
+
+Turn off memory, so ChatGPT won’t save and use memories when responding.
+
+---
+
+September 25, 2025
+
+We’re launching an early preview of ChatGPT pulse for Pro users on iOS and Android. This is a new experience where ChatGPT can now proactively deliver personalized, focused updates for you once a day. These updates are based on asynchronous research ChatGPT can do on your behalf overnight, synthesizing information from your memory, chat history, and direct feedback to learn what’s most relevant to you.
+
+It requires saved memory and chat history to be turned on, and you can switch pulse off anytime in settings. See ChatGPT Pulse.
+
+
+---
+
+September 22, 2025
+
+Longer memory for more personalized responses
+
+---
+
+September 15, 2025
+
+Personalization settings are now in Settings
+
+Personalization no longer opens in a separate modal. You can manage personalization, choose a ChatGPT personality, add custom instructions, and update Memory directly in Settings → Personalization.
+
+---
+
+August 22, 2025
+
+Project-only memory
+
+An improvement to projects is now available. When creating a project, users have the option to enable project-only memory.
+
+With project-only memory enabled, ChatGPT can use other conversations in that project for additional context, and won’t use your saved memories from outside the project to shape responses. Additionally, it won’t carry anything from the project into future chats outside of the project.
+
+Personal Memory must be enabled to utilize this feature.
+
+Settings -> Personalization -> Memory
+
+Learn more about memory in projects.
+
+
+---
+
+August 18, 2025
+
+Longer memory for more personalized responses
+
+---
+
+July 29, 2025
+
+Personalize responses based on your past chats if memory is on, using examples and tips tailored to you.
+
+---
+
+June 12, 2025
+
+Improvements to memory to reference past chats in a project*
+
+*Memory improvements are available for Plus and Pro users.
+
+
+---
+
+June 10, 2025
+
+Like o1-pro, o3-pro is a version of our most intelligent model, o3, designed to think longer and provide the most reliable responses. Since the launch of o1-pro, users have favored this model for domains such as math, science, and coding—areas where o3-pro continues to excel, as shown in academic evaluations. Like o3, o3-pro has access to tools that make ChatGPT useful—it can search the web, analyze files, reason about visual inputs, use Python, personalize responses using memory, and more. Because o3-pro has access to tools, responses typically take longer than o1-pro to complete. We recommend using it for challenging questions where reliability matters more than speed, and waiting a few minutes is worth the tradeoff.
+
+At the moment, temporary chats are disabled for o3-pro as we resolve a technical issue.
+
+---
+
+June 3, 2025
+
+Memory is now more comprehensive for Free users
+
+Memory improvements are starting to roll out to Free users. In addition to the saved memories that were there before, ChatGPT now references your recent conversations to deliver responses that feel more relevant and tailored to you.
+
+Free users in EEA (EU + UK), Switzerland, Norway, Iceland, or Liechtenstein will see a prompt to enable this setting or can visit Settings > Personalization > Memory > Reference chat history to enable.
+
+Outside the European regions listed above, all Free users that have memory enabled will receive the upgrade automatically.
+
+You can turn off memory anytime in settings. Learn more in our Memory FAQ.
+
+
+---
+
+May 8, 2025
+
+Enhanced Memory in ChatGPT (including EU) on Plus/Pro
+
+Enhanced memory rolling out to all Plus and Pro users (including the EU). The new memory features are available in the EEA (EU + UK), Switzerland, Norway, Iceland, or Liechtenstein. These features are OFF by default and must be enabled in  Settings > Personalization > Reference  Chat  History.
+
+• Saved  memories and Chat history are offered only to Plus and Pro accounts.
+
+• Free‑tier users have access to Saved  memories only.
+
+• Outside the European regions listed above, all Plus and Pro accounts that have memory enabled will receive the upgrade automatically.
+
+• If you previously opted out of memory, ChatGPT will not reference past conversations unless you opt back in.
+
+See Memory FAQ.
+
+
+---
+
+April 25, 2025
+
+We’re making additional improvements to GPT-4o, optimizing when it saves memories and enhancing problem-solving capabilities for STEM. We’ve also made subtle changes to the way it responds, making it more proactive and better at guiding conversations toward productive outcomes. We think these updates help GPT-4o feel more intuitive and effective across a variety of tasks–we hope you agree!
+
+
+---
+
+April 16, 2025
+
+Memory with Search
+
+ChatGPT can also use memories to inform search queries when ChatGPT searches the web using third-party search providers. Learn more about search.
+
+
+---
+
+March 18, 2025
+
+4⁠. New UI for Temporary Chats: We’ve made accessing and viewing these private conversations more clear.
+
+2⁠. More clear and private Incognito keyboard for Temporary Chats.
+
+---
+
+May 13, 2024
+
+Memory is now available to Plus users
+
+Memory is now available to all ChatGPT Plus users, except in Europe Korea where we will be rolling it out soon. Using Memory is easy: just start a new chat and tell ChatGPT anything you’d like it to remember.
+
+Memory can be turned on or off in settings. Team, Enterprise, and GPTs to come.
+
+Memory and new controls for ChatGPT
+
+We’re testing memory with ChatGPT. Remembering things you discuss across all chats saves you from having to repeat information and makes future conversations more helpful.
+
+You're in control of ChatGPT's memory. You can explicitly tell it to remember something, ask it what it remembers, and tell it to forget conversationally or through settings. You can also turn it off entirely.
+
+You can read more about memory and controls here.
+
+---
+
+May 24, 2023
+
+Disable chat history on iOS
+
+You can now disable your chat history on iOS. Conversations started on your device when chat history is disabled won’t be used to improve our models, won’t appear in your history on your other devices, and will only be stored for 30 days. Similar to the functionality on the web, this setting does not sync across browsers or devices. Learn more.
+
+
+---
+
+May 3, 2023
+
+You can now turn off chat history and export your data from the ChatGPT settings. Conversations that are started when chat history is disabled won’t be used to train and improve our models, and won’t appear in the history sidebar.

@@ -1,0 +1,103 @@
+# 가져온 시각: 2026-12-05T17:29:54Z
+# 원본: https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions
+# 방법: curl + HTML 글자 추출
+
+ChatGPT Custom Instructions | OpenAI Help Center
+
+OpenAI Support
+
+All Collections
+
+ChatGPT
+
+ChatGPT Custom Instructions
+
+ChatGPT Custom Instructions
+
+Learn about custom instructions in ChatGPT.
+
+Updated: 19 hours ago
+
+General information
+
+Custom instructions allow you to share anything you'd like ChatGPT to consider in its response. Your custom instructions are applied immediately to all chats.
+
+Custom instructions are available on all plans on Web, Desktop, iOS, and Android.
+
+How your data is used
+
+You can edit or delete custom instructions at any time for future conversations.
+
+Your instructions won’t be shared with shared link viewers.
+
+If you use third party plug-ins, then the model may provide plug-in developers with relevant information from your instructions. Only use plug-ins that you trust, and don’t share any information you don’t want to give to third party plug-in developers.
+
+Important: Information from your use of custom instructions will also be used to improve model performance – like teaching the model how to adapt its responses to your instructions without overdoing it.
+
+Learn more about how we use your data and how you can opt out of your content being used to improve model performance.
+
+Enable custom instructions
+
+Updates to custom instructions settings are applied immediately across all chats (including existing conversations).
+
+iOS and Android
+
+In your Settings, select Customize ChatGPT.
+
+Please make sure that Enable customization is toggled ON.
+
+Enter your instructions in the Custom Instructions field.
+
+Web and Desktop
+
+In your Settings, select Personalization.
+
+Under Custom instructions, select ChatGPT. If prompted, select Enable custom instructions.
+
+Enter your text in ChatGPT instructions, then select Save.
+
+Disable custom instructions
+
+iOS and Android
+
+In your Settings, select Customize ChatGPT.
+
+Toggle Enable customization OFF.
+
+[Optional] Delete your instructions from the relevant fields.
+
+Web and Desktop
+
+In your Settings, select Personalization.
+
+If you see an Enable customization switch, turn it off to keep your instructions without applying them.
+
+Otherwise, select Custom instructions > ChatGPT. Copy any text you want to keep, clear the ChatGPT instructions field, then select Save. This deletes your saved ChatGPT instructions.
+
+Frequently asked questions
+
+What is the benefit of using custom instructions?
+
+This feature allows customization of ChatGPT's responses based on your preferences, and can be modified or removed anytime for future conversations.
+
+Is there a character limit for custom instructions?
+
+Free and Go users can save up to 1,500 characters in custom instructions. Plus, Pro, Enterprise, Business, and Education users can save up to 5,000 characters.
+
+Are custom instructions included in my ChatGPT data export?
+
+Yes.
+
+Are my custom instructions data deleted when I delete my OpenAI account?
+
+When you delete your OpenAI account, custom instructions that are tied to your account will also be deleted within 30 days as part of that process. If you haven't opted out of having your content used to improve our services, then we may have chat records that are de-identified and disassociated from your account.
+
+If I update or remove my custom instructions, will previous versions of my instructions continue to appear in my chat history?
+
+Yes, updates to your instructions are reflected only in future conversations. To remove custom instructions from previous conversations, you can clear those conversations from your chat history. Learn more about clearing conversations in this Help Center article.
+
+Chat Completions API system message vs Custom Instructions in UI
+
+There will be no API for custom instructions, as the Chat Completions API system messages should be used for a similar effect. Learn more.
+
+

@@ -11,7 +11,7 @@
 
 | ID | 클러스터 | 우선순위 | 허브 | 상시 글 | 뉴스 칼럼 |
 | --- | --- | --- | --- | --- | --- |
-| `ai-settings` | AI 기능 설정·개인정보 (끄기·옵트아웃·AI 이미지 판별) | 1 | `turn-off-ai-features` | `turn-off-ai-in-chrome` `check-if-image-is-ai-generated` `gemini-gems-to-skills` `turn-off-gemini-in-gmail` `turn-off-copilot-in-word` `turn-off-apple-intelligence-iphone` `turn-off-ai-in-windows-11` `turn-off-meta-ai-instagram` `turn-off-gemini-apps-activity` `opt-out-of-ai-training` `siri-history-on-iphone` `turn-off-ai-in-firefox` `chrome-autofill-settings` `turn-off-copilot-in-edge` `duckduckgo-no-ai` `turn-off-ai-in-brave` `turn-off-gemini-on-android-phone` `google-gmail-photos-ads` `galaxy-ai-process-data-on-device` | `gemini-connected-apps` `ios-27-2-siri-ai-memory` |
+| `ai-settings` | AI 기능 설정·개인정보 (끄기·옵트아웃·AI 이미지 판별) | 1 | `turn-off-ai-features` | `turn-off-ai-in-chrome` `check-if-image-is-ai-generated` `gemini-gems-to-skills` `turn-off-gemini-in-gmail` `turn-off-copilot-in-word` `turn-off-apple-intelligence-iphone` `turn-off-ai-in-windows-11` `turn-off-meta-ai-instagram` `turn-off-gemini-apps-activity` `opt-out-of-ai-training` `siri-history-on-iphone` `turn-off-ai-in-firefox` `chrome-autofill-settings` `turn-off-copilot-in-edge` `duckduckgo-no-ai` `turn-off-ai-in-brave` `turn-off-gemini-on-android-phone` `google-gmail-photos-ads` `galaxy-ai-process-data-on-device` `chatgpt-reference-chat-history` | `gemini-connected-apps` `ios-27-2-siri-ai-memory` |
 | `offline-ai` | 무료 오프라인 AI 도구 | 2 | `free-offline-ai-tools` | `transcribe-audio-offline-free` `image-to-text-offline-free` | - |
 
 ## 주제 통합 (2026-12-03)

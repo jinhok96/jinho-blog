@@ -1,0 +1,55 @@
+# 가져온 시각: 2026-12-06T17:30:48Z
+# 원본: https://helpx.adobe.com/acrobat/mobile/acrobat-ai/turn-off.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Turn off generative AI features
+
+ Last updated on 
+
+ May 12, 2026
+
+Learn how to turn off generative AI features in Acrobat on mobile.
+
+You can easily hide the generative AI features in Acrobat on mobile, including AI Assistant, Generative summary, and Generate podcasts, and return to a traditional PDF experience.
+
+ [이미지: Adobe Acrobat deeplink]
+
+ [이미지: Adobe Acrobat deeplink]
+
+Use Acrobat on mobile
+
+Work with PDFs faster using AI, insights, and essential tools anywhere.
+
+ Open the app
+
+ Open the app
+
+ [이미지: Android]
+ Android
+
+ [이미지: iOS]
+ iOS
+
+Open Acrobat on Android and select the profile icon from the top-right corner. 
+
+ Select Preferences.
+
+ Turn off the Enable generative AI features in Acrobat toggle.
+
+Open Acrobat on iOS and select the profile icon from the top-right corner. 
+
+ Select Preferences.
+
+ Turn off the Enable generative AI features in Acrobat toggle.
+
+ [이미지: Adobe Acrobat logo]
+
+ [이미지: Adobe Acrobat logo]
+
+Try Acrobat on mobile
+
+Share smarter with PDF Spaces, edit what matters, and speed up understanding with AI.
+
+ Open the mobile app
+
+ Open the mobile app

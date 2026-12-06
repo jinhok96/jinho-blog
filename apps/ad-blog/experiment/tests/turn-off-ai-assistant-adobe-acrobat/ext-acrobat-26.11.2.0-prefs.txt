@@ -1,0 +1,90 @@
+# 가져온 시각: 2026-12-06T17:35:17Z
+# 받은 곳: Chrome Web Store 업데이트 서버(clients2.google.com/service/update2/crx, id efaidnbmnnnibpcajpcglclefindmkaj) → EFAIDNBMNNNIBPCAJPCGLCLEFINDMKAJ_26_11_2_0.crx, SHA-256 11161fb0431502c8dee12150e2ca145e285d224bfe733fb7d2b70a9cbbeaa441
+
+# 확장: __MSG_web2pdfExtnName__ 26.11.2.0 (manifest v3), 설정 구성 metadata.lastUpdated 2025-11-25
+# 형식: 탭 > 절 > 항목 | 화면 이름 | 저장 키 | 기본값 | 보이는 조건(함수 이름)
+
+TAB Connected apps
+ SECTION acrobat-integrations-section
+    - checkbox-group | Show Acrobat options in other websites | show-acrobat-shortcuts-master-switch | True | or
+        설명: Integrate Acrobat with websites, including Gmail and Google Drive, for easy access to PDF tools.
+      - checkbox | Canvas | acrobat-touch-point-in-canvas | True | showCanvasStudyToolsPreference
+      - checkbox | ChatGPT | acrobat-touch-point-in-chatgpt | True | isAnyFloodgateFlagEnabledForLocale
+      - checkbox | Embedded PDFs | acrobat-touch-point-in-embedded-pdf | True | and
+      - checkbox | Gemini | acrobat-touch-point-in-gemini | True | isAnyFloodgateFlagEnabledForLocale
+      - checkbox | Gmail | acrobat-touch-point-in-gmail | True | and
+      - checkbox | Google Docs | acrobat-touch-point-in-google-docs | True | and
+      - checkbox | Google Drive | acrobat-touch-point-in-gdrive | True | and
+      - checkbox | Google Sheets | acrobat-touch-point-in-google-sheets | True | and
+      - checkbox | Google Slides | acrobat-touch-point-in-google-slides | True | and
+      - checkbox | LinkedIn | acrobat-touch-point-in-linkedin | True | or
+      - checkbox | Microsoft Outlook | acrobat-touch-point-in-outlook | True | checkIsOutlookTouchPointFeatureEnabled
+      - checkbox | Microsoft Word | acrobat-touch-point-in-msword | True | isAnyFloodgateFlagEnabledForLocale
+      - checkbox | Wikipedia | acrobat-touch-point-in-wikipedia | True | isAnyFloodgateFlagEnabledForLocale
+ SECTION google-search-section
+    - checkbox | Show Acrobat tools with Google search results | always-show-pdftools | True | and
+        설명: Allow Acrobat to recommend PDF tools to use in your browser based on your searches, which will not be sent to Adobe.
+ SECTION adobe-express-section
+    - checkbox | Enable Adobe Express in Acrobat | express-touch-points | True | checkShowExpressTouchpointsPreference
+        설명: Edit images with Adobe Express from the Adobe Acrobat extension.
+ SECTION adobe-scan-section
+    - checkbox | None | scanEnabled | True | 
+ SECTION adobe-scan-hidden-sites-section
+    - taglist | None | magicScanHiddenSites | [] | 
+ SECTION fab-webpages-section
+    - image | None | None | None | 
+    - checkbox | Keep Acrobat visible in your browser | enableGenAIFab | False | 
+        설명: Access PDF tools and AI Assistant from the edge of your browser window.
+    - taglist | Websites where Acrobat is disabled | hideFabDomainList | [] | 
+ SECTION whatsapp-shortcut-section
+    - checkbox | Show "Send to WhatsApp" shortcut | waShortcutEnabled | False | 
+ SECTION share-text-to-whatsapp-section
+    - checkbox | Disable "Share text to WhatsApp" option | disableShareTextToWhatsApp | False | 
+        설명: When turned on, the PDF viewer will stop showing the option to share selected text to WhatsApp.
+TAB Generative AI
+ SECTION genai-features-section
+    - checkbox | Turn on generative AI features in Acrobat | egaf | True | and
+        설명: Allow your files to be processed in the cloud to use generative AI features. Note: Turning this feature off disables generative AI features by preventing your files from being processed in the cloud; you can turn it back on anytime.
+ SECTION web-pages-section-cohort
+    - banner | AI Assistant for webpages | None | None | 
+    - checkbox-group | Turn on generative AI in your browser | enableGenAIWebpages | True | 
+        설명: Access AI Assistant on any webpage for summaries and insights. Turn this off to remove this access.
+      - checkbox | Show AI options in the AI Assistant panel | enableGenAIFabPills | True | 
+      - checkbox | Always display suggested prompts while browsing webpages. | enableGenAIContextualPromptPreference | True | and
+ SECTION fab-section
+    - banner | AI Assistant for webpages | None | None | and
+    - image | None | None | None | and
+    - checkbox | Show AI Assistant button | enableGenAIFab | False | and
+        설명: Always display the AI Assistant button at the edge of your browser window.
+ SECTION fab-domain-list-section
+    - taglist | Websites where AI Assistant is disabled | hideFabDomainList | [] | and
+ SECTION contextual-prompt-section
+    - checkbox | AI Suggestions | enableGenAIContextualPromptPreference | True | 
+        설명: Always display suggested prompts while browsing webpages.
+TAB Privacy
+ SECTION analytics-section
+    - checkbox | Send usage data | logAnalytics | True | or
+        설명: Send Adobe information about how you use the Acrobat extension to improve product features. 
+    - checkbox | Send usage data | logAnalytics | False | and
+        설명: None of your usage data is being shared.
+
+# 영어 화면 문구 (_locales/en/messages.json)
+enableGenAIFeaturesTitle = Enable Generative AI features in Acrobat
+enableGenAIFeaturesDescription = Your file will be processed in the cloud to deliver a generative AI capability when you use a generative AI feature. Turning off this feature prevents your file from being processed and disables generative AI. You can reactivate it anytime.
+preferenceTurnOnGenAIWebpagesTitle = Turn on generative AI in your browser
+preferenceTurnOnGenAIWebpagesDescription = Access AI Assistant on any webpage for summaries and insights. Turn this off to remove this access.
+preferenceShowGenAIFabPillsTitle = Show AI options in the AI Assistant panel
+preferenceShowContextualPromptTitle = AI Suggestions
+preferenceShowContextualPromptDescription = Always display suggested prompts while browsing webpages.
+genAIFabPreferenceTitle = Al Assistant button
+genAIFabPreferenceDescription = Always display Al Assistant button at the edge of your browser window.
+hideFabForDomain = Disable for this site
+neverDisplayFab = Never display
+domainPreferenceTitle = Websites where AI Assistant FAB is hidden
+askAIAssistantContextMenu = Ask AI Assistant about webpage
+summarizeWebpageContextMenu = Summarize webpage with AI
+askAIAssistantSelectedContent = Ask AI Assistant
+summarizeWebpageSelectedContent = Summarize this
+bypassGenAIWebpageEligibilityDescription = When enabled, GenAI features will be available on all webpages regardless of eligibility checks. This setting is only available for Adobe internal users.
+
+# 관리자 정책 schema.json DisableGenAI = {"title": "Disable GenAI features", "description": "To disable GenAI features, set DisableGenAI to true", "type": "string"}

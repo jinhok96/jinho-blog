@@ -1,0 +1,33 @@
+# 가져온 시각: 2026-12-06T17:29:21Z
+# 원본: https://helpx.adobe.com/acrobat/desktop/get-started/preferences-and-settings/switch-new-acrobat.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Turn the new Acrobat on or off
+
+ Last updated on 
+
+ Sep 23, 2025
+
+ Learn how to turn the new Acrobat experience on or off. 
+
+The new Adobe Acrobat experience offers improved tool discovery and simplified PDF tasks. It is designed to enhance productivity and ease of use. You can switch between the new and classic interfaces based on your workflow preferences.
+
+Switch to new Acrobat experience 
+
+Select View > Enable new Acrobat.
+
+In the Restart Acrobat dialog box, select Restart to launch the new experience.
+
+Revert to the classic Acrobat experience
+
+To return to your previous experience:
+
+Windows: Select Menu > Disable new Acrobat
+
+macOS: Select View > Disable new Acrobat
+
+In the Restart Acrobat dialog box, select Restart to launch the previous experience.
+
+ [이미지: Adobe Acrobat logo]
+
+ [이미지: Adobe Acrobat logo]

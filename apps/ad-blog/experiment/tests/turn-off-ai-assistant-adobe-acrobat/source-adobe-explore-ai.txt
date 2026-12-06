@@ -1,0 +1,59 @@
+# 가져온 시각: 2026-12-06T17:27:43Z
+# 원본: https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/get-started-with-generative-ai/explore-acrobat-ai.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Explore generative AI in Acrobat 
+
+ Last updated on 
+
+ Oct 22, 2026
+
+ [이미지: Adobe Acrobat deeplink]
+
+ [이미지: Adobe Acrobat deeplink]
+
+Try it in the app
+
+Use Acrobat AI Assistant to ask questions and get clear answers from your documents.
+
+ Open Acrobat
+
+ Open Acrobat
+
+Learn how to get started with generative AI in Acrobat and use it to understand, analyze, and work with information in documents.
+
+Explore common ways to use Acrobat AI to understand documents, research information, and collaborate with others.
+
+Understand documents
+
+Contract terms and clauses
+
+Review contract terms and clauses and understand their context within the document.
+
+Questions about document content 
+
+Ask questions about the content of a document. Responses include citations that indicate where the information appears in the file. Learn more about how to get AI-generated answers.
+
+Research customer information
+
+Information across documents
+
+Analyze and compare information from multiple documents.
+
+Information for RFP responses
+
+Generate summaries of selected content to support document review or response preparation. Learn more about how to generate summaries.
+
+Meet and collaborate
+
+Meeting transcripts and summaries
+
+Use AI Assistant to review meeting transcripts and summaries and identify key discussion points or follow‑up items. Learn more about how to summarize meeting transcripts.
+
+ Tip
+
+Explore more common use cases to apply generative AI in Acrobat. 
+
+ [이미지: Adobe Acrobat logo]
+
+ [이미지: Adobe Acrobat logo]

@@ -1,0 +1,35 @@
+# 가져온 시각: 2026-12-06T17:27:45Z
+# 원본: https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/turn-off-ai.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Turn off generative AI features
+
+ Last updated on 
+
+ Apr 28, 2026
+
+Learn how to turn off the generative AI features in Adobe Acrobat.
+
+Generative AI features are enabled by default, but you have control over their use. Individual users can turn off features if desired, and admins can revoke access for teams or organizations. 
+
+ Close all open documents in Acrobat and go to:
+
+Windows: Menu > Preferences > Generative AI
+
+macOS: View > Preferences > Generative AI
+
+Deselect the Enable generative AI features checkbox.
+
+ [이미지: Preferences dialog in Adobe Acrobat showing Generative AI features enabled, including options for AI Assistant, asking questions about documents, smart suggestions, and Assistant conversation settings.]
+
+Turn on generative AI features to use AI Assistant and smart suggestions across Acrobat.
+
+ [이미지: Preferences dialog in Adobe Acrobat showing Generative AI features enabled, including options for AI Assistant, asking questions about documents, smart suggestions, and Assistant conversation settings.]
+
+Turn on generative AI features to use AI Assistant and smart suggestions across Acrobat.
+
+Select OK to save the changes.
+
+ [이미지: Adobe Acrobat logo]
+
+ [이미지: Adobe Acrobat logo]

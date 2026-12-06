@@ -1,0 +1,434 @@
+# 가져온 시각: 2026-12-06T17:30:50Z
+# 원본: https://helpx.adobe.com/acrobat/using/turn-off-generative-ai-gpo-enterprise.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Configure Acrobat extension in Chrome and Edge for enterprises
+
+Search
+
+ Last updated on 
+
+ Sep 30, 2026
+
+Use the browser-managed storage schema to create feature flags that turn on or off features in the Acrobat extension through registry settings.
+
+Adobe Acrobat includes features that improve productivity and user experience. However, enterprise environments often may need more control over feature availability and interface behavior. The administrators configure Group Policies to manage Acrobat settings to ensure a streamlined and compliant deployment across the organization:
+
+Pin the Acrobat extension in the browser toolbar
+
+Chrome provides an admin policy called toolbar_pin that can be set via registry or admin policy. See the table below for details:
+
+Policy
+
+Description
+
+toolbar_pin
+
+Controls if the Acrobat extension icon is pinned to the toolbar.
+
+force_pinned: The Acrobat extension icon is always visible on the toolbar. Users can't hide it.
+
+default_unpinned: The Acrobat extension icon starts hidden in the extension menu, and users can pin it to the toolbar.
+
+If not set, it defaults to default_unpinned.
+
+For more information, see Google Chrome support.
+
+Configuring Chrome browser policy
+
+To pin the Acrobat extension, apply the toolbar_pin policy in Chrome by adding it to the registry in Windows:
+
+On macOS, add the following to the property list (plist):
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+ <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+ <plist version="1.0">
+
+ <dict>
+
+ <key>ExtensionSettings</key>
+
+ <dict
+
+<key>com.google.Chrome.extensions.efaidnbmnnnibpcajpcglclefindmkaj</key>
+
+ <dict>
+
+ <key>toolbar_pin</key>
+
+ <string>force_pinned</string>
+
+ </dict>
+
+ </dict>
+
+ <key>ExtensionSettings</key>
+
+ </dict>
+
+ </plist>
+
+For more information, see Chrome Enterprise Policies.
+
+Turn off generative AI features in Acrobat extension
+
+A system administrator can set up Group Policies to preconfigure the Acrobat extension for all users in an organization. These policies are accessible through the storage.managed API. The Acrobat extension uses the storage.managed_schema property, which points to a file within the extension containing the policy schema.
+
+{
+
+ "name": "Adobe Acrobat",
+
+ "storage": {
+
+ "managed_schema": "schema.json"
+
+ },
+
+ ...
+
+ }
+
+Here’s an example of how to turn off the generative AI features in your organisation.
+
+{
+
+"type": "object", 
+
+"properties": { 
+
+ "DisableGenAI": {
+
+ "title": "Disable GenAI features",
+
+ "description": "To turn off generative AI features, set DisableGenAI to true",
+
+ "type": "string"}
+
+ }
+
+}
+
+Turn on or turn off Acrobat extension using Group Policy
+
+An administrator can configure the following policies to turn on or turn off the generative AI features supported in the schema.json file.
+
+Steps for Windows
+
+Press Windows + R, type regedit, and select OK.
+
+Navigate to the Registry key specific to your browser:
+
+For Edge: HKLM\Software\Policies\Microsoft\Edge\3rdparty\extensions\elhekieabhbkpmcefcoobjddigjcaadp\policy
+
+For Chrome: HKLM\Software\Policies\Google\Chrome\3rdparty\extensions\efaidnbmnnnibpcajpcglclefindmkaj\policy
+
+For Chromium:
+
+HKLM\Software\Policies\Chromium\3rdparty\extensions\efaidnbmnnnibpcajpcglclefindmkaj\policy
+
+ Note
+
+For the Chromium browser, you can also use HKEY_CURRENT_USER instead of HKEY_LOCAL_MACHINE hive.
+
+Create a new string key named DisableGenAI and set its value to true.
+
+Close the registry editor.
+
+Your policy is now configured. You can verify it on the Policies page for Chrome.
+
+Steps for macOS
+
+You can set policies for the extension through MCX preferences, either for the Chrome bundle at com.google.Chrome.extensions.efaidnbmnnnibpcajpcglclefindmkaj or the Chromium bundle at org.chromium.Chromium.extensions.efaidnbmnnnibpcajpcglclefindmkaj.
+
+Do the following:
+
+Create a plist file with the following configuration and import it using dscl:
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<plist version="1.0">
+
+<dict>
+
+ <key>com.google.Chrome.extensions.efaidnbmnnnibpcajpcglclefindmkaj</key>
+
+ <dict>
+
+ <key>DisableGenAI</key>
+
+ <dict>
+
+ <key>state</key>
+
+ <string>always</string>
+
+ <key>value</key>
+
+ <string>true</string>
+
+ </dict>
+
+ </dict>
+
+</dict>
+
+</plist>
+
+Details:
+
+The first key identifies the bundle ID for configuration.
+
+Each policy links to its metadata first, with its setting noted under the "value" key.
+
+The "state" key in MCX preferences determines the enforcement frequency of the policy; setting this to "always" maintains the policy continuously.
+
+Import the configuration using the command below. Replace 'admin_username' with a valid administrator username and 'configuration.plist' with the path to your plist file.
+
+$ dscl -u admin_username /Local/Default -mcximport /Computers/local_computer configuration.plist
+
+(Optional) If you get an "invalid path" error, set up a node for the local computer in dscl before importing. Use the following commands in Terminal:
+
+$ GUID=uuidgen
+
+ $ ETHER=$(ifconfig en0 | awk '/ether/ {print $2}')
+
+ $ dscl -u admin_username /Local/Default -create /Computers/local_computer
+
+ $ dscl -u admin_username /Local/Default -create /Computers/local_computer RealName "Local Computer"
+
+ $ dscl -u admin_username /Local/Default -create /Computers/local_computer GeneratedUID $GUID
+
+ $ dscl -u admin_username /Local/Default -create /Computers/local_computer ENetAddress $ETHER
+
+After running the commands, re-import the configuration with this command:
+
+$ dscl -u admin_username /Local/Default -mcximport /Computers/local_computer configuration.plist
+
+Run the command sudo mcxrefresh -n username to apply changes immediately.
+
+ Note
+
+For Chrome users, policies like Managed Bookmarks are loaded within 10 seconds or immediately upon selecting Reload policies in chrome://policy/. For detailed setup, visit Chromium Policy Configuration.
+
+Turn off the What’s New auto-open in the Acrobat extension
+
+When the Acrobat extension is updated, the What’s New page may open automatically in users’ browsers, highlighting new features and changes. Administrators can follow step-by-step instructions for disabling the auto-opening of the What’s New page in the Acrobat extension.
+
+Disabling the Acrobat welcome PDF from opening in a new browser tab
+
+After you add the Acrobat extension to the browser, the welcome PDF opens in a new tab. Administrators can use the browser-managed storage schema to create feature flags to turn on or off this feature by setting policies in the Registry. For detailed steps, see disable the Acrobat welcome PDF from opening in a new browser tab.
+
+Turn off the Share text to WhatsApp option in Acrobat extension
+
+The Share text to WhatsApp option appears in the Acrobat extension's PDF viewer when a user right-clicks selected text. A system administrator can turn off this option for everyone in the organization using the same browser-managed storage schema. Administrators can follow step-by-step instructions to turn off the share selected text to WhatsApp feature.
+
+[이미지: Adobe, Inc.]
+
+Get help faster and easier
+
+ Sign in
+
+New user?
+
+ Create an account ›
+
+ [이미지: Avatar]
+
+ Manage account
+
+Quick links
+
+ View all your plans
+ Manage your plans
+
+ View quick links
+
+ Hide quick links
+
+Legal Notices | Online Privacy Policy
+
+ Share this page
+
+ Copied
+
+Ask the Community
+
+Post questions and get answers from experts.
+
+ Ask now
+
+Contact Us
+
+Expert support for your issues.
+
+ Start now
+
+ ^ Back to top
+
+Language Navigation
+
+Language Navigation
+
+Choose a region
+
+Selecting a region changes the language and/or content on Adobe.com.
+
+Americas
+
+ Brasil
+
+ Canada - English
+
+ Canada - Français
+
+ Latinoamérica
+
+ México
+
+ Argentina
+
+ Colombia
+
+ Perú
+
+ Chile
+
+ United States
+
+Asia Pacific
+
+ Australia
+
+ Hong Kong S.A.R. of China
+
+ India - English
+
+ Indonesia - English
+
+ Malaysia - English
+
+ New Zealand
+
+ Vietnam - English
+
+ 中国
+
+ 中國香港特別行政區
+
+ 台灣地區
+
+ 日本
+
+ Indonesia
+
+ Malaysia
+
+ Pilipinas
+
+ Việt Nam
+
+ भारत
+
+ 한국
+
+ Singapore
+
+ Thailand - English
+
+ ประเทศไทย
+
+Europe, Middle East and Africa
+
+ Africa - English
+
+ België - Nederlands
+
+ Belgique - Français
+
+ Belgium - English
+
+ Česká republika
+
+ Danmark
+
+ Deutschland
+
+ Eesti
+
+ España
+
+ France
+
+ Greece - English
+
+ Ireland
+
+ Israel - English
+
+ Italia
+
+ Latvija
+
+ Lietuva
+
+ Luxembourg - Deutsch
+
+ Luxembourg - English
+
+ Luxembourg - Français
+
+ Magyarország
+
+ Middle East and North Africa - English
+
+ Nederland
+
+ Norge
+
+ Österreich
+
+ Polska
+
+ Portugal
+
+ România
+
+ Schweiz
+
+ Slovenija
+
+ Slovensko
+
+ Suisse
+
+ Suomi
+
+ Svizzera
+
+ Türkiye
+
+ United Kingdom
+
+ България
+
+ Россия
+
+ Україна
+
+ الشرق الأوسط وشمال أفريقيا - اللغة العربية
+
+ ישראל - עברית
+
+ Sverige
+
+ Saudi Arabia - English
+
+ United Arab Emirates - English
+
+ الإمارات العربية المتحدة
+
+ المملكة العربية السعودية

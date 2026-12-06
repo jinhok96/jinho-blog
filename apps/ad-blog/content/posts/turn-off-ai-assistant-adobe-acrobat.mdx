@@ -1,0 +1,146 @@
+---
+title: Turn Off AI Assistant in Adobe Acrobat and Reader
+description: "Turn off AI Assistant in Adobe Acrobat with one checkbox. The phone app and Chrome extension have their own switches, and Adobe keeps some data for 12 hours."
+category: ai-tools
+createdAt: 2026-12-07T12:28:00Z
+updatedAt: 2026-12-07T12:28:00Z
+tags:
+  - Adobe Acrobat
+  - privacy
+  - settings
+  - Google Chrome
+---
+
+![Illustration of a blank curling document page with a folded corner on a round teal and yellow pedestal, a translucent speech bubble with a sparkle star floating away beside it, and a rounded checkbox tile with a check mark standing next to the page, on a blush pink background](./images/turn-off-ai-assistant-adobe-acrobat/acrobat-ai-assistant-off-hero.webp)
+
+**Adobe's steps: [Turn off generative AI features in Acrobat](https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/turn-off-ai.html) · [Adobe account privacy settings](https://account.adobe.com/privacy)**
+
+To turn off AI Assistant in Adobe Acrobat or Acrobat Reader on a computer, close any open PDFs, open **Menu > Preferences > Generative AI** (on a Mac, the **Acrobat** or **View** menu, then **Preferences**), clear **Enable generative AI features in Acrobat** and select **OK**. According to the checkbox's own description, Acrobat then stops sending your files to the cloud for AI features, and AI Assistant and generative summary stop working.
+
+That checkbox covers only the app you change it in. The Acrobat app on your phone and the Acrobat extension for Chrome and Edge each have their own switch, and the extension has a second one for AI Assistant on ordinary webpages. The checkbox also can't remove an image description that's saved inside a PDF, which is behind many reports that the AI came back.
+
+We read Adobe's help pages on these settings (updated between April and October 2026), Adobe's August 2026 security overview of Acrobat's AI features, and the settings file inside version 26.11.2.0 of the Acrobat extension, all on December 6, 2026. Our test setup can't run Acrobat for Windows or Mac or the phone app, so the menu names below come from Adobe's documentation and its own screenshots, not our screens.
+
+| Where you use Acrobat | Where the switch is | What it covers |
+| --- | --- | --- |
+| Acrobat or Reader on Windows | **Menu > Preferences > Generative AI** | AI Assistant and generative summary in that app |
+| Acrobat or Reader on a Mac | **Acrobat** or **View** menu **> Preferences > Generative AI** | The same, on that Mac |
+| Acrobat app on iPhone or Android | Profile icon **> Preferences** | AI Assistant, Generative summary and Generate podcasts in the app |
+| Acrobat extension for Chrome or Edge | Extension options **> Generative AI** | One switch for PDFs, one for AI Assistant on webpages |
+| Acrobat on the web | No switch in Adobe's current help pages | Clear chat history file by file |
+| Work or school account | Adobe Admin Console | Your IT admin can remove AI Assistant for you |
+
+## How do you turn off AI Assistant in Acrobat on Windows or Mac?
+
+You turn it off with one checkbox, **Enable generative AI features in Acrobat**, in the **Generative AI** section of Acrobat's Preferences. Adobe turns these features on by default.
+
+1. Close every open document in Acrobat.
+2. On Windows, select **Menu > Preferences**. On a Mac, open **Preferences** from the **Acrobat** menu. Adobe's turn-off page lists **View > Preferences** for macOS instead, while its keyboard shortcuts page uses the **Acrobat** menu, so check both if you don't see it.
+3. In the **Categories** list, select **Generative AI**.
+4. Clear **Enable generative AI features in Acrobat**.
+5. Select **OK**, then quit and reopen Acrobat. A November 2025 post in Adobe Community about these settings recommends relaunching after any change.
+
+Adobe lists Acrobat Reader for Windows and macOS among the desktop apps with these AI features and gives no separate steps for it. Adobe says signed-in Reader users find the AI tools on the Home screen.
+
+If **Generative AI** isn't in the Categories list, you may be using the classic Acrobat look. Adobe says classic Acrobat doesn't support generative AI at all, and users in Adobe's forum report that the category disappears from Preferences in that mode. The section on [why AI Assistant keeps coming back](#why-does-ai-assistant-keep-coming-back) covers that trade-off.
+
+## Can you keep AI on but hide the prompts?
+
+Yes. Below the main checkbox, Acrobat has separate checkboxes for the AI parts that appear while you read, so you can keep AI Assistant for when you ask it something and hide the rest. Adobe's own image of the Generative AI page shows five of them below the main checkbox:
+
+- **Show AI query bar on document**, the bar for asking a question about an open PDF
+- **Show AI video cards**, which replace your starred documents and need a restart
+- **Enable document editing using AI Assistant**, for changing a PDF by chatting, which also needs a restart
+- **Show AI highlights on Quick Tools**
+- **Show suggested prompts from AI Assistant**
+
+The same page has a **Clear AI Assistant chat history** button. The Adobe Community post on these settings notes that the options can differ from one Acrobat version to the next, so yours may show more or fewer.
+
+![Turn off AI Assistant in Adobe Acrobat image 1: the Generative AI page in Acrobat's Preferences. Clearing the main checkbox, Enable generative AI features in Acrobat, stops files going to Adobe's cloud AI service and turns off AI Assistant and generative summary. With it on, five more checkboxes hide parts of AI: the query bar on a document, AI video cards on Home, AI document editing, AI highlights on Quick Tools and suggested prompts. A Clear AI Assistant chat history button deletes past chats](./images/turn-off-ai-assistant-adobe-acrobat/generative-ai-preferences-options.webp)
+
+## What happens to your PDF when AI Assistant is on?
+
+When you use AI Assistant or generative summary, Acrobat sends the document to Adobe's Acrobat Generative AI Service, which runs in Amazon Web Services data centers and keeps the extracted text, your questions and its answers in a cache for 12 hours. Adobe's [August 2026 security overview](https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/doc-cloud/adobe-acrobat-studio-security-overview.pdf) says Adobe then deletes the uploaded document, prompts and responses from its cloud storage after those 12 hours, except for your chat history and anything you report.
+
+The answer itself is written by Microsoft's Azure OpenAI. Adobe says it turned off Azure OpenAI's abuse monitoring and logging, so Microsoft doesn't collect, review or store the data, and that "Adobe does not use any customer data to train or fine-tune third-party LLMs." Adobe's [Content Analysis FAQ](https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/understand-usage-policies/content-usage-handling.html) adds that it doesn't analyze your content to train generative AI models unless you submit it to Adobe Stock.
+
+Your chat history is stored in a different place depending on the app. Adobe's [chat history page](https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/generative-ai-features/chat-history.html) says it stays on your device in the desktop and mobile apps and in Adobe cloud storage on Acrobat on the web, and that you can't turn chat history off yourself, though you can clear it for each file from its **Options** menu. Clearing removes the prompts, responses and document overviews. If you flag an answer as harmful, Adobe keeps that content for 30 days.
+
+Adobe's [generative AI user guidelines](https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html) also say prompts, inputs and results "may be reviewed through both automated (such as machine learning) and manual methods" to prevent abuse, and ask you not to put sensitive personal information such as health records into these features unless the product is designed for it.
+
+![Turn off AI Assistant in Adobe Acrobat image 2: where your PDF goes when you use AI Assistant. Acrobat sends it to the Acrobat Generative AI Service on Adobe servers at AWS, which caches the extracted text, questions and answers for 12 hours; Azure OpenAI writes the answer with Microsoft's logging and abuse monitoring turned off by Adobe; the answer comes back with links to its sources. Chat history stays on your device in the desktop and mobile apps or in Adobe cloud on the web until you clear it, and reported answers are kept for 30 days](./images/turn-off-ai-assistant-adobe-acrobat/where-your-pdf-goes.webp)
+
+## What turning off generative AI changes
+
+Turning off the checkbox stops new documents from going to Adobe's AI service from that app, and your regular PDF tools keep working. Acrobat's own description of the setting reads: "If you disable this preference, files won't be processed through these capabilities." Adobe's mobile help page says the same switch on a phone returns you to "a traditional PDF experience."
+
+Adobe doesn't say that turning the checkbox off deletes chats you already had. If you want those gone, select **Clear AI Assistant chat history** on the same Preferences page before you clear the checkbox, or use the **Options** menu on each file. Anything Adobe's service cached from your last AI request expires on its own 12 hours after that request.
+
+## How to turn off AI in the Acrobat extension for Chrome and Edge
+
+The Acrobat extension has its own **Generative AI** tab with two main switches: one for PDFs you open in the extension and one for AI Assistant on ordinary webpages. Chrome's own AI settings are for Chrome's features, so our guide to [turning off AI in Chrome](/posts/turn-off-ai-in-chrome) doesn't cover the extension.
+
+1. Right-click the Acrobat icon in Chrome's toolbar and choose **Options**. If the icon is hidden, Google's [extension guide](https://developer.chrome.com/docs/extensions/develop/ui/options-page) gives another route: open **chrome://extensions**, select **Details** under Adobe Acrobat, then the options link.
+2. Select the **Generative AI** tab.
+3. Clear **Turn on generative AI features in Acrobat**. Its description says turning it off "disables generative AI features by preventing your files from being processed in the cloud."
+4. Clear **Turn on generative AI in your browser**, which the extension describes as AI Assistant "on any webpage for summaries and insights."
+
+In the version we read, both are on before you change anything. Two items under the webpage switch, **Show AI options in the AI Assistant panel** and **Always display suggested prompts while browsing webpages**, are also on by default, so you can clear just those to keep AI Assistant but stop the suggestions. **Show AI Assistant button**, which keeps a button at the edge of the window, starts off. Choosing **Disable for this site** on that button adds the site to **Websites where AI Assistant is disabled**. Adobe says AI Assistant for webpages appears only on English-language pages with long, readable articles.
+
+The extension's **Privacy** tab has a separate **Send usage data** switch, which Adobe describes as information "about how you use the Acrobat extension," not your documents. Work and school IT admins can turn the extension's AI off for everyone with a browser policy, according to Adobe's [extension guide for enterprises](https://helpx.adobe.com/acrobat/using/turn-off-generative-ai-gpo-enterprise.html).
+
+![Turn off AI Assistant in Adobe Acrobat image 3: the Generative AI tab in the Acrobat extension for Chrome and Edge, version 26.11.2.0. Turn on generative AI features in Acrobat covers PDFs and is on by default; Turn on generative AI in your browser covers AI Assistant on any webpage and is on by default, with two sub-options also on. Show AI Assistant button is off by default, and a list holds websites where AI Assistant is disabled](./images/turn-off-ai-assistant-adobe-acrobat/acrobat-extension-ai-settings.webp)
+
+## How to turn off AI Assistant in the Acrobat phone app
+
+On an iPhone or Android phone, tap your profile icon at the top right of the Acrobat app, tap **Preferences** and turn off **Enable generative AI features in Acrobat**. Adobe's [mobile help page](https://helpx.adobe.com/acrobat/mobile/acrobat-ai/turn-off.html), updated May 12, 2026, says this hides AI Assistant, Generative summary and Generate podcasts. AI Assistant chats from the phone app are stored on the phone, per Adobe's chat history page.
+
+## Why does AI Assistant keep coming back?
+
+AI that returns after you turned it off usually has one of four causes in Adobe's forum reports, once you match them against Adobe's documentation: a different Acrobat app, an image description saved in the PDF, the classic-mode trade-off, or a setting your organization or plan controls.
+
+**You turned it off in a different app.** The desktop checkbox doesn't change the phone app or the browser extension. If you've set the extension to open PDFs in Chrome, those PDFs follow the extension's switch, not the desktop one.
+
+![Turn off AI Assistant in Adobe Acrobat image 4: each Acrobat app has its own AI switch. Acrobat or Reader on Windows uses Menu, Preferences, Generative AI; on a Mac, the Acrobat or View menu, Preferences, Generative AI; the phone app uses the profile icon, Preferences; the Chrome or Edge extension uses its options page, Generative AI tab, with two switches. Acrobat on the web has no switch in Adobe's current help pages, and on a work or school account the IT admin decides in the Adobe Admin Console](./images/turn-off-ai-assistant-adobe-acrobat/acrobat-ai-switch-by-app.webp)
+
+**The pop-up is an image description saved in the PDF.** A box that describes a picture when you point at it is that image's alternative text (alt text), a description stored inside the file for screen readers. Users in Adobe's forum who cleared every Generative AI option still saw these descriptions and traced them to the app that created the PDF. Microsoft says Word writes alt text automatically on Copilot+ PCs when you insert a picture, and you can stop that under **File > Options > Accessibility** by clearing **Enable the option to generate alt text using AI**. On other PCs, it isn't on by default. If you made the document, fix the description in that app and export the PDF again. Rewriting a wrong description is better than deleting it, because screen reader users rely on it. Our guide to [turning off Copilot in Word](/posts/turn-off-copilot-in-word) shows which other Word features use AI.
+
+**Classic Acrobat removes AI along with the new look.** Adobe's [steps for switching back](https://helpx.adobe.com/acrobat/desktop/get-started/preferences-and-settings/switch-new-acrobat.html) are **Menu > Disable new Acrobat** on Windows or **View > Disable new Acrobat** on a Mac, then **Restart**. Forum users who did this report that AI Assistant went away, and Adobe lists the new Acrobat as a requirement for its AI features, but you also give up the newer interface. Try the Preferences checkbox first.
+
+**Your organization or plan controls it.** On a work or school account, AI Assistant is a service your admin turns on or off in each product profile in the Adobe Admin Console, and only admins can turn off chat history. On a free account, Adobe gives a limited number of AI Assistant requests to try it, and forum users report that subscription prompts still appear with AI turned off. Adobe doesn't document a setting that hides those prompts.
+
+## The Adobe account setting Acrobat doesn't show
+
+A separate switch on your Adobe account, **Content analysis for product improvement**, decides whether Adobe may analyze files you store or process on its servers to improve its products. Sign in at [account.adobe.com/privacy](https://account.adobe.com/privacy) and turn it off in that section.
+
+According to Adobe's Content Analysis FAQ, it doesn't analyze files kept only on your computer or phone, turning the setting off doesn't remove any features, and business, team and school accounts are opted out automatically, so they don't see the switch. It doesn't cover content you send Adobe on purpose, such as feedback with a document attached. Our guide to [opting out of AI training in ChatGPT, Gemini and Claude](/posts/opt-out-of-ai-training) covers the equivalent settings in those apps.
+
+## Which setting should you change?
+
+- **You don't want any PDF sent to Adobe's AI:** clear the Generative AI checkbox in every Acrobat you use, on the computer, the phone and the browser extension, then clear your AI Assistant chat history.
+- **You want AI only when you ask for it:** leave the main checkbox on and clear the query bar, AI highlights and suggested prompts.
+- **AI Assistant keeps appearing on websites in Chrome:** clear **Turn on generative AI in your browser** in the extension, or choose **Disable for this site** on the pages where it bothers you.
+- **Pictures in a PDF show descriptions labeled as AI:** that text is inside the file. Fix it in the app that made the PDF, such as Word's accessibility options.
+- **It's a work or school computer:** ask your IT admin, who controls AI Assistant and chat history in the Adobe Admin Console.
+
+For AI switches in other apps, see our guide to [turning off AI in Chrome, Gmail, Word and more](/posts/turn-off-ai-features). On a Copilot+ PC, Windows itself has more AI features, covered in our guide to [turning off AI in Windows 11](/posts/turn-off-ai-in-windows-11).
+
+## How we checked
+
+On December 6, 2026, we saved copies of Adobe's help pages on turning off generative AI (desktop, updated April 28, 2026; mobile, May 12, 2026), accessing and troubleshooting AI Assistant, chat history, usage limits, user disclosures, the Content Analysis FAQ, switching back to classic Acrobat, and administering Acrobat Studio for enterprise. We also read Adobe's security overview for Acrobat Studio for Enterprise (August 2026) and its November 2024 AI Assistant fact sheet, Adobe's generative AI user guidelines, Microsoft's two help pages on AI-generated alt text, and three Adobe Community threads, which we treat as user reports.
+
+The checkbox names under **Generative AI** come from the Preferences image on Adobe's turn-off page. For the extension, we downloaded Adobe Acrobat 26.11.2.0 from the Chrome Web Store and read its settings file and English labels without running it, so we didn't see which items your account would show. We didn't run Acrobat for Windows or Mac, the phone app or Acrobat on the web.
+
+## FAQ
+
+### How do I turn AI Assistant back on?
+
+Go back to **Menu > Preferences > Generative AI** and check **Enable generative AI features in Acrobat**, then select **OK**. Adobe's requirements page adds that you need to be online, signed in with a supported Adobe ID, using the new Acrobat look and set to a supported app language.
+
+### Can I turn off AI Assistant in Acrobat online?
+
+Adobe's current help pages, as of December 2026, don't describe a switch for Acrobat on the web. Chats from the web version are stored in Adobe cloud storage, so clear them from each file's **Options** menu. On a work account, your admin can remove AI Assistant from your profile.
+
+### Is there a way to turn off AI Assistant permanently?
+
+Not with one setting. Each Acrobat app keeps its own switch, so set it in every app you use, and check it again after a major update. On a managed computer, an IT admin can remove AI Assistant in the Adobe Admin Console and turn off the extension's AI with a browser policy, which is the closest thing to a permanent off switch.

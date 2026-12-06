@@ -1,0 +1,77 @@
+# 가져온 시각: 2026-12-06T17:27:41Z
+# 원본: https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/get-started-with-generative-ai/generative-summary-overview.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Generative summary in Acrobat 
+
+ Last updated on 
+
+ Oct 22, 2026
+
+ [이미지: Adobe Acrobat deeplink]
+
+ [이미지: Adobe Acrobat deeplink]
+
+Try it in the app
+
+Summarize documents with Acrobat Generative summary in a few simple steps.
+
+ Open Acrobat
+
+ Open Acrobat
+
+Learn how AI‑generated summaries in Acrobat help you understand long or complex PDFs.
+
+Generative summary is an AI-powered feature that analyzes a PDF document and produces a brief, structured summary of its main points. It helps you quickly understand long or complex documents by highlighting key themes and important sections. You can use the summary to decide what to review in detail, compare documents, or prepare for meetings or research.
+
+Generative summary features
+
+Feature
+
+Description
+
+Concise document overview
+
+Provides a short summary of the document’s purpose and key points
+
+Section-based summaries
+
+Generates summaries aligned with the document structure
+
+Key insights
+
+Highlights important topics without requiring full reading
+
+Source links
+
+Lets you jump to relevant sections directly from the summary
+
+Common use cases
+
+Generative summary is commonly used to:
+
+Review long reports or case studies to identify key points.
+
+Condense research papers to determine relevance.
+
+Scan policy or reference documents before detailed review.
+
+Prepare for meetings, research, or reviews with better context.
+
+Summary generation for long PDFs
+
+Generative summary uses a progressive approach for long or complex documents. Summaries for completed sections appear while the rest of the document continues to process. 
+
+Advantages of real-time summaries
+
+Early access to summary sections as they are generated.
+
+Real-time updates as document analysis continues.
+
+Reduced wait time for very large or detailed PDFs.
+
+Easier navigation while processing is in progress.
+
+ [이미지: Adobe Acrobat logo]
+
+ [이미지: Adobe Acrobat logo]

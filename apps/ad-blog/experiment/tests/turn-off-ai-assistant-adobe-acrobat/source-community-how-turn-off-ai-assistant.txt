@@ -1,0 +1,228 @@
+# 가져온 시각: 2026-12-06T17:31:56Z
+# 원본: https://community.adobe.com/questions-9/how-can-turn-off-the-ai-assistant-1294887
+# 방법: curl + HTML 글자 추출 (보조 출처: 사용자 게시판)
+# 글 작성: 2024-07-16T15:45:32+00:00
+
+How can Turn off the 'AI Assistant'?
+ 189 replies 
+ 111259 views 
+ Translate 
+ How can I get rid of the horrible 'AI Assisitant' ? I hate, hate, hate, hate eeverything about it. I hate the popups that constantly get in my way every time I open a new PDF, I hate the way it dramatically slows down the application every time I want to just search for something, and I hate that way that it doesn't work at all or provide any value of any form. I just want it gone and never, ever, ever, ever, under any circumstances want it to be there getting in the way of every simple thing I want to do. Please, please, please, please: how can I make it just go away? I just want to open and look at a PDF for heavens sake, I don't need any of this AI nonsense.
+ -Ed May
+ Al Assistant 
+ PDF 
+ Like 
+ S
+ L
+ 106 
+ Reply 
+ Subscribe 
+ Share 
+ T
+ Tariq Dar Correct answer 
+ Legend 1 year ago Nov 11, 2025 12:42 PM UTC
+ Hi all, 
+ Your feedback matters—and we’ve listened. 
+ We understand that not everyone requires AI assistance in their workflow. Many of you shared concerns about intrusive prompts and lack of control, and we’ve taken action. 
+ Now, Acrobat gives you complete control over AI features through Preferences . You decide what stays on and what turns off—no enforcement, no surprises — just flexibility. 
+ For more information on preferences, please check this out: https://community.adobe.com/t5/acrobat-discussions/we-heard-you-full-control-over-ai-features-in-acrobat/td-p/15586524 
+ Best regards, 
+ Tariq | Adobe Community Team 
+ View reply 
+ 189 replies 
+ Sort by : Newest first 
+ Oldest first 
+ Most Liked 
+ S
+ Scott Burbine 
+ Participating Frequently 5 months ago Jul 1, 2026 7:20 PM UTC
+ Or… to just un-check the Preference
+Windows Registry Editor Version 5.00
+ [HKEY_CURRENT_USER\Software\Adobe\Adobe Acrobat\DC\Gentech]
+"bConsentProvided"=dword:00000000
+ Translate 
+ Like 
+ Reply 
+ S
+ Scott Burbine 
+ Participating Frequently 5 months ago Jul 1, 2026 6:33 PM UTC
+ To COMPLETELY disable the option of Ai within the application…
+For Adobe Acrobat DC , the fix is to open the registry and go to reg_path Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Adobe\Adobe Acrobat\DC\FeatureLockDown to create a new DWORD reg_key with the name bEnableGentech having value set to 0. 
+ Translate 
+ Like 
+ P
+ 1 
+ Reply 
+ T
+ Tariq Dar Correct answer 
+ Legend 1 year ago Nov 11, 2025 12:42 PM UTC
+ Hi all, 
+ Your feedback matters—and we’ve listened. 
+ We understand that not everyone requires AI assistance in their workflow. Many of you shared concerns about intrusive prompts and lack of control, and we’ve taken action. 
+ Now, Acrobat gives you complete control over AI features through Preferences . You decide what stays on and what turns off—no enforcement, no surprises — just flexibility. 
+ For more information on preferences, please check this out: https://community.adobe.com/t5/acrobat-discussions/we-heard-you-full-control-over-ai-features-in-acrobat/td-p/15586524 
+ Best regards, 
+ Tariq | Adobe Community Team 
+ Translate 
+ 12 replies 
+ Like 
+ I
+ M
+ 5 
+ Reply 
+ C
+ carolyn_8775 
+ Participant 1 year ago Nov 11, 2025 5:09 PM UTC
+ Thank you!
+ Translate 
+ Like 
+ T
+ 1 
+ Reply 
+ Show 5 more replies 
+ its34722139 
+ Participant 1 year ago Nov 10, 2025 12:23 AM UTC
+ To whom it may concern,
+ Is there a way / facility from the Adobe Acrobat Pro administration web console for corporate customers to disable this AI feature for all users with an Adobe Acrobat Pro subscription assigned to there individual user's?
+ I look forward to your reply.
+ Regards.
+J
+ Translate 
+ Like 
+ Reply 
+ S
+ sincere_Haven4036 
+ Participant 1 year ago Oct 29, 2025 4:54 PM UTC
+ I have done all of this and the ai still shows up and resets all my setttings. I am trying to get work done and I am constantly hurddling over this ai nonsense that I do not need.
+ Translate 
+ 9 replies 
+ Like 
+ S
+ 2 
+ Reply 
+ R
+ ronica_skarphol_b 
+ Participant 1 year ago Nov 3, 2025 2:44 PM UTC
+ I am looking for a way to turn this off on my Mac and within Chrome. I am generally opening sheet music by pdf, and this is ridiculous to think that AI could summarize it. I've tried AI in my work--it can't even put a G clef on a staff, much less summarize a piece of music. I just want this to go away. I am tired of tech using me to learn. They don't pay me, they shouldn't have access to any of my information. But I teach, so I don't have a choice but to use the tech. Please come up with common sense fixes for this. 
+ Translate 
+ 8 replies 
+ Like 
+ Reply 
+ L
+ LJ_3237 
+ Participating Frequently 1 year ago Nov 3, 2025 2:58 PM UTC
+ Hi-
+ If you scroll up, or back in this topic thread you will find instructions on how to revert back to a previous (ie: pre AI bs) version of Acrobat. 
+ Go to:
+ - View menu
+ - Disable New Acrobat
+ I think you have to restart the app. The AI stuff should then be gone. 
+ I did this and am happy with the absence of the AI stuff. 
+ It's annoying that the default for this is always set to "ON". It's as if Adobe knows that its users wouldn't utilize this awful technology....so they force it on people.
+ Translate 
+ Like 
+ 1 
+ Reply 
+ Show 7 more replies 
+ H
+ hazel_7086 
+ Participant 1 year ago Oct 14, 2025 1:50 AM UTC
+ I have no idea how I got here, as I have tried so many things, but this actually worked (on a PC) - toggle off the ai per the below: 
+ Translate 
+ 4 replies 
+ Like 
+ Reply 
+ L
+ LegTech 
+ Participant 1 year ago Oct 14, 2025 3:12 AM UTC
+ This solution is only relevant for using acrobat within chrome. I typically avoide using chrome at all. 
+ Translate 
+ 3 replies 
+ Like 
+ Reply 
+ H
+ hazel_7086 
+ Participant 1 year ago Oct 15, 2025 1:55 AM UTC
+ I'm not so sure that's true (Chrome). I can open the adobe program and no issues, separate from chrome. I have a place I go where the pdf's are automatically opened in Chrome, and that's where I was having the ai popup driving me insane. This fixed it. So, maybe we're not having the same issue, other than that ai is driving us over the edge.
+ Translate 
+ Like 
+ Reply 
+ Show 2 more replies 
+ T
+ TANSTAAFL 
+ Participant 1 year ago Oct 9, 2025 10:23 AM UTC
+ I have finally worked it out. 
+ Adobe is a front for AI (the mindkiller) it is taking over the known world ( and also the unknown) we are not going to get anywhere now we have released the genie. BUT if you revert to the previous version and go into Task manager and click on the right settings to stop updates you too can have a relatively AI free Adobe experience, sort of.
+ Translate 
+ Like 
+ J
+ 2 
+ Reply 
+ J
+ Jaydraisadragon 
+ Participant 1 year ago Oct 8, 2025 11:08 PM UTC
+ Thank you, Ed May, for putting into words my exact feelings about the "AI Assistant." May we all experience technology without the useless AI "enhancements" in the future! Cheers! 
+ Translate 
+ Like 
+ Reply 
+ R
+ raymondh21359374 
+ Participant 1 year ago Sep 29, 2025 6:13 PM UTC
+ That solution works until Adobe opens again. Then, AI is back. I need another way to get rid of it.
+ Translate 
+ 1 reply 
+ Like 
+ S
+ M
+ 2 
+ Reply 
+ H
+ hazel_7086 
+ Participant 1 year ago Oct 14, 2025 1:58 AM UTC
+ Try my solution below. And I really don't know how I got there, but I didn't have close anything out and it worked immediately.
+ Translate 
+ Like 
+ Reply 
+ M
+ ms_4690 
+ Participant 1 year ago Sep 12, 2025 1:02 AM UTC
+ I am still really confused , I have the old display, I did not change anything and every time im looking at a picture an AI window pops up and for what im doing it is uselss , it says it is a metal object with yelow paint ... even still it is a waste of time that it does it at all cause i dont want it there, i cannot shut if off , i do not have a generative AI option in my preferences, and anything I look at isnt helping get rid of this , for the record I should be able to opt into changes made by software not have to manually remove them , none of this discussion has addressed by problem. All I want is it gone how can i do that?
+ Translate 
+ 5 replies 
+ Like 
+ L
+ 1 
+ Reply 
+ Souvik Sadhu 
+ Legend 1 year ago Sep 12, 2025 9:55 AM UTC
+ Hi @3645951_4690,
+ Hope you are doing well. Sorry for the trouble with using Acrobat.
+ You might want to try switching to the Old UI and check if it works.
+ To do so, go to Menu > Disable New Acrobat > Restart. 
+ Let us know how it goes.
+Regards,
+Souvik.
+ Translate 
+ Like 
+ Reply 
+ Show 1 more reply 
+ Show more replies 
+ Powered by Gainsight 
+ Terms & Conditions Accessibility statement 
+ Sign up
+ Already have an account? Login 
+ To post, reply, or follow discussions, please sign in with your Adobe ID. 
+ Sign in
+ Sign in to Adobe Community
+ To post, reply, or follow discussions, please sign in with your Adobe ID. 
+ Sign in
+ Enter your E-mail address. We'll send you an e-mail with instructions to reset your password.
+ Enter your e-mail address 
+ Send 
+ Back to overview 
+ Using the community
+ Terms of use
+ Privacy
+ Cookie preferences
+ Do not sell or share my personal information
+ AdChoices

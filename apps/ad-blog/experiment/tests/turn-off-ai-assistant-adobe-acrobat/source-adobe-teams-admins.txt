@@ -1,0 +1,41 @@
+# 가져온 시각: 2026-12-06T17:27:44Z
+# 원본: https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/ai-assistant-as-teams-admins.html
+# 방법: curl + HTML 글자 추출 (helpx는 headless Chromium에 Access Denied)
+
+Request AI Assistant access as Teams admins
+
+ Last updated on 
+
+ Sep 23, 2025
+
+Learn how Teams admins can request and manage access to AI Assistant for Adobe Acrobat. 
+
+Purchase licenses
+
+Launch Acrobat and sign in as an admin. 
+
+From the AI Assistant for Acrobat section, select Subscribe now. 
+
+In the dialog box that appears, select Continue. 
+
+If you have already purchased the AI Assistant for Acrobat add-on subscription, select Assign a license to assign licenses to users from the Admin Console. 
+
+On the Add license page that opens, specify your payment details, and then select Place secure order.
+
+To confirm your subscription is activated, select Refresh on the AI Assistant. 
+
+Assign licenses to users
+
+Go to the Adobe Admin Console. 
+
+Navigate to the Products section. 
+
+Select AI Assistant for Acrobat. 
+
+Add users or user groups to assign licenses.
+
+Review access request statuses from within the Admin Console to approve, deny, or monitor pending requests.
+
+ [이미지: Adobe Acrobat logo]
+
+ [이미지: Adobe Acrobat logo]

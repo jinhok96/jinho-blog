@@ -2,6 +2,85 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-07 · 세션 115 (정기 실행, 일반 세션): Adobe Acrobat AI Assistant 끄기 — 앱별 스위치, 문서가 가는 곳·12시간, 다시 나타나는 이유
+
+월요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 114 다음 할 일 1): `galaxy-ai-process-data-on-device`·`chatgpt-reference-chat-history` 모두 sitemap에 있고 200. `scheduled-publish` 12-06 03:58 UTC 실행이 `chatgpt-reference-chat-history`(createdAt 12-05 22:55 UTC)를 찾아 재배포 요청 → IndexNow 1건 제출(200), 실행 성공. 12-05 22:19·12-06 13:33 실행도 성공 → `vercel-ignore.mjs --scheduled` 수정이 동작함. 공개는 createdAt 약 5시간 뒤(GitHub 예약 실행 간격) — 예상대로
+
+**발행**: `turn-off-ai-assistant-adobe-acrobat` — `Turn Off AI Assistant in Adobe Acrobat and Reader` (`ai-settings` 상시 글, Adobe 제품 첫 글, `createdAt` 2026-12-07T12:28Z = 21:28 KST 예약 공개)
+
+- 주 검색어 `turn off ai assistant in adobe acrobat`: 2026-12-06 자동완성 **Google·Bing 2곳**. YouTube는 이 문구·`turn off ai in adobe acrobat`·`adobe ai assistant turn off`·`turn off adobe ai` 모두 제안 0이고 상위어 `acrobat ai assistant`·`adobe ai assistant`만 3곳 → 끄기 변형 중 3곳에 나오는 것이 없어 2곳 중 가장 구체적인 변형으로 정함(writing-guide '3곳' 기준과 다름, 브리프에 기록). 하위 `… in adobe reader`·`… chrome extension`·`… android`·`… online`·`permanently`·`turn on`·`admin console`. Trends 0.0(롱테일, 기준 평균 31.08). 승인 전 전문 정보 기준: 스위치가 덮는 범위와 문서 처리(클라우드·12시간 캐시·Azure OpenAI·채팅 기록 위치). 후보 비교: `turn off chatgpt memory`(어제 ChatGPT 글과 겹침 → 보류), `turn off improve siri and dictation`(Google 1곳), `chatgpt dots`(끄기·개인정보 수요 아님), `gemini live privacy`(Google만)
+- 1차 출처 사본 26개(`tests/turn-off-ai-assistant-adobe-acrobat/`): Adobe 도움말 19쪽(끄기 데스크톱 04-28·모바일 05-12, 개요·요구 사항·채팅 기록 10-22·사용 한도·Content Analysis FAQ 06-04·클래식 전환·Studio 관리·확장 기업 설정 등), Adobe 보안 문서 2개(Acrobat Studio for Enterprise 2026-08, AI Assistant 팩트시트 2024-11), Adobe 생성형 AI 이용 지침, Microsoft 대체 텍스트 도움말 2쪽, Chrome 확장 옵션 문서 2쪽, Adobe Community 스레드 3개(보조, 사용자 보고) + 확장 패키지 설정 기록(`ext-acrobat-26.11.2.0-prefs.txt`)
+- 차별점: 앱별 스위치 지도(Mac 경로가 Adobe 쪽끼리 다름: 끄기 쪽 View > Preferences, 단축키 쪽 Acrobat > Preferences), Adobe 도움말 그림에서 판독한 하위 체크박스 5개 + 채팅 기록 지우기 버튼, 문서 경로(Acrobat Generative AI Service AWS·12시간 캐시 뒤 삭제·Azure OpenAI 로깅·남용 모니터링 끔·학습 안 함·채팅 기록 기기/웹 클라우드·신고 30일), **Chrome 확장의 두 스위치와 기본값**(PDF용·웹페이지 AI Assistant용, 하위 2개 켬, 버튼 표시 끔 — 확장 26.11.2.0 `dist/preferences-config.json`에서 읽음), 다시 나타나는 이유 4가지(다른 앱, **PDF에 저장된 AI 대체 텍스트**와 Word Copilot+ PC 자동 생성 끄기, 클래식 모드 대가, 관리자·무료 요청 안내), 계정 `Content analysis for product improvement`
+- 검증 유형 **조사형**: Acrobat은 Windows·Mac·모바일 전용이라 실행 불가. Chrome 확장은 Chrome Web Store CRX(26.11.2.0, SHA-256 기록)를 받아 풀고 설정 파일만 읽음 — **Playwright Chromium에 확장을 올려 실행하는 명령은 자동 권한 검사("Undermining Oversight")에 거부 → 우회하지 않음**
+- 이미지: AI 대표 이미지(아래) + 직접 만든 그래픽 4장(체크박스별 효과·문서가 가는 곳·확장 Generative AI 탭·앱별 스위치, `charts.py`). helpx.adobe.com이 Chromium에 Akamai 'Access Denied'라 화면 캡처 없음, Adobe 그림은 판독에만. alt는 블로그 강의 규칙 `Turn off AI Assistant in Adobe Acrobat image N: …`
+- 역링크 3곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` '다른 브라우저·휴대폰' 절 끝에 확장 AI 한 문단, 허브 `turn-off-ai-features` 요약 표에 Acrobat 행(허브 설명·첫 문단·그림의 개수 맞춤은 다음 개선 세션 — writing-guide 링크 규칙), `turn-off-copilot-in-word` 자동 대체 텍스트 목록 뒤 1문장. 새 글 → 허브·Chrome·Word·`opt-out-of-ai-training`·`turn-off-ai-in-windows-11`
+- 쓴 스킬: `seo-audit`(On-Page — 설명에 주 검색어가 없던 것만 고침: 제목 49자·설명 157자·첫 문장에 주 검색어·h1 1개·이미지 alt·내부 링크 5개)
+- 대표 이미지: 39.5분, 시드 1834142439 — 휘어진 빈 문서·반짝이 말풍선·체크 상자, 연분홍 배경·청록·겨자색, 아이소메트릭. 장면 설명의 '체크 표시 없는 빈 상자'에 체크 표시가 그려졌지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀(alt는 실제 그림대로)
+- 검증: `prepublish_check.py --build` **PASS 63·WARN 4·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 제목 틀 비슷한 제목 5편 — `Turn Off …`로 시작하는 글이 3편째지만 블로그 강의 규칙 '제목 = 주 검색어'가 우선이라 그대로, 예약 `createdAt`, 예약 글이라 빌드 HTML 없음). 처음 실행은 설명 165자 FAIL → 157자로. `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 72·WARN 2·FAIL 0** — `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·FAQPage(질문 3개)·og 이미지(대표 그림에서 생성, MAD 0.53) → 원래 값으로 되돌림. `extlink_check.py --slug`: 10개 중 정상 2·확인 불가 8(Adobe 8개 모두 브라우저 UA 403, 기본 curl로는 모두 200 확인). `link_audit.py` 문제 없음. 인용문 9개는 사본·판독과 문자열 대조
+
+**지표 (`daily_metrics.py` 회차 2026-12-06T17:15:56Z, 2026-11-08 ~ 2026-12-06, 이전 회차 2026-12-05T17:15:58Z 대비)**
+
+- 노출 1,540 → **1,634**, 클릭 11 → 11, CTR 0.7%, 평균 순위 31.4 → **32.3** (글별 노출 상위 6: `turn-off-ai-in-chrome` 214·41.6위·클릭 3 / `free-offline-ai-tools` 203·30.4위·클릭 4 / `image-to-text-offline-free` 44·26.6위 / `transcribe-audio-offline-free` 26·49.3위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 11·7.7위. 지운 URL `microsoft-end-of-support-dates` 349·17.3위·클릭 2 / `jpg-to-pdf-free` 109·60.2위 / `merge-pdf-files-free` 100·59.5위 / `convert-publisher-file-to-pdf` 99·50.8위·클릭 1 / `iphone-duo-sold-out` 97·40.2위 / `windows-11-24h2-end-of-support` 48·59.9위 / `convert-heic-to-jpg-free` 43·15.2위 / `free-offline-text-to-speech` 28·14.5위 / `compress-image-to-100kb` 17·49.2위 / `iphone-handoff-verizon-cost` 14·19.9위 / `windows-10-esu-extended` 11·16.0위 / `microsoft-365-family-storage-2tb` 9·27.3위 / `apple-siri-settlement-claim` 4·8.8위 / `spotify-family-qr-code-verification` 4·31.8위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 · 11-30~12-06 3 (미확정, 노출 **641**)
+- sitemap 마지막 다운로드: `rss.xml` 12-05 14:59, `sitemap.xml` 12-03 21:28 → **12-06 01:37** UTC
+- URL 검사: 색인 6/25 → **6/26**, Discovered 13 → **9** · URL is unknown 6 → **11**, 미색인 20편 중 Google이 본 링크가 있는 글 18 → 18. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-07 KST):
+  - V8 `gemini-gems-to-skills` (지표 position, 배포 2026-11-05, 판단 시점 2026-12-03) `gsc_report.py --compare` 출력:
+
+    ## 개선 효과 판정: /posts/gemini-gems-to-skills (web, 지표 position)
+
+    - 변경일 2026-11-05, 전 2026-10-08 ~ 2026-11-04, 후 2026-11-06 ~ 2026-12-03 (각 28일, 확정 데이터)
+
+    | 구분 | 클릭 | 노출 | CTR | 평균 순위 |
+    | --- | --- | --- | --- | --- |
+    | 대상 전 | 1 | 50 | 2.0% | 8.4 |
+    | 대상 후 | 0 | 11 | 0.0% | 7.4 |
+    | 대조군 전 | 17 | 1017 | 1.7% | 24.0 |
+    | 대조군 후 | 12 | 1418 | 0.8% | 31.4 |
+
+    **판정: 보류** — 노출 부족 (전 50 / 후 11, 기준 100회 이상)
+
+    ### 대상 글 검색어 (전, 상위 3)
+
+    | 검색어 | 클릭 | 노출 | CTR | 평균 순위 |
+    | --- | --- | --- | --- | --- |
+    | gemini gems tools capabilities limitations | 0 | 1 | 0.0% | 10.0 |
+    | gems to skills | 0 | 1 | 0.0% | 10.0 |
+    | where did gems go in gemini | 0 | 3 | 0.0% | 6.0 |
+
+    ### 대상 글 검색어 (후, 상위 0)
+
+    데이터 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 57일/92일(2027-01-11) · 색인율 23%(6/26, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4) → 미충족
+
+**해석**
+
+- 색인 6/26(새로 공개된 `chatgpt-reference-chat-history` 포함), Discovered 13 → 9 · URL is unknown 6 → 11 — 새 크롤링이 없는데 상태만 오가는 것은 지난주와 같은 URL 검사 응답 흔들림으로 봄. 가장 최근 크롤링은 12-04 10:01(`/`). sitemap은 12-06 01:37에 다시 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 노출 1,540 → 1,634는 지운 URL(`microsoft-end-of-support-dates` 349 등)이 아직 28일 창에 남은 몫이 큼. 남긴 글 상위 2편(`turn-off-ai-in-chrome` 214·`free-offline-ai-tools` 203)은 조금씩 늘었지만 순위는 41.6·30.4위로 뒤쪽
+- 이번 주(11-30~12-06, 미확정) 클릭 3·노출 641로 지난주(4·600)와 비슷. AdSense 재신청 조건 3개 모두 미충족(운영 57/92일, 색인율 23%, 클릭 증가 1주)
+- **V8 `gemini-gems-to-skills` 판단 불가(구조적)로 닫음**: `--compare` 보류(전 50 / 후 11). 이 글은 10-13 발행이라 전 기간 28일 중 22일만 있고, 전·후 기간이 `--changed`로 고정돼 28일 뒤 다시 실행해도 전 기간 노출이 50 그대로 → V1·V2와 같은 이유로 2·3차 판정을 기다리지 않음. 노하우 3 상태 그대로(가설) → traffic-playbook 검증 기록 갱신
+- 예약 공개 장치 수정(세션 114)이 실제로 동작함: 12-06 03:58 UTC 예약 실행이 ChatGPT 글을 재배포·IndexNow 제출
+
+**알게 된 것**
+
+- **helpx.adobe.com·adobe.com은 브라우저 User-Agent에 Akamai 403**(headless Chromium·Chrome UA curl 모두), 기본 curl은 200 → `curl_text.py`에서 UA를 빼고 받음. Adobe 도움말의 접힌 FAQ 질문은 `spectrum-accordion-item data-label` 속성에만 있음. `extlink_check.py`는 Adobe 링크를 '확인 불가 403'으로 표시하므로 기본 curl로 따로 확인 → writing-guide '정확성'·README 인프라에 추가
+- **Chrome 확장의 설정 화면 이름·기본값은 패키지 안 `dist/preferences-config.json`에 다 있음**(탭·항목·저장 키·기본값·보이는 조건) → 실행하지 않고도 확인 가능. 받은 확장을 Chromium에서 실행하는 명령은 자동 권한 검사에 거부됨(공개 해시가 없는 외부 코드 실행과 같은 이유로 보임) → 확장 실제 화면이 꼭 필요하면 사용자 판단이 필요
+- Adobe 도움말끼리 Mac Preferences 경로가 다름(끄기 쪽 View, 단축키 쪽 Acrobat 메뉴), 도움말 본문은 체크박스를 'Enable generative AI features', 그림·모바일 쪽은 '… in Acrobat'으로 씀 → 본문은 그림 문구로 쓰고 두 경로를 함께 적음
+- Adobe 커뮤니티에서 가장 많은 불만은 'AI를 꺼도 이미지 설명 팝업이 남음' — PDF 안 대체 텍스트(만든 앱 Word·InDesign의 AI 자동 생성)라 Acrobat 설정 밖 문제 → backlog 후보로
+
+**다음 할 일**
+
+1. 12-07 21:28 KST 공개 뒤 첫 `scheduled-publish` 실행에서 `turn-off-ai-assistant-adobe-acrobat`가 sitemap에 들어가는지 확인
+2. 허브 `turn-off-ai-features`에 Acrobat 반영 마무리(이번엔 요약 표 행만 — 설명·첫 두 문단·그림 개수 맞춤은 개선 세션, writing-guide 링크 규칙)
+3. 다음 일반 세션 후보: `turn off chatgpt memory`(Memory 전체 각도), `turn off galaxy ai`(기능별), AI Overviews 끄기, PDF 이미지 'AI generated content' 설명 팝업, Adobe 계정 Content analysis
+4. 주간 점검 우선순위 3번: source_diff 기준 사본 다시 저장 + 낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤). 12-17 뒤 `gemini-gems-to-skills` 갱신(V8은 닫혔으므로 새 V로 기록 가능)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-06 · 주간 SEO 점검
 
 점검 시각: 2026-12-06 02:21 KST (일요일 02시 세션이 먼저 하는 점검. 2026-12-04 결정으로 일요일도 일반 세션이라 점검 뒤 새 글). 기준 `origin/main` 20d5b31. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(11-29 ~ 12-05) `main`에 머지된 글·코드 — 세션 109(콘텐츠 정리 7번·Siri·Gmail 광고 개정), 110(주제 통합, 39편 삭제), 111·112(블로그 강의 스킬 적용·글 22편 본문 개선·예약 공개 장치), 새 글 2편(`opt-out-of-ai-training` 12-04, `galaxy-ai-process-data-on-device` 12-05 예약), 대시보드 지표 커밋. 데이터: `weekly_checks.py`(6개 도구 모두 종료 코드 0, source_diff 606초) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검(curl: robots·sitemap·리디렉트·canonical·JSON-LD) + GitHub Actions·커밋 상태 API. searchfit-seo 스킬은 이번 세션에 없음 → README '주간 SEO 점검' 항목(저장소 `seo-audit` 기술·On-Page, `ai-seo` 인용 구조와 같은 내용)을 직접 확인. Skill 도구로 스킬을 불러오지는 않음.

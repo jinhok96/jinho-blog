@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-08 · 세션 116 (정기 실행, 일반 세션): Claude 메모리 끄기 — Pause vs Reset, 채팅을 지워도 남는 메모리, 채팅 하나 끄기 vs 시크릿
+
+화요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 115 다음 할 일 1): `turn-off-ai-assistant-adobe-acrobat`(createdAt 12-07 12:28 UTC)가 sitemap에 있고 200. `scheduled-publish` 12-07 15:28 UTC 실행 성공(직전 03:32·12-06 21:54도 성공) → 공개는 createdAt 약 3시간 뒤
+
+**발행**: `turn-off-claude-memory` — `How to Turn Off Claude Memory and Delete What It Saved` (`ai-settings` 상시 글, Claude 메모리 첫 글, `createdAt` 2026-12-08T09:25Z = 18:25 KST 예약 공개)
+
+- 주 검색어 `turn off claude memory`: 2026-12-07 자동완성 이 문구 Google·YouTube, `how to turn off claude memory` Google·Bing, `how to turn off memory in claude` YouTube → 같은 질문이 3곳에 나오지만 한 문구가 3곳 모두는 아님 → 문구 그대로 2곳 중 가장 짧고 구체적인 것(세션 115와 같은 처리, 브리프에 기록). 하위 `between chats`·`should i turn claude memory on or off`·`how to delete/clear/remove claude memory`·`claude memory import`. Trends 0.0(롱테일, 기준 평균 30.86, 429 한 번 뒤 성공). 후보 비교: `turn off chatgpt memory`(Google·Bing·YouTube 변형 많지만 12-06 ChatGPT 글과 겹침 → 보류 유지), `turn off rufus`(Google·Bing, 쇼핑 주제), `turn off copilot memory`(Google·Bing), `turn off my ai snapchat`(대형 매체), `turn off ask photos`(Google 1곳). 승인 전 전문 정보 기준: 메모리가 어떻게 저장·검토·삭제되는지와 채팅 하나 끄기·시크릿·학습 설정의 차이
+- 1차 출처 사본 13개(`tests/turn-off-claude-memory/`): Claude 도움말 6쪽(메모리 11817273·시크릿 12260368·가져오기/내보내기 12123587·개인화 10185728·월간 요약·Duet), Privacy Center 3쪽(학습·학습 설정 바꾸기·보관 기간), claude.com 변경 기록 2건(2026-07-10 항목형·08-25 Cowork 공유) + 목록, 2025-09-11 발표(10-23 Pro·Max 갱신)
+- 차별점: **새 메모리에서는 채팅을 지워도 그 채팅에서 만든 메모리 항목이 남음**(옛 매일 요약 방식은 24시간 안에 같이 빠졌음 — 2026-07-10 항목형 전환으로 바뀜), Pause·Reset 뒤 보관(검토로 뺀 줄 1주·백업 30일 더·복원 요청 14일), 일반·Pause·Reset·채팅 하나 끄기·시크릿 비교 그래픽, 시크릿 vs 채팅 하나 끄기 표(기록·검색·학습·프로젝트·보관), 민감 주제 기본 꺼짐·요청해도 저장 안 하는 4가지, 프로젝트 `Use account memory`, 팀 계정 기본값(2026-10-31 이후 만든 대부분 조직은 켜짐), 메모리를 꺼도 남는 것(Instructions·학습 스위치·Cowork 공유), 문서마다 다른 스위치 이름(Generate memory from chats / Memory from chats / 옛 Generate memory from chat history)
+- 검증 유형 **조사형**(Claude 계정 없음, 본문 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 6장(그래픽 3: 스위치별 효과 표·저장된 기억에 생기는 일·메모리 변천 타임라인 / Claude 도움말 캡처 3: 계정 끄기 Pause·Reset·채팅 하나 끄기·시크릿 유령 아이콘, Playwright 2배). alt는 블로그 강의 규칙 `Turn off Claude memory image N: …`
+- 행동 링크 `claude.ai/settings/personalization`은 도움말 원문 'Settings > Your Claude'의 링크 주소(claude.ai는 curl 403이라 직접 확인 못 함, extlink_check '확인 불가')
+- 역링크 3곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` 'History search' 절의 ChatGPT 구분 문장 뒤 1문장, 허브 `turn-off-ai-features` 'What turning off AI doesn't do' 목록에 Claude 줄, `opt-out-of-ai-training` '4. Personalization' 줄. 새 글 → 허브·`opt-out-of-ai-training`·`chatgpt-reference-chat-history`·`turn-off-gemini-apps-activity`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 54자·주 검색어 앞쪽·h1 = 제목, 설명 157자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, 같은 주제 글 없음, em dash 0 → 지적 없음. 문장 하나 'Two details that surprise people' → 'easy to miss'로)
+- 대표 이미지: 44.0분, 시드 99118859 — 세이지 그린 색인 카드 상자·빠져나오는 빈 카드·둥근 초록 일시정지 버튼·코랄 지우개, 연보라 배경, 3/4 시점. 장면의 '타일'이 원형으로 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀
+- 검증: `prepublish_check.py --build` **PASS 63·WARN 5·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, `pnpm install`이 바꾼 `packages/nextjs-routes/dist/cli.js` 실행 권한(100644 → 100755) → 되돌림, 예약 `createdAt`, 1인칭 'I'는 How we checked의 Anthropic 문서 제목 'How do I change…' 인용, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 72·WARN 2·FAIL 0** — `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.52) → 원래 값으로 되돌림. `extlink_check.py --slug`: 옮겨진 1개(가져오기/내보내기 도움말 주소) 최종 주소로 고침, claude.ai 1개 확인 불가(403), 나머지 정상. `link_audit.py` 문제 없음. 인용 문장 17개는 사본과 문자열 대조
+
+**지표 (`daily_metrics.py` 회차 2026-12-07T17:16:07Z, 2026-11-09 ~ 2026-12-07, 이전 회차 2026-12-06T17:15:56Z 대비)**
+
+- 노출 1,634 → **1,681**, 클릭 11 → 11, CTR 0.7%, 평균 순위 32.3 → **32.4** (글별 노출 상위 6: `turn-off-ai-in-chrome` 216·41.9위·클릭 3 / `free-offline-ai-tools` 206·30.7위·클릭 4 / `image-to-text-offline-free` 43·27.2위 / `transcribe-audio-offline-free` 28·50.2위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 11·7.7위. 지운 URL `microsoft-end-of-support-dates` 391·18.2위·클릭 2 / `jpg-to-pdf-free` 111·60.3위 / `convert-publisher-file-to-pdf` 100·51.1위·클릭 1 / `merge-pdf-files-free` 100·60.2위 / `iphone-duo-sold-out` 99·40.2위 / `windows-11-24h2-end-of-support` 44·59.7위 / `convert-heic-to-jpg-free` 42·15.4위 / `free-offline-text-to-speech` 27·14.7위 / `compress-image-to-100kb` 18·47.0위 / `iphone-handoff-verizon-cost` 14·19.9위 / `windows-10-esu-extended` 11·16.0위 / `microsoft-365-family-storage-2tb` 9·27.3위 / `spotify-family-qr-code-verification` 4·31.8위 / `apple-siri-settlement-claim` 2·7.0위 / `convert-heic-to-jpg` 1·1.0위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 1·11.0위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 1·11.0위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 1·11.0위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 1·11.0위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 1·11.0위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 1·11.0위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 · 11-30~12-06 3 (미확정, 노출 **702**) · 12-07~13 **0** (미확정, 노출 **12**)
+- sitemap 마지막 다운로드: `rss.xml` 12-05 14:59 → **12-07 16:32**, `sitemap.xml` 12-06 01:37 UTC
+- URL 검사: 색인 6/26 → **6/27**, Discovered 9 → **13** · URL is unknown 11 → **8**, 미색인 21편 중 Google이 본 링크가 있는 글 18 → 18. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-08 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 58일/92일(2027-01-11) · 색인율 22%(6/27, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 10-26~11-01 5 → 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4) → 미충족
+
+**해석**
+
+- 색인 6/27(Adobe 글 공개로 분모 +1), Discovered 9 → 13 · URL is unknown 11 → 8 — 이전 회차 뒤 새 크롤링 없음(가장 최근 12-04 10:01 `/`)이라 지난 회차들과 같은 URL 검사 응답 흔들림으로 봄. `rss.xml`은 12-07 16:32에 다시 받아 감(Adobe 글 공개 직후). 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 노출 1,634 → 1,681은 여전히 지운 URL 몫이 큼(`microsoft-end-of-support-dates` 391). 남긴 글 상위 2편 순위 41.9·30.7위 그대로
+- 11-30~12-06 주(미확정) 클릭 3·노출 702로 지난주(4·600)보다 노출만 늘어남. AdSense 재신청 조건 3개 모두 미충족(운영 58/92일, 색인율 22%, 클릭 증가 1주)
+- 성과 검증: 판단 시점이 지난 행 없음. V11 12-31
+
+**알게 된 것**
+
+- **support.claude.com·privacy.claude.com·claude.com(변경 기록·자료)은 Playwright Chromium으로 열림**(OpenAI 도움말과 달리 Cloudflare 없음). claude.ai(설정)는 curl·브라우저 모두 403 → 행동 링크는 도움말 원문의 href를 씀. 옛 주소 privacy.anthropic.com·support.anthropic.com·anthropic.com/news/memory는 각각 privacy.claude.com·support.claude.com·claude.com/resources/articles/memory로 이동 → writing-guide '정확성'에 추가
+- **claude.com/changelog 목록은 필터(Memory)를 자동으로 못 누름** — 항목 주소(`/changelog/{slug}`)가 첫 화면 HTML에 들어 있어 curl로 찾은 뒤 따로 렌더링(`tests/turn-off-claude-memory/changelog.cjs`·`render-page.cjs`). 옛 support 릴리스 노트 주소(12138966)는 이 목록으로 옮겨짐
+- **Anthropic 도움말끼리 메모리 스위치 이름이 다름**: 메모리 쪽 'Generate memory from chats', 가져오기 쪽 'Memory from chats', 옛 메모리 'Generate memory from chat history'. 메모리 쪽의 옛 메모리 안내 문장은 새·옛 모두 같은 이름으로 적어 모순 → 본문에 두 이름을 함께 쓰고 사실 확인표에 기록
+- 같은 '메모리 끄기' 기능이라도 저장 방식이 바뀌면 삭제 규칙이 뒤집힘(매일 요약: 채팅 삭제 = 메모리에서 빠짐 → 항목형: 채팅을 지워도 항목은 남음) → 메모리·기록 글은 변경 기록 날짜와 함께 '언제부터'를 확인
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(`/tmp/gsc` 가상환경에도 없음) → `pip install matplotlib pillow` 뒤 `charts.py`. `pnpm install`은 `packages/nextjs-routes/dist/cli.js` 실행 권한만 바꿔 prepublish WARN → `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 12-08 18:25 KST 공개 뒤 첫 `scheduled-publish` 실행에서 `turn-off-claude-memory`가 sitemap에 들어가는지 확인
+2. 허브 `turn-off-ai-features`에 Acrobat·Claude 메모리 반영 마무리(요약 표·설명·첫 두 문단·그림 개수 맞춤은 개선 세션, writing-guide 링크 규칙)
+3. 다음 일반 세션 후보: `claude incognito chat`(보관·팀 내보내기·안 보일 때 각도), `turn off copilot memory`, `turn off chatgpt memory`(Memory 전체 각도), PDF 이미지 'AI generated content' 설명 팝업, Adobe 계정 Content analysis
+4. 주간 점검 우선순위 3번: source_diff 기준 사본 다시 저장 + 낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤). 12-17 뒤 `gemini-gems-to-skills` 갱신
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-07 · 세션 115 (정기 실행, 일반 세션): Adobe Acrobat AI Assistant 끄기 — 앱별 스위치, 문서가 가는 곳·12시간, 다시 나타나는 이유
 
 월요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

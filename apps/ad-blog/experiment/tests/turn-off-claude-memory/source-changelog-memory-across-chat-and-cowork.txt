@@ -1,0 +1,111 @@
+# 가져온 시각: 2026-12-07T17:28:47.183Z
+# 원본: https://claude.com/changelog/memory-across-chat-and-cowork
+One memory across chat and Cowork | Claude by Anthropic
+https://claude.com/changelog/memory-across-chat-and-cowork
+
+Generally available
+Aug 25, 2026
+Memory now works across chat and Cowork, and you decide what is in it
+
+Memory now works across chat and Cowork in the cloud.
+
+Product
+Claude
+Feature
+Memory
+Account type
+Individual
+Team
+Enterprise
+Related links
+Review your memory
+Blog
+Help Center
+Share
+Copy link
+
+What Claude remembers in chat now comes with you into Cowork, so you don't have to re-explain yourself when you move from a conversation to a task.
+
+Everything Claude remembers is listed under Topics in Settings > Your Claude, where you can edit or delete any item. Topics such as health or beliefs stay out unless you turn on Include sensitive topics in memory.
+
+Memory is on by default for Free, Pro, Max, and Ultra. On Team and Enterprise, admins control availability in Organization settings, and memory is off for individual users until they turn it on.
+
+Earlier updates
+Aug 24, 2026
+Aug 24, 2026
+Enterprise-managed authorization for connectors is now generally available
+
+Central authorization for MCP connectors leaves beta and adds support for Datadog, Notion, and Slack.
+
+Generally available
+Plugins
+Admin controls
++4
+Aug 21, 2026
+Aug 21, 2026
+Claude Mythos 5 is now available in Claude Security
+
+Claude Mythos 5 is now available in Claude Security, and it's coming soon to partners' cyber defense tools.
+
+Beta
+Claude Security
+Claude Mythos
++2
+Aug 20, 2026
+Aug 20, 2026
+Claude Academy is now available
+
+Claude Academy is now generally available, bringing courses, tutorials, and completion badges for Claude and AI together in one place on the web.
+
+Generally available
+Claude
+Individual
++3
+Aug 20, 2026
+Python SDK 1.0
+
+The SDK's HTTP layer moves from httpx to httpx2, a maintained, API-compatible fork.
+
+Generally available
+Claude Platform
+Engineering
++1
+Aug 19, 2026
+Aug 19, 2026
+Claude Cowork now makes standard artifacts
+
+Artifacts you make in Claude Cowork now work like any other artifact in Claude, and they're generally available.
+
+Generally available
+Artifacts
+Claude
++3
+Aug 19, 2026
+Choose which websites a Claude Managed Agents agent can read
+
+Set allowed or blocked domains on an agent's web search and web fetch tools.
+
+Security and compliance
+Web search
+Claude Platform
++4
+Aug 19, 2026
+Files API, Skills API, and Enterprise user management are now out of beta
+
+The Files API, the Skills API, and Enterprise user management are now stable APIs.
+
+Generally available
+Plugins
+Admin controls
++6
+Aug 19, 2026
+Your agent can now read and act in a browser your app hosts
+
+A client toolset lets your agent read and act in a browser your application hosts.
+
+Generally available
+Browser and computer use
+Claude Platform
++2
+View more
+All updates

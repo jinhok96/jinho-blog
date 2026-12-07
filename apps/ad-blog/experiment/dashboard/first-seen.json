@@ -1,8 +1,14 @@
 {
- "updatedAt": "2026-12-06T17:15:56Z",
+ "updatedAt": "2026-12-07T17:16:07Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
-  "chatgpt-reference-chat-history": {},
+  "chatgpt-reference-chat-history": {
+   "discoveredAt": "2026-12-07T17:16:07Z",
+   "feedSeenAt": "2026-12-07T17:16:07Z",
+   "discoveredVia": [
+    "/rss.xml"
+   ]
+  },
   "check-if-image-is-ai-generated": {
    "indexedAt": "2026-10-12",
    "firstCrawlAt": "2026-10-11T16:44:14Z",
@@ -38,6 +44,7 @@
   },
   "galaxy-ai-process-data-on-device": {
    "discoveredAt": "2026-12-06T17:15:56Z",
+   "feedSeenAt": "2026-12-07T17:16:07Z",
    "sitemapSeenAt": "2026-12-06T17:15:56Z",
    "discoveredVia": [
     "/sitemap.xml"
@@ -72,6 +79,7 @@
    "firstCrawlAt": "2026-10-15T07:14:59Z",
    "firstImpressionAt": "2026-10-15",
    "discoveredAt": "2026-10-15T07:14:59Z",
+   "feedSeenAt": "2026-12-07T17:16:07Z",
    "sitemapSeenAt": "2026-11-07T09:49:23Z",
    "crawledAt": "2026-10-15T07:14:59Z"
   },
@@ -85,6 +93,7 @@
    "firstSeenLinkAt": "2026-12-04T10:01:16Z",
    "discoveredAt": "2026-12-05T17:15:58Z",
    "feedSeenAt": "2026-12-05T17:15:58Z",
+   "sitemapSeenAt": "2026-12-07T17:16:07Z",
    "discoveredVia": [
     "/rss.xml"
    ]
@@ -100,8 +109,16 @@
    "firstCrawlAt": "2026-10-11T15:47:35Z",
    "firstImpressionAt": "2026-10-11",
    "discoveredAt": "2026-10-11T15:47:35Z",
+   "feedSeenAt": "2026-12-07T17:16:07Z",
    "sitemapSeenAt": "2026-11-07T09:49:23Z",
    "crawledAt": "2026-10-11T15:47:35Z"
+  },
+  "turn-off-ai-assistant-adobe-acrobat": {
+   "discoveredAt": "2026-12-07T17:16:07Z",
+   "feedSeenAt": "2026-12-07T17:16:07Z",
+   "discoveredVia": [
+    "/rss.xml"
+   ]
   },
   "turn-off-ai-features": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",

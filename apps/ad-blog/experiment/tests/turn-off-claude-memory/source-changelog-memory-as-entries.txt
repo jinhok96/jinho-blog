@@ -1,0 +1,110 @@
+# 가져온 시각: 2026-12-07T17:28:36.577Z
+# 원본: https://claude.com/changelog/memory-as-entries
+Claude's memory, now as entries | Claude by Anthropic
+https://claude.com/changelog/memory-as-entries
+
+Generally available
+Jul 10, 2026
+Claude's memory is now a set of entries, not a daily summary
+
+Claude now keeps what it remembers as separate entries, sorted by category, and updates them as you talk.
+
+Product
+Claude
+Feature
+Memory
+Account type
+Individual
+Team
+Enterprise
+Related links
+Review your memory
+Help Center
+Release notes
+Share
+Copy link
+
+Claude's memory is now a set of separate entries, each filed under a category, instead of one summary written once a day. Claude reads and updates them while you talk, so what you say can carry into your next conversation right away.
+
+You can review, edit, or turn off memory in Settings > Your Claude.
+
+Earlier updates
+Jul 9, 2026
+Jul 9, 2026
+See a monthly recap of how you use Claude
+
+Reflect shows your topics, busiest day, and working patterns, and you can now set break reminders and quiet hours.
+
+Beta
+Claude
+Individual
+Jul 8, 2026
+Jul 8, 2026
+Set an expiration date on API keys
+
+When you create an API key or Admin API key in the Claude Console, pick a preset expiration, a custom duration, or Never.
+
+Generally available
+Security and compliance
+Claude Platform
++4
+Jul 7, 2026
+Jul 7, 2026
+The Microsoft 365 connector can now write, not just search
+
+Claude can now send email, manage calendar events, and update files in OneDrive and SharePoint, with write tools turned on.
+
+Generally available
+Plugins
+Claude
++2
+Jul 7, 2026
+Claude Code and Cowork are now available in Claude for Government
+
+Both are now in public beta in Claude for Government Desktop, delivered through a FedRAMP High authorized environment.
+
+Beta
+Claude
+Claude Code
++1
+Jul 7, 2026
+Claude Cowork is now available on web and mobile
+
+Cowork sessions now run remotely, in beta, so work continues when you close your laptop. Max plans come first.
+
+Beta
+Claude
+Web
++2
+Jul 2, 2026
+Jul 2, 2026
+More visibility and control over Claude spend for admins
+
+Enterprise admins get usage and cost by group and user, new Claude Code value and usage tabs, and spend alerts.
+
+Generally available
+Admin controls
+Usage and billing
++5
+Jul 1, 2026
+Jul 1, 2026
+Enterprise admins can now control model access for their team
+
+Model entitlements, in beta, control which models and effort levels are available. Admins can also set a default.
+
+Beta
+Admin controls
+Claude
++3
+Jun 30, 2026
+Jun 30, 2026
+Claude Desktop is now available on Linux
+
+Claude Desktop is now in beta on Ubuntu and Debian, with chat, Claude Cowork, and Claude Code in one app.
+
+Beta
+Claude
+Claude Code
++1
+View more
+All updates

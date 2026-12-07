@@ -591,6 +591,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off claude memory": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-07",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 30.86,
+   "refMax": 100
+  },
   "turn off copilot in edge": {
    "avg": 0.0,
    "max": 0.0,

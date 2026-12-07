@@ -1,0 +1,300 @@
+# 가져온 시각: 2026-12-07T17:28:01.574Z
+# 원본: https://claude.com/changelog (Memory 필터 못 누름)
+Changelog | Claude by Anthropic
+https://claude.com/changelog
+
+Skip to main content
+Product
+Developers
+Enterprise
+Resources
+Pricing
+Login
+Contact sales
+Try Claude
+Changelog
+Explore here
+Changelog
+
+New features and improvements across Claude.
+
+Filter
+Launch stage
+Product
+Feature
+Surface
+Model
+Department
+Account type
+Dec 4, 2026
+Inference hooks can now check uploaded files
+
+File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.
+
+Beta
+Security and compliance
+Claude
++2
+Dec 3, 2026
+Manage the Claude Platform with Terraform
+
+The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.
+
+Beta
+Claude Platform
+Claude Managed Agents
++3
+Dec 2, 2026
+Control mobile app access for your organization
+
+Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.
+
+Generally available
+Admin controls
+Claude
++4
+Block files and email by sensitivity label, now generally available
+
+Sensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.
+
+Generally available
+Plugins
+Security and compliance
++6
+Access to Claude Science is moving into Claude
+
+Access to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.
+
+Beta
+Claude
+Claude Science
++4
+Dec 1, 2026
+Claude Design has moved into Claude
+
+Claude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.
+
+Artifacts
+Design
+Claude
++3
+Claude Managed Agents for Amazon Bedrock is now available in beta
+
+Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.
+
+Beta
+Claude Platform
+Claude Managed Agents
++2
+Claude is now available on Apple Watch
+
+Talk with Claude from your wrist. Claude for Apple Watch is available on all plans.
+
+Generally available
+Voice
+Claude
++4
+Claude auto-connect is now generally available
+
+Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.
+
+Generally available
+Plugins
+Admin controls
++4
+Nov 30, 2026
+Plugins page starts rolling out to Team plans
+
+The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.
+
+Generally available
+Plugins
+Claude
++3
+Claude Sonnet 4.5 is now retired
+
+Requests to Claude Sonnet 4.5 on the Claude API now return an error. Move any app that still calls it to Claude Sonnet 5.5.
+
+Deprecated
+Claude Platform
+Claude Sonnet
++2
+Projects is now in beta on Team and Enterprise
+
+The new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.
+
+Beta
+Projects
+Claude
++4
+Nov 24, 2026
+Claude Security plugin triages findings
+
+The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.
+
+Beta
+Plugins
+Claude Code
++7
+Claude Sonnet 4.6 leaves the model selector December 8
+
+Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.
+
+Deprecated
+Claude
+Claude Sonnet
++1
+Install Claude artifacts as apps
+
+Install a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.
+
+Beta
+Artifacts
+Claude
++4
+Quiz, translation, and link cards on mobile
+
+The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.
+
+Generally available
+Claude
+Mobile
+MCP servers now deliver skills
+
+In beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.
+
+Beta
+Plugins
+Claude
++2
+MCP tools start background tasks
+
+With a connector that supports tasks, an MCP tool call can now start a background task in new chats in the unified Claude experience and in Claude Code on the web, and Claude picks up the result when it's ready.
+
+Generally available
+Plugins
+Claude
++5
+MCP elicitation is now generally available
+
+MCP servers can pause a call to ask you for input with a form or a link, now generally available on Pro, Max, and Ultra plans.
+
+Generally available
+Plugins
+Claude
++5
+Monthly recap is now available on mobile
+
+Your monthly recap of how you work with Claude is now generally available, including in the iPhone and Android apps.
+
+Generally available
+Claude
+Mobile
++1
+View more
+
+© 2026 Anthropic PBC
+
+Products
+Claude
+Claude Code
+Claude Cowork
+Claude Duet
+Claude Tag
+Claude Science
+Claude Security
+Claude Ship
+Code Review
+Download app
+Pricing
+Log in
+Capabilities
+Artifacts
+Design
+Connectors
+Plugins
+Skills
+Extensions
+Claude in Chrome
+Claude for Google Workspace
+Claude for Microsoft 365
+Models
+Mythos (including Fable)
+Opus
+Sonnet
+Haiku
+Enterprise
+Overview
+Claude Code for Enterprise
+Departments
+Customer support
+Cybersecurity
+Legal
+Sales
+Industries
+Financial advisors
+Financial services
+Government
+Healthcare
+Higher education
+K-12 teachers
+Life sciences
+Manufacturing
+Nonprofits
+Small business
+Programs
+Campus
+Frontier Academy
+Scientists
+Startups
+Developers
+Developer docs
+Developer blog
+Community
+Console
+Engineering at Anthropic
+Platform
+Overview
+Marketplace
+Claude on AWS
+Google Cloud
+Microsoft Foundry
+Managed Agents
+Resources
+Overview
+Articles
+Webinars
+Claude partner network
+Claude Academy
+Customer stories
+Events
+Powered by Claude
+Service partners
+Help and security
+Availability
+Check files
+Regional compliance
+Report abuse
+Security and compliance
+Status
+Support center
+Company
+Anthropic
+Careers
+Policy
+Research
+Anthropic news
+Policy on the AI Exponential
+Responsible Scaling Policy
+Transparency
+Terms and policies
+Privacy choices
+Privacy policy
+Responsible disclosure policy
+Terms of service: Commercial
+Terms of service: Consumer
+Terms of Service: US K-12
+Data Processing Agreement: US K-12
+Usage Policy
+Add to Preferred Sources
+English

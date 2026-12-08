@@ -2,6 +2,59 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-09 · 세션 117 (정기 실행, 일반 세션): Claude 시크릿 모드 — 닫은 뒤 30일·플래그 2년·피드백 5년, 남는 것(프로필·아티팩트·사용 시간), 브라우저 비공개 창과 차이
+
+수요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 그사이 머지된 #409(ads.txt 추가)는 다른 세션 작업.
+
+**예약 공개 확인** (세션 116 다음 할 일 1): `turn-off-claude-memory`(createdAt 12-08 09:25 UTC)가 sitemap에 있고 200(sitemap 글 28편). `scheduled-publish` 12-08 16:46·05:04 UTC 실행 모두 성공
+
+**발행**: `claude-incognito-mode` — `Claude Incognito Mode and What It Still Keeps` (`ai-settings` 상시 글, Claude 글 2번째, `createdAt` 2026-12-08T22:51Z = 12-09 07:51 KST 예약 공개)
+
+- 주 검색어 `claude incognito mode`: 2026-12-08 자동완성 **Google·Bing·YouTube 3곳**(`claude incognito`도 3곳이지만 덜 구체적). 하위 `shortcut`(Google·Bing)·`chat`(Google·Bing)·`what does … do`·`does claude have …`(Bing)·`privacy`·`safe`·`history`·`desktop`·`mac`·`not working`(Google). Trends 0.0(롱테일, 기준 평균 30.73). 후보 비교: `turn off copilot memory`(Google·Bing, 상위 5가 모두 Microsoft 공식 문서 → backlog에 '같은 이름 4개 제품' 각도로 남김), `turn off chatgpt memory`(Google·YouTube, 12-06 ChatGPT 글과 겹침), `adobe content analysis`(끄기 수요 약함), `turn off ai overviews`(대형 매체·검색 화면 확인 불가). `trends_compare.py`는 429로 실패 → 자동완성 출처 수로 비교. 승인 전 전문 정보 기준: 시크릿 채팅이 Anthropic 쪽에서 얼마나·왜 보관되고 학습·안전 검토·피드백·조직 내보내기에 어떻게 다뤄지는지
+- 1차 출처 사본 15개(`tests/claude-incognito-mode/`): Claude 도움말 10쪽(시크릿 12260368 — 12-07 사본과 같음, 메모리 11817273, 새 Claude 환경 16761823, 아티팩트 17153992, 연결 앱 파일 18534325, 계정 이동 9267400, 월간 요약 15672559, 민감 정보 8325621, Compliance API 13015708), Privacy Center 4쪽(학습 10023580·소비자 보관 10023548·업무용 보관 7996866·학습 설정 12109829), Chrome 도움말 'Browse in Incognito mode'(9845881 → 95464로 이동)
+- 차별점: ① 닫은 뒤 보관 — 기본 30일·Enterprise 맞춤 보관·**플래그되면 입출력 2년·점수 7년**(소비자 문서는 시크릿 예외를 따로 적지 않고 업무용 문서는 'unless flagged'로 명시 → 두 문장을 나란히)·**엄지 피드백은 대화 전체 5년**(시크릿 처리는 문서에 없음 → '지우고 싶은 채팅은 평가하지 말 것') ② **'Help improve를 따로 꺼야 한다'는 상위 가이드의 오해** 정리(Privacy Center: 켜져 있어도 시크릿은 학습 안 함) ③ 남는 것: 프로필(선호·스타일), **시크릿 채팅으로 만든 아티팩트가 Artifacts 탭에 남음**(계정 이동 문서), 월간 요약 사용 시간 ④ 시크릿에서 안 되는 것 5가지(프로젝트·새 환경 파일·코드·연결 앱 파일 전송·아티팩트 Ask Claude·+ 메뉴 Memory) ⑤ Chrome Incognito 창과 비교(로그인한 Claude 채팅은 계정에 저장 — 두 문서를 합친 해석, 직접 로그인 안 함) ⑥ **단축키 ⇧⌘I는 도움말 그림 툴팁에만** 있음(판독, Windows 키 없음)
+- 검증 유형 **조사형**(Claude 계정 없음, 본문 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 6장(그래픽 3: 꺼지는 것 vs 남는 것·닫은 뒤 보관·브라우저 비공개 창 비교 / 캡처 3: 도움말 'What are incognito chats?'와 단축키 툴팁·Privacy Center Incognito·Feedback 절·도움말 Team·Enterprise 절, Playwright 2배). alt는 블로그 강의 규칙 `Claude incognito mode image N: …`
+- 행동 링크는 claude.ai가 403이고 시크릿 도움말에 claude.ai 링크가 없어 도움말·Privacy Center 학습 문서로
+- 역링크 4곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` 'History search' 절 끝 문단(Chrome Incognito 창 vs Claude 시크릿 1문장, 문단 링크 3개), 허브 `turn-off-ai-features` 'What turning off AI doesn't do'의 Claude 줄, `turn-off-claude-memory` 시크릿 절 끝, `opt-out-of-ai-training` FAQ '임시·시크릿 채팅' 답. 새 글 → 허브·`turn-off-claude-memory`·`opt-out-of-ai-training`·`chatgpt-reference-chat-history`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 45자·주 검색어 맨 앞·h1 = 제목, 설명 160자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, `turn-off-claude-memory`와 주 검색어가 달라 잠식 없음, em dash 0 → 지적 없음)
+- 대표 이미지: 53.5분, 시드 2095960563 — 손을 흔드는 반투명 흰 유령·떠 있는 자두색 빈 말풍선·모래시계·아래 서랍이 빈 채 열린 서랍장, 연한 버터 노랑 배경, 정면. 장면의 '말풍선을 든'·'위 서랍'과 다르게 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀. 생성 중에는 문서 조사·그래픽만 하고 빌드는 끝난 뒤(메모리)
+- 검증: 새 컨테이너에 `node_modules`가 없어 첫 `--build`가 lint·test·build 모두 실패(`concurrently: not found`) → `pnpm install --frozen-lockfile` 뒤 `packages/nextjs-routes/dist/cli.js` 실행 권한 되돌림. `prepublish_check.py --build` **PASS 63·WARN 4·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 예약 `createdAt`, 1인칭 'I'는 단축키 Shift+Command+I와 Anthropic 문서 제목 'How do I use them?' 인용, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 72·WARN 2·FAIL 0** — `<title>`·설명·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.54) → 원래 값으로 되돌림. `extlink_check.py --slug`: 11개 모두 정상. `link_audit.py` 문제 없음. `dup_check.py`: 메모리 글과 겹침 2.3%(표 칸 1개 반복). 인용 문장 21개는 사본과 문자열 대조
+
+**지표 (`daily_metrics.py` 회차 2026-12-08T17:16:00Z, 2026-11-10 ~ 2026-12-08, 이전 회차 2026-12-07T17:16:07Z 대비)**
+
+- 노출 1,681 → **1,778**, 클릭 11 → 11, CTR 0.6%, 평균 순위 32.4 → **32.5** (글별 노출 상위 6: `turn-off-ai-in-chrome` 231·42.1위·클릭 3 / `free-offline-ai-tools` 227·32.1위·클릭 4 / `image-to-text-offline-free` 44·27.1위 / `transcribe-audio-offline-free` 28·50.2위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 11·7.7위. 지운 URL `microsoft-end-of-support-dates` 441·18.7위·클릭 2 / `jpg-to-pdf-free` 116·59.5위 / `convert-publisher-file-to-pdf` 106·50.3위·클릭 1 / `iphone-duo-sold-out` 100·40.8위 / `merge-pdf-files-free` 100·60.2위 / `convert-heic-to-jpg-free` 42·15.4위 / `windows-11-24h2-end-of-support` 40·60.1위 / `free-offline-text-to-speech` 26·14.9위 / `compress-image-to-100kb` 19·49.1위 / `iphone-handoff-verizon-cost` 15·20.5위 / `windows-10-esu-extended` 11·16.0위 / `microsoft-365-family-storage-2tb` 9·27.3위 / `spotify-family-qr-code-verification` 4·31.8위 / `apple-siri-settlement-claim` 2·7.0위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 2·11.0위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 2·11.0위 / `convert-heic-to-jpg` 1·1.0위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 1·11.0위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 1·11.0위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 1·11.0위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 1·11.0위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → **11-30~12-06 3 (확정, 노출 702)** · 12-07~13 0 (미확정, 노출 **134**)
+- sitemap 마지막 다운로드: `rss.xml` 12-07 16:32, `sitemap.xml` 12-06 01:37 → **12-07 20:58** UTC
+- URL 검사: 색인 6/27 → **6/28**, Discovered 13 → **12** · URL is unknown 8 → **10**, 미색인 22편 중 Google이 본 링크가 있는 글 18 → 18. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` URL is unknown → **Discovered**(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-09 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 59일/92일(2027-01-11) · 색인율 21%(6/28, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/28(Claude 메모리 글 공개로 분모 +1), Discovered 13 → 12 · URL is unknown 8 → 10 — 이전 회차 뒤 새 크롤링 없음(색인 페이지 가장 최근 12-04 10:01 `/`, 4일째)이라 지난 회차들과 같은 URL 검사 응답 흔들림으로 봄. 허브 `turn-off-ai-features`는 URL is unknown → Discovered. `sitemap.xml`은 12-07 20:58에 다시 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- **11-30~12-06 주가 확정됨: 클릭 3(직전 주 4) → 주간 클릭 증가 0주**. 노출은 702로 직전 주(600)보다 늘었지만 28일 노출 1,778 중 지운 URL 몫이 여전히 큼(`microsoft-end-of-support-dates` 441). 남긴 글 상위 2편 순위 42.1·32.1위
+- AdSense 재신청 조건 3개 모두 미충족(운영 59/92일, 색인율 21%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+
+**알게 된 것**
+
+- **Claude 도움말의 단축키는 그림 속 툴팁에만 있음**(시크릿 'Use incognito ⇧⌘I', HTML 글자 없음) → 하위 검색어 'shortcut'은 2배 캡처 판독으로 답하고 사실 확인표에 '판독'. Mac 키만 보이면 Windows 키를 짐작해 쓰지 않음 → writing-guide 'Claude 도움말' 줄에 추가
+- **Anthropic 소비자·업무용 보관 문서의 시크릿 문장이 다름**: 소비자 문서는 시크릿을 '학습 안 함'으로만 언급하고 플래그 예외(2년·7년)를 일반 규칙으로 둠, 업무용 문서는 'Incognito chats are automatically deleted within 30 days unless flagged'로 명시 → 개인정보 글은 두 문서를 함께 열어 대조 (writing-guide 같은 줄)
+- **아티팩트는 시크릿 채팅보다 오래 남을 수 있음**: 시크릿 도움말에는 없고 계정 이동 문서의 '옮겨지는 것' 목록에만 'artifacts created using incognito chats'가 있음 → 기능 도움말만 보지 말고 계정 이동·내보내기 문서의 목록에서 '무엇이 저장되는지'를 거꾸로 확인
+- Chrome 도움말 9845881('How private browsing works')은 95464('Browse in Incognito mode')로 이동 → 사본 머리말은 최종 주소로
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116과 같음) → `pip install matplotlib pillow`
+
+**다음 할 일**
+
+1. 12-09 07:51 KST 공개 뒤 첫 `scheduled-publish` 실행에서 `claude-incognito-mode`가 sitemap에 들어가는지 확인
+2. 허브 `turn-off-ai-features`에 Acrobat·Claude 메모리·Claude 시크릿 반영 마무리(설명·첫 두 문단·요약 표·그림 개수 맞춤은 개선 세션, writing-guide 링크 규칙)
+3. 다음 일반 세션 후보: `turn off copilot memory`(같은 이름 4개 제품 각도), `turn off chatgpt memory`(Memory 전체 각도), Claude 피드백 버튼(수요 확인), PDF 이미지 'AI generated content' 설명 팝업, `turn off rufus`
+4. 주간 점검 우선순위 3번: source_diff 기준 사본 다시 저장 + 낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤). 12-17 뒤 `gemini-gems-to-skills` 갱신
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-08 · 세션 116 (정기 실행, 일반 세션): Claude 메모리 끄기 — Pause vs Reset, 채팅을 지워도 남는 메모리, 채팅 하나 끄기 vs 시크릿
 
 화요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

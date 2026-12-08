@@ -1,0 +1,152 @@
+---
+title: Claude Incognito Mode and What It Still Keeps
+description: "Claude incognito mode keeps a chat out of your history, memory and AI training, but Anthropic keeps it 30 days, longer if flagged, and org owners can export it."
+category: ai-tools
+createdAt: 2026-12-08T22:51:00Z
+updatedAt: 2026-12-08T22:51:00Z
+tags:
+  - Claude
+  - privacy
+  - settings
+  - memory
+---
+
+![Illustration of a translucent white ghost waving beside a plum speech bubble, with a small plum hourglass on the left and a plum drawer cabinet with an open, empty drawer on the right, on a pale butter yellow background](./images/claude-incognito-mode/claude-incognito-mode-hero.webp)
+
+**Anthropic's guide: [Use incognito chats](https://support.claude.com/en/articles/12260368-use-incognito-chats) · The training rule: [Is my data used for model training?](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training)**
+
+Claude incognito mode starts a chat that isn't saved to your chat history, doesn't read or add to Claude's memory, and isn't used to train Anthropic's models, even if you've allowed training for your other chats. To use it, open a new chat outside a project and click the ghost icon in the upper-right corner. The tooltip in Anthropic's help image shows the Mac shortcut **Shift+Command+I**.
+
+Incognito isn't a way to make a chat vanish, though. Anthropic keeps every incognito chat for 30 days, longer if its safety systems flag it, and on Team and Enterprise plans the account owners can export it. Claude also still reads your profile settings while you're in one.
+
+We read Anthropic's Claude Help Center and Privacy Center pages on December 8, 2026, and compared them with Google's Chrome Help page on Incognito windows. We don't have a Claude account in our test setup, so the steps and labels below come from Anthropic's documentation and the help-page images, not from our own screens.
+
+| | Regular chat | Incognito chat |
+| --- | --- | --- |
+| Saved to your chat history | Yes | No |
+| Reads or adds to Claude's memory | Yes, if memory is on | No |
+| Found later by past-chat search | Yes | No |
+| Used to train Claude | Only if **Help improve our AI models** is on | No, even if it's on |
+| Kept by Anthropic | Until you delete it, then up to 30 days | 30 days, longer if flagged |
+| In Team or Enterprise data exports | Yes | Yes |
+
+## How to turn on Claude incognito mode
+
+You turn on incognito mode one chat at a time, and only from a new chat that isn't inside a project. Anthropic's [incognito help article](https://support.claude.com/en/articles/12260368-use-incognito-chats) lists these steps:
+
+1. Start a new chat outside any project.
+2. Click the **ghost icon** in the upper-right corner of the screen. On a Mac, the help image shows **Shift+Command+I** as the shortcut.
+3. Look for the black border and the **Incognito chat** label in the upper-left corner. They tell you the chat isn't being saved.
+4. Chat as usual, then click the **x** in the upper-right corner when you're done.
+
+Copy anything you need before you click the **x**. A closed incognito chat can't be reopened, and you can't turn one into a regular chat partway through. Your next chat goes back to normal, with memory on if you use it.
+
+![Claude incognito mode image 1: Anthropic's help page section "What are incognito chats?", listing how they differ from regular chats, with the ghost icon and its "Use incognito" tooltip showing the Shift Command I shortcut at the bottom](./images/claude-incognito-mode/claude-help-what-incognito-chats-are.webp)
+
+The shortcut appears only in that image, written with Mac key symbols. Anthropic's text doesn't spell out a shortcut, and it doesn't give one for Windows.
+
+## What happens to an incognito chat after you close it?
+
+Closing an incognito chat removes it from your screen for good, but Anthropic keeps a copy on its side for 30 days by default. On Enterprise plans with a custom data retention setting, the organization's longer period applies instead.
+
+Three things can keep it longer:
+
+- **A safety flag.** If Anthropic's automated trust and safety systems flag a chat as violating its Usage Policy, the [consumer retention page](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data) says it keeps the inputs and outputs for up to 2 years and the classification scores for up to 7 years. That page doesn't make an exception for incognito chats. The [business retention page](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) says it directly: incognito chats are deleted within 30 days "unless flagged as a Usage Policy violation."
+- **Feedback.** Rating a reply with the thumbs up or thumbs down button stores the whole conversation for up to 5 years. More on that in the next section.
+- **Legal reasons.** Anthropic says it may keep chats as required by law, to resolve disputes, or to fight Usage Policy violations.
+
+![Claude incognito mode image 2: how long Anthropic keeps an incognito chat after you close it, up to 30 days for every chat, longer under an Enterprise retention setting, up to 2 years if flagged by safety systems, and up to 5 years for conversations rated with the thumbs buttons](./images/claude-incognito-mode/claude-incognito-after-you-close.webp)
+
+## Does incognito keep chats out of AI training?
+
+Yes. Anthropic's Privacy Center says incognito chats aren't used to improve Claude, even if you've turned on model improvement in your privacy settings.
+
+Some guides tell you to switch off **Help improve our AI models** as well. For incognito chats you don't need to. Starting one doesn't change that switch, and it still decides what happens to your regular chats. You'll find it under **Settings > Privacy**, as our guide to [opting out of AI training in ChatGPT, Gemini and Claude](/posts/opt-out-of-ai-training) shows.
+
+Two rules sit next to the incognito promise on Anthropic's [training page](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training):
+
+- **Flagged chats.** Conversations flagged by Anthropic's safety classifiers may still be used to improve its internal trust and safety models. The pages don't say incognito chats are excluded from this.
+- **Thumbs up and thumbs down.** Feedback stores the entire conversation, including custom styles and conversation preferences, for up to 5 years. Anthropic removes your user ID from it first and says it may use it to train its models. Its pages don't say whether this works differently in incognito chats. If you want a chat gone after 30 days, don't rate its replies.
+
+![Claude incognito mode image 3: Anthropic's Privacy Center page "Is my data used for model training?", showing the Incognito chats section above the Feedback section about the thumbs up and down button](./images/claude-incognito-mode/claude-privacy-incognito-and-feedback.webp)
+
+## What Claude can still see in an incognito chat
+
+Incognito mode switches off memory, not your profile: Anthropic's FAQ says Claude can still read your profile information in an incognito chat, such as custom styles and personal preferences. If your preferences mention your job, your name or how you like answers written, that carries into the chat. To start with a truly blank Claude, change those settings before you open the chat.
+
+Two other things outlast the chat itself:
+
+- **Artifacts.** Anthropic's article on [moving a personal account to a Team or Enterprise organization](https://support.claude.com/en/articles/9267400-move-your-personal-claude-account-to-a-team-or-enterprise-organization) lists "artifacts created using incognito chats" among the items in your Artifacts tab. An app or document Claude builds for you in incognito mode can stay there after the chat is closed, so check that tab afterward.
+- **Time spent.** If you get Claude's monthly recap, it leaves incognito chats out, but Anthropic still records how long you had Claude open in them. The recap's "Time spent" chart includes that time, and Anthropic says it counts only the time, not what you wrote.
+
+![Claude incognito mode image 4: what an incognito chat turns off (chat history, memory, past-chat search, AI training and recap content) and what still happens (Anthropic's 30-day copy, your profile settings, artifacts in your Artifacts tab, time spent and work account exports)](./images/claude-incognito-mode/claude-incognito-off-vs-still-on.webp)
+
+## What doesn't work in incognito mode
+
+Several Claude features are missing from incognito chats, according to Anthropic's help pages:
+
+- **Projects.** The ghost icon doesn't appear when you start a chat inside a project.
+- **Files and code, in the new Claude experience.** If you have the newer Claude, where chat and Cowork are merged, [Claude can't create files or run code](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude) in incognito chats.
+- **Connected app file transfers.** Sending files to a connected app, or saving files from one, [doesn't work](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them) in incognito chats.
+- **Ask Claude inside an artifact.** This beta, which edits an artifact without going back to the chat, [isn't available](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) in incognito chats.
+- **The Memory option in the + menu.** It doesn't appear, because an incognito chat already skips memory.
+
+## Incognito on Team and Enterprise accounts
+
+On a work account, incognito mode hides a chat from your own history, not from your organization. Anthropic's help article says incognito chats on Team and Enterprise plans are:
+
+- Included in the organizational data exports that account owners can download
+- Kept for 30 days for safety, or longer under the organization's data retention policy
+- Included in the [Compliance API](https://support.claude.com/en/articles/13015708-access-the-compliance-api) on Enterprise plans, which lets the organization pull chat data into its own monitoring and audit tools
+
+![Claude incognito mode image 5: Anthropic's help page section "Important information for Team and Enterprise plans", listing organizational data exports, 30-day safety retention and the Compliance API](./images/claude-incognito-mode/claude-help-incognito-team-enterprise.webp)
+
+If you're unsure what your company does with those exports, ask whoever manages your Claude account before you use incognito for anything you wouldn't put in a regular work chat.
+
+## Claude incognito vs. a private browser window
+
+A private browser window and Claude's incognito mode protect different things. The browser window limits what's saved on your device, while Claude's incognito mode keeps one conversation out of your Claude account.
+
+Google's [Chrome Help page on Incognito mode](https://support.google.com/chrome/answer/95464?hl=en) says Chrome doesn't sign you in to websites automatically, deletes cookies and site data when you close all Incognito windows, and keeps any files you download. It also says Incognito "doesn't make you invisible" to the websites you visit. Putting the two companies' pages together, a chat you start after signing in to Claude in a private window is a regular Claude chat. It goes into your history and memory as usual unless you click the ghost icon there too.
+
+![Claude incognito mode image 6: comparison of a Claude incognito chat and a Chrome Incognito window signed in to Claude, covering what each covers, chat history, memory, AI training, copies kept elsewhere and what happens when you close it](./images/claude-incognito-mode/claude-incognito-vs-private-window.webp)
+
+## Why you don't see the ghost icon
+
+The ghost icon shows up only in the spot Anthropic describes, so it's usually missing for one of these reasons:
+
+- **You're inside a project.** Incognito works only outside projects. In a project, turn off **Memory** in the **+** menu before your first message instead, as our guide to [turning off Claude memory](/posts/turn-off-claude-memory) explains.
+- **You're in a chat that already started.** The icon appears when you start a new chat. You can't switch an existing chat to incognito.
+- **You're in an app that puts it somewhere else.** Anthropic's article describes the icon without naming apps or devices. If you can't find it in a mobile app, start the chat on claude.ai in a web browser.
+
+## When to use incognito, and when not to
+
+Incognito mode fits some jobs better than others:
+
+- **A one-off question you don't want shaping later answers:** use incognito. Nothing from it reaches memory or past-chat search.
+- **A chat you want to keep but leave out of memory:** turn off **Memory** in the **+** menu instead. The chat stays in your history.
+- **Passwords, card numbers or health records:** don't paste them at all. An incognito chat still sits on Anthropic's servers for 30 days, and Anthropic's own [privacy help page](https://support.claude.com/en/articles/8325621-i-would-like-to-input-sensitive-data-into-my-chats-with-claude-who-can-view-my-conversations) asks you to be careful with financial details, health records, passwords and confidential documents.
+- **A work account:** treat incognito chats as visible to your organization's owners.
+- **A task that needs files or code:** use a regular chat if you have the newer Claude experience.
+
+Incognito is one of several separate AI controls. Our roundup of [how to turn off AI in Chrome, Gmail, Word and more](/posts/turn-off-ai-features) lists the others by app, and if you also use ChatGPT, its closest version is a temporary chat, which our guide to [how ChatGPT Reference chat history works](/posts/chatgpt-reference-chat-history) compares with Memory.
+
+## How we checked
+
+On December 8, 2026, we saved copies of these Claude Help Center articles: "Use incognito chats," "Use Claude's chat search and memory to build on previous context," "Claude Cowork and chat are one Claude," "What are artifacts and how do I use them?," "Send files to connected apps and save files from them," "Move your personal Claude account to a Team or Enterprise organization," "See your monthly recap" and "Who can view my conversations?" We also saved four Anthropic Privacy Center pages: "Is my data used for model training?," "How long do you store my data?," "How long do you store my organization's data?" and "How do I change my model improvement privacy settings?" The incognito article matched the copy we saved on December 7, 2026.
+
+For the browser comparison, we saved Google's Chrome Help page "Browse in Incognito mode." The keyboard shortcut comes from the tooltip in the help article's image, which we read from a screenshot because it isn't in the page text. We didn't use a Claude account, didn't open an incognito chat ourselves and didn't sign in to Claude in a private window.
+
+## FAQ
+
+### Does Claude have incognito mode on the free plan?
+
+Yes. Anthropic says incognito chats are available on every plan: Free, Pro, Max, Ultra, Team and Enterprise.
+
+### Can I find an incognito chat in my history later?
+
+No. It never appears in your chat history, past-chat search from other chats won't find it, and Anthropic's help pages describe no way to reopen it once it's closed.
+
+### Is an incognito chat the same as deleting a regular chat right away?
+
+Close, if you've turned off **Help improve our AI models**: a deleted regular chat leaves your history at once and Anthropic's storage within 30 days, about the same as an incognito chat. With that setting on, Anthropic says it may keep regular chats in de-identified form for up to 5 years for training, which never applies to incognito chats. A regular chat can also feed memory before you delete it, and you have to remember to delete it.

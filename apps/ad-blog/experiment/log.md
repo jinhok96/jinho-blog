@@ -2,6 +2,59 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-10 · 세션 118 (정기 실행, 일반 세션): Galaxy AI 끄기 — 한 번에 끄는 스위치 없음, 잠금 화면 Now brief 숨김 vs Personal data intelligence(끄면 분석 데이터 삭제), 키보드 아이콘·Edge 패널·알림 요약
+
+목요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 117 다음 할 일 1): `claude-incognito-mode`(createdAt 12-08 22:51 UTC)가 sitemap에 있고 200(sitemap 글 29편). `scheduled-publish` 12-09 02:39·16:51 UTC 실행 모두 성공
+
+**발행**: `turn-off-galaxy-ai` — `Turn Off Galaxy AI, From Now Brief to the Keyboard Icon` (`ai-settings` 상시 글, Galaxy AI 2번째 = 키워드 6종 서브 변형, `createdAt` 2026-12-10T06:38Z = 15:38 KST 예약 공개)
+
+- 주 검색어 `turn off galaxy ai`: 2026-12-09 자동완성 **Google·Bing·YouTube 3곳**(하위 20개: `assistant`·`features`·`lock screen`·`notifications`·`now brief`·`samsung`·`sidebar`·`s25`·`s26`), 동의어 `disable galaxy ai`도 3곳, `remove galaxy ai`(Google·YouTube: `from keyboard`·`from lock screen`·`from side bar`·`from home screen`), `can you turn off galaxy ai`(Google·Bing). Trends 0.02(기준 평균 30.5). 후보 비교: `turn off chatgpt memory`(문구 그대로 Google, 같은 질문 3곳이지만 12-06 ChatGPT 글과 겹쳐 보류), `turn off copilot memory`(Google·Bing), `claude thumbs down`(관련 자동완성 없음 → FAQ 후보로 내림), `turn off now brief`(3곳 → 다음 변형 후보로 backlog). 승인 전 전문 정보 기준: 스위치마다 숨기는지·멈추는지·지우는지·클라우드를 막는지
+- 1차 출처 사본 11개(`tests/turn-off-galaxy-ai/`): Samsung US 도움말 5쪽(Galaxy AI ANS10000753 — 12-04 사본과 본문 같음, S26 AI ANS10010424, Now nudge ANS10010355, Writing assist ANS10000943, Edge panels ANS10002367), Samsung Colombia(잠금 화면 Now brief 끄기, 스페인어)·Canada(Now bar)·Pakistan(Now brief) 도움말, Samsung 뉴스룸 3건(Canada 2025-07-07·US 2025-07-08 2건, curl)
+- 차별점: ① Samsung 문장 그대로 '일부 AI는 시스템에 통합돼 끌 수 없음'·끈 뒤 재시작·**Samsung 계정 로그인 때 모든 AI 기능 자동 켜짐** ② 앱 안 설정(Phone Call screening 등 7개 앱) ③ **Now brief는 잠금 화면 Now bar 스위치로 '숨김'만**(Galaxy AI 메뉴·Edge 패널에서 계속 열림), 멈추려면 **Personal data intelligence**(뉴스룸 각주 'must be enabled') ④ **Personal data intelligence를 끄면 분석 데이터 삭제**(뉴스룸 각주 2곳), Manage personal data에 넣은 여권 번호 등은 문서에 없음 → 먼저 지우라고 ⑤ **Writing assist를 꺼도 키보드 아이콘이 남음** → 툴바에서 제거 ⑥ Edge 패널 AI select·Creative studio, Notification highlights ⑦ 스위치를 '숨김·정지·삭제·기기 안에서만' 4종류로 나눈 그래픽 ⑧ Samsung 문서끼리 범위 충돌(2025 각주 'PDE는 Samsung 기본 앱 전용' vs 2026 Now nudge 'Samsung and third-party apps')을 나란히
+- 검증 유형 **조사형**(Galaxy 휴대폰·Samsung 계정 없음, 본문 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 끄는 곳 8줄 지도·스위치 종류 4가지 / Samsung US 도움말 캡처 3: 'Disable Galaxy AI features'·Writing assist 끄기와 키보드 아이콘 제거·Personal data intelligence, Playwright 2배). alt는 블로그 강의 규칙 `Turn off Galaxy AI image N: …`
+- 행동 링크: 휴대폰 설정은 주소가 없어 Samsung 도움말 2쪽(Disable Galaxy AI features·Personal data intelligence)
+- 역링크 4곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` '다른 브라우저·휴대폰' 문단(링크 3 → 4), 허브 `turn-off-ai-features` Galaxy 문단, `galaxy-ai-process-data-on-device` 상황별 추천 'Galaxy AI gone' 줄, `turn-off-gemini-on-android-phone` Galaxy 문단. 새 글 → 허브·`galaxy-ai-process-data-on-device`·`turn-off-gemini-on-android-phone`·`turn-off-gemini-apps-activity`·`opt-out-of-ai-training`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 55자·주 검색어 맨 앞·h1 = 제목, 설명 154자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5곳, `galaxy-ai-process-data-on-device`와 주 검색어가 달라 잠식 없음, em dash 0 → 지적 없음)
+- 대표 이미지: 54.2분, 시드 898598312 — 남색 테두리 빈 화면 휴대폰(흔한 노치, 카메라·로고 없음)·파란 패널의 둥근 버튼 3개(위 2개 파랑·아래 연보라)·작은 반짝이 2개·구석 초록 잎, 모래 베이지 배경, 아이소메트릭. 장면의 '토글 스위치'가 둥근 버튼으로 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀(alt는 실제 그림대로). 생성 중에는 문서 조사·그래픽·본문만 하고 `pnpm install`(10.7초)만 함께, 빌드는 끝난 뒤
+- 검증: `prepublish_check.py --build` **PASS 64·WARN 3·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 예약 `createdAt`, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 73·WARN 1·FAIL 0** — `<title>`·설명 154자·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.34) → 원래 값으로 되돌림. `pnpm install`이 바꾼 `packages/nextjs-routes/dist/cli.js` 실행 권한은 `git checkout`으로 되돌림. `extlink_check.py --slug`: 11개 모두 정상(US 뉴스룸 1개는 끝 슬래시 최종 주소로 고침). `link_audit.py` 문제 없음. `dup_check.py`: `galaxy-ai-process-data-on-device`와 겹침 3.3%. 인용 문장 19개 중 17개 사본과 문자열 일치, 나머지 2개는 그림 판독('Translations are processed on your phone')·일반 호출어('Hey Google')
+
+**지표 (`daily_metrics.py` 회차 2026-12-09T17:15:56Z, 2026-11-11 ~ 2026-12-09, 이전 회차 2026-12-08T17:16:00Z 대비)**
+
+- 노출 1,778 → **1,814**, 클릭 11 → 11, CTR 0.6%, 평균 순위 32.5 → **32.4** (글별 노출 상위 6: `turn-off-ai-in-chrome` 234·41.8위·클릭 3 / `free-offline-ai-tools` 232·32.4위·클릭 4 / `image-to-text-offline-free` 45·27.5위 / `transcribe-audio-offline-free` 26·53.2위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 12·7.8위. 지운 URL `microsoft-end-of-support-dates` 459·18.3위·클릭 2 / `jpg-to-pdf-free` 116·60.3위 / `convert-publisher-file-to-pdf` 112·49.9위·클릭 1 / `iphone-duo-sold-out` 106·41.5위 / `merge-pdf-files-free` 101·60.4위 / `convert-heic-to-jpg-free` 45·14.9위 / `windows-11-24h2-end-of-support` 34·58.9위 / `free-offline-text-to-speech` 24·15.2위 / `compress-image-to-100kb` 19·49.1위 / `iphone-handoff-verizon-cost` 17·19.3위 / `windows-10-esu-extended` 9·17.3위 / `microsoft-365-family-storage-2tb` 8·28.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 4·10.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 3·10.7위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 3·10.7위 / `spotify-family-qr-code-verification` 3·20.0위 / `apple-siri-settlement-claim` 2·7.0위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 2·10.5위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 2·10.5위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 2·10.5위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 2·10.5위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 · 12-07~13 0 (미확정, 노출 **194**)
+- sitemap 마지막 다운로드: `rss.xml` 12-07 16:32, `sitemap.xml` 12-07 20:58 → **12-09 15:05** UTC
+- URL 검사: 색인 6/28 → **6/29**, Discovered 12 → **14** · URL is unknown 10 → **9**, 미색인 23편 중 Google이 본 링크가 있는 글 18 → 18. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-10 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 60일/92일(2027-01-11) · 색인율 21%(6/29, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/29(Claude 시크릿 글 공개로 분모 +1), Discovered 12 → 14 · URL is unknown 10 → 9 — 이전 회차 뒤 새 크롤링 없음(색인 페이지 가장 최근 12-04 10:01 `/`, 5일째)이라 지난 회차들과 같은 URL 검사 응답 흔들림으로 봄. `sitemap.xml`은 12-09 15:05에 다시 받아 감(이틀 만). 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 노출 1,778 → 1,814는 여전히 지운 URL 몫이 큼(`microsoft-end-of-support-dates` 459). 남긴 글 상위 2편 순위 41.8·32.4위 그대로. 12-07~13 주(미확정) 클릭 0·노출 194
+- AdSense 재신청 조건 3개 모두 미충족(운영 60/92일, 색인율 21%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+
+**알게 된 것**
+
+- **Samsung 도움말은 지역판마다 절차가 다름**: 잠금 화면에서 Now brief 빼기는 Samsung Colombia(스페인어)에만 있고 같은 주소 영어판은 미국·영국·캐나다 등 9개 지역 모두 404. 뉴스룸 기사도 US·global 주소 404, Canada판만 열림 → writing-guide '정확성'에 추가
+- **같은 회사 문서끼리 범위가 엇갈림**: 2025 뉴스룸 각주 'Personal Data Engine은 Samsung 기본 앱 전용' vs 2026 Now nudge 도움말 'Samsung and third-party apps' → 본문에 두 문장을 나란히(writing-guide 같은 줄)
+- **'끄기' 스위치가 하는 일은 넷으로 갈림**: 숨김(잠금 화면 Now brief)·정지(기능 스위치)·삭제(Personal data intelligence, 뉴스룸 각주)·기기 안에서만(Process data only on device). 기능 스위치를 꺼도 진입점(키보드 아이콘·Edge 패널)이 남는 경우가 Samsung 문서에 따로 적혀 있음 → 끄기 글은 기능 문서의 'Disable' 절 끝 문장까지 읽음
+- Samsung US 도움말 접힌 절 캡처: `h2`의 `.article-accordian-main-split`를 잡고 고정 위치 요소(배경막)를 숨겨야 회색 띠 없이 나옴(`tests/turn-off-galaxy-ai/capture.cjs`)
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116·117과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(10.7초)
+
+**다음 할 일**
+
+1. 12-10 15:38 KST 공개 뒤 첫 `scheduled-publish` 실행에서 `turn-off-galaxy-ai`가 sitemap에 들어가는지 확인
+2. 허브 `turn-off-ai-features`에 Acrobat·Claude 메모리·Claude 시크릿·Galaxy AI 끄기 반영 마무리(설명·첫 두 문단·요약 표·그림 개수 맞춤은 개선 세션, writing-guide 링크 규칙)
+3. 다음 일반 세션 후보: `turn off now brief`(3곳, 이 글 한 절을 키운 변형 — 위젯 지우기 1차 문서 확인 뒤), `turn off copilot memory`(같은 이름 4개 제품 각도), `turn off chatgpt memory`(Delete and turn off memory 각도), PDF 이미지 'AI generated content' 설명 팝업, `turn off rufus`
+4. 주간 점검 우선순위 3번: source_diff 기준 사본 다시 저장 + 낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤). 12-17 뒤 `gemini-gems-to-skills` 갱신. Claude 피드백 버튼은 새 글 대신 FAQ 한 줄(수요 없음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-09 · 세션 117 (정기 실행, 일반 세션): Claude 시크릿 모드 — 닫은 뒤 30일·플래그 2년·피드백 5년, 남는 것(프로필·아티팩트·사용 시간), 브라우저 비공개 창과 차이
 
 수요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 그사이 머지된 #409(ads.txt 추가)는 다른 세션 작업.

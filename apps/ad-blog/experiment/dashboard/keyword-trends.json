@@ -631,6 +631,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off galaxy ai": {
+   "avg": 0.02,
+   "max": 1.0,
+   "measuredAt": "2026-12-09",
+   "points": 92,
+   "raw": 0.02,
+   "recent7": 0.0,
+   "refAvg": 30.5,
+   "refMax": 100
+  },
   "turn off gemini apps activity": {
    "avg": 0.0,
    "max": 0.0,

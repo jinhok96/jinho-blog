@@ -1,0 +1,291 @@
+# 가져온 시각: 2026-12-09T17:32:54Z
+# 원본: https://news.samsung.com/ca/samsung-introduces-mobile-security-for-personalized-ai-experiences
+# 방법: curl + HTML 글자 추출
+
+Samsung Introduces Mobile Security for Personalized AI Experiences – Samsung Newsroom Canada
+
+Samsung Newsroom's videos will no longer be supported on Internet Explorer. Please try a different type of web browser.
+
+ close
+
+ skip to content
+
+Corporate
+
+People & Culture
+
+Citizenship
+
+Technology
+
+Design
+
+Products
+
+Mobile
+
+TV & Audio
+
+Home Appliances
+
+Camera & Computing
+
+B2B Display
+
+Network Solutions
+
+Press Resources
+
+Press Releases
+
+Issues & Facts
+
+Statements
+
+Photo & Video
+
+About Us
+
+Overview
+
+ Menu open
+ Search open
+
+ FR
+
+ Nation choice page link
+
+ Search close
+
+ Search
+
+ Search
+
+Galaxy S26
+
+Galaxy Watch
+
+Galaxy Tab S11 Series
+
+Galaxy Z Fold 8
+
+The Frame
+
+ Advanced Search
+
+ Day
+
+Day
+
+Any time
+
+Past week
+
+Past month
+
+Past year
+
+Custom range
+
+ Sort by
+
+Sort by
+
+Recent
+
+Popular
+
+ Content Type
+
+Content Type
+
+All
+
+Article
+
+Press Release
+
+ OK
+ Cancel
+
+Samsung and Cookies
+
+ This site uses cookies. By clicking ACCEPT or continuing to browse the site you are agreeing to our use of cookies. Find out more here.
+
+ ACCEPT
+
+Samsung Introduces Mobile Security for Personalized AI Experiences
+
+ 07-07-2025 
+
+ share
+ Share open/close
+ Print
+
+ Add as preferred
+
+source on Google
+
+ Share open/close
+
+ X
+
+Facebook
+
+LinkedIn
+
+tumblr
+
+WhatsApp
+
+Mail
+
+ URL copy
+
+ URL Copied.
+
+ Layer close
+
+New innovations including Knox Enhanced Encrypted Protection, updated Knox Matrix threat response and quantum-resistant Secure Wi-Fi strengthen privacy and user control for upcoming Galaxy smartphones
+
+Samsung Electronics Co., Ltd. today announced a new set of security and privacy updates rolling out with its upcoming Samsung Galaxy smartphones with One UI 8. These updates reinforce Samsung’s commitment to delivering powerful, trusted mobile technology in a rapidly evolving digital world by introducing new protections for on-device AI, expanding cross-device threat detection and enhancing network security with quantum-resistant encryption.
+
+Next-Generation Mobile Security for AI Personalization
+
+Samsung is introducing Knox Enhanced Encrypted Protection (KEEP),[1] a new architecture designed to safeguard the next generation of personalized, AI-powered features. KEEP creates encrypted, app-specific storage environments within the device’s secure storage area, helping to ensure that t each app can access only its own sensitive information and nothing more.
+
+Supporting Galaxy’s Personal Data Engine (PDE),[2] KEEP helps secure a user’s deeply personal insights – such as routines and preferences – that enable features like Now Brief[3] and Smart Gallery search. These insights stay entirely on-device, protected by KEEP and further secured by Knox Vault, Samsung’s hardware security environment. The result is a seamless foundation for Galaxy AI that delivers personalized intelligence while keeping data tightly contained and under the user’s control.
+
+KEEP’s system-level structure allows it to scale across Galaxy AI innovations. In addition to PDE, it now protects Now Brief, Smart Suggestions and other on-device features that rely on user-specific inputs – enabling more advanced AI experiences with privacy protection. With KEEP, Samsung is helping to safeguard data in the background to elevate privacy from a setting to an embedded design principle.
+
+Smarter, More Connected Threat Response with Knox Matrix
+
+As AI becomes more integrated across the ecosystem, Samsung is advancing protections that offer not just stronger security, but greater transparency and control for users, with Knox Matrix leading the way. Through One UI 8, Samsung is evolving Knox Matrix to deliver more proactive and user-friendly protection for connected Galaxy devices. When a device is flagged for serious risk – such as system manipulation or identity forgery – it is designed to automatically sign out of the Samsung Account, cutting off access to cloud-connected services to help prevent threats from spreading.[4]
+
+Users are notified across their connected Galaxy devices and guided to the ‘Security status of your devices’[5] page, where they can review the issue and take action. Even devices without the latest security status updates trigger a yellow-level warning, helping users respond before vulnerabilities grow.
+
+Together, these updates make Samsung Galaxy’s ecosystem-level protection more dynamic, intuitive and visible, empowering users to maintain trust across all their devices with more confidence and clarity.
+
+Secure Wi-Fi Strengthened with Quantum-Resistant Encryption
+
+In continuation of its commitment to quantum-safe security, Samsung is bringing post-quantum cryptography to Secure Wi-Fi,[6] extending the trusted approach first introduced on the Galaxy S25 series through Post-Quantum Enhanced Data Protection (EDP). Secure Wi-Fi is now being upgraded with a new cryptographic framework[7] designed to strengthen network protection against emerging threats, particularly those anticipated in the era of quantum computing. This enhancement secures the key exchange process at the core of encrypted connections, helping deliver robust privacy even over public networks.
+
+By integrating post-quantum cryptography, Secure Wi-Fi is built to protect against the capture of encrypted data. This upgrade fortifies the secure tunnel between Galaxy devices and Samsung servers, reinforcing the integrity of data transmissions in high-risk environments like public Wi-Fi.
+
+A Trusted Platform with Built-In Safeguards
+
+In addition to its latest innovations, Samsung continues to strengthen the core protections that underpin the Galaxy experience. These features reflect a multi-layered security approach that protects across hardware and software, while giving users greater visibility and control:
+
+Knox Vault secures sensitive credentials such as passwords, PINs and biometrics in a physically isolated environment, helping to keep them protected even if the main operating system is compromised.
+
+Auto Blocker helps provide defense by default, blocking unauthorized app installs, restricting command-based attacks and mitigating risks from potential zero-click threats.
+
+Advanced Intelligence Settings gives users the option to turn off online data processing for AI features, so personal information can stay on-device, fully under their control.
+
+Enhanced Theft Protection helps protect personal data against outside breaches, using safeguards like Identity Check and Security Delay to prevent unauthorized access.
+
+This latest set of updates reinforces Samsung’s long-standing commitment to mobile security that evolves with innovation. It strengthens on-device privacy for personalized AI with KEEP, expands transparency and user control through Knox Matrix, and introduces quantum-resistant protection to Secure Wi-Fi for a smooth Galaxy experience. As new security challenges emerge, Samsung remains focused on delivering safeguards that are built in, always on and ready for what’s next.
+
+[1] Available on Galaxy smartphones and tablets with One UI 8 or later.
+[2] The Personal Data Engine functions when the Personal Data Intelligence menu is on. Analyzed data will be deleted once the Personal Data Intelligence menu is turned off.
+[3] Now Brief feature requires Samsung Account login. Service availability may vary by country, language, device model, apps. Some features may require a network connection. Modes and Routines need to be enabled to use Personal Data Engine for context-based Routines suggestions. User needs to consent to access permissions such as photos, videos, audio files, and calendar events. May not display moments depending upon exposure policy. The description of photos provided by moments may not align with the user’s intent. Events schedule notification is supported with calendar apps that utilize Android calendar database and available if Samsung Calendar is installed. Notifications for coupons only available for coupons added to Samsung Wallet with expiration date. To check the Energy Score, the health data tracked from Samsung Galaxy Watch or Samsung Galaxy Ring must be synchronized with the Samsung Health App. The result is for your personal reference only and is not intended for medical purposes.
+[4] Available on Galaxy smartphones and tablets with One UI 8 or later. Availability may vary by model and/or market.
+[5] Samsung Account login Required
+[6] Secure Wi-Fi offers free protection of up to 1024MB per month for Android OS 13 or later, and 250MB per month for Android OS 12 or earlier versions. Availability details may vary by market or network provider and connectivity is subject to applicable network environments.
+[7] This upgrade applies a post-quantum cryptographic algorithm certified under NIST FIPS 203 (ML-KEM). Availability may vary by market, model, and OS version.
+
+TAGSGalaxy AIKnox Enhanced Encrypted ProtectionOne UI 8Personal Data EnginePrivacySamsung KnoxSamsung Knox MatrixSecurity
+
+Products > Mobile
+
+Press Resources > Press Releases
+
+Download
+
+Samsung-Mobile-One-UI-8-Samsung-Knox-KEEP-and-PDE-Future-Ready-Mobile-Security_main1-1.jpg
+
+ Related Articles
+
+Samsung Encouraging Users to Activate Latest Security Measures to help Protect your Device
+
+[Invitation] Galaxy Unpacked July 2025: The Ultra Experience Is Ready To Unfold
+
+For any issues related to customer service, please go to samsung.com/ca/support for assistance.
+
+ For media inquiries, please contact canadanewsroom@samsung.com.
+
+Check out the latest stories about Samsung
+
+ Learn More
+
+Sitemap
+
+Contact Us
+
+SAMSUNG.COM
+
+Legal
+
+Privacy
+
+Copyright© 2010-2026 SAMSUNG All Rights Reserved.
+
+X
+
+YouTube
+
+LinkedIn
+
+facebook
+
+Instagram
+
+RSS
+
+Sitemap
+
+Corporate
+
+People & Culture
+
+Citizenship
+
+Technology
+
+Design
+
+Products
+
+Mobile
+
+TV & Audio
+
+Home Appliances
+
+Camera & Computing
+
+B2B Display
+
+Network Solutions
+
+Press Resources
+
+Press Releases
+
+Issues & Facts
+
+Statements
+
+Photo & Video
+
+About Us
+
+Overview
+
+ Layer Close
+
+TOP
+
+ image Zoom-in
+ image Zoom-out
+ close

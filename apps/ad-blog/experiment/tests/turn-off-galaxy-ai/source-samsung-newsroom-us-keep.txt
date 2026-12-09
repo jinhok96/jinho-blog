@@ -1,0 +1,295 @@
+# 가져온 시각: 2026-12-09T17:32:36Z
+# 원본: https://news.samsung.com/us/samsung-introduces-future-ready-mobile-security-for-personalized-ai-experiences/
+# 방법: curl + HTML 글자 추출
+
+Samsung Introduces Future-Ready Mobile Security for Personalized AI Experiences
+
+ Toggle Menu
+
+Product
+
+Corporate
+
+About
+Overview
+
+Executive Bios
+
+Media Contacts
+
+Recent Searches
+
+Popular Search Topics
+
+ Galaxy S26 Series
+
+ Galaxy Buds4 Pro
+
+ Galaxy Z Flip8
+
+ Samsung AI
+
+ Galaxy S26
+
+Mobile
+
+Home Entertainment
+
+Home Appliances
+
+Computing
+
+Display
+
+ TV & Home Theaters
+
+Jonathan Adler Debuts Exclusive 24-Piece Collection on the Samsung Art Store
+
+November 23, 2026
+
+ Monitors
+
+Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor
+
+November 23, 2026
+
+ Mobile
+
+Inside Switch Island, Samsung Galaxy and Match Group Put a New Spin on Meeting IRL
+
+November 20, 2026
+
+Communities
+
+Sustainability
+
+Education
+
+Care
+
+ Corporate
+
+Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’
+
+December 2, 2026
+
+ Education
+
+Deadline Extended to December 7: 17th Annual Samsung Solve for Tomorrow Competition
+
+November 23, 2026
+
+ Care
+
+From Phone Repairs to Tech Careers: How Samsung Care Inspires Future Talent
+
+November 20, 2026
+
+ Product 
+
+ Corporate 
+
+ About 
+
+Product
+
+ Mobile
+
+ Home Entertainment
+
+ Home Appliances
+
+ Computing
+
+ Display
+
+ TV & Home Theaters
+
+Jonathan Adler Debuts Exclusive 24-Piece Collection on the Samsung Art Store
+
+November 23, 2026
+
+ Press Release 
+
+ Monitors
+
+Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor
+
+November 23, 2026
+
+ Mobile
+
+Inside Switch Island, Samsung Galaxy and Match Group Put a New Spin on Meeting IRL
+
+November 20, 2026
+
+Corporate
+
+ Communities
+
+ Sustainability
+
+ Education
+
+ Care
+
+ Press Release 
+
+ Corporate
+
+Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’
+
+December 2, 2026
+
+ Press Release 
+
+ Education
+
+Deadline Extended to December 7: 17th Annual Samsung Solve for Tomorrow Competition
+
+November 23, 2026
+
+ Care
+
+From Phone Repairs to Tech Careers: How Samsung Care Inspires Future Talent
+
+November 20, 2026
+
+About
+
+ Overview
+
+ Executive Bios
+
+ Media Contacts
+
+ Samsung.com
+
+ Media Contacts
+
+ Mobile 
+
+Samsung Introduces Future-Ready Mobile Security for Personalized AI Experiences
+
+New innovations including Knox Enhanced Encrypted Protection, updated Knox Matrix threat response, and quantum-resistant Secure Wi-Fi bring strengthen privacy and user control for upcoming Galaxy smartphones 
+
+7/8/2025
+
+Samsung Electronics Co., Ltd. today announced a new set of security and privacy updates rolling out with its upcoming Galaxy smartphones. As mobile experiences become increasingly intelligent and connected, Samsung is reinforcing the foundations that protect them — introducing new protections for on-device AI, expanding cross-device threat detection and enhancing network security with quantum-resistant encryption. These updates reflect Samsung’s ongoing commitment to delivering mobile technology that is both powerful and trusted in a rapidly evolving digital world.
+
+Next-Generation Mobile Security for AI Personalization
+
+Samsung is introducing Knox Enhanced Encrypted Protection (KEEP) as its latest innovation in mobile security — a new architecture designed to safeguard the next generation of personalized, Galaxy AI-powered features. KEEP[1] creates encrypted, app-specific storage environments within the device’s secure storage area, ensuring that each app can access only its own sensitive information and nothing more.
+
+Supporting Galaxy’s Personal Data Engine (PDE), KEEP helps secure a user’s deeply personal insights — such as routines and preferences — that enable features like Now Brief and Smart Gallery search. These insights stay entirely on-device, protected by KEEP and further secured by Knox Vault — Samsung’s tamper-resistant hardware security environment. The result is a seamless foundation for Galaxy AI that delivers personalized intelligence while keeping data tightly contained and under the user’s control.
+
+KEEP’s system-level structure allows it to scale across Galaxy AI innovations. In addition to PDE, it now protects Now Brief, Smart Suggestions, and other applicable on-device features that rely on user-specific inputs — enabling more advanced AI experiences without compromising privacy. With KEEP, Samsung is redefining how mobile devices safeguard data in the background — elevating privacy from a setting to an embedded design principle.
+
+Smarter, More Connected Threat Response with Knox Matrix
+
+As AI becomes more integrated across the ecosystem, Samsung is advancing protections that offer not just stronger security, but greater transparency and control for users — with Knox Matrix leading the way. Through One UI 8, Samsung is evolving Knox Matrix to deliver more proactive and user-friendly protection for connected Galaxy devices. When a device is flagged for serious risk — such as system manipulation or identity forgery — it is automatically signed out of the Samsung Account,[2] cutting off access to cloud-connected services to prevent threats from spreading.[3]
+
+Users are notified across their connected Galaxy devices and guided to the Security status of their device settings menu,[4] where they can review the issue and take action. Even devices without the latest security status updates trigger a yellow-level warning, helping users respond before vulnerabilities increase.
+
+Together, these updates make Galaxy’s ecosystem-level protection more dynamic, intuitive and visible — empowering users to maintain trust across all their devices with more clarity and confidence.
+
+Secure Wi-Fi Strengthened with Quantum-Resistant Encryption
+
+In continuation of its commitment to quantum-safe security, Samsung is bringing post-quantum cryptography to Secure Wi-Fi[5] extending the trusted approach first introduced on the Galaxy S25 series through Post-Quantum Enhanced Data Protection (EDP). Secure Wi-Fi is now being upgraded with a new cryptographic framework[6] designed to strengthen network protection against emerging threats — particularly those anticipated in the era of quantum computing. This enhancement secures the key exchange process at the core of encrypted connections, helping ensure robust privacy even over public networks.
+
+Quantum computing, once fully realized, could undermine many of today’s data protection methods. By integrating post-quantum cryptography, Secure Wi-Fi is built to be more resilient against future attacks that capture encrypted data with the intent to break it once quantum technology matures — a tactic known as “harvest now, decrypt later.” This upgrade fortifies the secure tunnel between Galaxy devices and Samsung servers, reinforcing the integrity of data transmissions in high-risk environments like public Wi-Fi.
+
+In addition to this future-ready foundation, Secure Wi-Fi offers a suite of advanced privacy features:
+
+Auto Protect: When activated, it automatically activates in public places like cafés, airports, or hotels, securing Wi-Fi connections without requiring user action.[7]
+
+Enhanced Privacy Protection (EPP): Encrypts internet traffic and routes it through multiple layers, combining packet encryption and relay, to anonymize device information and help prevent tracking.[8]
+
+Protection Activity: Provides visibility into protection history by showing which apps and networks have additional protection and how much data was encrypted over time.
+
+Recommended News
+
+Your Privacy, Secured: How Galaxy AI Protects Privacy with Samsung Knox Vault
+
+See the News
+
+A Trusted Platform with Built-In Safeguards
+
+In addition to its latest innovations, Samsung continues to strengthen the core protections that underpin the Galaxy experience. These features reflect a multi-layered security approach that protects across hardware and software, while giving users greater visibility and control:
+
+Knox Vault helps protect sensitive credentials such as passwords, PINs and biometrics in a physically isolated environment — offering an added layer of defense even if the main operating system is compromised.
+
+Auto Blocker provides defense by default — blocking unauthorized app installs, restricting command-based attacks and mitigating risks from potential zero-click threats.
+
+Advanced Intelligence Settings gives users the option to turn off online data processing for AI features, so personal information stays on-device, fully under their control.
+
+Enhanced Theft Protection helps protect personal data even in high-risk situations such as robbery, using safeguards like Identity Check and Security Delay to prevent unauthorized access.
+
+This latest set of updates reinforces Samsung’s long-standing commitment to mobile security that evolves with innovation. It strengthens on-device privacy for personalized AI with Knox Enhanced Encrypted Protection, expands transparency and user control through Knox Matrix, and introduces quantum-resistant protection to Secure Wi-Fi for a more future-ready Galaxy experience. As new security challenges emerge, Samsung remains focused on delivering safeguards that are built in, always on, and ready for what’s next.
+
+[1] Available on Galaxy smartphones and tablets with One UI 8 or later. Availability may vary by model and/or market.
+[2] Signing out may impact the availability of Samsung services.
+[3] Available on Galaxy smartphones and tablets with One UI 8 or later. Availability may vary by model and/or market.
+[4] Must be signed into Samsung account o check security status.
+[5] Secure Wi-Fi offers free protection of up to 1024MB per month for Android OS 13 or later, and 250MB per month for Android OS 12 or earlier versions. Availability details may vary by market or network provider and connectivity is subject to applicable network environments.
+[6] This upgrade applies a post-quantum cryptographic algorithm certified under NIST FIPS 203 (ML-KEM). Availability may vary by market, model, and OS version.
+[7] Requires location services to be enabled.
+[8] Purchase required.
+
+Tags
+
+ Galaxy AI, Galaxy Unpacked, Knox Matrix, Knox Vault, Privacy, Samsung Knox, Security, Unpacked 2025 
+
+Share
+
+Press Kit
+
+ 2 Items
+
+ 89.24 KB
+
+ Images.zip (1) - 36.77 KB
+
+ Article.txt - 7.49 KB
+
+ Samsung_Knox.jpg - 44.98 KB
+
+ Download all
+
+Media Contact
+
+Mobile Experience (MX)
+Smartphone, Wearable, Tablet, PC and Mobile Accessories
+SamsungMobilePR@edelman.com
+
+More Stories
+
+ Smartphones 
+
+ Samsung Encouraging Users to Activate Latest Anti-Theft Features to Help Tackle Phone Theft 
+
+June 28, 2025
+
+ Apps & Services 
+
+ Press Release 
+
+ Samsung Wallet Adds Digital Key Compatibility for Mercedes-Benz 
+
+June 25, 2025
+
+ Mobile 
+
+ Your Smartphone Camera Now Gets What You’re Looking At — and Responds 
+
+June 11, 2025
+
+ Samsung.com
+
+ Media Contacts
+
+ Privacy Policy
+
+ Legal
+
+ Copyright © 1995-2026 SAMSUNG All Rights Reserved

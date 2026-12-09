@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T17:16:00Z",
+ "updatedAt": "2026-12-09T17:15:56Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -25,6 +25,7 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
+  "claude-incognito-mode": {},
   "duckduckgo-no-ai": {
    "firstSeenLinkAt": "2026-11-01T22:38:55Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
@@ -117,6 +118,7 @@
   "turn-off-ai-assistant-adobe-acrobat": {
    "discoveredAt": "2026-12-07T17:16:07Z",
    "feedSeenAt": "2026-12-07T17:16:07Z",
+   "sitemapSeenAt": "2026-12-09T17:15:56Z",
    "discoveredVia": [
     "/rss.xml"
    ]
@@ -163,7 +165,13 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "turn-off-claude-memory": {},
+  "turn-off-claude-memory": {
+   "discoveredAt": "2026-12-09T17:15:56Z",
+   "sitemapSeenAt": "2026-12-09T17:15:56Z",
+   "discoveredVia": [
+    "/sitemap.xml"
+   ]
+  },
   "turn-off-copilot-in-edge": {
    "firstSeenLinkAt": "2026-11-01T22:38:55Z",
    "discoveredAt": "2026-11-04T21:54:53Z",

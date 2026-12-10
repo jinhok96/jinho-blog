@@ -1,0 +1,20 @@
+---
+title: Agent Harness의 구조를 최적화하여 Claude의 성능을 극대화하는 방법
+description: Agent harness의 불필요한 구조를 제거하여 Claude 모델의 성능 저하를 방지하고 효율성을 높이는 최신 가이드라인을 제시합니다.
+category: claude
+sourceUrl: https://claude.dev/blog/unhobbling-agent-harnesses/
+createdAt: 2026-12-08
+---
+
+> 원문: [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) — Claude Blog
+> 이 글은 원문의 핵심 내용을 요약한 것입니다. 저작권은 원문 저자에게 있으며, 자세한 내용은 원문에서 확인하세요.
+
+Claude 모델이 발전함에 따라 Agent Harness는 과도한 구조를 제거하여 Claude의 능력을 최대한 발휘하도록 해야 합니다. 불필요한 구조는 오히려 성능을 저하시키고 비용을 증가시킬 수 있습니다.
+
+- **검증 절차 및 중복 검토 제거**: Claude Opus 5 이상 모델은 스스로 작업을 검증하므로, 명시적인 검증 지침은 비용만 증가시키고 성능 향상은 없습니다. 마찬가지로, 중간 단계의 검토 절차도 제거하여 효율성을 높여야 합니다.
+- **추론 보조(Reasoning Scaffolds) 제거**: Claude 4 모델부터는 도구 호출 간 추론이 가능해져, 이전 모델에서 사용되던 `think` 도구나 명시적인 추론 지침은 불필요합니다.
+- **고정된 프로세스 및 제한적인 도구 지양**: Claude는 자체적으로 더 나은 해결책을 찾을 수 있으므로, 고정된 단계나 매우 좁은 기능의 도구 대신 일반적인 도구를 제공하여 Claude의 유연성을 높여야 합니다.
+- **자원 신호(Resource Signals)의 투명성 확보**: 토큰 예산, 시간 제한 등의 자원 신호를 Claude에게 명확하게 제공하여 효율적인 작업 계획 수립을 지원해야 합니다.
+- **`harness-audit` 및 `prompt-audit` 활용**: Claude API의 `harness-audit` 및 `prompt-audit` 명령어를 사용하여 Agent Harness의 안티패턴을 탐지하고 수정하여 비용을 절감하고 성능을 향상시킬 수 있습니다.
+
+자세한 내용은 원문에서 확인하세요.

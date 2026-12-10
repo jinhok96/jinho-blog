@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:15:56Z",
+ "updatedAt": "2026-12-10T17:15:46Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -167,6 +167,7 @@
   },
   "turn-off-claude-memory": {
    "discoveredAt": "2026-12-09T17:15:56Z",
+   "feedSeenAt": "2026-12-10T17:15:46Z",
    "sitemapSeenAt": "2026-12-09T17:15:56Z",
    "discoveredVia": [
     "/sitemap.xml"
@@ -184,6 +185,7 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
+  "turn-off-galaxy-ai": {},
   "turn-off-gemini-apps-activity": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
    "discoveredAt": "2026-11-04T21:54:53Z",

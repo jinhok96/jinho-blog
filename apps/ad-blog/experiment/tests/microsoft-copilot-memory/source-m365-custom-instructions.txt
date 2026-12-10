@@ -1,0 +1,38 @@
+# 가져온 시각: 2026-12-10T17:25:58.236Z
+# 원본: https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you
+Customize how Microsoft Copilot responds to you | Microsoft Support
+https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you
+
+Customize how Microsoft Copilot responds to you
+Applies To
+Get help with Copilot
+How do I customize how Microsoft 365 Copilot responds to I?
+document.getElementById('copilotgrowth-banner-dismiss-button').addEventListener('click', function () { document.getElementById('copilotBanner').style.display = 'none'; document.cookie = 'copilotBannerDismissed=true; path=/'; });
+
+Note
+
+Home, the new starting point in Copilot where Chat and Cowork come together, is still rolling out, so what you see in the Copilot app might be different from what this article describes.
+
+Copilot Memory intelligently remembers key details from your previous Microsoft Copilot Chat conversations, including your preferences. You can also customize how Microsoft Copilot responds to your prompts based on your preferences in Chat settings.
+
+Customize how Copilot responds to you
+
+To add custom instructions for how Copilot responds to your prompts, complete the following steps:
+
+Go to Copilot Chat and sign in with your Microsoft 365 account.
+At the top right of the Copilot app, select ... Settings and more and then select    Chat settings.
+In the Chat settings window, select    Personalization from the left-side menu.
+Find the Custom instructions tile.
+You can turn off custom instructions by moving the Custom instructions toggle to the Off position.
+Select Edit instructions to give instructions to Copilot.
+Choose from the suggested instructions, or in the compose box, add details you want Copilot to know about you and specify how you would like it to format its responses. For example, |  When summarizing a meeting, use bullet points for key details instead of paragraphs. |
+Select the Save instructions button.
+
+In future Copilot conversations, Copilot remembers your preferences and uses it to tailor its responses to your needs.
+
+More ways to work with Copilot Chat
+Get started with personalizing what Microsoft Copilot remember
+Revisit your Microsoft Copilot Chat history
+Manage Copilot Memory in Microsoft Copilot
+Ask questions and get answers using Microsoft Copilot Chat
+Frequently asked questions about Microsoft Copilot Chat

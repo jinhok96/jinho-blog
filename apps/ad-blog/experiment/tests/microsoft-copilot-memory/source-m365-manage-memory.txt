@@ -1,0 +1,73 @@
+# 가져온 시각: 2026-12-10T17:25:00.981Z
+# 원본: https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot
+Manage memory in Microsoft Copilot | Microsoft Support
+https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot
+
+Manage Copilot Memory in Microsoft Copilot
+Applies To
+Get help with Copilot
+How do I delete information from Copilot memory?
+Help me save information to Copilot memory.
+document.getElementById('copilotgrowth-banner-dismiss-button').addEventListener('click', function () { document.getElementById('copilotBanner').style.display = 'none'; document.cookie = 'copilotBannerDismissed=true; path=/'; });
+
+Note
+
+Home, the new starting point in Copilot where Chat and Cowork come together, is still rolling out, so what you see in the Copilot app might be different from what this article describes.
+
+When you interact with Microsoft Copilot, like during Microsoft Copilot Chat conversations, Copilot learns key details about you and your work. What Copilot infers from your chats becomes memories that you can manage, like what your job role is, common tasks you need to complete, or skills you want to improve. If the user has memory enabled, Copilot can provided personalized recommendations by using Copilot Chat conversations and usage data, Microsoft 365 work data, usage signals, and profile information.
+
+These saved memories become part of the context Copilot uses to generate responses, helping it stay aligned with your preferences.
+
+Important
+
+You can always delete memories to keep Copilot from remembering information you don’t want it to, or you can turn off the ability for Copilot to save memories.
+
+Save information to memory in WorkIQ
+
+Saving memories is On by default in Microsoft Copilot. If Copilot comes across information that seems important to remember, it asks you if you would like to save that information for future chats.
+
+You can also tell Copilot to remember specific information in Copilot Chat.
+
+Go to Copilot Chat and sign in with your Microsoft 365 account.
+
+In the Copilot Chat compose box, tell Copilot to remember a piece of information.
+
+|  Copilot, remember that I prefer Excel over PowerPoint for reporting. |
+
+Copilot saves your preference to memory in Saved memories.
+
+Copilot Chat shows a notice that says Memory updated to let you know that the information is now saved.
+
+Copilot manages your saved memories intelligently, merging related ones, updating outdated details, or removing ones when you ask.
+
+Delete information from memory in WorkIQ
+
+You're always in control of your data, including what Copilot remembers about you. After Copilot saves memories, you can manage those memories and even delete them from memory in WorkIQ.
+
+Go to Copilot Chat and sign in with your Microsoft 365 account.
+
+At the top right of the Copilot app, select ... Settings and more.
+
+From the menu, select    Chat settings.
+
+In the Chat settings window, select    Personalization.
+
+Find the Saved memories tile and select the Manage saved memories link.
+
+You can turn off memory in WorkIQ by moving the Saved memories toggle to the Off position.
+
+Turning off memory in WorkIQ doesn't automatically delete already saved memories. If you want to delete memories, you have to delete them one by one or use the Delete all memories button in the next step.
+
+In the Saved memories pane, you can:
+
+Select    Delete next to any memory to remove it from memory in WorkIQ.
+Select the Delete all memories button to delete all memories from memory in WorkIQ.
+
+If you want to delete information Copilot remembers from previous Copilot Chat conversations, see How do I turn off Copilot personalization based on chat history?
+
+More ways to work with Copilot Chat
+Get started with personalizing what Microsoft Copilot remember
+Customize how Microsoft Copilot responds to you
+Ask questions and get answers using Microsoft Copilot Chat
+Catch up on things quickly using Microsoft Copilot Chat
+Frequently asked questions about Microsoft Copilot Chat

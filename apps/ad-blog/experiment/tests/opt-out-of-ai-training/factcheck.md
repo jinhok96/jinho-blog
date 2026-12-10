@@ -41,3 +41,7 @@ slug: `opt-out-of-ai-training` (2026-12-04, 사용자 요청 수동 세션)
 | Meta: 2025-12-16부터 Meta AI 상호작용으로 콘텐츠·광고 개인화, 대부분 지역 | `meta-recommendations-ai` (about.fb.com 2025-10) |
 | Meta 개인정보 페이지 문장(비공개 메시지는 AI와 공유하지 않으면 학습 안 함) | 기존 글 `turn-off-meta-ai-instagram`의 확인값. 2026-12-04 facebook.com/privacy/genai는 본문이 클라이언트 렌더링이라 curl·WebFetch로 본문 확인 불가 |
 | Gemini: Settings > History, Chat content including text & attachments 체크 해제, 약 2개월 보관, 검토된 대화 최대 3년 | 기존 글 `turn-off-gemini-apps-activity` (2026-11-21 Google 문서 13개 재확인) |
+
+## 정정 (2026-12-11 세션 119)
+
+- FAQ "Does Microsoft Copilot train on my chats?"의 "help pages … don't say either way"는 틀림: 새 앱 활동 기록 문서(Microsoft Copilot for individuals: your activity history)에 "Prompts, responses, and your file contents when using the Microsoft Copilot app aren't used to train foundation models." → 문장 정정 (사본 `tests/microsoft-copilot-memory/source-individuals-activity-history.txt`, 2026-12-10 UTC). 학습 스위치가 없다는 본문·표는 그대로 맞음. 한 문장 정정이라 `updatedAt` 그대로

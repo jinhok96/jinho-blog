@@ -2,6 +2,61 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-11 · 세션 119 (정기 실행, 일반 세션): Microsoft Copilot 메모리 — 끄기는 지우지 않음, 메모리 4종·완전 삭제 두 단계·30일 되돌림, 업무 계정은 보관 정책 미적용
+
+금요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 118 다음 할 일 1): `turn-off-galaxy-ai`(createdAt 12-10 06:38 UTC)가 sitemap에 있고 200(sitemap 글 30편). `scheduled-publish` 12-10 06:54 UTC 실행 성공(직전 12-09 16:51·02:39도 성공)
+
+**발행**: `microsoft-copilot-memory` — `Microsoft Copilot Memory Stays Saved Until You Delete It` (`ai-settings` 상시 글, Copilot 메모리 첫 글, `createdAt` 2026-12-11T09:07Z = 18:07 KST 예약 공개)
+
+- 주 검색어 `microsoft copilot memory`: 2026-12-10 자동완성 **Google·Bing·YouTube 3곳**. `copilot memory`도 3곳이지만 하위가 GitHub·VS Code(개발 도구) 위주, `turn off copilot memory`는 Google·Bing 2곳 → 3곳에 나오는 가장 구체적인 변형. 하위 `microsoft 365 copilot memory`·`… retention policy`(Google·Bing), `retention`·`not working`·`feature`(Google), `settings`·`how to clear/delete/erase copilot memory`(Bing). Trends 0.02(기준 평균 30.28). 후보 비교: `turn off now brief`(3곳이지만 12-05·12-10에 이어 Samsung 3번째 글이고 어제 글 한 절과 겹침 → 다음 후보로 남김), `turn off rufus`(Google·Bing, 쇼핑 주제), `copilot memory`(개발 도구 섞임). 승인 전 전문 정보 기준: 메모리 종류별 저장 위치·삭제 시점·관리자 보관 정책 적용 여부
+- 1차 출처 사본 11개(`tests/microsoft-copilot-memory/`): Microsoft Support 개인 계정 새 앱 3쪽(privacy controls·activity history·overview), 옛 앱 2쪽(privacy controls·privacy FAQ), 업무·공통 4쪽(Manage Copilot Memory·Personalize what Copilot remembers·Chat history works·Custom instructions), 개인정보 대시보드 활동 기록 1쪽, Microsoft Learn 관리자 'Manage Copilot personalization and memory'(2026-11-03 갱신)
+- 차별점: ① **새 앱(2026-08-18)에서 '끄기'의 뜻이 뒤집힘** — 옛 앱 'Copilot will forget its memories' vs 새 앱 'doesn't automatically delete already saved memories' ② 메모리 4종(저장된 기억·채팅 기록 추론·맞춤 지시·업무 인사이트) × 스위치 효과 ③ 완전 삭제 두 단계 + **Chat history를 30일 안에 다시 켜면 지운 추론이 돌아옴** ④ 지워지는 시점(채팅을 모두 지우면 7일, Chat history 끄기 30일, 저장된 기억은 지울 때까지) ⑤ 업무 계정: Enhanced personalization(관리자), Exchange 사서함 숨은 폴더, **Purview 보관 정책이 메모리에 적용 안 됨**, eDiscovery 검색, 임시 채팅도 관리자 열람, 감사 로그 없음 ⑥ 메모리를 꺼도 남는 것: 개인화 광고는 저장된 기억을 쓸 수 있음(Allow ads personalization)·One shared experience·학습(새 앱은 기초 모델 학습 안 함)
+- 검증 유형 **조사형**(Copilot 계정 없음, 본문 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 6장(그래픽 3: 메모리 4종과 스위치·지워지는 시점·옛 앱 vs 새 앱 / Microsoft 문서 캡처 3: 개인 계정 Memory 절·완전 삭제 두 단계·Learn 보관 절, Playwright 2배). alt는 블로그 강의 규칙 `Microsoft Copilot memory image N: …`
+- 행동 링크: copilot.com(copilot.microsoft.com이 이동) + Microsoft 개인 계정·업무 계정 도움말
+- 역링크 4곳(`updatedAt` 그대로): 색인된 `turn-off-ai-in-chrome` '다른 브라우저·휴대폰' 절 Microsoft Edge 줄(링크 1 → 2), 허브 `turn-off-ai-features` 'What turning off AI doesn't do' Copilot 줄, `opt-out-of-ai-training` Copilot 절, `turn-off-copilot-in-edge` Edge 157 절 끝. 새 글 → 허브·`opt-out-of-ai-training`·`turn-off-copilot-in-word`·`turn-off-copilot-in-edge`·`turn-off-claude-memory`
+- **기존 글 정정**: `opt-out-of-ai-training` FAQ 'Does Microsoft Copilot train on my chats?'의 "help pages … don't say either way"가 틀림 — 새 앱 활동 기록 문서에 "Prompts, responses, and your file contents … aren't used to train foundation models" → 한 문장 정정(`updatedAt` 그대로, 그 글 factcheck.md에 기록). 학습 스위치가 없다는 본문·표는 그대로 맞음
+- 쓴 스킬: `seo-audit`(On-Page — 제목 56자·주 검색어 맨 앞·h1 = 제목, 설명 156자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, 다른 글은 역링크로만 언급해 잠식 없음, em dash 0 → 지적 없음)
+- 대표 이미지: 39.3분, 시드 1959644172 — 빛나는 빈 종이쪽이 든 투명 유리병·위에 뜬 주황 말풍선·파란 쓰레받기와 솔·흩어진 빈 종이 3장, 연한 아쿠아 배경, 높은 3/4 시점. 장면의 '위에서 내려다본'보다 낮게 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀(alt는 실제 그림대로). 생성 중에는 문서 조사·그래픽·본문만 하고 `pnpm install`(7초)만 함께, 빌드는 끝난 뒤
+- 검증: 새 컨테이너에 `node_modules`가 없어 `pnpm install --frozen-lockfile`(7초) 뒤 `packages/nextjs-routes/dist/cli.js` 실행 권한 되돌림. `prepublish_check.py --build` **PASS 61·WARN 6·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 제목 56자(권장 55자, 최대 60자 안), 예약 `createdAt`, 1인칭 'I'는 Microsoft 예문 인용 2줄('remember that I prefer Excel'·'What should I pack?'), 대표 alt는 블로그 강의 규칙 `… image 1:` 형식, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 67·WARN 4·FAIL 0** — `<title>`·설명 156자·h1·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.51) → 원래 값으로 되돌림. `extlink_check.py --slug`: 10개 중 정상 9·이동 1(account.microsoft.com/privacy → 로그인 리디렉트, 짧은 주소 유지). `link_audit.py` 문제 없음. `dup_check.py`: 새 글은 겹침 상위 목록에 없음. 인용 23개(Microsoft 문서 제목 8개 포함) 모두 사본과 문자열 일치
+
+**지표 (`daily_metrics.py` 회차 2026-12-10T17:15:46Z, 2026-11-12 ~ 2026-12-10, 이전 회차 2026-12-09T17:15:56Z 대비)**
+
+- 노출 1,814 → **1,854**, 클릭 11 → 11, CTR 0.6%, 평균 순위 32.4 → **32.6** (글별 노출 상위 6: `free-offline-ai-tools` 240·32.7위·클릭 4 / `turn-off-ai-in-chrome` 237·41.9위·클릭 3 / `image-to-text-offline-free` 46·27.8위 / `transcribe-audio-offline-free` 26·53.2위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 12·7.8위. 지운 URL `microsoft-end-of-support-dates` 487·18.8위·클릭 2 / `convert-publisher-file-to-pdf` 121·49.8위·클릭 1 / `jpg-to-pdf-free` 120·60.2위 / `iphone-duo-sold-out` 107·41.6위 / `merge-pdf-files-free` 102·59.8위 / `convert-heic-to-jpg-free` 45·14.9위 / `windows-11-24h2-end-of-support` 28·61.0위 / `free-offline-text-to-speech` 22·15.7위 / `compress-image-to-100kb` 20·53.7위 / `iphone-handoff-verizon-cost` 16·19.8위 / `windows-10-esu-extended` 9·17.3위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 4·10.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 3·10.7위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 3·10.7위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 2·10.5위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 2·10.5위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 2·10.5위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 2·10.5위 / `spotify-family-qr-code-verification` 2·9.5위 / `apple-siri-settlement-claim` 1·10.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 · 12-07~13 0 (미확정, 노출 **264**)
+- sitemap 마지막 다운로드: `rss.xml` 12-07 16:32 → **12-09 18:19**, `sitemap.xml` 12-09 15:05 → **12-10 11:57** UTC
+- URL 검사: 색인 6/29 → **6/30**, Discovered 14 → **15** · URL is unknown 9 → 9, 미색인 24편 중 Google이 본 링크가 있는 글 18 → 18. 가장 최근 크롤링(색인 페이지) 12-04 10:01 UTC (`/`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-11 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 61일/92일(2027-01-11) · 색인율 20%(6/30, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/30(Galaxy AI 끄기 글 공개로 분모 +1), Discovered 14 → 15 · URL is unknown 9 → 9 — 이전 회차 뒤 새 크롤링 없음(색인 페이지 가장 최근 12-04 10:01 `/`, 6일째)이라 지난 회차들과 같은 URL 검사 응답 흔들림으로 봄. `rss.xml`(12-09 18:19)·`sitemap.xml`(12-10 11:57)은 다시 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 노출 1,814 → 1,854는 여전히 지운 URL 몫이 큼(`microsoft-end-of-support-dates` 487). 남긴 글 상위 2편 `free-offline-ai-tools` 32.7위·`turn-off-ai-in-chrome` 41.9위. 12-07~13 주(미확정) 클릭 0·노출 264
+- AdSense 재신청 조건 3개 모두 미충족(운영 61/92일, 색인율 20%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+
+**알게 된 것**
+
+- **Microsoft가 소비자 Copilot 메모리 도움말을 업무 계정 쪽 문서로 합침**: 옛 topic 주소(b3231eae 'Manage Copilot Memory in Microsoft Copilot'·cba7b79a 'Personalize what Microsoft Copilot remembers')가 `microsoft-365-copilot/…` 주소로 이동하고 본문이 같음(사본 비교). 문서 이름도 'Microsoft 365 Copilot' → 'Microsoft Copilot', 메모리는 'memory in WorkIQ'. 개인 계정 경로(Settings > Personalization)는 'Microsoft Copilot for individuals' 문서에만 있음 → writing-guide '정확성'에 추가
+- **같은 스위치라도 앱 판에 따라 '끄기 = 삭제'가 뒤집힘**: 옛 Copilot 앱은 끄면 잊고, 2026-08-18 새 앱은 끄면 남음. 옛 문서가 '옛 앱 전용' 배너를 달고 그대로 검색되므로 끄기·삭제 글은 판별 배너를 보고 옛·새 문서를 함께 읽음
+- **보관 규칙은 사용자 도움말이 아니라 관리자 문서(Microsoft Learn)에 있음**: 7일·30일·Purview 미적용·Exchange 숨은 폴더·감사 로그 없음은 Learn에만 → 메모리·기록 글은 관리자 문서까지 읽음 (writing-guide 같은 줄)
+- **개인정보 '제어' 문서만 읽으면 '데이터 사용' 문장을 놓침**: 12-04 `opt-out-of-ai-training`은 privacy controls만 읽고 "학습 여부를 말하지 않음"으로 썼는데 같은 묶음의 activity history 문서에 "기초 모델 학습에 안 씀"이 있었음 → 묶음 문서의 왼쪽 목차(overview·privacy controls·activity history)를 모두 열어 봄
+- account.microsoft.com은 기본 curl이 연결 실패(000), `extlink_check.py`(브라우저 UA)는 200(로그인 리디렉트). `capture.cjs`는 Microsoft Support·Learn에서 `article` 폭이 0이라 `main`으로 바꿔야 캡처 폭이 맞음(`tests/microsoft-copilot-memory/capture.cjs`)
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~118과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(7초) 뒤 `packages/nextjs-routes/dist/cli.js` 실행 권한 되돌림
+
+**다음 할 일**
+
+1. 12-11 18:07 KST 공개 뒤 첫 `scheduled-publish` 실행에서 `microsoft-copilot-memory`가 sitemap에 들어가는지 확인
+2. 허브 `turn-off-ai-features`에 Acrobat·Claude 메모리·Claude 시크릿·Galaxy AI·Copilot 메모리 반영 마무리(설명·첫 두 문단·요약 표·그림 개수 맞춤은 개선 세션, writing-guide 링크 규칙)
+3. 다음 일반 세션 후보: `turn off now brief`(3곳, 위젯 지우기 1차 문서 확인 뒤), `turn off chatgpt memory`(Delete and turn off memory 각도), PDF 이미지 'AI generated content' 설명 팝업, `turn off rufus`, Copilot `One shared experience`(Bing·Edge·MSN 공유, 수요 확인 전)
+4. 12-13(일) 주간 SEO 점검. 우선순위 3번(source_diff 기준 사본 다시 저장 + 낡은 문장 2개: Gems 12-17 뒤, Siri 연말 뒤) 이어서. 12-17 뒤 `gemini-gems-to-skills` 갱신
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-10 · 세션 118 (정기 실행, 일반 세션): Galaxy AI 끄기 — 한 번에 끄는 스위치 없음, 잠금 화면 Now brief 숨김 vs Personal data intelligence(끄면 분석 데이터 삭제), 키보드 아이콘·Edge 패널·알림 요약
 
 목요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

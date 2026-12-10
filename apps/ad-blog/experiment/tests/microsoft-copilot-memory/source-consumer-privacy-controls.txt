@@ -1,0 +1,85 @@
+# 가져온 시각: 2026-12-10T17:24:48.420Z
+# 원본: https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls
+Microsoft Copilot privacy controls | Microsoft Support
+https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls
+
+Microsoft Copilot privacy controls
+
+Important
+
+An updated version of the Microsoft Copilot app for web, desktop, and mobile devices is available as of August 18, 2026. The information in this article applies only to the older version of the Microsoft Copilot app.
+
+If you're using Microsoft Copilot on the web, or if you've updated to or downloaded the new version of the Microsoft Copilot app, please see Microsoft Copilot for individuals: your data, privacy, and responsible AI.
+
+Note
+
+This article covers privacy and safety topics related to the use of Microsoft Copilot when signed in with a personal Microsoft Account.
+
+It does not apply to the use of Microsoft 365 Copilot when signed in with a work or school account (Entra ID). For more information on that, read about Enterprise Data Protection.
+
+In Microsoft Copilot, you have control if Microsoft can:
+
+Personalize your experience with Copilot and provide you with a more tailored experience that meets your needs. You can disable personalization and memory at any time. You can also control what Copilot remembers about you.
+Train our generative AI models to make Copilot a better experience for you and others. You can opt out of using your conversation activity for model training at any time.
+Show you personalized ads in Copilot and other Microsoft services. You can opt out of seeing personalized ads at any time.
+Retain your conversation history for 18 months. You can delete individual items from your conversation history or delete your entire conversation history in Copilot at any time.
+
+Find more information on privacy topics in the Copilot Privacy FAQ.
+
+Disable personalization and memory in Copilot
+
+Learn more about personalization in Copilot.
+
+If you are signed in to Copilot, you can change your personalization settings in the Copilot app at any time in the following ways:
+
+On copilot.com, Copilot for Windows, and Copilot for macOS: Select your profile icon, select your profile name, then select Memory > Personalization and memory.
+In the Copilot mobile app: Open the menu, select your profile icon, then select Memory > Personalization and memory.
+In Edge Sidebar: Open the sidebar menu (...), click on Settings > Memory > Personalization and memory.⁠
+
+If "Microsoft usage data" is enabled, Copilot uses data from Bing, MSN, Edge and other Microsoft product you've used to personalize your experience. You can control this setting in the following ways:
+
+On copilot.com, Copilot for Windows, and Copilot for macOS: Select your profile icon, select your profile name, then select Memory > Microsoft usage data.
+In the Copilot mobile app: Open the menu, select your profile icon, then select Memory > Microsoft usage data.
+In Edge Sidebar: Open the sidebar menu (...), click on Settings > Memory > Microsoft usage data.
+
+If you turn off personalization and memory, Copilot will forget its memories of your conversations. You can still view your past conversations; however, your future Copilot experience will no longer be personalized.
+
+If you later turn personalization on again, Copilot will begin remembering new details that you shared with it, and it will begin personalizing your experience again.
+
+If you do not want Copilot to use specific conversations for personalization, you can delete them from your conversation history.
+
+Note: The personalization setting in Copilot does not control whether you receive personalized ads. 
+
+Control what Copilot remembers about you
+
+You can view, edit, and delete specific things Copilot remembers about you at any time:
+
+To see what Copilot remembers, simply ask Copilot, “What do you know about me?” Copilot will then summarize its memory of you.
+To add specific items from memory, ask Copilot to remember that information (for example, enter the prompt “Remember that I like gardening”). Copilot will add that item to its memory.
+To delete specific items from memory, ask Copilot to forget about that information (for example, “Forget that I like science fiction movies”). Copilot will remove that item from its memory.
+To delete everything from memory in Copilot: Select your profile icon, then select Memory > Delete all Memory.  Your conversation history will not be deleted.
+You can validate any changes to memory by asking Copilot again, “What do you know about me?”
+
+Control whether your conversations are used for model training
+
+Learn more about model training in Copilot.
+
+If you are signed in to Copilot, you can control whether your conversations are used for model training at any time in the following ways:
+
+On copilot.com: Select your profile icon, select your profile name, then select Privacy > Training on conversation activity and Training on voice conversations.
+In Copilot for Windows or macOS: Select your profile icon, then select Settings > Privacy > Training on conversation activity and Training on voice conversations.
+In the Copilot mobile app: Open the menu, select your profile icon, then select Account > Privacy > Training on conversation activity and Training on voice conversations.
+
+Opting out will exclude your future conversation activities from being used for training these AI models. 
+
+This setting will not exclude your conversations from being used for other general product or system improvements nor from use for advertising, digital safety, security, and compliance purposes as outlined in the Microsoft Privacy Statement.
+
+Note: You can opt-out of AI training and still have personalization turned on. In this case, Copilot will remember recent conversations to give you a more personalized response, but Microsoft will not use your conversations and other Microsoft activities for training Copilot’s AI models.
+
+Control whether you see personalized ads in Copilot
+
+If you are signed in to Copilot, you can control whether you see personalized ads in Copilot and other Microsoft services. This can be disabled by going to your personalized ad settings  and then switching the toggle off under See ads that interest you. 
+
+If you choose to continue seeing personalized ads in Copilot, you can separately control whether your Copilot conversation history is used to further personalize the ads you already receive.  If you do not want your personalized ads to be based on your Copilot conversation history, you can turn off personalization.
+
+Note: Regardless of your settings, Copilot does not serve personalized advertising to authenticated users under the age of 18.

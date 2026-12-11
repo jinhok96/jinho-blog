@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-12 · 세션 120 (정기 실행, 일반 세션): Zoom AI Companion 끄기 — 이름이 Zoom AI로 바뀐 탭, 역할별 끄는 곳, 꺼도 남는 것(My Notes·녹화 전사·AI chat panel), 회의 데이터 처리
+
+토요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 119 다음 할 일 1): `microsoft-copilot-memory`(createdAt 12-11 09:07 UTC)가 sitemap에 있고 200(sitemap 글 31편). `scheduled-publish` 12-11 00:15·15:23 UTC 실행 모두 성공
+
+**발행**: `turn-off-zoom-ai-companion` — `Turn Off Zoom AI Companion Now That the Tab Says Zoom AI` (`ai-settings` 상시 글, Zoom 첫 글, `createdAt` 2026-12-12T10:18Z = 19:18 KST 예약 공개)
+
+- 주 검색어 `turn off zoom ai companion`: 2026-12-11 자동완성 **Google·Bing** 그대로 + YouTube 같은 뜻 어순 변형(`how to turn off ai companion in zoom`). 하위 `during a meeting`·`for all meetings`·`by default`·`does … turn on automatically`·`on home screen`·`zoom workplace …`(Google·Bing), 동의어 `disable/stop/remove`(Google·Bing), `zoom ai companion privacy`·`data privacy`·`data storage`·`data retention`(Google·Bing). Trends 0.01(기준 평균 30.0). 후보 비교: `zoom ai companion`(3곳, 덜 구체적), `… meeting summary`·`transcript`(3곳, '어디서 보나' 의도), `turn off now brief`(3곳, Samsung 3번째 글), `snapchat my ai privacy`·`turn off grok`(하위가 주제와 어긋남), `linkedin ai training opt out`(Google·Bing, 기존 `opt-out-of-ai-training` 절과 겹침). 최근 글이 메모리 주제에 몰려(12-06~12-11 중 4편) 다른 축(회의 앱 AI)을 고름. 승인 전 전문 정보 기준: 기능별로 쓰는 데이터·학습 여부·제3자 모델·보관
+- 상위 결과: `turn off zoom ai companion` 상위가 모두 Zoom Community 포럼 글(2023~2025 질문)과 대학 IT 도움말, 공식 문서 없음 → 빈틈
+- 1차 출처 사본 16개(`tests/turn-off-zoom-ai-companion/`): Zoom 지원 문서 11쪽(Getting started 09-01·데이터 처리 12-07·Meeting summary 11-23·Meeting questions·Smart recording·My Notes 설정·AI chat panel·privacy alerts·AI model training 설정·피드백·ZoomMate), Technical Library 백서 3쪽(데이터 거버넌스·사용자 고지·보안), Zoom 블로그 2026-06-24, 개발자 변경 기록 2026-07-02
+- 차별점: ① **AI Companion 이름 폐기**(변경 기록 'The AI Companion brand has been retired', 백서 '(previously named AI Companion)') → 웹 포털 탭 **Zoom AI**, 회의 버튼 **Start/Stop Zoom AI**, 설정 주소엔 아직 `tab=aicompanion` ② 역할별(참가자·호스트 한 회의·호스트 모든 회의·관리자·무료 Basic) 끄는 곳 표·그래픽 ③ 회의 중 Stop Zoom AI + **Delete meeting assets**(멈춰도 켜져 있던 동안의 요약은 남음, 참가자가 마친 My Notes 전사는 남음) ④ 꺼도 남는 것: **My Notes는 Notes 탭**(참가자 전사 허용 설정), 클라우드 녹화 전사, AI chat panel(무료 계정도 제한적) ⑤ 데이터: 기능별 사용 데이터 표, 학습 안 함 + **예외 스위치는 Contact Center·Virtual Agent 전용**(백서 각주 'As of December, 2026'), OpenAI·Anthropic 무보관, 요약 메일 SendGrid 7일 표본, 직원 접근 조건, 관리자 'Zero Data Retention for Meeting Summary' ⑥ FAQ: 자동 시작(모바일 배너 Enable 한 번이 모든 회의에 요약·자동 시작을 켬)·무료 여부·데이터 위치
+- 검증 유형 **조사형**(Zoom 유료 계정 없음, 본문 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 7장(그래픽 3: 역할별 끄는 곳·이름 지도·회의 요약 데이터 흐름 / Zoom 문서 캡처 4: 웹 포털 Zoom AI 단계·회의 중 Stop AI·백서 'Zoom AI is on' 창·데이터 사용 절, Playwright 2배). alt는 블로그 강의 규칙 `Turn off Zoom AI Companion image N: …`
+- 행동 링크: Zoom 지원 문서가 'Settings'에 건 `zoom.us/profile/setting`(로그인 리디렉트) + Getting started 문서
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `transcribe-audio-offline-free`** 둘째 문단(오프라인 앱 vs Zoom 회의 요약이 클라우드 모델로 보냄, 문단 링크 1 → 2), 허브 `turn-off-ai-features` 요약 표 Zoom 행 + 'What turning off AI doesn't do' Zoom 줄, `opt-out-of-ai-training` 'Work and school accounts' Zoom 1문장. 새 글 → 허브·`opt-out-of-ai-training`·`transcribe-audio-offline-free`·`turn-off-copilot-in-word`·`microsoft-copilot-memory`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 56자·주 검색어 맨 앞·h1 = 제목, 설명 157자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, 같은 주제 글 없어 잠식 없음, em dash·AI 상투어 0 → 지적 없음)
+- 대표 이미지: 45.5분, 시드 2006139423 — 흰 둥근 웹캠·투명 방울 속 노란 반짝이 별·스프링 메모장과 연필·노란 원통, 살구 피치 배경, 눈높이 옆 시점. 장면의 '꺼진 토글'이 원통으로 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀(alt는 실제 그림대로). 생성 중에는 문서 조사·캡처·그래픽·본문만 하고 `pnpm install`(11초)만 함께, 빌드는 끝난 뒤
+- 검증: `prepublish_check.py --build` **PASS 62·WARN 5·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 제목 56자(권장 55, 최대 60 안), 예약 `createdAt`, 대표 alt는 블로그 강의 규칙 `… image 1:` 형식, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 71·WARN 3·FAIL 0** — `<title>`·설명 157자·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.60) → 원래 값으로 되돌림. `pnpm install`이 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림. `extlink_check.py --slug`: 14개 중 정상 13·이동 1(zoom.us/profile/setting → 로그인, 행동 링크라 유지). `link_audit.py` 문제 없음. 인용 18개 사본 대조(14개 그대로, 4개는 끝 문장 부호·첫 글자 소문자만 다름)
+
+**지표 (`daily_metrics.py` 회차 2026-12-11T17:15:55Z, 2026-11-13 ~ 2026-12-11, 이전 회차 2026-12-10T17:15:46Z 대비)**
+
+- 노출 1,854 → **1,886**, 클릭 11 → 11, CTR 0.6%, 평균 순위 32.6 → **32.8** (글별 노출 상위 6: `turn-off-ai-in-chrome` 246·42.7위·클릭 3 / `free-offline-ai-tools` 244·33.5위·클릭 4 / `image-to-text-offline-free` 48·27.1위 / `transcribe-audio-offline-free` 27·56.3위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 13·8.1위. 지운 URL `microsoft-end-of-support-dates` 501·19.0위·클릭 2 / `convert-publisher-file-to-pdf` 123·50.4위·클릭 1 / `jpg-to-pdf-free` 120·60.2위 / `iphone-duo-sold-out` 110·41.6위 / `merge-pdf-files-free` 105·58.7위 / `convert-heic-to-jpg-free` 45·14.9위 / `windows-11-24h2-end-of-support` 21·59.7위 / `compress-image-to-100kb` 20·53.7위 / `free-offline-text-to-speech` 20·16.6위 / `iphone-handoff-verizon-cost` 16·19.8위 / `windows-10-esu-extended` 9·17.3위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 5·10.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 4·10.8위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 4·10.8위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 2·9.5위 / `apple-siri-settlement-claim` 1·10.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 · 12-07~13 0 (미확정, 노출 **319**)
+- sitemap 마지막 다운로드: `rss.xml` 12-09 18:19 → **12-10 21:28**, `sitemap.xml` 12-10 11:57 → **12-11 13:33** UTC
+- URL 검사: 색인 6/30 → **6/31**, Discovered 15 → **17** · URL is unknown 9 → **8**, 미색인 25편 중 Google이 본 링크가 있는 글 18 → **20**. 가장 최근 크롤링(색인 페이지) 12-11 08:19 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: `image-to-text-offline-free` 12-11 08:19
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-12 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 62일/92일(2027-01-11) · 색인율 19%(6/31, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/31(Copilot 메모리 글 공개로 분모 +1), Discovered 15 → 17 · URL is unknown 9 → 8. **이전 회차 뒤 새 크롤링 1건: `image-to-text-offline-free` 12-11 08:19 UTC** — 12-04 10:01 `/` 이후 7일 만의 색인 페이지 크롤링. 미색인 글 중 Google이 본 링크가 있는 글 18 → 20(그 크롤링 판에 들어 있던 링크로 보임). `rss.xml`(12-10 21:28)·`sitemap.xml`(12-11 13:33)도 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 노출 1,854 → 1,886, 여전히 지운 URL 몫이 큼(`microsoft-end-of-support-dates` 501). 남긴 글 상위 2편 `turn-off-ai-in-chrome` 42.7위·`free-offline-ai-tools` 33.5위. 12-07~13 주(미확정) 클릭 0·노출 319
+- AdSense 재신청 조건 3개 모두 미충족(운영 62/92일, 색인율 19%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+
+**알게 된 것**
+
+- **Zoom이 2026-06에 AI Companion 이름을 없앰**: 지원 문서·설정 탭·회의 버튼이 모두 'Zoom AI'로 바뀌었는데 검색어와 상위 포럼 답은 옛 이름 → 이름이 바뀐 기능은 제목·첫 문장에 옛 이름(검색어), 단계에 지금 이름을 쓰고 바뀐 근거를 날짜와 함께 (writing-guide '정확성'에 추가)
+- **'unless authorized through your account settings' 같은 예외 문장은 링크를 따라가야 범위가 보임**: Zoom 학습 예외는 Contact Center·Virtual Agent 관리자 스위치뿐(백서 각주 'As of December, 2026')
+- **'AI 끄기' 탭 밖에 같은 회의를 받아 적는 기능이 따로 있음**: My Notes(참가자 전사)는 Notes 탭, 클라우드 녹화 전사는 녹화 설정 — 백서가 'do not prevent participants or third parties'로 명시. 회의 앱 AI 글은 '참가자 쪽 전사'를 따로 확인
+- library.zoom.com은 `render.cjs`의 펼치기 클릭이 옆 메뉴 링크를 눌러 다른 쪽(security-framework·user-transparency)을 저장함 → 클릭 없는 `render-lib.cjs`. `extlink_check.py`는 KB0077463 제목을 'Joining a Zoom meeting'으로 읽음(ServiceNow 초기 화면) → 제목은 렌더링 사본으로 확인
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~119와 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(11초)
+
+**다음 할 일**
+
+1. 12-12 19:18 KST 공개 뒤 첫 `scheduled-publish` 실행에서 `turn-off-zoom-ai-companion`이 sitemap에 들어가는지 확인
+2. 허브 `turn-off-ai-features`에 Acrobat·Claude 메모리·Claude 시크릿·Galaxy AI·Copilot 메모리·Zoom 반영 마무리(설명·첫 두 문단·요약 표 위 문장·그림 개수 맞춤은 개선 세션, writing-guide 링크 규칙)
+3. 다음 일반 세션 후보: `turn off read.ai meeting notes in zoom`(제3자 AI 노트 앱, Zoom 1차 문서 확인 뒤), `zoom ai companion privacy`(참가자·외부 회의 각도), `turn off now brief`, `turn off chatgpt memory`(Delete and turn off memory 각도), `turn off rufus`
+4. 12-13(일) 주간 SEO 점검. 우선순위 3번(source_diff 기준 사본 다시 저장 + 낡은 문장 2개: Gems 12-17 뒤, Siri 연말 뒤) 이어서. 12-17 뒤 `gemini-gems-to-skills` 갱신
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-11 · 세션 119 (정기 실행, 일반 세션): Microsoft Copilot 메모리 — 끄기는 지우지 않음, 메모리 4종·완전 삭제 두 단계·30일 되돌림, 업무 계정은 보관 정책 미적용
 
 금요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

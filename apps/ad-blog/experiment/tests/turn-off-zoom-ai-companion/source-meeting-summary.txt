@@ -1,0 +1,254 @@
+# 가져온 시각: 2026-12-11T17:25:26.634Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013
+Using Meeting Summary with AI
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013
+
+Using Meeting Summary with AI
+Home
+Zoom Meetings Support
+AI features
+Features
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Using Meeting Summary with AI
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-11-23
+Copy Permalink
+In this article
+Requirements and limitations
+How to start Meeting Summary
+How to view the meeting summary
+Access summary through Chat
+View email summary
+View summary from the Web portal
+How to manage meeting summaries
+Supported languages for Meeting Summary
+
+Meeting summary uses AI technology, which may include third-party models, and allows meeting hosts to initiate an AI-generated summary of their meeting. When the host enables this feature in a meeting, participants may automatically receive a summary after the meeting ends, if the host chose to share it with them. Meeting summary uses speech-to-text data to generate summary of the meeting.
+
+Meeting summaries are sent through email and, if allow users to access meeting chats before and after the meeting is enabled, posted to the meeting's dedicated group chat in Chat, making it easy for participants to review the key points of the meeting and the topics that were discussed.
+
+Learn more about other Zoom AI features and how Zoom AI features handle your data.
+
+Meet My Notes.
+My Notes captures insights from your conversations — on Zoom, in-person, on mobile, and across third-party platforms — so you can focus on the discussion, not documentation.
+Get Started
+Requirements for using Meeting Summary with AI
+A Licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account
+Meeting Summary is available to customers with an active BAA. Learn more about AI feature availability.
+Meeting Summary enabled
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+Zoom mobile app for Android or iOS: Global minimum version or higher
+Zoom Rooms version 5.16.0 or higher
+(Optional) To help improve language identification for your meeting summary, you can enable automated captions and set the speaking language in your meeting. 
+
+Note: AI features may not be available for select industry verticals and select regional customers.
+
+Limitations of Meeting summary with AI
+
+Meeting summary has the following limitations:
+
+If you do not set your pronouns or choose not to share them in the meeting, the pronouns chosen by the Large Language Model (LLM) will be used instead when referring to you.
+Meeting Summary is not available within breakout rooms.
+Participants must be signed in to their Zoom account during the meeting to receive the summary automatically
+Only the meeting host and co-host can start or stop the Meeting summary through the in-meeting controls
+Show less
+How to start Meeting Summary
+Windows | macOS | Linux
+Android | iOS
+Zoom Rooms
+Start Meeting summary as the host
+
+When the meeting starts, the host can manually start Meeting summary so that it is available to in-meeting participants. Meeting hosts can also configure Meeting summary to be automatically available to meeting participants when meetings start.
+
+Start a meeting as the host with the Zoom desktop app.
+In the top-right corner of the meeting window, hover over the Zoom AI icon  .
+The in-meeting AI feature window will open in the meeting.
+Select the Meeting summary checkbox.
+(Optional) Select the Generate transcript checkbox to generate a transcript that will be available after the meeting.
+Click Start Zoom AI.
+The Meeting summary feature will begin to use speech to text data of the meeting for reference.
+Participants will see the diamond change color  as indication that AI features (including Meeting Summary) are active.
+
+Starting and stopping the summary will still result in a Meeting summary of the discussion while the feature was enabled.
+Note: This does not require the host to be present, as Meeting summary generation will begin as soon as someone starts your meeting. Meeting hosts on client versions below 6.7.5 may access in-meeting AI features from the meeting toolbar at bottom of the meeting.
+
+Request Meeting Summary as a participant
+
+If no in-meeting AI feature is active, any meeting participant can request that it be started for the current meeting. The host will receive an in-meeting request to start the use of AI features for the current meeting. If the host does not have in-meeting AI features enabled for their meetings, the host, co-hosts, and any participants can request that it be enabled.
+If the host or another meeting participant is an admin, they will be prompted to enable it during the current meeting.
+
+For Pro accounts, an admin in the meeting will be prompted to enable both the in-meeting Meeting summary feature and the web-portal Meeting summary setting through the meeting window prompt. This takes effect immediately.
+For Business accounts and higher, an admin in the meeting will be prompted in the meeting window to open the web portal and enable the Meeting summary setting. This will take effect upon the next meeting start.
+
+If no one in the meeting has the necessary admin permissions, the request will be sent to the account's admins via an email from Zoom.
+
+Join a meeting using the Zoom desktop app.
+In the top-right corner of the meeting window, hover over the Zoom AI icon . 
+The in-meeting AI feature window will open in the meeting.
+If not currently enabled for the meeting, the participant will be prompted to request feature enablement.
+Click Ask host to start Zoom AI.
+If the host or another meeting participant is an admin, they will be prompted to enable the feature during the current meeting. If no one in the meeting has the necessary permissions to enable the feature, admins will receive the request via email.
+Stop AI use as the host
+
+If the host wants to discuss topics without AI running for meeting summary, they can disable the feature.
+
+In the top-right corner of the meeting window, hover over the Zoom AI icon  .
+The in-meeting AI feature window will open in the meeting.
+Option 1: Unselect the Meeting summary checkbox
+Option 2: Click Stop Zoom AI to stop all AI features.
+A confirmation window will appear.
+In the window, confirm the following:
+
+Confirm disabling Meeting summary in the current meeting.
+(Optional) Select the Delete meeting assets checkbox to delete the associated meeting assets. The option to delete meeting assets is applicable to transcripts and summaries except for transcripts that were completed by meeting participants using My notes before the meeting host deletes the meeting assets.
+Click Stop to confirm.
+Start Meeting summary as the host
+Start a meeting from the Zoom mobile app.
+In the top-right corner of the meeting window, tap the Zoom AI icon .
+Tap the Meeting summary toggle to enable it.
+(Optional) Click the Retain meeting transcript toggle to generate a transcript after the meeting.
+Click Start Zoom AI.
+(Optional) To stop generating the summary, tap the Zoom AI icon  then tap the Meeting summary toggle to disable it. To disable both Meeting summary and Meeting questions, tap Stop Zoom AI. After the meeting has ended, the summary will be finalized and sent out.
+
+After the meeting has ended, the summary will be finalized and sent out.
+
+Request Meeting summary as a participant
+
+If not currently enabled for the meeting, the participant will be prompted to request feature enablement.
+
+Join a meeting with the Zoom mobile app.
+In the top-right corner of the meeting window, tap the Zoom AI icon .
+Tap the Meeting summary toggle then tap Ask Host to Start Zoom AI.
+The request will be sent to the host (if the host is an admin) or any admins in the current meeting. If no admins are present, an email request is sent instead.
+Stop AI use as the host
+
+If the host wants to discuss topics without AI running for meeting summary, they can disable the feature.
+
+In the top-right corner of the meeting window, tap the Zoom AI icon  .
+The in-meeting Zoom AI window will open in the meeting.
+Option 1: Unselect the Meeting summary checkbox
+Option 2: Tap Stop Zoom AI to stop all AI features.
+A confirmation window will appear.
+In the window, confirm the following:
+
+Confirm disabling Meeting summary in the current meeting.
+(Optional) Select the Delete meeting assets checkbox to delete the associated meeting assets. The option to delete meeting assets is applicable to transcripts and summaries except for transcripts that were completed by meeting participants using My notes before the meeting host deletes the meeting assets.
+Tap Stop to confirm.
+
+Users who have both meeting summary and auto-start summary settings disabled and unlocked are prompted to turn on these settings from the Zoom mobile app. When scheduling a meeting, a banner appears encouraging the user to enable summaries for their hosted meetings. When viewing a summary from a meeting they attended, a similar prompt is displayed. Tapping Enable on either prompt activates both the meeting summary and auto-start summary settings across all of the user's meetings.
+
+Start Meeting Summary as the host
+Start a meeting from the Zoom Room.
+On the Zoom Rooms controller or touch display, tap More.
+In the additional in-meeting controls that appear, tap Start Summary.
+(Optional) On the Zoom Rooms controller or touch display, tap More, then tap Stop summary to stop generating the summary of the current meeting.
+How to view the meeting summary
+
+If the host enables sharing, meeting participants can access the summary through email and Zoom Chat. Anyone who receives the meeting summary may save and share it with apps and others. The account owner can access the meeting summary.
+The meeting summary is also accessible from Zoom Hub, alongside other Zoom assets like docs, whiteboards, clips, and meeting recordings. Learn more about how to find meeting summaries in Hub.
+
+Access summary through Chat
+
+The meeting summary is only available through Zoom Chat if the meeting was scheduled with allow users to access meeting chats before and after the meeting enabled.
+
+Sign in to the Zoom desktop app.
+Click the Chat tab.
+Select the group chat with the same name as the meeting topic.
+Search for the message from Zoom Meetings then click View Details.
+(Optional) Click Edit to modify the summary, then click Save.
+Note: Only the host can edit the summary.
+(Optional) Click Delete to remove the summary.
+Note: Only the host can delete a summary. This action cannot be undone and the deleted summary cannot be restored to the chat channel.
+View email summary
+
+Once a meeting summary is available, a copy of it is provided through email. If allow users to access meeting chats before and after the meeting is disabled for the meeting with the corresponding meeting summary, the summary is only shared this way.
+
+Access your email inbox.
+Select the email with the same subject as the meeting topic to view the summary.
+(Optional) In the body of the email, click Edit Summary Here.
+You will be prompted to sign in to your Zoom account (if you are not already) to continue editing the summary through the web portal.
+Note: Only the host has the Edit Summary Here option.
+
+Unauthenticated users will not receive an email summary, as no email address was associated with their presence in the meeting.
+
+Participants joining the meeting ad hoc (through the in-meeting contact invitation or sharing the join link) will not receive the summary, as they were not on the original invitee list.
+
+View summary from the Web portal
+
+Users without AI features can view meeting summaries that hosts or other participants have shared with them.
+
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Profile.
+In the side menu, click Summaries .
+In the My Summaries tab, you can view and manage your meeting summaries.
+Note: Data range defaults to the most recent three months. Click the From and To field to adjust the date range.
+In the Shared with me tab, you can access meeting summaries that other users have shared with you.
+Note: Users who do not have AI features enabled can also view meeting summaries shared with them by the host or other meeting participants.
+How to manage meeting summaries
+
+The Summaries page allows you to view, edit, and share the summaries of meetings you hosted.
+
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Profile.
+In side menu, click Summaries  .
+In the My Summaries tab, select from the list to access the meeting summary. Alternatively, enter a meeting topic or ID, or select a date range to search for a specific meeting summary to be displayed.
+Choose from the following options:
+
+Share : Send the summary through email. You will be prompted to enter one or more email addresses or contact names, then click Share.
+Edit : Modify the summary and then click Save.
+Delete : Delete the summary.
+Note: This action cannot be undone.
+
+You can also share and delete meeting summaries directly from Zoom Hub. Learn more about how to manage these assets.
+
+Supported languages for Meeting Summary
+
+Meeting summary can summarize meeting discussions in several languages. If more than one language is spoken in the meeting, the generated summary will be provided in the language used by the majority of participants, or the host’s speaking language if there is no clear majority. 
+Account admins and users can configure a default language for meeting summaries.
+
+For conversations in languages other than English, ensuring that your caption language is set correctly helps the AI accurately translate speech, improving the quality speech to text data for Meeting Summary. If captions are disabled or were not previously used, English is chosen by default. If they have previously been used, the previously utilized caption language will be used instead. If a mismatch is detected between your chosen spoken language and the language you are speaking, AI will detect and adapt to the speaking language detected.
+Was this article helpful?
+Yes
+No
+Joining a Zoom meeting
+
+There are multiple ways to join a Zoom meeting. You can join a meeting through an email or calendar invite,...
+
+Changing your virtual background image
+
+When enabled, the virtual background feature allows you to display an image or short video as your background...
+
+Using the Zoom for Google Workspace add-on
+
+With the Zoom for Google Workspace add-on, you can seamlessly schedule, join, and manage meetings directly...
+
+Scheduling meetings
+
+Zoom offers multiple methods to schedule a meeting. A host has control over the options for their scheduled...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

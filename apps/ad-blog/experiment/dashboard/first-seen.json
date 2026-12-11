@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:15:46Z",
+ "updatedAt": "2026-12-11T17:15:55Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -25,7 +25,15 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "claude-incognito-mode": {},
+  "claude-incognito-mode": {
+   "discoveredAt": "2026-12-11T17:15:55Z",
+   "feedSeenAt": "2026-12-11T17:15:55Z",
+   "sitemapSeenAt": "2026-12-11T17:15:55Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
+  },
   "duckduckgo-no-ai": {
    "firstSeenLinkAt": "2026-11-01T22:38:55Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
@@ -90,6 +98,9 @@
    "discoveredAt": "2026-11-04T21:54:53Z",
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
+  },
+  "microsoft-copilot-memory": {
+   "firstSeenLinkAt": "2026-12-11T08:19:25Z"
   },
   "opt-out-of-ai-training": {
    "firstSeenLinkAt": "2026-12-04T10:01:16Z",
@@ -185,7 +196,16 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "turn-off-galaxy-ai": {},
+  "turn-off-galaxy-ai": {
+   "firstSeenLinkAt": "2026-12-11T08:19:25Z",
+   "discoveredAt": "2026-12-11T17:15:55Z",
+   "feedSeenAt": "2026-12-11T17:15:55Z",
+   "sitemapSeenAt": "2026-12-11T17:15:55Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
+  },
   "turn-off-gemini-apps-activity": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
    "discoveredAt": "2026-11-04T21:54:53Z",

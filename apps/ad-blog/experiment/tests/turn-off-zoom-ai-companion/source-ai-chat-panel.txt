@@ -1,0 +1,173 @@
+# 가져온 시각: 2026-12-11T17:30:37.286Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077463
+Using the AI chat panel in the Zoom Workplace app
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077463
+
+Using the AI chat panel in the Zoom Workplace app
+Home
+ZoomMate Support
+Product features
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Using the AI chat panel in the Zoom Workplace app
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-10-21
+Copy Permalink
+In this article
+Requirements
+How to use the AI chat panel
+Open AI chat panel and start a new conversation
+Add data or upload files as a source for your AI prompt
+Tips for drafting your prompt
+How to view AI chat panel history and rename or delete past conversations
+
+In the Zoom Workplace desktop app, mobile app, and Web App, you can access the AI chat panel  to ask questions and receive tailored responses from contexts available to you. You can enhance AI responses by uploading relevant files or connecting to available data sources. These sources can include Zoom content (such as meetings, chat messages, and docs), as well as Google Drive, Microsoft 365, and more.
+
+Learn more about other Zoom AI features and how Zoom AI features handle your data.
+
+For language availability, review the supported languages for Zoom AI features.
+
+Requirements for using the AI chat panel
+Licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account
+Note: Basic users on free accounts can use the AI chat panel in Zoom Workplace with limited functionality.
+Show conversational AI must be enabled
+To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured
+Zoom desktop app
+Windows: 6.2.5 or higher
+macOS: 6.2.5 or higher
+Linux: 6.2.5 or higher
+Zoom mobile app
+Android: 6.3.0 or higher
+iOS: 6.3.0 or higher
+Zoom Web App
+Note: Zoom’s AI features are available to customers hosted in the U.S., with certain limitations for customers in select regions that are not supported by our third-party model providers and customers in select industry verticals. For more information, refer to the Zoom AI Whitepaper.
+How to use the AI chat panel
+Open AI chat panel and start a new conversation
+Windows | macOS | Linux | Web App
+Android | iOS
+Sign in to the Zoom Workplace desktop app or Web App.
+In the navigation bar, click the Home tab, or click a product tab that supports the AI chat panel to receive contextual responses related to that product.
+In the top-right corner, click the Open AI chat icon .
+(Optional) To start a new conversation, click the new chat icon .
+To generate a response, enter a prompt using keywords, phrases, or sentences, or click a suggested prompt.
+(Optional) To add context for Zoom AI to provide more relevant responses, click the plus icon  to add a data source or upload a file. For example, you can ask AI to summarize the selected file.
+Note: To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured.
+Click the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on the prompt, product settings, and available configured data sources.
+(Optional) After receiving a response, you can do the following:
+To view the sources that AI used to generate a response, click Show sources.
+To provide feedback, click the good response icon  or bad response icon .
+To copy a response, click the copy icon .
+To regenerate a response, click the regenerate icon .
+To save a response, click the save message icon .
+Sign in to the Zoom Workplace mobile app.
+In the app header, tap the AI chat icon .
+To generate a response, enter a prompt using keywords, phrases, or sentences, or tap a suggested prompt.
+(Optional) To add context for Zoom AI to provide more relevant responses, tap the attachment icon  to add a data source or upload a file. For example, you can ask AI to summarize the selected file.
+Note: To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured.
+Tap the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on prompt, product settings, and available configured data sources.
+(Optional) After receiving a response, you can do the following:
+To provide feedback, tap the good response icon  or bad response icon .
+To copy a response, tap the copy icon .
+Add data or upload files as a source for your AI prompt
+
+You can enhance AI responses by adding relevant content or selecting from available data sources. For example, you can upload files directly or choose from existing sources such as meetings, chats, emails, Google Drive, or Office 365 data to provide context for your AI prompt. To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured.
+
+Windows | macOS | Linux | Web App
+Android | iOS
+Sign in to the Zoom Workplace desktop app or Web App.
+In the navigation bar, click the Home tab, or click a product tab that supports the AI chat panel to receive contextual responses related to that product.
+In the top-right corner, click the Open AI chat icon .
+Click the plus icon  and do the following:
+(Optional) To add a data source, search for and select the check box next to each source you want to use.
+(Optional) To upload a file from your device, click the Upload file icon in the top-right corner  and select a file.
+Notes:
+The following file types are supported: PDF, DOCX, XLSX, PPT, TXT, JSON, VTT.
+The maximum file size is 5 MB.
+Local file upload must be enabled.
+(Optional) Click the [number] sources option to review the sources you have selected. To remove a source, hover over the source name and click the delete icon .
+Click Add.
+The sources will be added to your AI prompt.
+(Optional) To manage sources, click the filter icon . From here, you can also enable Web content as a source for Zoom AI.
+Complete your AI prompt, then click the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on the prompt, product settings, and available configured data sources.
+Sign in to the Zoom Workplace mobile app.
+In the app header, tap the AI chat icon .
+Tap the attachment icon .
+Do any of the following:
+To upload a file from your device, tap Upload file and select a file. 
+Note: Local file upload must be enabled.
+To add a data source, tap Google Drive or OneDrive and select a file.
+Note: You must connect to your Google or Microsoft account to use it as a data source.
+The sources will be added to your AI prompt.
+Complete your AI prompt, then tap the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on the prompt, product settings, and available configured data sources.
+Tips for drafting your prompt
+
+Key components for creating effective AI prompts:
+
+Be specific and provide context: Describe what you're looking for in detail, including why you need it and how you'd like the response formatted or structured.
+Give clear instructions for analysis: Tell AI how to approach the information: do you need a summary, specific data points extracted, or in-depth insights? The more precise your instructions, the better the output.
+Include relevant background information: Providing up-to-date context on the subject helps AI return more accurate, relevant results.
+Request a specific output format: Clearly describe the output you want AI to produce based on your input.
+How to view AI chat panel history and rename or delete past conversations
+Windows | macOS | Linux | Web App
+Android | iOS
+Sign in to the Zoom Workplace desktop app or Web App.
+In the navigation bar, click the Home tab, or click a product tab that supports the AI chat panel to receive contextual responses related to that product.
+In the top-right corner, click the Open AI chat icon .
+In the top-left corner of the AI chat panel, click the Chat history icon .
+To view a specific conversation, click the name of that conversation. For unarchived conversations, you can continue the conversation after opening it.
+(Optional) To manage a conversation, hover over it and click the ellipsis icon. You can then rename the conversation, open it in a browser, or delete it.
+Note: The option to open in a browser is only available from the desktop app.
+(Optional) To view archived conversations in read-only mode, click Archived, then click the conversation you want to view.
+Sign in to the Zoom Workplace mobile app.
+In the app header, tap the AI chat icon .
+In the top-right corner of the AI chat panel, tap the chat history icon .
+To view a specific conversation, tap the name of that conversation. You can continue the conversation after opening it.
+(Optional) Swipe left on a conversation name to rename or delete it.
+Was this article helpful?
+Yes
+No
+Enable Allow users to retain transcripts generated with meeting summary
+
+Meeting caption and transcript settings were updated in May 2026. Learn more about enabling or disabling...
+
+Enabling or disabling the conversational AI feature
+
+Account owners, admins, and users can manage the Show conversational AI setting, which allows users to...
+
+Using ZoomMate
+
+ZoomMate takes the capabilities of Zoom’s AI features to the next level, moving beyond conversation assistance...
+
+Using Zoom AI in third-party meetings
+
+When enabled, licensed users can invite Zoom AI to attend meetings on third-party platforms (Google Meet...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

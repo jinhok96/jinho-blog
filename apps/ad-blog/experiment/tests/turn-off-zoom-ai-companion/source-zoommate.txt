@@ -1,0 +1,320 @@
+# 가져온 시각: 2026-12-11T17:26:12.062Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738
+Using ZoomMate
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738
+
+Using ZoomMate
+Home
+ZoomMate Support
+Product features
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Using ZoomMate
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-12-02
+Copy Permalink
+In this article
+Requirements and limitations
+How to access ZoomMate
+How to navigate the ZoomMate sidebar
+How to start a conversation in ZoomMate
+How to use ZoomMate using voice input
+How to view your ZoomMate conversation history
+Search your ZoomMate conversation history
+View recent ZoomMate conversations
+View favorite ZoomMate conversations
+View shared ZoomMate conversations
+How to manage your ZoomMate settings
+General
+Scheduled tasks
+Credit usage
+Connectors
+Skills
+ZoomMate web access
+Using the Local browser access
+Using the Cloud Browser Operator
+Available third-party connectors for ZoomMate
+Responsibilities for using ZoomMate
+Managing the Risks
+
+ZoomMate takes the capabilities of Zoom’s AI features to the next level, moving beyond conversation assistance to encompass the entire workflow from idea to completion. It unifies Answers, Actions, and Creation seamlessly across the Zoom Workplace platform, enabling users to find information, take action, and generate content without leaving their meetings or collaboration environment.
+
+Using advanced AI features in ZoomMate will incur AI Credit costs. Learn more about using Zoom AI credits
+Requirements for using ZoomMate
+Some features are available with a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account
+Use of advanced and metered AI features requires a ZoomMate license and available AI Credits
+Show conversational AI  enabled
+ZoomMate on the web navigation and Zoom Workplace app navigation bar enabled
+Supported browsers: Chrome, Edge, Safari, or Firefox (latest versions)
+Local browser access requires use of the Chrome Operator extension
+Zoom desktop app
+Windows: 7.0.5 or higher
+macOS: 7.0.5 or higher
+Linux: 7.0.5 or higher
+
+Notes: ZoomMate may not be available for select verticals and select regional customers.
+
+Limitations for using ZoomMate
+Use of the Cloud Browser feature is only supported with the Chrome browser.
+Use of certain metered AI features in ZoomMate will be limited if a user does not have an available AI credit balance.
+How to access ZoomMate
+
+You can access ZoomMate from the Zoom Workplace desktop app and Zoom web portal after signing in with the correct account permissions.
+
+Windows | macOS | Linux
+Web
+Sign in to the Zoom desktop app.
+In the navigation bar, click the ZoomMate tab  .
+Note: If you do not see the ZoomMate tab , click the More tab, then click ZoomMate .
+Sign in to the Zoom web portal.
+In the top-right corner, click the Zoom Products icon  .
+Click ZoomMate.
+ZoomMate will open in a new browser tab.
+How to navigate the ZoomMate sidebar
+
+Access ZoomMate features from the sidebar to create and manage workflows, templates, and activity logs. The following options are available
+
+Search: Search for ZoomMate conversations.
+New task: Create new ZoomMate task.
+Meetings: Access a dedicated Meetings tab that proactively surfaces meeting list on the left and a content area on the right. The Home section includes a daily overview, meeting insights, suggested follow-ups, and a view of today's meetings. Each meeting has a detail page that aggregates the meeting summary notes, and recommend actions, available before and after the meeting. 
+AI agents and connectors: Create custom AI agents, including team agents, and manage Skills and Templates.
+Workflows: Let you automate repetitive tasks using simple, everyday language on a flexible, node-based visual canvas. You can use agentic AI workflow templates or a low-code builder to automate multi-step actions across Meetings, Chat, Canvas, Tasks, and Zoom Whiteboard. Workflows support AI decision nodes for structured automated decisions, review nodes for human-in-the-loop approval steps, and Workspace-specific action nodes for users with a Zoom Workspace license. Learn more about using Workflows with ZoomMate.
+Note for admins: The Zoom AI Workflows toggle in the admin portal controls workflow feature visibility in Zoom Workplace only. ZoomMate operates under a separate ZoomMate entitlement — Conversational Builder and AI Nodes will continue to appear in ZoomMate regardless of the toggle state.
+Files: Access your ZoomMate files, including documents, slides, sheets, and more.
+Notifications: View all ZoomMate notifications in the Notification Center. Click the bell icon in the ZoomMate header to open the Notification Center, which displays all notifications in a single list, ordered from newest to oldest. Unread notifications are marked with an indicator, and an unread badge count is displayed on the bell icon. Notifications are delivered for key events, including tasks awaiting your input, completed tasks, and automation results. 
+User-level notification preferences: You can manage your notification preferences directly in ZoomMate settings, including:
+A master in-app notification switch to enable or disable all in-app notifications at once.
+Per-notification-type controls to turn individual notification categories on or off.
+A toggle to show or hide the unread count on the Meetings tab.
+Note:
+The ZoomMate tab badge displays counts from 1-99, or 99+ for higher counts, and reflects the combined unread total from both Notification Center and the Meetings tab.
+Account owners and admins can enable or disable ZoomMate email notifications at the account, group, or user level in ZoomMate Settings. This setting is on by default.
+Automations: Create and manage daily briefings, meetings, and reminders.
+Projects: Create or view your projects.
+Recents: Access and view recent chats, scheduled tasks, projects and other ZoomMate activities.
+How to start a conversation in ZoomMate
+
+You can enter prompts in ZoomMate, attach files, and enhance inputs with resources, skills, plugins, connectors, and web and Zoom sources. You can also instruct ZoomMate to browse the web, access third-party apps, and use built-in apps to turn conversations into actions. The key action shortcuts below the chat box, such as Drive Meeting, Build Slides, and others, provide a quick and easy way to get started and discover ZoomMate’s capabilities.
+
+Note: Third-party data sources must be connected to use. Once connected, they remain available unless manually disconnected.
+
+Launch ZoomMate.
+In the ZoomMate text box, enter keywords, phrases, or sentences to describe the prompt for the task you want ZoomMate to perform.
+Learn more about formatting your prompt.
+(Optional) Use one or more of the following options to add context or other useful resources for your task:
+Click the Add icon , then click one of the following:
+Local files: Select and upload local files to include as reference material for your prompt.
+Resource Panel: Select one or more items from Meetings, Zoom Canvas, Google Drive, or OneDrive to include as reference material for your prompt.
+Skills: To add a Skill to your prompt.
+Connectors: Select what additional sources you want to be utilized in your task, including web access, local browser access, Zoom products, or third-party sources (i.e Google Docs, Jira, Microsoft OneDrive, etc.).
+Type slash '/' to open the built-in skills menu. Selecting a skill automatically applies the appropriate structured intent and routes the request through ZoomMate accordingly.
+Type "@" to select a ZoomMate knowledge base for a specific query. Once selected, retrieval is limited to that knowledge base only.
+Below the textbox, select a task template to add additional context to your prompt (Drive a meeting, Build slides, Draft a document, Create an image, etc.).
+Below the text box, click on one of the following tabs to select additional options to add context to your prompt:
+Agenda: Review tasks from your previous meetings or Prepare for upcoming meetings.
+Suggestions: View and or initiate suggested tasks by ZoomMate.
+When you're ready to send a message, click the send icon or hit enter.
+ZoomMate will process your prompt and respond. ZoomMate responses will vary depending on the prompt, settings, and available configured data sources.
+(Optional) Click the thumbs-up icon or the thumbs-down icon to provide feedback about the response.
+How to use ZoomMate using voice input
+Launch ZoomMate.
+In the chat box, click the Microphone icon.
+If a permission dialog box appears, click Allow to grant ZoomMate access to the computer's microphone.
+Speak your message and then click the check icon to send it.
+ZoomMate will transcribe your message.
+Click the send button to submit your prompt.
+ZoomMate will process it and respond. ZoomMate responses will vary depending on the prompt, settings, and available configured data sources.
+How to view your ZoomMate conversation history
+Search your ZoomMate conversation history
+Launch ZoomMate.
+At the top of the navigation menu, click the Search Conversations icon  .
+In the search box, type a keyword related to the conversation you're looking for.
+Results will update in real time as you type, matching chat titles and message content. Exact title matches and recently active chats will appear at the top of the results.
+View recent ZoomMate conversations
+Launch ZoomMate.
+In the navigation menu, click Recents.
+Note: If you're unable to view the Recents option, next to Favorites or Shared option, click the filter icon  , then click Recents.
+Scroll through your chat history and click on the desired conversation to open the corresponding conversation thread.
+View favorite ZoomMate conversations
+Launch ZoomMate.
+In the navigation menu, click Favorites.
+Note: If you're unable to view the Favorites option, next to Recents or Shared, click the filter icon , then click Favorites.
+Scroll through your chat history and click on the desired conversation to open the corresponding conversation thread.
+View shared ZoomMate conversations
+Launch ZoomMate.
+In the navigation menu, click Shared.
+Note: If you're unable to view the Shared option, next to Favorites or Recents, click the filter icon , then click Shared.
+Scroll through your chat history and click on the desired conversation to open the corresponding conversation thread.
+How to manage your ZoomMate settings
+Launch ZoomMate.
+In the lower-left corner, click the gear icon to open Settings and access the following options.
+General
+
+Manage the theme for your ZoomMate instance settings and manage task history. The following options are available under the General section:
+
+Theme: Sets the theme for the ZoomMate UI.
+Light: Use the default, brighter theme.
+Dark: Use the darker theme.
+System: Follow the system settings for light or dark theme.
+Delete all tasks: Click the Delete button to permanently delete all your task history.
+Scheduled tasks
+
+Manage the scheduled tasks that you have created with ZoomMate, including enabling or disabling the tasks, running the task immediately, editing the task, and deleting the task.
+
+Note: In the upper-right corner, click the plus icon to create a new schedule or click the magnifying glass icon to search for an existing schedule.
+
+Credit usage
+
+View your recent AI credit and Scheduled task usage.
+
+Connectors
+
+Manage connections to Zoom products (Whiteboard, Tasks, Meetings, Phone etc.) and supported third-party services (Google Docs, Microsoft OneDrive, Jira, etc.) that allow ZoomMate to access data and act upon data from these sources.
+
+Connected: View and manage connectors that have been connected to your ZoomMate instance.
+Available: View and connect available connectors to your ZoomMate instance.
+
+In the upper-right corner, use the Refresh icon   to refresh the connector lists, the dropdown menu to filter the Connector type, or the Search icon  to search for connectors.
+
+Skills
+
+Manage Skills that give your ZoomMate instance capabilities with reusable, prebuilt best practices and tools. Skills are organized under the following tabs:
+
+Installed: Skills that have been enabled in your ZoomMate instance.
+Available: Skills available to be installed and enabled in your ZoomMate instance.
+Shared with me: Skills that have been shared with you by other users.
+My shares: Skills that you have shared with other users.
+
+In addition to managing Skills, you can also add new skills by going to the upper-right corner, clicking the Add icon  , and selecting one of the following:
+
+Create with ZoomMate: Create skills by chatting
+Import from Github: Paste a repository link
+Upload a skill: Upload .zip or .skill file
+(Optional) In the upper-right corner, click the magnifying glass icon to search for skills.
+ZoomMate web access
+
+ZoomMate allows users to browse the web as a part of their ZoomMate session, either using an extension or a cloud browser. This extends ZoomMate’s capabilities to enable the ability to access and interact directly with web pages and perform actions using a browser at your direction. This allows ZoomMate to execute tasks directly on websites rather than only providing conversational assistance.
+
+When the browser session is closed, any data that has been used or collected by ZoomMate for the user's conversation/session, including screenshots, will be saved to the user's Conversation history.
+
+Using the Local browser access
+The browser extension can access the page debugger backend, modify website data, and manage your tab groups.
+
+The ZoomMate Browser Operator is a browser extension that can use your active sessions on your local browser. To use local browser access:
+
+Launch ZoomMate.
+In the chat box, click the plus + icon.
+Click Connectors, then click Local browser access toggle to enable or disable it.
+Once enabled, Chrome users will be redirected to the Chrome Web Store.
+Click Add to Chrome to add ZoomMate Browser Operator.
+Click Add extension.
+
+The ZoomMate Browser Operator extension icon should appear in the Chrome extension toolbar.
+
+Using the Cloud Browser Operator
+
+ZoomMate Cloud Browser Operator lets ZoomMate perform the same actions as the local browser access (complete real web tasks including research, form-filling, data gathering, repetitive workflows, etc.), but within a sandbox environment for ZoomMate.
+
+The cloud browser session may not persist. Due to this, you may need to start a new browser session even when opening a saved conversation.
+
+Available third-party connectors for ZoomMate
+ZoomMate can access your data from third-party services via Connectors.
+
+Note:
+
+Support as a data source requires a ZoomMate license.
+Third-party data sources must be connected to use. Once connected, they remain available unless manually disconnected.
+
+The following connectors are available for utilizing third-party applications with ZoomMate:
+
+ 
+Application	Connector	Description
+
+AgencyZoom
+	
+AgencyZoom for Zoom
+	
+Connects AgencyZoom CRM with ZoomMate workflows to search contacts, retrieve pipeline details, log interaction outcomes, create follow-up tasks, and create new leads or customers from Zoom Phone, SMS, or email workflow triggers.
+
+Confluence	Confluence for Zoom	Connects Confluence with ZoomMate for documentation automation.
+Gitlab	Gitlab for Zoom	 Surface issues, merge requests, and pipelines.
+Google Calendar	Google Calendar for Zoom	Integrates Google Calendar with ZoomMate for smart scheduling.
+Jira	Jira for Zoom	Connects Jira with ZoomMate for project management automation.
+LinkedIn	LinkedIn for Zoom	 Bring profile and company context to conversations.
+Microsoft Power BI	Microsoft Power BI for Zoom	 Pull reports and datasets on request from ZoomMate.
+Microsoft OneDrive	OneDrive for Zoom 	Integrates OneDrive with ZoomMate for file retrieval.
+Microsoft Outlook	Outlook for Zoom	Connects Outlook with ZoomMate for email and calendar automation.
+Salesforce	Salesforce for Zoom	 Integrates Salesforce CRM with ZoomMate for sales automation.
+Slack	Slack for Zoom	Connects Slack with ZoomMate for messaging automation.
+ServiceNow	ServiceNow for Zoom 	Enables ZoomMate workflows and agents to manage IT service management, incidents, and automate workflows through ServiceNow integration.
+Trello	Trello for Zoom	
+Manage project boards, cards, lists, and members.
+
+Workday	 Workday for Zoom	 Connects Workday HR with ZoomMate for HR automation.
+Responsibilities for using ZoomMate
+
+You are responsible for your use of ZoomMate and the actions it takes on your behalf (including your obligation not to access non-public areas of websites and services without authorization or in a manner that violates the website/service's terms) and for ensuring that your use of ZoomMate complies with Zoom’s Acceptable Use Guidelines, including those specific to AI. For example, and without limiting the foregoing, you may not use ZoomMate to make decisions with limited or no human input that have legal or similarly significant effects, including provision or denial of financial or lending services, housing, insurance, education enrollment or opportunity, criminal justice, employment opportunities, health care services or access to essential goods or services.
+
+Managing the Risks
+
+ZoomMate utilizes agentic AI capabilities that, together with Internet access, may have unique risks and may take unintended actions.
+
+ZoomMate is designed to operate generally under your guidance and direction. Throughout your interactions, ZoomMate may:
+
+Request your input when clarification is needed to complete tasks accurately
+Ask for your confirmation before executing what ZoomMate thinks may be sensitive or significant actions
+Provide you with opportunities to review and approve actions before they are finalized
+
+You can pause ZoomMate's operations at any time during the process.
+
+When using ZoomMate, among other things, please remember to:
+
+Use ZoomMate only with third-party websites, sources, and skills/tools you trust
+Review sensitive actions before execution
+Monitor all activity for suspicious behavior
+Stop or pause ZoomMate actions when needed
+Use caution if choosing to allow ZoomMate to take future actions without your review (for example, before selecting "always approve" or creating scheduled tasks)
+Was this article helpful?
+Yes
+No
+Enable Allow users to retain transcripts generated with meeting summary
+
+Meeting caption and transcript settings were updated in May 2026. Learn more about enabling or disabling...
+
+Enabling or disabling the conversational AI feature
+
+Account owners, admins, and users can manage the Show conversational AI setting, which allows users to...
+
+Using the AI chat panel in the Zoom Workplace app
+
+In the Zoom Workplace desktop app, mobile app, and Web App, you can access the AI chat panel to ask questions...
+
+Using Zoom AI in third-party meetings
+
+When enabled, licensed users can invite Zoom AI to attend meetings on third-party platforms (Google Meet...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

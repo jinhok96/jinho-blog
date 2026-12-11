@@ -1,0 +1,102 @@
+# 가져온 시각: 2026-12-11T17:26:00.704Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059866
+Understanding Zoom privacy alerts
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059866
+
+Understanding Zoom privacy alerts
+Home
+Billing and Account Support
+Security Management
+Frequently asked questions
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Understanding Zoom privacy alerts
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2025-01-22
+Copy Permalink
+In this article
+Frequently asked questions about privacy alerts
+Why are you introducing in-product privacy notifications?
+Some of the notifications refer to an “account owner.” What does that mean? Who is the account owner?
+How do these in-product notifications work?
+Where will I see these notifications?
+Can I opt out of sharing my content with the parties listed? 
+What does it mean for account owners and users to share data with apps? What apps? 
+
+Zoom has introduced a series of in-product data privacy notifications to make it easier to understand who can see, save, and share your content on Zoom. These feature-specific notices are designed to help you make informed decisions about how you use Zoom and provide more robust privacy settings and security within our products.
+
+Frequently asked questions about privacy alerts
+Why are you introducing in-product privacy notifications?
+
+We've seen Zoom's user base expand from enterprise customers to include many individuals and small businesses. Recognizing these changes in who is using our platform, we have rolled out in-product notifications to make it easier for our users to understand who can see, save, and share their information and content. For example, users may understand when they send a message to everyone in a meeting that other participants can see it, but we want to make sure they know that the organization hosting the meeting (the "account owner") can also see those messages if the meeting is being recorded - and can choose to share them with apps and others. These feature-specific notices are designed to help users make informed decisions about how they use Zoom without disrupting the frictionless Zoom experience our users count on.
+
+Some of the notifications refer to an “account owner.” What does that mean? Who is the account owner?
+
+The account owner is the organization or individual who sets up an account on Zoom and who hosts meetings or webinars on their account. Account owners typically designate people to manage their Zoom account settings (often called "administrators" or "admins"), who control the specific features available for meetings and events hosted on their account.
+
+How do these in-product notifications work?
+
+When you join a meeting, there are feature-specific notices displayed during the session explaining who can see, save, and share your content and information. For example, if a user wants to know who can see the messages they send in Zoom's chat feature, they can go to "Who can see your messages?" to learn who can access messages they send to everyone, as well as private messages they send. Users will find similar information for other meeting features - such as transcription, polls, Q&A, meeting and webinar registrations, and recording or live-streaming.
+
+Where will I see these notifications?
+
+You’ll see privacy notifications before you share on Zoom, such as using in-meeting chat, live transcription, polls, Q&A, whiteboard, annotation, post-meeting experience surveys, and when viewing recordings. You’ll also see notifications when registering for meetings or webinars or when a meeting is being recorded or live-streamed.
+
+For help on downloading the latest version of Zoom, please see this article.
+
+Can I opt out of sharing my content with the parties listed? 
+
+You can always choose not to share your content or information on Zoom, or to mute your microphone or video, or to leave a meeting entirely. Zoom is providing notices so people can make informed decisions before they choose to share. For example, in the chat function, the notice now explains that if a user makes a chat available to everyone in the meeting, everyone in the meeting, as well as the account owner, will have the ability to see, save, and share that chat if the meeting is being recorded. It is up to the user whether to send a chat to everyone.
+
+What does it mean for account owners and users to share data with apps? What apps? 
+
+Many organizations that have signed up for an account on Zoom have installed apps from our Zoom App Marketplace to enable additional features and tools for meetings and webinars hosted on their account. Additionally, there are apps integrated directly into the Zoom experience. With Zoom Apps, any user will be able to add apps to their meeting experience or to share content and information with apps to add features and tools to their use of Zoom.
+
+For example, an account owner might enable a third-party transcription app that provides a transcript of all meetings hosted on their account, so they can use the transcripts to facilitate their internal projects.
+
+All major video conferencing platforms allow their account owners and users to install apps to add features and tools to their meeting experience. Zoom is taking the extra step here to help people understand how their meeting and webinar content and information can be shared with apps by accounts and other meeting participants when they use Zoom.
+
+Was this article helpful?
+Yes
+No
+Signing in to Zoom with a phone number
+
+You can sign in to your Zoom account using your US phone number and an SMS code or account password....
+
+Identifying your account type, role, and licenses
+
+Zoom feature and product availability vary based on your account type, products and add-ons purchased,...
+
+Getting started with Zoom AI features
+
+Zoom's AI features deliver powerful, real-time capabilities to help users improve productivity and work...
+
+Changing your display name on Zoom
+
+You can rename yourself on the Zoom apps and your account profile to keep your name up-to-date across...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

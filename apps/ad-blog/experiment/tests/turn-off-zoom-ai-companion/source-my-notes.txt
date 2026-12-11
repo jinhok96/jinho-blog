@@ -1,0 +1,299 @@
+# 가져온 시각: 2026-12-11T17:27:44.901Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850
+Enabling or disabling the My Notes feature
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850
+
+Enabling or disabling the My Notes feature
+Home
+My Notes Support
+Settings and Configuration
+Admin settings and configuration
+Zoom web portal
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Enabling or disabling the My Notes feature
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-10-23
+Copy Permalink
+In this article
+Requirements
+How to enable or disable the My Notes feature
+Enable or disable the My Notes feature for the entire account
+Enable or disable the My Notes feature for a group of users
+Enable or disable the My Notes feature for your personal account
+How to manage My Notes settings in the Zoom Workplace desktop and mobile apps
+Manage desktop notifications to start My Notes when voice activity is detected
+Manage auto-start for My Notes
+
+Account owners and admins can enable or disable My Notes in the Zoom web portal. They can also configure related settings, including transcription, auto-start, AI-generated content, participant permissions, transcript access, notifications, retention policies, and more. Unless an account owner or admin has locked a setting, users can also manage their personal My Notes settings in the Zoom web portal.
+
+The Zoom Workplace desktop app includes a setting for desktop notifications that prompt users to start My Notes when voice activity is detected. In addition, both the Zoom Workplace desktop and mobile apps allow users to control whether My Notes opens automatically when joining Zoom meetings and webinars or Zoom Phone calls. These auto-start settings can be managed directly within the Zoom Workplace desktop and mobile apps and automatically sync with the corresponding settings in the Zoom web portal.
+
+Note: As a host, you can manage participants' access to My Notes transcription directly from the in-meeting controls.
+
+Requirements for enabling or disabling My Notes features
+Pro, Business, Enterprise account, or My Notes standalone plan
+Account owner or admin privileges to manage account-level and group-level settings
+Licensed user to manage user-level settings
+How to enable or disable the My Notes feature
+Enable or disable the My Notes feature for the entire account
+
+This setting allows account owners or admins to enable or disable the My Notes feature for all users in the account.
+
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Notes.
+Under My Notes, click the Enable My Notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) If Enable My Notes is enabled at the account level, you can configure the following settings under General:
+Allow users in your account to transcribe meetings with My Notes: Enables or disables the ability for users in the account to use My Notes transcriptions using system and microphone audio, allowing notes to be enhanced with transcript-based content. When enabled, you can select the following checkboxes:
+
+Zoom meetings and webinars: Allows users in the account to use My Notes transcriptions using system and microphone audio for Zoom meetings and webinars.
+Other meetings: Allows users in the account to use My Notes transcriptions for non-Zoom or third-party meetings. Select from the following options:
+In-person and online meetings (e.g. Teams, Google Meet): Allows users in the account to use My Notes transcriptions for in-person and third-party meetings, including Microsoft Teams and Google Meet.
+Note: Microphone and system audio are captured when available. Mobile devices do not support system audio capture.
+In-person meetings: Allows users in the account to use My Notes transcriptions for in-person meetings.
+Note: Only microphone audio is captured; system audio is not captured.
+Allow users in your account to transcribe Zoom Phone calls with My Notes: Enables or disables the ability for users in the account to use My Notes transcriptions for Zoom Phone calls.
+Auto-start My Notes for users in your account: Automatically starts My Notes when users in the account join supported sessions. Select from the following options:
+When they join Zoom meetings and webinars: Automatically starts My Notes when users in the account join Zoom meetings and webinars.
+When they join Zoom phone calls: Automatically starts My Notes when users in the account join Zoom Phone calls.
+Allow users to create and manage workflows: Allows users in the account to create, manage, and publish automated workflows. To enable this feature, select one of the following options and click Save:
+Everyone in this organization: Allows all users in the organization to create and manage workflows.
+Admin only: Restricts workflow creation and management to admins only.
+Auto-save recordings of non-Zoom meetings in My Notes on mobile: Enables or disables the ability for users in the account to automatically save recordings from non-Zoom meetings on mobile devices after a note has been recorded and transcribed for later viewing.
+Note: This feature is only available on mobile devices.
+(Optional) If Enable My Notes is enabled at the account level, you can configure the following setting under Zoom AI for My Notes:
+Allow Zoom AI to generate content in My Notes: Enables or disables Zoom AI's ability to automatically generate note content from My Notes transcripts. When enabled, users in the account can expand or regenerate note content and use the instant translation feature in My Notes. Enabling this feature makes the following checkboxes available:
+Auto-generate summary when note is completed: Automatically generates a summary when a note is finished.
+Note: Selecting this option makes Auto-send summary emails when note summaries are generated checkbox below available.
+Auto-send summary emails when note summaries are generated: Automatically sends the generated note summary through email.
+(Optional) Under My Notes in meeting, you can configure the following settings:
+Allow participants to transcribe meetings with My Notes: Enables or disables the ability for meeting participants to use My Notes transcription in Zoom meetings. Hosts, co-hosts, and alternative hosts are not affected by this setting. To enable this feature, select one of the following options and click Save:
+Only participants in your organization: Allows only internal participants within your organization to use My Notes transcription.
+All participants: Allows all meeting participants to use My Notes transcription, including external participants from outside your organization.
+Allow panelists and attendees to transcribe webinars with My Notes: Enables or disables the ability for panelists and attendees to use My Notes to transcribe webinars.
+(Optional) Under My Notes and transcript access, configure the following settings:
+Who can access your account's notes:
+Only users in your account: Allows only users within your account to access notes.
+Users in your account and outside your account: Allows users both inside and outside your account to access notes.
+Allow users to view notes transcripts: Enables or disables the ability for users in the account to view My Notes transcripts. When disabled, users cannot view My Notes transcripts. However, My Notes transcripts remain available for AI features such as generating summaries or answering questions. This setting applies to My Notes transcripts from meetings hosted in your account.
+Note: To configure copy and download permissions for My Notes transcripts, select or deselect the Allow users to copy and download notes transcripts checkbox.
+Allow users to share notes transcripts: Enables or disables the ability for users in the account to share notes transcripts.
+Note: This setting applies to My Notes transcripts from meetings hosted in your account.
+(Optional) If Enable My Notes is enabled at the account level, you can configure the following settings under Notification:
+Enable desktop notifications for My Notes: Enables or disables the ability for users in the account to receive desktop reminders to start taking notes when their microphone turns on in the apps you select from the list:
+Zoom
+Chrome
+Discord
+WhatsApp
+Safari
+Firefox
+Microsoft Teams
+WebEx
+Slack
+FaceTime
+Microsoft Edge
+Enable email notifications for My Notes: Enables or disables the ability for users in the account to receive email notifications about My Notes activity and content.
+(Optional) Under My Notes retention, you can manage My Notes and transcripts retention policies.
+(Optional) To prevent all users in your account from changing these settings, click the lock icon , and then click Lock to confirm the setting.
+Enable or disable the My Notes feature for a group of users
+
+This setting allows account owners or admins to enable or disable the My Notes feature for a specific group of users. Changes apply only to users in the selected group.
+
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the My Notes tab.
+Under My Notes, click the Enable My Notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) If Enable My Notes is enabled, you can configure the following settings under General:
+Allow users in your account to transcribe meetings with My Notes: Enables or disables the ability for users in the group to use My Notes transcriptions using system and microphone audio, allowing notes to be enhanced with transcript-based content. When enabled, you can select the following checkboxes:
+Zoom meetings and webinars: Allows users in the group to use My Notes transcriptions using system and microphone audio for Zoom meetings and webinars.
+Other meetings: Allows users in the group to use My Notes transcriptions for non-Zoom or third-party meetings. Select from the following options:
+In-person and online meetings (e.g. Teams, Google Meet): Allows users in the group to use My Notes transcriptions for in-person and third-party meetings, including Microsoft Teams and Google Meet.
+Note: Microphone and system audio are captured when available. Mobile devices do not support system audio capture.
+In-person meetings: Allows users in the group to use My Notes transcriptions for in-person meetings.
+Note: Only microphone audio is captured; system audio is not captured.
+Allow users in your account to transcribe Zoom Phone calls with My Notes: Enables or disables the ability for users in the group to use My Notes transcriptions for Zoom Phone calls.
+Auto-start My Notes for users in this group: Automatically starts My Notes when users in the group join supported sessions. Select from the following options:
+When they join Zoom meetings and webinars: Automatically starts My Notes when users in the group join Zoom meetings and webinars.
+When they join Zoom phone calls: Automatically starts My Notes when users in the group join Zoom Phone calls.
+Auto-save recordings of non-Zoom meetings in My Notes on mobile: Enables or disables the ability for users in the group to automatically save recordings from non-Zoom meetings on mobile devices after a note has been recorded and transcribed for later viewing.
+Note: This feature is only available on mobile devices.
+(Optional) If Enable My Notes is enabled, you can configure the following setting under Zoom AI for My Notes:
+Allow Zoom AI to generate content in My Notes: Enables or disables Zoom AI's ability to automatically generate note content from My Notes transcripts. When enabled, users in the group can expand or regenerate note content and use the instant translation feature in My Notes. Enabling this feature makes the following checkboxes available:
+Auto-generate summary when note is completed: Automatically generates a summary when a note is finished.
+Note: Selecting this option makes Auto-send a note summary email when note is completed checkbox below available.
+Auto-send a note summary email when note is completed: Automatically sends the generated note summary through email.
+(Optional) Under My Notes in meeting, you can configure the following settings:
+Allow participants to transcribe meetings with My Notes: Enables or disables the ability for meeting participants to use My Notes transcription in Zoom meetings. Hosts, co-hosts, and alternative hosts are not affected by this setting. To enable this feature, select one of the following options and click Save:
+Only participants in your organization: Allows only internal participants within your organization to use My Notes transcription.
+All participants: Allows all meeting participants to use My Notes transcription, including external participants from outside your organization.
+Allow panelists and attendees to transcribe webinars with My Notes: Enables or disables the ability for panelists and attendees to use My Notes to transcribe webinars.
+(Optional) Under My Notes and transcript access, configure the following settings:
+Who can access your account's notes:
+Only users in your account: Allows only users within your account to access notes.
+Users in your account and outside your account: Allows users both inside and outside your account to access notes.
+Allow users to view notes transcripts: Enables or disables the ability for users in the group to view My Notes transcripts. When disabled, users cannot view My Notes transcripts. However, My Notes transcripts remain available for AI features such as generating summaries or answering questions. This setting applies to My Notes transcripts from meetings hosted in your account.
+Note: To configure copy and download permissions for My Notes transcripts, select or deselect the Allow users to copy and download notes transcripts checkbox.
+Allow users to share notes transcripts: Enables or disables the ability for users in the group to share notes transcripts.
+Note: This setting applies to My Notes transcripts from meetings hosted in your account.
+(Optional) If Enable My Notes is enabled, you can configure the following settings under Notification:
+Enable desktop notifications for My Notes: Enables or disables the ability for users in the group to receive desktop reminders to start taking notes when their microphone turns on in the apps you select from the list:
+Zoom
+Chrome
+Discord
+WhatsApp
+Safari
+Firefox
+Microsoft Teams
+WebEx
+Slack
+FaceTime
+Microsoft Edge
+Enable email notifications for My Notes: Enables or disables the ability for users in the group to receive email notifications about My Notes activity and content.
+(Optional) Under My Notes retention, you can manage My Notes and transcripts retention policies.
+Note: If any of the above options are grayed out, they have been locked at the account level and must be changed at that level.
+(Optional) To prevent all users in the group from changing these settings, click the lock icon , and then click Lock to confirm the setting.
+Enable or disable the My Notes feature for your personal account
+
+This setting allows individual users to enable or disable the My Notes feature for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Notes.
+Under My Notes, click the Enable My Notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.
+(Optional) If Enable My Notes is enabled, you can configure the following settings under General:
+Transcribe my meetings with My Notes: Enables or disables your ability to use My Notes transcriptions using system and microphone audio, allowing notes to be enhanced with transcript-based content. When enabled, you can select the following checkboxes:
+Zoom meetings and webinars: Allows you to use My Notes transcriptions using system and microphone audio for Zoom meetings and webinars.
+Other meetings: Allows you to use My Notes transcriptions for non-Zoom or third-party meetings. Select from the following options:
+In-person and online meetings (e.g. Teams, Google Meet): Allows you to use My Notes transcriptions for in-person and third-party meetings, including Microsoft Teams and Google Meet.
+Note: Microphone and system audio are captured when available. Mobile devices do not support system audio capture.
+In-person meetings: Allows you to use My Notes transcriptions for in-person meetings.
+Note: Only microphone audio is captured; system audio is not captured.
+Transcribe my Zoom Phone calls with My Notes: Enables or disables your ability to use My Notes transcriptions for Zoom Phone calls.
+Auto-start My Notes: Automatically starts My Notes when you join supported sessions. Select from the following options:
+When I join Zoom meetings and webinars: Automatically starts My Notes when you join Zoom meetings and webinars.
+When I join Zoom phone calls: Automatically starts My Notes when you join Zoom Phone calls.
+Note: Changes to the Auto-start My Notes setting and corresponding checkboxes at the user level automatically sync across the Zoom web portal, Zoom Workplace desktop app, and Zoom Workplace mobile app. If an account owner or admin locks this setting at the account or group level, you will not be able to change it.
+Auto-save recordings of non-Zoom meetings in My Notes on mobile: Enables or disables your ability to automatically save recordings from non-Zoom meetings on mobile devices after a note has been recorded and transcribed for later viewing.
+Note: This feature is only available on mobile devices.
+(Optional) If Enable My Notes is enabled, you can configure the following setting under Zoom AI for My Notes:
+Allow Zoom AI to generate content in My Notes: Enables or disables Zoom AI's ability to automatically generate note content from My Notes transcripts. When enabled, you can expand or regenerate note content and use the instant translation feature in My Notes.
+(Optional) Under My Notes in meeting, you can configure the following setting:
+Allow participants to transcribe meetings with My Notes: Enables or disables the ability for meeting participants to use My Notes transcription in your meetings. Hosts, co-hosts, and alternative hosts are not affected by this setting. To enable this feature, select one of the following options and click Save:
+Note: When enabled, only hosts using Zoom Workplace desktop or mobile app version 6.7.5 or higher can stop My Notes in meetings.
+Only participants in your organization: Allows only internal participants within your organization to use My Notes transcription in your meetings.
+All participants: Allows all meeting participants to use My Notes transcription in your meetings, including external participants from outside your organization.
+Allow panelists and attendees to transcribe webinars with My Notes: Enables or disables the ability for panelists and attendees to use My Notes transcription in webinars.
+Note: When enabled, only hosts using Zoom Workplace desktop or mobile app version 6.7.5 or higher can stop My Notes in meetings.
+(Optional) If Enable My Notes is enabled, you can configure the following settings under Notification:
+Enable desktop notifications for My Notes: Enables or disables your ability to receive desktop reminders to start taking notes when your microphone turns on in the apps you select from the list:
+Zoom
+Chrome
+Discord
+WhatsApp
+Safari
+Firefox
+Microsoft Teams
+WebEx
+Slack
+FaceTime
+Microsoft Edge
+Enable email notifications for My Notes: Enables or disables your ability to receive email notifications about My Notes activity and content.
+(Optional) Under My Notes retention, you can manage My Notes and transcripts retention policies.
+Note: If any of the above options are grayed out, they have been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.
+How to manage My Notes settings in the Zoom Workplace desktop and mobile apps
+
+Users can configure additional My Notes settings in the Zoom Workplace desktop and mobile apps.
+
+Manage desktop notifications to start My Notes when voice activity is detected
+
+Users can control whether Zoom automatically prompts them to start a new note when voice activity is detected during a meeting. This setting also applies when using third-party apps, such as Microsoft Teams, Slack, or Google Chrome to capture notes and transcribe audio.
+
+Sign in to the Zoom Workplace desktop app.
+Click your profile picture, then click Settings.
+Click the Notifications & sounds tab .
+Under Send desktop notifications for, click the Automatically detect voice activity to create My Notes toggle to enable or disable it.
+(Optional) To enable or disable voice activity detection notifications for a specific app, click Manage, then click the toggle next to that app.
+Manage auto-start for My Notes
+
+Users can configure whether My Notes automatically starts when joining Zoom meetings and webinars or Zoom Phone calls.
+
+Note: Changes to auto-start settings sync across the Zoom Workplace desktop app, Zoom Workplace mobile app, and Zoom web portal. If an account owner or admin has locked a setting at the account or group level in the Zoom web portal, that setting cannot be changed by the user.
+
+Manage auto-start for My Notes for Zoom meetings and webinars
+Windows | macOS
+Android | iOS
+Sign in to the Zoom Workplace desktop app.
+Click your profile picture, then click Settings.
+Click the Meetings & webinars tab.
+Under When joining meetings and webinars, click the Auto-start My Notes toggle to enable or disable it.
+Sign in to the Zoom Workplace mobile app.
+In the top-left corner, tap your profile picture.
+Tap Settings.
+Tap Meetings .
+Tap the Auto-start My Notes toggle to enable or disable it.
+Manage auto-start for My Notes for Zoom Phone calls
+Windows | macOS
+Android | iOS
+Sign in to the Zoom Workplace desktop app.
+Click your profile picture, then click Settings.
+Click the Phone tab .
+Under Calling preferences, click the Auto-start My Notes toggle to enable or disable it.
+Sign in to the Zoom Workplace mobile app.
+In the top-left corner, tap your profile picture.
+Tap Settings.
+Tap Phone .
+Tap the Auto-start My Notes toggle to enable or disable it.
+Was this article helpful?
+Yes
+No
+Using My Notes
+
+My Notes is a personal note-taking capability that lets you take notes during meetings, webinars, or...
+
+Getting started with Zoom Notes
+
+Classic Notes (Zoom Notes) no longer supports creating new notes. Existing notes remain accessible and...
+
+Using Zoom Notes in a meeting
+
+Classic Notes (Zoom Notes) no longer supports creating new notes. Existing notes remain accessible and...
+
+Enabling or disabling Zoom Notes
+
+Classic Notes (Zoom Notes) no longer supports creating new notes. Existing notes remain accessible and...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

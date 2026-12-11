@@ -1,0 +1,504 @@
+# 가져온 시각: 2026-12-11T17:25:03.995Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623
+Getting started with Zoom AI features
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623
+
+Getting started with Zoom AI features
+Home
+Billing and Account Support
+AI feature management
+Getting started and setting up
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Getting started with Zoom AI features
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-09-01
+Copy Permalink
+In this article
+Current Zoom AI features
+How to enable or disable AI features in Zoom Workplace
+How to use AI features in Zoom products
+Note on Data Usage
+
+Zoom's AI features deliver powerful, real-time capabilities to help users improve productivity and work together more effectively. Zoom customers can see AI features throughout Zoom Workplace, with features available for products including Meetings, Chat, Mail, Phone, and more.
+
+Want to enable Zoom AI? Admins can configure AI features in the Zoom web portal.
+
+Set up
+
+ 
+
+Current Zoom AI features
+
+Zoom AI currently enhances the following Zoom products with these respective features:
+
+ 
+Feature	Description	Setting management
+Conversational AI
+AI chat panel	Send prompts and receive tailored responses sourced from different data sources and contexts available to you.	
+Account
+Group
+User
+
+
+
+ZoomMate
+
+Note: Use of metered AI features requires a ZoomMate license and available AI Credits.
+
+	
+
+Agentic retrieval, generate content, automate workflows, and agentic task execution, with support for writing, search, and third-party data sources.
+
+	
+Account
+Group
+User
+
+Meetings
+In-meeting questions	Quickly catch up and get clarity on what you missed during a meeting without interrupting it.	
+Account
+Group
+User
+
+Smart recording	Review cloud recordings faster through highlights, smart chapters, summaries, and next steps, and get analytics on key meeting and conversation factors.	
+Account
+Group
+User
+
+Meeting summary	Generate a summary and next steps of what was discussed in your meetings and share through email and Zoom Chat.	
+Account
+Group
+User
+
+Virtual background generation	Choose the best backdrop with AI generated virtual backgrounds.	
+Account
+Group
+User
+
+Voice Recorder	
+
+Create Meeting summaries for in-person meetings with your device or Zoom Room.
+
+	
+Account
+Group
+User
+
+Webinars
+Webinar summary	
+
+Generate a real time summary of what has happened in a webinar, and share the summary to panelists and attendees after the webinar has concluded.
+
+	
+Account
+Group
+User
+
+Webinar questions	
+
+Help hosts and panelists quickly reference content discussed in the webinar by asking questions about webinar content.
+
+	
+Account
+Group
+User
+
+Chat
+Chat compose	Draft messages based on conversational context and what you want to say, as well as customize its tone and length.	
+Account
+Group
+
+Message, doc, and thread summary	
+
+Quickly summarize the new messages in a Zoom Chat or channel, content of long Zoom Chat threads, and shared documents.
+
+	
+Account
+Group
+
+
+
+Chat AI agents
+
+Note: Use of this feature requires a ZoomMate license and available AI Credits.
+
+	Enable AI-powered digital agents within Zoom Chat that actively participate in workflows, execute tasks, and coordinate communication directly within chat conversations.	
+Account
+Group
+
+Mail
+Email compose	Compose and reply to emails faster with suggested content based on the email thread and what you want to say.	
+Account
+Group
+
+Whiteboard
+Content generation	Generate ideas, refine and extend existing content, and add objects to a canvas.	
+Account
+Group
+User
+
+Events
+Smart compose	Write compelling event content when setting up an event including event description, session descriptions, speaker bios, lobby announcements, images, and more.	
+Account
+
+Image generation	Generate unique images to use in your event.	
+Account
+
+Email compose	Generate an email, subject lines, titles, and calls to action, using context from your Zoom Event description and/or providing a more specific prompt.	
+Account
+
+Chat compose	Draft chat messages for your Lobby chat based on conversational context and what you want to say, as well as customize the tone and length.	
+Account
+
+
+
+Content generation
+
+	
+
+Generate post-event content from webinar recordings including blog posts, articles, social media posts, and more.
+
+	
+Account
+
+Phone
+Call summary	Generate a call summary of what was discussed in your phone call. Get real-time updates and ask questions during the call without interrupting it, or review the full summary after it ends. Edit and share it as you see fit.	
+Account
+Site
+Group
+User
+
+Call summary templates	Create and manage custom call summary templates and apply custom dictionaries to improve transcription accuracy across Zoom Phone communications, including call summaries, transcripts, voicemail transcriptions, and call recordings	
+Account
+Site
+Group
+Phone user
+Your personal account
+
+Voicemail tasks	Quickly access a summarized list of tasks from your voicemail transcription.	
+Account
+Site
+Group
+User
+
+Voicemail prioritization	Quickly prioritize your voicemails using topic or intent.	
+Account
+Site
+Group
+User
+
+SMS threads summary	Summarize your SMS threads as a member of a call queue or auto receptionist to quickly generate your responses.	
+Account
+Site
+Call Queue
+Auto Receptionist
+
+Clips
+Generate titles, descriptions, and tags	Create clip titles, descriptions, and tags.	
+Account
+Group
+
+
+
+AI Avatars
+
+	
+
+Use Prebuilt or Custom Avatars to quickly generate Clips from a script in multiple languages.
+
+	
+Account
+Group
+
+Canvas
+Content generation and revision	Allow you to use AI to generate and revise content.	
+Account
+Group
+
+Sentence completion	Quickly complete text by accepting suggestions as they appear in real-time as you type.	
+Account
+Group
+
+Notes
+My Notes	 Personal note-taking that enhances your manual notes.	 
+Account
+Group
+User
+
+Contact Center
+Engagement summary	Allow agents to see an auto-generated summary before they accept the engagement.	
+Account
+
+Agent talk metrics	Allow agents to see real-time speech metrics to improve the agent/customer interaction.	
+Account
+
+Sentiment analysis	Allow agents to view the current sentiment of the engagement to help them de-escalate the consumer.	
+Account
+
+Follow-up tasks	Allow agents to generate a list of next steps/actions based on the context of the conversation with the customer.	
+Account
+
+Smart compose	Allow agents to generate a message response based on the engagement conversation.	
+Account
+
+Tasks
+Automatically generate tasks from meeting summaries	Automatically have suggested tasks generated from Meeting Summary next steps.	
+Account
+Group
+User
+
+Recommended actions for completing tasks	Receive suggestions for managing and completing tasks.	
+Account
+Group
+User
+
+Workspace Reservation
+
+
+Workspace Recommendations
+
+	
+
+Get recommendations on rooms, desks, and even days to come into the office to better collaborate with your team.
+
+	
+Account
+Group
+
+Hub
+
+
+Canvas and data tables content generation
+
+	
+
+Allow users to use AI to generate and revise content, including the ability to create new summary docs from templates using existing transcripts.
+
+	
+Account
+Group
+User
+
+
+
+Whiteboard content generation
+
+	
+
+Generate ideas, refine and extend existing content, and add objects to a canvas.
+
+	
+Account
+Group
+User
+
+
+
+Clips content generation
+
+	
+
+Use Prebuilt or Custom Avatars to quickly generate Clips from a script in multiple languages.
+
+	
+Account
+Group
+User
+
+
+Sheets
+
+
+
+Sheets content generation
+
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+
+	Generate and analyze spreadsheets through natural language prompts, create data tables and perform analysis, and build complex structures.	
+Account
+Group
+User
+
+
+
+AI functions
+
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+
+	Use AI functions for data analysis, text processing, and calculations in cells via natural language, with preset sub-functions for classification, extraction, formatting, rewriting, sentiment analysis, and summarization.	
+Account
+Group
+User
+
+
+
+AI formulas
+
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+
+	Generate and manipulate formulas using natural language descriptions, automatically creating complex calculations without manual formula syntax.	
+Account
+Group
+User
+
+Slides
+
+
+Slides content generation
+
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+
+	Create presentations through natural language prompts, generate images and speaker notes, and summarize content.	
+Account
+Group
+User
+
+Paper
+
+
+Paper content generation
+
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+
+	Create documents through natural language prompts, generate images, and summarize content.	
+Account
+Group
+User
+
+ 
+
+How to enable or disable AI features in Zoom Workplace
+
+You can control AI features in the Zoom web portal. Account owners and admins can choose to enable or disable AI features for all users on the account or specific groups of users. Individual users can also enable or disable some AI features for their own use, if not locked by an admin at the account or group level.
+
+Sign in to the Zoom web portal.
+In the navigation menu, do one of the following:
+To enable or disable for all users on the account, click Admin Center, then click Settings  .
+To enable or disable for a group of users, click Admin Center, then click Users. Under Users, click Groups and choose a group name from the list.
+To enable or disable for your own use, click Settings.
+Click Zoom AI.
+Click the toggle next to a feature to enable or disable it.
+Notes:
+Some AI features are only available at the account and group levels.
+If a feature is grayed out, it has been locked at the account or group level and must be changed by an admin.
+(Optional) If you're an admin modifying account or group settings, click the lock icon to prevent users in the account or group from changing the settings.
+How to use AI features in Zoom products
+Zoom Meetings
+Zoom Chat
+Zoom Mail
+Zoom Whiteboard
+Zoom Events
+Zoom Clips
+Zoom Canvas
+Meeting summary
+
+During a live meeting, the host can enable Meeting summary to create a summary of the meeting from the time it’s enabled. The summary is automatically shared with the host and can be shared with other participants by email and through Zoom Chat, if continuous meeting chat is available for the meeting.
+
+In-meeting questions
+
+With in-meeting questions enabled, AI can also answer questions about the meeting, including the option to summarize the meeting thus far or ask specific questions.
+
+
+
+Smart recording
+
+With Smart Recording enabled, cloud recordings are automatically organized into chapters and highlights are generated, which can be shared and seen by others.
+
+
+
+Chat compose
+
+Use AI to compose messages by using context from your conversation, as well as adjusting tone, providing topic prompts, or changing the length of the message to give you confidence in what you’re communicating.
+
+Chat summarize 
+
+AI can help summarize chat threads, quickly catching you up on long discussions in chat while you were focused elsewhere.
+
+Email compose
+
+Using context from your conversation, as well as adjustments for tone and length, AI can compose emails for you.
+
+Content generation
+
+Based on the prompt provided or the content already available, let AI generate content for your Whiteboard.
+
+Event compose
+
+AI can help you generate content, such as event descriptions, session descriptions, speaker bios, and lobby announcements, when creating a new event.
+
+Image generation
+
+Create unique images to use in your event by letting AI generate a custom image.
+
+Chat compose
+
+Zoom Events participants can use AI to compose chat messages for the lobby chat.
+
+
+Email compose
+
+Zoom Events hosts can also get help with composing the email body, subject lines, titles, and calls to action, using context from your Zoom Event description and/or providing a more specific prompt.
+
+Generate titles, descriptions, and tags
+
+Use Generate title, description, and tags to generate a clip title, description, and tags based on the audio transcript of your clips.
+
+Content generation and revision
+
+Use Canvas content generation and revision to generate and revise content, and create new meeting summary docs from templates using existing transcripts.
+
+Sentence completion
+
+Use Canvas sentence completion to provide predictive suggestions while writing content.
+
+Note on Data Usage
+
+Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party AI models.
+
+We evaluate and update our models periodically, and those used to support Zoom AI features may change from time to time. For Zoom AI features that use third-party AI model providers, we will share relevant data with those third parties when you use the feature. Data may be processed within U.S.-based data centers.
+Learn more about how Zoom AI features handle your data, or view the Zoom AI Whitepaper.
+Was this article helpful?
+Yes
+No
+Understanding Zoom privacy alerts
+
+Zoom has introduced a series of in-product data privacy notifications to make it easier to understand...
+
+Signing in to Zoom with a phone number
+
+You can sign in to your Zoom account using your US phone number and an SMS code or account password....
+
+Identifying your account type, role, and licenses
+
+Zoom feature and product availability vary based on your account type, products and add-ons purchased,...
+
+Changing your display name on Zoom
+
+You can rename yourself on the Zoom apps and your account profile to keep your name up-to-date across...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

@@ -1,0 +1,71 @@
+# 가져온 시각: 2026-12-11T17:32:39.298Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183
+Enabling or disabling AI model training for the Zoom AI Enhancement Program
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183
+
+Enabling or disabling AI model training for the Zoom AI Enhancement Program
+Home
+Billing and Account Support
+AI feature management
+Settings and Configuration
+Admin settings and configuration
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Enabling or disabling AI model training for the Zoom AI Enhancement Program
+This article was updated
+•
+ 2026-12-07
+Copy Permalink
+In this article
+Requirements
+How to enable or disable AI model training for Zoom Contact Center and Zoom Virtual Agent
+
+As part of the Zoom AI Enhancement Program, Zoom account owners and admins can enable AI model training for Zoom products. Personal data will be redacted before training, allowing Zoom to use redacted data such as call recordings, chat transcripts, and logs from the account to improve and refine its AI models, helping deliver more accurate and effective experiences over time.
+
+Once enrolled, this setting will be enabled by default. When enabled, only Zoom Virtual Agent (ZVA) and Zoom Contact Center (ZCC) data can be used for training, and only at the customer's election during the sign-up or renewal process. Data will only be used to improve Zoom AI Models, not third-party models.
+
+Participation in the AI Enhancement Program is entirely voluntary. No ZCX customer data is collected or utilized for training purposes unless the customer chooses to participate. 
+If you are not enrolled but would like to join the program, contact your account representative.
+
+Zoom is not training AI models on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG) and Zoom for Defense (ZfD) Platforms.
+
+For more information about how Zoom handles and uses this data, please see Zoom's AI Enhancement Whitepaper.
+
+Requirements for enabling or disabling AI model training for Zoom Contact Center and Zoom Virtual Agent
+Enrolled in the Zoom AI Enhancement program
+Account owner or admin privileges for the Zoom web portal
+One or more of the following add-ons:
+Zoom Contact Center
+Zoom Virtual Agent
+How to enable or disable AI model training for Zoom Contact Center and Zoom Virtual Agent
+When enabled, data will be collected moving forward, not retroactively. Disabling this setting will not affect usage of the Zoom Contact Center or Zoom Virtual Agent product.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Security and trust.
+Click Data and Privacy, then Data settings.
+Under AI model training, click the Zoom Contact Center and Zoom Virtual Agent toggle to enable or disable it.
+Was this article helpful?
+Yes
+No
+Understanding Zoom privacy alerts
+
+Zoom has introduced a series of in-product data privacy notifications to make it easier to understand...
+
+Signing in to Zoom with a phone number
+
+You can sign in to your Zoom account using your US phone number and an SMS code or account password....
+
+Identifying your account type, role, and licenses
+
+Zoom feature and product availability vary based on your account type, products and add-ons purchased,...
+
+Getting started with Zoom AI features
+
+Zoom's AI features deliver powerful, real-time capabilities to help users improve productivity and work...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

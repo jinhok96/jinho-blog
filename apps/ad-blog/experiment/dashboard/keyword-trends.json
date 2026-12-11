@@ -691,6 +691,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off zoom ai companion": {
+   "avg": 0.01,
+   "max": 1.0,
+   "measuredAt": "2026-12-11",
+   "points": 92,
+   "raw": 0.01,
+   "recent7": 0.0,
+   "refAvg": 30.0,
+   "refMax": 100
+  },
   "upscale image without losing quality": {
    "avg": 0.0,
    "max": 0.0,

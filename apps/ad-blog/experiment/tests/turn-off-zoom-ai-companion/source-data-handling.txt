@@ -1,0 +1,321 @@
+# 가져온 시각: 2026-12-11T17:25:15.286Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861
+How Zoom AI features handle your data
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861
+
+How Zoom AI features handle your data
+Home
+Billing and Account Support
+AI feature management
+Security and compliance
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+How Zoom AI features handle your data
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-12-07
+Copy Permalink
+In this article
+Limitations
+What content is used to provide Zoom AI features
+How Zoom uses data to provide Zoom AI features
+
+Zoom AI features deliver powerful, real-time capabilities to help users improve productivity and work together more effectively. These features are throughout Zoom Workplace — Meetings, Phone, Chat, Whiteboard, Email, and more.
+
+We understand that AI technology is changing rapidly, and our customers and users want clarity on how their data is handled by Zoom when they use these AI features. As part of our ongoing commitment to transparency and responsibility in handling your data, we are providing the following information on these Zoom AI features and the choices that you have.
+
+Learn more about getting started with Zoom AI features.
+
+Want to enable or disable Zoom AI features? Admins can configure AI features in the Zoom web portal.
+
+Set up
+Limitations of Zoom AI features
+
+While AI-powered features can be valuable tools to help us be more productive, it’s important to understand the limitations of AI outputs or generated content. Put simply, AI outputs are not perfect, for a number of reasons. The performance of AI-powered systems is based on the data they have been trained on, which can lead to errors or inaccuracies when presented with new or unexpected situations. Zoom utilizes developing AI technology, and AI features may provide incorrect, inaccurate, misleading, or offensive responses. It is important for you to check AI-generated content for accuracy and to follow Zoom’s Acceptable Use Guidelines when editing or directing generated content and building and implementing agentic workflows and custom agents.
+
+Zoom is committed to focusing on building AI responsibly, meaning privacy, security, inclusion, trust, and safety are central to what we do.
+
+What content is used to provide Zoom AI features
+
+See the list below for available AI features and the content used to provide the service:
+
+Feature	Description	Content used to provide the service
+Conversational AI
+ZoomMate	Allows users to ask questions, generate content, retrieve information from Zoom content or connected sources, collaborate on writing projects, perform deep research, build personal workflows, and perform agentic task execution. Also includes built-in conversation starter assistants for quick actions such as meeting summaries and project tracking.	
+
+User inputs, Zoom content, user or organizational connected third-party data sources, web content, and local files uploaded by the user
+
+
+AI chat panel	Allow users access to the AI chat panel within the Zoom Workplace app, allowing them to get assistance from AI based on the context within the Zoom products they are launched within.	
+
+User inputs, Zoom content, third-party data sources, web content, and local files uploaded by the user
+
+
+Notes
+My Notes	Personal note-taking that enhances manual notes.	
+
+Speech-to-text data and user input***
+
+
+Meetings
+In-meeting questions	Quickly catch up and get clarity on what you missed during a meeting without interrupting it.	
+
+Speech-to-text data and user question prompts
+
+
+Smart recording	Review cloud recordings faster through highlights, smart chapters, summaries, and next steps, and get analytics on key meeting and conversation factors.	
+
+Cloud recording and speech-to-text data
+
+
+Meeting summary	Generate a summary and next steps of what was discussed in your meetings and share through email and Zoom Chat.	Speech-to-text data*, screen shared content via OCR (optional), and in-meeting chat messages (optional)
+Virtual background generation	Choose the best backdrop with AI-generated virtual backgrounds.	User prompt**
+Voice Recorder	Create Meeting summaries for in-person meetings with your device or Zoom Room.
+Note: Voice Recorder is upgrading to My Notes. Update to version 7.0.5 or higher to try the new experience. Users on Zoom Workplace mobile app versions 6.4.5 through 7.0.4 can still use Voice Recorder.	
+
+Meeting audio for speaker diarization, speech-to-text data, title and speaker name inputs***
+
+
+Webinars
+Webinar Summary	Generate a real-time summary of what has happened in a webinar, and share the summary with panelists and attendees after the webinar has concluded.	
+
+Speech-to-text data, screen-shared content via OCR
+
+
+Webinar Questions	Help hosts and panelists quickly reference content discussed in the webinar by asking questions about webinar content.	
+
+Speech-to-text data and user prompts
+
+
+Mail
+Email compose	Compose and reply to emails faster with suggested content based on the email thread and what you want to say.	
+
+Email thread and user inputs and prompts
+
+
+Chat
+Chat compose	Draft messages based on conversational context and what you want to say, as well as customize its tone and length.	
+
+Chat message text, chat participant names, and user inputs and prompts
+
+
+Message, doc, and Chat summary	
+
+Quickly summarize the new messages in a Zoom Chat or channel, the content of long Zoom Chat threads, and shared documents.
+
+	
+
+Chat message text, chat participant names, and document content.
+
+
+AI agents	
+
+Enable AI-powered digital agents within Zoom Chat that actively participate in workflows, execute tasks, and coordinate communication directly within chat conversations.
+
+	
+
+User inputs, Zoom content, user or organizational connected third-party data sources, web content, and local files uploaded by the user
+
+
+Whiteboard
+Content generation	Generate ideas and diagrams, refine and extend existing content, and add objects to a canvas.	
+
+Zoom content, user inputs, and prompt
+
+
+Clips
+Title, description, tag, and chapter generation	Quickly create a title, description, chapters, and tags for your Clips based on the content recorded.	
+
+Speech-to-text data
+
+
+
+
+AI Avatars
+
+	
+
+Use Prebuilt or Custom Avatars to quickly generate Clips from a script in multiple languages
+
+	
+
+Script and avatar****
+
+
+Events
+Smart compose	Write compelling event content when setting up an event, including event description, session descriptions, speaker bios, lobby announcements, images, and more.	
+
+User inputs and prompts
+
+
+Image generation	Generate unique images to use in your event.	
+
+User inputs and prompts
+
+
+Email compose	Generate an email, subject lines, titles, and calls to action, using context from your Zoom Event description and/or providing a more specific prompt.	
+
+Zoom Event description and user prompts
+
+
+Chat compose	Draft chat messages for your Lobby chat based on conversational context and what you want to say, as well as customize the tone and length.	
+
+Lobby chat message text, chat participant names, and user inputs and prompts
+
+
+Content Generation	Generate post-event content from webinar recordings, including blog posts, articles, social media posts, and more.	
+
+Audio transcript and user prompts
+
+
+Phone
+Call summary	Generate a call summary of what was discussed in your phone call. Get real-time updates and ask questions during the call without interrupting it, or review the full summary after it ends. Edit and share it as you see fit.	
+
+Speech-to-text data and user prompts
+
+
+Voicemail tasks	Quickly access a summarized list of tasks from your voicemail transcription.	
+
+Audio transcript of voicemail file 
+
+
+Voicemail prioritization	Quickly prioritize your voicemails using topic or intent.	
+
+Audio transcript of voicemail file and user priority labels
+
+
+SMS threads summary	Summarize your SMS threads as a member of a call queue or auto receptionist to quickly generate your responses.	
+
+SMS text from the selected SMS conversation, SMS participant names
+
+
+Canvas
+Content generation and revision	Allow users to use AI to generate and revise content, including the ability to create new summary docs from templates using existing transcripts.	
+
+Doc text, user prompt, meeting summaries, and audio transcripts, when enabled, can be used as inputs. The user will only have access to meeting summaries and audio transcripts that they have permission to access.
+
+
+Sentence completion	Quickly complete text by accepting suggestions as they appear in real-time as you type.	
+
+Doc text
+
+
+Workspace Reservation
+Workspace recommendations	Get recommendations on rooms, desks, and even days to come into the office to better collaborate with your team.	
+
+Past bookings, Zoom contacts, upcoming meetings, and user information
+
+
+Tasks
+Automatically generate tasks from meeting summaries	Automatically have suggested tasks generated from the Meeting Summary next steps.	
+
+Meeting summaries, Phone call summaries, and voicemail transcripts
+
+
+Recommended actions for completing tasks	Receive suggestions for managing and completing tasks.	
+
+Task title and description
+
+
+Hub
+Canvas and data tables content generation	Allow users to use AI to generate and revise content, including the ability to create new summary docs from templates using existing transcripts.	
+
+Doc text, user prompt, local files that are Canvas-compatible, docs, meeting attachments, meeting summaries, and audio transcripts can be used as inputs
+
+
+Whiteboard content generation	Generate ideas, refine and extend existing content, and add objects to a canvas.	
+
+Whiteboard content, user inputs, and prompts
+
+
+Clips content generation	Use Prebuilt or Custom Avatars to quickly generate Clips from a script in multiple languages.	
+
+User inputs and prompts
+
+
+Sheets
+Sheet content generation	Create new spreadsheets, edit existing spreadsheets, and perform data analysis through natural language prompts	User inputs and prompts, spreadsheet content, Zoom content, user or organizational connected third-party data sources, web content, and local files uploaded by the user
+AI Function	Generate spreadsheet functions using natural language prompts	User inputs and prompts, spreadsheet content 
+AI Formula	Generate spreadsheet formulas using natural language prompts	User inputs and prompts, spreadsheet content
+
+Slides
+
+Slide content generation	Create new presentations, edit existing presentations and slides, generate images, speaker notes, and summarize entire presentations using natural language prompts	User inputs and prompts, slide content, Zoom content, user or organizational connected third-party data sources, web content, and local files uploaded by the user
+
+Paper
+
+Paper content generation	Create new documents, edit existing documents, generate images, and summarize entire documents using natural language prompts	User inputs and prompts, document content, Zoom content, user or organizational connected third-party data sources, web content, and local files uploaded by the user
+
+* Account owners and administrators can allow audio transcripts to be retained and available for use with other AI capabilities such as in Zoom Canvas, the AI chat panel, or ZoomMate.
+
+** Virtual backgrounds generated by the service are stored on the user’s personal device. Zoom uses AWS (Amazon Rekognition) to provide moderation services on the generated images. Moderation occurs within AWS data centers in the US.
+
+***Speaker diarization is used to identify separate speakers during an in-person meeting. Audio is processed to separate and tag the transcript with different speakers. Speaker names can be manually updated.
+
+****To build a custom avatar, users will record a video and authorize analysis and storage of the recorded video and related facial and voice data.
+
+Additional Notes:
+
+AI features may not be available for all regions or industry verticals.
+Zoom uses Twilio Sendgrid as its email provider to deliver the meeting summary or link to the meeting summary (depending on the customer’s settings). Twilio Sendgrid uses a process that takes random content samples of emails and retains the information for 7 days for anti-fraud purposes and troubleshooting. Twilio processes data in the US.
+How Zoom uses data to provide Zoom AI features
+
+Data from users’ interactions with the AI features may be accessed, processed, and used by Zoom to provide and maintain the services, troubleshoot issues, and provide support. Zoom does not use any of your audio, video, chat, screen sharing, attachments, or other communications-like Customer Content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings. This commitment includes the content mentioned in the chart above, used to provide the service.
+
+Zoom’s unique federated approach to AI is designed to deliver high-quality results by dynamically incorporating Zoom’s own large language models (LLMs) in addition to third-party models, such as OpenAI and Anthropic. We evaluate and update our models periodically, and the models used to support Zoom AI features may change from time to time. Zoom's AI features may use third-party AI-model providers, and we will share relevant data with those third parties when you use the feature.
+
+For example, if you use Chat Compose to help draft responses in Zoom Chat, the content used to provide the service, as described in the section above — the selected chat thread, chat participant names, and your draft response — will be sent to the relevant model to provide the service. Similarly, AI features used in Zoom Meetings that provide summaries or answer questions generate speech-to-text data that will be sent to the relevant model to provide the service.
+
+Zoom AI features can use Zoom data sources as well as connected third-party data sources.
+
+In addition, ZoomMate allows users to access and interact directly with web pages and perform actions using an extension or cloud browser. When the browser session is closed, any data that has been used or collected by ZoomMate for the user's conversation/session, including screenshots, will be saved to the user's conversation history.
+
+With respect to third-party generative AI model providers used as part of Zoom AI's federated approach, Zoom has zero data retention policies in place, which provide that they do not retain customer content, with limited exceptions for trust and safety purposes, such as to detect and report CSAM. We do not allow third-party model providers to use your data to improve or train their models. If enabled, users may submit feedback to improve our AI features, and optionally share context, such as prompts and responses, screenshots, and diagnostic data. This feedback may be reviewed by Zoom employees to validate the functioning of the features and to improve the services.
+
+For even more detailed security and privacy information, access the security and privacy sections of the Zoom AI Whitepaper.
+
+Please refer to the Zoom Privacy Statement for additional details on how Zoom processes personal data to provide its products and services.
+
+Was this article helpful?
+Yes
+No
+Understanding Zoom privacy alerts
+
+Zoom has introduced a series of in-product data privacy notifications to make it easier to understand...
+
+Signing in to Zoom with a phone number
+
+You can sign in to your Zoom account using your US phone number and an SMS code or account password....
+
+Identifying your account type, role, and licenses
+
+Zoom feature and product availability vary based on your account type, products and add-ons purchased,...
+
+Getting started with Zoom AI features
+
+Zoom's AI features deliver powerful, real-time capabilities to help users improve productivity and work...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

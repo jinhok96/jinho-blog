@@ -1,0 +1,193 @@
+# 가져온 시각: 2026-12-11T17:27:22.959Z
+# 원본: https://www.zoom.com/en/blog/zoom-ai-companion-zoommate/
+Meet ZoomMate: Zoom's next chapter in AI | Zoom
+https://www.zoom.com/en/blog/zoom-ai-companion-zoommate/
+
+ZoomMate
+AI
+Meet ZoomMate: Zoom's next chapter in AI
+
+Zoom AI features are now built into Zoom Workplace — and ZoomMate takes it further
+
+Published on June 24, 2026
+
+In this blog
+Are Zoom AI Companion features still available?
+01
+Are Zoom AI Companion features still available?
+- Jumplink to Are Zoom AI Companion features still available?
+02
+ZoomMate is the next chapter of Zoom AI
+- Jumplink to ZoomMate is the next chapter of Zoom AI
+03
+How has Zoom AI evolved over time?
+- Jumplink to How has Zoom AI evolved over time?
+04
+AI that works without thinking about it
+- Jumplink to AI that works without thinking about it
+05
+Frequently asked questions
+- Jumplink to Frequently asked questions
+Share this post
+URL Copied!
+Robin Bunevich
+Product Marketing Manager, Zoom AI
+
+Robin Bunevich is a Product Marketing Manager at Zoom. She oversees product marketing and strategy for Zoom AI. After three years of leading marketing for Zoom’s Event Solution products, and launching one of the fastest growing products at Zoom, Zoom Events, she is now focused on helping organizations seamlessly adopt AI into their workflows. Prior to Zoom, she ran marketing for live events at The New York Times, and was instrumental in helping the organization transition to a fully virtual events program in March of 2020. At Zoom, Robin uses her 15 plus years of marketing and advertising experience to drive awareness and adoption for Zoom’s AI solutions.
+
+Read bio
+Hide bio
+
+If you've been using AI features in Zoom — meeting summaries, smart compose, transcription — you might have noticed some changes. The features you love still work the way you remember, but the names and the product landscape have evolved. So here's what changed, what's new, and how it all fits together. It's also a look back at the full history of AI at Zoom, because the story of how we got here matters.
+
+Zoom AI Companion's features are now natively built into Zoom Workplace. ZoomMate is Zoom's new agentic product that builds on Custom AI Companion, taking it further: it acts on meeting context to complete work automatically.
+
+Turn your conversations into finished work
+Try ZoomMate
+Are Zoom AI Companion features still available?
+
+Meeting summaries, smart compose, transcription, call summaries, voicemail prioritization — all the capabilities that used to carry the AI Companion name are still built right into Zoom Workplace, still included with eligible paid plans. They're just called by what they do now. When Zoom AI summarizes your meeting, it's a meeting summary. When it helps you compose a chat reply, it's chat compose. Same features, same experience, just built into Zoom Workplace.
+
+ZoomMate is the next chapter of Zoom AI
+
+We launched ZoomMate on top of everything Zoom AI already does, designed to move work from conversation to completion.
+
+Where the built-in AI features handle specific tasks within specific products (summarizing a meeting, composing a message), ZoomMate operates across your entire workday. It captures context in real time, remembers what matters, and turns decisions into action.
+
+What ZoomMate can do:
+
+Agentic search — finds answers across Zoom, the web, and your connected enterprise systems (Salesforce, Jira, Slack, ServiceNow, Workday, Google, and Microsoft apps), returning synthesized, cited responses rather than a list of links
+Orchestration — automates follow-up actions like scheduling meetings, updating records, creating tasks, and routing workflows, collapsing the time between agreement and execution
+Content creation — generates presentations, documents, spreadsheets, and reports directly from meeting context through the Zoom AI Productivity Suite (Zoom Slides, Zoom Sheets, Zoom Paper, and Zoom Canvas)
+
+The core idea: you lead with intent, ZoomMate handles the follow-through. Every conversation can become finished work. Here's what that looks like in practice: you finish a meeting where your team agrees on next steps. The built-in AI gives you the summary. ZoomMate takes it further — scheduling the follow-ups, drafting the deliverables, and updating your project tracker. One is the intelligence. The other is the action. And both live inside Zoom Workplace — no separate platform, no additional governance concerns, no tool sprawl.
+
+How has Zoom AI evolved over time?
+
+The story of AI at Zoom began long before generative AI became mainstream. From the beginning, our focus was on solving practical problems that made communication more effective and collaboration more natural.
+
+It started with features nobody thought of as AI
+
+The features people used every day were powered by machine learning all along. Noise suppression filtered out background distractions in real time. Virtual backgrounds used computer vision to replace your backdrop without a green screen. Real-time transcription and closed captions — powered by automatic speech recognition (ASR) — became available to all accounts. This was foundational: the same ASR technology would later power meeting summaries and everything that followed. Low-light enhancement, auto-framing, speaker focus, and gesture recognition rounded out the era.
+
+As these technologies matured, Zoom expanded AI beyond the meeting experience. We launched Zoom Revenue Accelerator — to analyze customer conversations, surface deal insights, and provide coaching recommendations. We also introduced Zoom Virtual Agent, bringing AI-powered self-service experiences to customer support.
+
+Generative AI arrived and expanded across Zoom Workplace
+
+We built our AI architecture around a federated approach — combining our proprietary models with leading third-party LLMs from providers like OpenAI. We expanded our AI features with Chat Compose for drafting messages, Email Compose for contextual replies, and Meeting Summary for automatic takeaways without requiring recordings.
+
+As generative AI matured, we brought AI capabilities to Zoom Phone (voicemail and call summaries), Zoom Events (session descriptions and follow-up content), and Zoom Canvas (smarter content workflows). Ask AI gave you a conversational interface to query meetings, chats, and documents. We published a deep dive on our federated AI approach — explaining how the combination of proprietary models, OpenAI, Anthropic, and Meta's open-source models could deliver better results than any single LLM alone.
+
+AI Companion learned to remember and act on context
+
+AI Companion could summarize a meeting, but it couldn't remember what you talked about last week. Each interaction started from scratch. AI Companion 2.0 changed that — transforming it into a persistent, context-aware experience in a sidebar across Zoom Workplace.
+
+Context and memory — it remembered previous conversation history and synthesized information from Zoom Meetings, Zoom Chat, Zoom Canvas, and Zoom Mail
+Web-based answers with citations — powered by real-time web search, pulling in external information with sources
+Zoom Tasks — designed to surface, track, and recommend action items
+
+AI Companion had evolved beyond meeting summaries into persistent work memory.
+
+Enterprises got the controls to make it their own with Custom AI Companion
+
+Large teams needed custom terminology and specific integrations. Custom AI Companion launched as an add-on:
+
+Personalized templates and custom dictionaries — tailored to company terminology and workflows
+Third-party integrations — connected tools like Jira, ServiceNow, and internal knowledge bases
+Personal coaching and custom avatars — AI-driven guidance based on communication patterns
+AI Companion 3.0 brought early agentic capabilities
+
+Everything up to this point was about understanding your work. AI Companion 3.0 took a step toward acting on that understanding with new capabilities that hinted at what agentic AI could do.
+
+Agentic retrieval — searched across meetings, chats, and Zoom Canvas to pull context-aware insights
+Personal workflows — automated recurring tasks like generating daily summaries or triggering actions based on natural language instructions
+My Notes — a cross-platform notetaker for Zoom Meetings, Microsoft Teams, Google Meet, and in-person conversations
+Expanded federated AI — now incorporating models from OpenAI, Anthropic, and NVIDIA alongside our proprietary LLMs
+
+These capabilities represented the most advanced version of AI Companion — and they laid the groundwork for what would become a fundamentally different product: ZoomMate, which would take the concept of agentic action much further.
+
+AI that works without thinking about it
+
+When we shipped our first noise suppression model, the goal was simple: make the technology work without asking anyone to think about it. No setup, no toggle, no "AI" badge. Just a better meeting.
+
+That same instinct runs through everything that came after. Meeting summaries that are automatically drafted. Transcription that just works. And now, ZoomMate — which takes the context from your conversations and finishes the work.
+
+The tools have gotten dramatically more capable. But the philosophy hasn't moved: make the technology practical and make it accessible.
+
+Turn your conversations into finished work
+Try ZoomMate
+Frequently asked questions
+Are AI Companion features still available?
+
+Yes. Features that were part of AI Companion like meeting summaries, chat compose, transcription, call summaries, voicemail prioritization are still built directly into Zoom Workplace. You'll find them now under their functional names rather than the AI Companion brand.
+
+Custom AI Companion customers will continue to be supported.
+
+Are AI features included in my plan?
+
+Eligible paid Zoom Workplace plans continue to include core AI features at no additional cost. This has been Zoom's approach since we launched AI Companion — making core AI capabilities available to paid customers.
+
+What's the difference between built-in AI features and ZoomMate?
+
+The built-in AI features in Zoom Workplace handle specific tasks within specific products — summarizing a meeting, composing a message, transcribing a call. ZoomMate operates across your entire workday: it captures context in real time, remembers what matters, and takes action on it — scheduling follow-ups, drafting deliverables, updating records, and generating finished work from meeting context.
+
+Where can I learn more about ZoomMate?
+
+We've published a dedicated getting started guide that covers ZoomMate's capabilities, use cases, and how to get started.
+
+Do I need to do anything to keep using AI features?
+
+No. You can continue using the included AI features in your Zoom Workplace plan. ZoomMate is a new add-on product — you can explore it when you're ready, but your existing AI capabilities remain fully functional.
+
+You might also like
+ZoomMate
+8 min read
+How Zoom is giving IT leaders control over AI agents across the enterprise
+Zoom announced AI governance tools for Zoom Workplace, including Centralized AI Management, AI guardrails, and Deepfake risk detection.
+Read More
+ZoomMate
+7 min read
+The context layer every enterprise AI deployment is missing
+
+How ZoomMate and Zoom's Unified Context Layer help close the gap between enterprise conversations and the outcomes that matter.
+
+Read More
+ZoomMate
+7 min read
+What is AEO? A step-by-step guide for small businesses and solopreneurs
+
+How to get your small business cited by ChatGPT, Google AI Overviews, and beyond.
+
+Read More
+Subscribe to the Zoom Blog
+
+Get the latest Zoom posts directly in your email
+
+// This view acts as a rendering template to render InitScript(and server-side Form's descriptor) in FormContainerBlock's client-side for Form[421e7e24-02fa-408b-84c8-cb0e62e14c69]. // TECHNOTE: all serverside (paths, dynamic values) of EPiServerForms will be transfered to client side here in this section. (function initializeOnRenderingFormDescriptor() { // each workingFormInfo is store inside epi.EPiServer.Forms, lookup by its FormGuid var workingFormInfo=epi.EPiServer.Forms["421e7e24-02fa-408b-84c8-cb0e62e14c69"] ={ Id: "421e7e24-02fa-408b-84c8-cb0e62e14c69" , Name: "Newsletter Signup Form" , // whether this Form can be submitted which relates to the visitor's data (cookie, identity) and Form's settings (AllowAnonymous, AllowXXX) SubmittableStatus : {"submittable":true,"message":""}, ConfirmMessage: "", ResetConfirmMessage : "", ShowNavigationBar : true, ShowSummarizedData : false, // serialize the dependency configuration of this form to clientside DependenciesInfo : JSON.parse("[]"), // keep all fieldName which are not satisfied the field dependency conditions DependencyInactiveElements: [], // Validation info, for executing validating on client side ValidationInfo : JSON.parse("[{\"targetElementName\":\"__field_19920\",\"targetElementId\":\"57601ea2-e7ed-4de8-b2ac-cbcaa8c1a7cc\",\"validators\":[{\"type\":\"EPiServer.Forms.Implementation.Validation.RequiredValidator\",\"description\":null,\"model\":{\"message\":\"The email field is required.\",\"validationCssClass\":\"ValidationRequired\",\"additionalAttributes\":{\"required\":\"\"}}},{\"type\":\"EPiServer.Forms.Implementation.Validation.EmailValidator\",\"description\":null,\"model\":{\"jsPattern\":\"^((([a-zA-Z]|\\\\d|[!#\\\\$%\u0026\u0027\\\\*\\\\+\\\\-\\\\/=\\\\?\\\\^_`{\\\\|}~]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])+(\\\\.([a-zA-Z]|\\\\d|[!#\\\\$%\u0026\u0027\\\\*\\\\+\\\\-\\\\/=\\\\?\\\\^_`{\\\\|}~]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])+)*)|((\\\\x22)((((\\\\x20|\\\\x09)*(\\\\x0d\\\\x0a))?(\\\\x20|\\\\x09)+)?(([\\\\x01-\\\\x08\\\\x0b\\\\x0c\\\\x0e-\\\\x1f\\\\x7f]|\\\\x21|[\\\\x23-\\\\x5b]|[\\\\x5d-\\\\x7e]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])|(\\\\\\\\([\\\\x01-\\\\x09\\\\x0b\\\\x0c\\\\x0d-\\\\x7f]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF]))))*(((\\\\x20|\\\\x09)*(\\\\x0d\\\\x0a))?(\\\\x20|\\\\x09)+)?(\\\\x22)))@((([a-zA-Z]|\\\\d|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])|(([a-zA-Z]|\\\\d|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])([a-zA-Z]|\\\\d|-|\\\\.|_|~|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])*([a-zA-Z]|\\\\d|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])))\\\\.)+(([a-zA-Z]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])|(([a-zA-Z]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])([a-zA-Z]|\\\\d|-|\\\\.|_|~|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])*([a-zA-Z]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])))$\",\"dotNetPattern\":\"^((([a-zA-Z]|\\\\d|[!#\\\\$%\u0026\u0027\\\\*\\\\+\\\\-\\\\/=\\\\?\\\\^_`{\\\\|}~]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])+(\\\\.([a-zA-Z]|\\\\d|[!#\\\\$%\u0026\u0027\\\\*\\\\+\\\\-\\\\/=\\\\?\\\\^_`{\\\\|}~]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])+)*)|((\\\\x22)((((\\\\x20|\\\\x09)*(\\\\x0d\\\\x0a))?(\\\\x20|\\\\x09)+)?(([\\\\x01-\\\\x08\\\\x0b\\\\x0c\\\\x0e-\\\\x1f\\\\x7f]|\\\\x21|[\\\\x23-\\\\x5b]|[\\\\x5d-\\\\x7e]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])|(\\\\\\\\([\\\\x01-\\\\x09\\\\x0b\\\\x0c\\\\x0d-\\\\x7f]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF]))))*(((\\\\x20|\\\\x09)*(\\\\x0d\\\\x0a))?(\\\\x20|\\\\x09)+)?(\\\\x22)))@((([a-zA-Z]|\\\\d|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])|(([a-zA-Z]|\\\\d|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])([a-zA-Z]|\\\\d|-|\\\\.|_|~|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])*([a-zA-Z]|\\\\d|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])))\\\\.)+(([a-zA-Z]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])|(([a-zA-Z]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])([a-zA-Z]|\\\\d|-|\\\\.|_|~|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])*([a-zA-Z]|[\\\\u00A0-\\\\uD7FF\\\\uF900-\\\\uFDCF\\\\uFDF0-\\\\uFFEF])))$\",\"message\":\"Enter a valid email address.\",\"validationCssClass\":null,\"additionalAttributes\":null}}]},{\"targetElementName\":\"__field_19921\",\"targetElementId\":\"32f01069-f676-4cf8-b694-61172095efe4\",\"validators\":[{\"type\":\"EPiServer.Forms.Implementation.Validation.RequiredValidator\",\"description\":null,\"model\":{\"message\":\"You must agree to receive the latest news to submit your email.\",\"validationCssClass\":\"ValidationRequired\",\"additionalAttributes\":{\"required\":\"\"}}}]}]"), // Steps information for driving multiple-step Forms. StepsInfo : { Steps: [{"index":0,"attachedUrl":"","dependField":null,"dependCondition":null,"isActive":true,"attachedContentLink":"","dependValue":"","elementName":"__field_","guid":"00000000-0000-0000-0000-000000000000"}] }, FieldsExcludedInSubmissionSummary: [], ElementsInfo: JSON.parse("{\"__field_19917\":{\"type\":\"Zoom.Features.Forms.HoneyPot.HoneypotElementBlock\",\"friendlyName\":\"Honey Pot\",\"customBinding\":false},\"__field_19920\":{\"type\":\"EPiServer.Forms.Implementation.Elements.TextboxElementBlock\",\"friendlyName\":\"email\",\"customBinding\":false},\"__field_19921\":{\"type\":\"EPiServer.Forms.Implementation.Elements.ChoiceElementBlock\",\"friendlyName\":\"Opt In\",\"customBinding\":false},\"__field_19922\":{\"type\":\"EPiServer.Forms.Implementation.Elements.SubmitButtonElementBlock\",\"friendlyName\":\"Subscribe button\",\"customBinding\":false},\"__field_19923\":{\"type\":\"EPiServer.Forms.Implementation.Elements.ParagraphTextElementBlock\",\"friendlyName\":\"Disclaimer\",\"customBinding\":false}}"), DataSubmitController: "/Zoom.Forms/DataSubmit" }; /// TECHNOTE: Calculation at FormInfo level, and these values will be static input for later processing. workingFormInfo.StepsInfo.FormHasNoStep_VirtualStepCreated=true; // this FLAG will be true, if Editor does not put any FormStep. Engine will create a virtual step, with empty GUID workingFormInfo.StepsInfo.FormHasNothing=false; // this FLAG will be true if FormContainer has no element at all workingFormInfo.StepsInfo.AllStepsAreNotLinked=true; // this FLAG will be true, if all steps all have contentLink= ="" (emptyString) epi.EPiServer.SystemSettings = { RequestVerification: { FormFieldName: "__RequestVerificationToken", HeaderName: "RequestVerificationToken" } }; })();
+Email *
+Multiple or single choice *
+By checking this box, I'm opting to receive the latest news and updates from Zoom.
+Subscribe
+
+By entering your email, you agree to our Privacy Policy.
+
+Related Resources
+Your guide to getting started with ZoomMate
+
+Everything you need to start using ZoomMate: notes, search, workflows, and AI tools — all inside Zoom Workplace.
+
+Read More
+How to build your best hybrid work environment
+
+If you’re facing the challenges of setting up a successful hybrid workplace, here are some tips and strategies you can incorporate.
+
+Read More
+The CX leader's checklist
+
+How forward‑thinking teams are using AI to connect data, elevate agents, and deliver experiences that feel more personal at every touchpoint.
+
+Read More
+Our customers love us
+Zoom - One Platform to Connect
+Request a Demo
+Buy now

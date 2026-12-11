@@ -1,0 +1,169 @@
+# 가져온 시각: 2026-12-11T17:25:49.411Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061101
+Using smart recording with AI
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061101
+
+Using smart recording with AI
+Home
+Zoom Meetings Support
+AI features
+Features
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Using smart recording with AI
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-12-04
+Copy Permalink
+In this article
+Requirements
+How to manage your cloud recordings with smart recording
+How to use recording highlights
+Edit the audio transcript and recording highlights
+Adjust highlights using the playback bar
+Save highlights to a new video clip
+Share recording highlights
+How to use smart chapters
+Edit smart chapters
+Copy the smart chapter overview to share with others
+How to use next steps
+How to access meeting coaching analytics
+
+Smart recording brings the power of Zoom AI to cloud recordings, allowing you to organize your cloud recording into sections called smart chapters, get the key takeaways in a quick and digestible format through recording highlights, identify action items to take after the meeting or webinar with next steps, and even provide the host analytics on key meeting and conversation factors, including talk speed, talk-listen ratio, longest spiel (or monologue), filler word usage, and patience. This feature is especially useful for long meetings and webinars, such as lectures, brainstorming sessions, or company all-hands, where you may want to split the recording for easier viewing.
+
+To generate recording highlights, smart chapters, and next steps, you must have a cloud recording and audio transcript processed and available to view. You will receive email notifications when the recording and transcript are finished processing. These emails include links to view your recordings and transcript. Recording highlights, smart chapters, and next steps can be edited by the owner of the cloud recording (the host) or a user with permission to manage cloud recordings.
+
+Learn more about other Zoom AI features, how Zoom AI features handle your data, and supported languages for AI features.
+
+Requirements for using smart recording
+A Licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, Enterprise Bundle account, or Zoom Workplace for Education
+Note: AI features may not be available for all regions or industry verticals.
+Cloud recording enabled
+Create audio transcript enabled
+Smart recording with AI enabled
+How to manage your cloud recordings with smart recording
+
+Once the cloud recording and audio transcript have finished processing, you can go to the Zoom web portal to manage and edit the recording highlights, summary, smart chapters, and next steps. You can also trim the recording, download the files, and more.
+
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Profile.
+In the side menu, click Recordings and Transcripts .
+On the Cloud recordings tab, click the name of the meeting or webinar you recorded.
+You will see a list of recording files.
+Click the video thumbnail.
+The recording will open, and the transcript text will appear to the right of the video.
+How to use recording highlights
+
+If enabled, AI will highlight the most important parts of the session. You can manually adjust highlights as needed and can save highlights as separate files to cut unnecessary parts of the recording.
+
+Edit the audio transcript and recording highlights
+
+To the right of the cloud recording video, in the Audio Transcript panel, you can do the following:
+
+To edit text in the transcript, hover over it, and click the pencil icon .
+To highlight a specific paragraph, hover over the paragraph text and click the highlight icon .
+To remove a highlight from text, click the highlight icon  again.
+Adjust highlights using the playback bar
+Open the cloud recording.
+Below the playback bar, click Edit Highlights, then use these options:
+To add a new highlight, click a portion of the playback bar that doesn't contain an existing highlight.
+Note: If the recording doesn't contain any highlights, click Add Highlights below the player to get started.
+To edit an existing highlight, hover over an existing highlight (yellow portions of the playback bar), then click and drag the small circle at the beginning or end of the highlight.
+To remove an existing highlight, hover over an existing highlight (yellow portions of the playback bar), then click Remove.
+When finished, click Done.
+Save highlights to a new video clip
+
+Cut unnecessary parts of the recording by exporting highlights and saving them to a new clip that you can view, edit, and share. If you share this video clip, viewers can only watch the recording highlights. This will also cut the associated files (audio and transcripts).
+
+Note: The new video clip uses your account’s recording storage capacity.
+
+Below the playback bar, click Save highlights.
+Enter a name for the recording.
+(Optional) Select the Add to Zoom Clips check box to also add the recording to Zoom Clips.
+Click Save.
+The new video clip will process and be available as a separate recording file under the original recording. It will be indicated with Highlights in the top-right corner of the video thumbnail.
+Share recording highlights
+
+When you’re ready to share the recording with viewers, you can either save the highlights to a new video clip so viewers can only view the recording highlights, or you can share the original recording with highlights. If you share the original recording, viewers can choose to watch either the highlights only or the full video.
+
+Locate the recording.
+To the right of the video you want to share, click Copy shareable link.
+The recording link is copied to your clipboard.
+Share the link as necessary by pasting it anywhere for others to view, such as in an email, chat message in Zoom Chat, or text message.
+
+Learn more about sharing cloud recordings and adjusting sharing settings.
+
+How to use smart chapters
+
+If enabled, Zoom AI will automatically group the recording into different sections with timestamps. You can click on a chapter to watch the part of the recording starting at that timestamp. Viewers who watch the cloud recording can see the smart chapters and next steps.
+
+Edit smart chapters
+On the recording, click Edit Smart Chapters.
+On the playback bar, you can do the following:
+Adjust the start and end times for that chapter.
+Click the split icon to split the chapter into two separate sections. If you split the chapter, you must enter chapter text manually.
+Click the trash icon to delete the chapter.
+Note: Adjusting the start or end times, or deleting a chapter, will automatically adjust the chapters before and after the chapter you’re currently editing.
+(Optional) Update the Chapter Title.
+(Optional) Update the Chapter Text by entering an overview of what that section of the recording is about.
+Click Save.
+Copy the smart chapter overview to share with others
+On the recording, click Chapters Overview.
+At the top of the dialog, click the copy icon to copy the text to your clipboard.
+Click Close.
+Share the text as necessary by pasting it, such as in an email.
+How to use next steps
+
+If enabled, Zoom AI will automatically analyze the end of the recording and look for cues to suggest next steps for you. You can keep the next steps as part of the recording, as well as the text, and share them with others.
+
+Next Steps are located below the Audio Transcript panel of the cloud recording view. You can do either of the following as needed:
+
+Click the pencil icon to edit next steps, then click Save.
+Click the copy icon to copy the text to your clipboard, then paste it anywhere you want to share it with others, such as an email or chat message.
+How to access meeting coaching analytics
+
+Meeting coach with AI is available for all meetings that have Zoom AI enabled. Learn more about Meeting coach with AI.
+
+Was this article helpful?
+Yes
+No
+Joining a Zoom meeting
+
+There are multiple ways to join a Zoom meeting. You can join a meeting through an email or calendar invite,...
+
+Changing your virtual background image
+
+When enabled, the virtual background feature allows you to display an image or short video as your background...
+
+Using the Zoom for Google Workspace add-on
+
+With the Zoom for Google Workspace add-on, you can seamlessly schedule, join, and manage meetings directly...
+
+Scheduling meetings
+
+Zoom offers multiple methods to schedule a meeting. A host has control over the options for their scheduled...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

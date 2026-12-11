@@ -1,0 +1,30 @@
+# 가져온 시각: 2026-12-11T17:26:56.063Z
+# 원본: https://developers.zoom.us/changelog/ai-companion/july-02-2026/
+AI Companion brand has been retired - Zoom Developer Changelog
+https://developers.zoom.us/changelog/ai-companion/july-02-2026/
+
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://developers.zoom.us","name":"Home"},"position":1},{"@type":"ListItem","item":{"@id":"https://developers.zoom.us/changelog","name":"changelog"},"position":2},{"@type":"ListItem","item":{"@id":"https://developers.zoom.us/changelog/ai-companion","name":"ai-companion"},"position":3},{"@type":"ListItem","item":{"@id":"https://developers.zoom.us/changelog/ai-companion/july-02-2026","name":"july-02-2026"},"position":4}]}
+Product updates
+Developer Changelog
+
+Keep track of changes and upgrades to the Zoom Developer platform. You can also subscribe to our Changelog RSS feed below.
+
+All changelogs
+AI Companion
+AI COMPANION
+Jul 13, 2026
+AI Companion brand has been retired
+API release
+
+Summary:
+The AI Companion brand has been retired.
+
+On this page
+Note
+Note#
+
+The AI Companion brand has been retired. AI-powered features are now more deeply integrated throughout Zoom Workplace. See the Zoom MCP server page for the search connector and more AI connectors releasing in the coming weeks.
+
+ON THIS PAGE
+
+Note

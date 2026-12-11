@@ -1,0 +1,130 @@
+# 가져온 시각: 2026-12-11T17:32:49.985Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068808
+Sending feedback to Zoom
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068808
+
+Sending feedback to Zoom
+Home
+Download and Configuration Support
+Using the Zoom Workplace app
+Features
+Desktop App
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Sending feedback to Zoom
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-12-07
+Copy Permalink
+In this article
+Requirements
+How to send your feedback to Zoom
+
+You can help improve Zoom by giving us feedback about your product experience. Your account owners or admins must enable the Feedback to Zoom feature, which adds a feedback option in the Zoom desktop and mobile apps.
+
+We will use the collected data to enhance our services and products. Zoom employees may review this feedback, and when applicable, follow up with you, to validate feature functionality and improve services. For example, we improve our AI features by using the feedback that you provide, which may include thumbs up/down, preselected text and free text, and context such as user prompts and responses, screenshots, and diagnostic data if submitted.
+
+Zoom does not use any of your audio, video, chat, screen sharing, attachments, or other communications-like Customer Content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings.
+
+Requirements for sending feedback to Zoom
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+Zoom mobile app for Android or iOS: Global minimum version or higher
+Feedback to Zoom enabled
+How to send your feedback to Zoom
+Windows | macOS | Linux
+Android | iOS
+Sign in to the Zoom desktop app.
+In the top-right corner, click you profile picture.
+Click Help, then click Give Feedback.
+In the Give Feedback form, select a Product Area from the drop-down.
+Under How satisfied are you with the experience?, choose a number between 1 and 5.
+Enter your feedback, then click Submit.
+Send feedback specific to AI responses
+Feedback for the AI chat panel
+
+If you're using the AI chat panel in Zoom Workplace, you can submit feedback about AI responses directly from the chat panel.
+
+Sign in to the Zoom desktop app.
+Send a prompt to the AI chat panel.
+After receiving a response, click the good response icon or bad response icon under the response.
+(Optional) Select a related category about what you liked or what could be improved.
+(Optional) Select or clear the checkbox next to Share content related to feedback with the AI team.
+Note: Allow users to send text feedback and other context such as prompts and responses, screenshots and diagnostic data must be enabled.
+(Optional) Enter additional feedback.
+Click Submit.
+Feedback for ZoomMate
+
+If you're using  ZoomMate, you can submit feedback about AI responses directly from the chat panel.
+
+Launch ZoomMate.
+Enter a prompt.
+After receiving a response, click the good response icon or bad response icon under the response.
+(Optional) Select a related category about what you liked or what could be improved.
+(Optional) Enter additional feedback.
+(Optional) Select or clear the checkbox next to Share context, such as prompts and responses, screenshots, and diagnostic data.
+Note: Allow users to send text feedback and other context such as prompts and responses, screenshots and diagnostic data must be enabled.
+(Optional) Under Here's what you are sharing, click contextdata.txt, to view the prompt and response that will be sent with the feedback.
+Note: For this option to be available, Share context, such as prompts and responses, screenshots, and diagnostic data must be checked.
+Sign in to the Zoom mobile app.
+In the top-left corner, tap your profile picture or initials.
+Tap Settings.
+Tap About.
+Tap Send feedback.
+On the Give feedback form, select a Product Area from the drop-down.
+Under How satisfied are you with the experience?, tap a number between 1 and 5.
+Enter your feedback, then tap Submit.
+Send feedback specific to AI responses
+
+If you're using the AI chat panel in Zoom Workplace, you can submit feedback about AI responses directly from the chat panel.
+
+Sign in to the Zoom mobile app.
+Send a prompt to the AI chat panel.
+After receiving a response, tap the good response icon  or bad response icon  under the response.
+(Optional) Select a related category about what you liked or what could be improved.
+(Optional) Select or clear the check box to Include your prompt with the feedback.
+Note: Allow users to send text feedback and other context such as prompts and responses, screenshots, and diagnostic data to be enabled.
+(Optional) Enter additional feedback.
+Tap Submit.
+Was this article helpful?
+Yes
+No
+Downloading the Zoom Workplace desktop or mobile app
+
+From the Download Center, you can download the Zoom Workplace desktop app for macOS, Windows, or Linux,...
+
+Allowing microphone, camera, and screen share permissions in the Zoom Web App
+
+To ensure a smooth and fully interactive experience when using the Zoom Web App, whether in Meetings,...
+
+Release notes for the Zoom Workplace app
+
+Zoom provides up-to-date release notes for the Zoom Workplace app on all supported platforms: Windows,...
+
+Zoom Workplace app system requirements: Windows, macOS, Linux
+
+This article lists the requirements for using the Zoom Workplace desktop app on Windows, macOS, and Linux....
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

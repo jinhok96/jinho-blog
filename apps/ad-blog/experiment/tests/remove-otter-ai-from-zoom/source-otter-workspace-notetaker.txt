@@ -1,0 +1,59 @@
+# 가져온 시각: 2026-12-12T17:28:14Z
+# 원본: https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace
+# API: https://help.otter.ai/api/v2/help_center/articles/13352888993815.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-08-11T09:51:14Z · edited_at: 2026-07-07T21:38:01Z
+
+Manage Otter Notetaker for your workspace
+
+Otter Notetaker helps automate meeting notes, transcripts, summaries, and action items. Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace.
+
+Getting Started: This setting is managed by Otter. To manage Notetaker for your workspace, contact your Otter account manager.
+
+Control which members can use Notetaker
+
+Note: When Manage Notetaker for Workspace is enabled, Notetaker is turned off by default for all workspace members unless an admin enables it.
+
+Admins can manage Notetaker by going to Workspace → Manage Workspace → Members. Under the Notetaker column, toggle the setting on or off.
+
+Notetaker setting
+
+Notetaker: On
+
+- Members can send Otter Notetaker to meetings using Auto-join or by manually pasting a supported meeting URL.
+
+Notetaker: Off
+
+- Members can’t send Otter Notetaker to meetings via Auto-join or by pasting a meeting URL manually. They also won’t be able to access or manage their Notetaker settings in Account Settings → Meetings. 
+
+Member view
+
+When Notetaker is turned off for a member:
+
+- 
+Otter Notetaker can’t be used to join meetings.
+
+- Manually joining a meeting by pasting a meeting URL is disabled and displays “Feature disabled.”
+
+- The Auto-join setting is unavailable and will not show in Account Settings → Meetings.
+
+FAQs
+
+Can I manage Notetaker auto-join and auto-share across the workspace?
+
+Yes. Enterprise admins can manage default auto-join settings and auto-share for Notetaker across the workspace in Workspace → Settings. 
+
+➡️ Learn more about Enterprise admin controls
+
+Does disabling Notetaker affect existing conversations?
+
+No. Disabling Notetaker prevents that member’s Notetaker from recording future meetings. Existing conversations, transcripts, and recordings remain unchanged.
+
+Can workspace members re-enable Notetaker themselves?
+
+No. If an Enterprise admin disables Notetaker for a member, only a workspace admin can re-enable it.
+
+Can I disable Notetaker for only certain users?
+
+Yes. Workspace admins can enable or disable Notetaker on a per-member basis, allowing organizations to control who can use Notetaker. 
+
+Note: When Manage Notetaker for Workspace is enabled, Notetaker is turned off by default for all workspace members unless an admin enables it.

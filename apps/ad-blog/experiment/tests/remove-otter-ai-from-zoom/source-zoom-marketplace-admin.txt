@@ -1,0 +1,204 @@
+# 가져온 시각: 2026-12-12T17:30:08.209Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060122
+Using the Zoom Marketplace as an admin
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060122
+
+Using the Zoom Marketplace as an admin
+Home
+Zoom App Marketplace Support
+Getting started and setting up
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Using the Zoom Marketplace as an admin
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-11-19
+Copy Permalink
+In this article
+Requirements
+Zoom Marketplace key concepts
+Account roles and Marketplace access
+Key Zoom Marketplace terms
+App types in the Zoom Marketplace
+Understanding App permissions, OAuth scopes, and end-user data
+Using Marketplace for Internal Apps
+How to access the Marketplace admin portal 
+How to manage Marketplace apps and their settings
+How to configure admin approval of apps
+Marketplace admin dashboards
+How to manage permissions for Zoom Marketplace
+How to manage Marketplace notifications
+How to manage Zoom Marketplace purchases and billing information
+
+The Zoom Marketplace allows admins to manage apps installed on your account, manage admin approval and user app requests, regulate app permissions, review the  Active Apps Notifier Report, manage email notifications, and view app usage logs. Admins on your account will share the same views when managing permissions, installs, and email notifications.
+
+Learn more about the security review process that all apps must undergo and pass before being released to the Marketplace.
+Requirements for using the Zoom Marketplace as an admin
+Account owner or admin privileges, or a user with the Marketplace Management privilege
+Zoom Marketplace key concepts
+Account roles and Marketplace access
+
+Each user on a Zoom account has a role that determines what they can do in the Marketplace. Learn how to identify your role in a Zoom account.
+
+ 
+Default role	Role permissions	Marketplace permissions
+Owner	All privileges, including role management.	Manage and install apps for the account. Approve apps so users can install them, and add apps on behalf of users.
+Admin	Similar to Owner, excluding role management. Can add, remove, or edit users and access account settings and advanced features such as API, SSO, Meeting Connector, and Zoom Marketplace.	Has Marketplace role access by default. Manage and install apps for the account, approve apps, and add apps on behalf of users.
+Member (user)	No administrative privileges.	Install apps for individual use. If admin approval is required, may request approval for apps.
+
+Note: Custom roles with varying permissions are also possible, but none are created by default. Learn more about role management.
+
+Users can delegate certain functionality to other users on the same account, such as scheduling meetings on their behalf. Apps can be given the same privilege and access to similar data. Learn more about allowing apps access to shared permissions.
+
+Key Zoom Marketplace terms
+ 
+Term	What it means
+Admin approval (pre-approval)	A setting that requires apps to be approved by an admin before users can add them. Admins can approve apps proactively for all users, groups, or individuals, and review user requests for other apps. By default, multi-user accounts that have not yet accessed the Marketplace have pre-approval enabled; single-user accounts have it disabled and are reminded of the setting when users are added.
+App request	A request a user sends to admins for an app that is not yet approved. Admins can then review the app's functionality, scopes, and permissions before approving it.
+Add	Once approved, or if approval is not required, a user can add the app. This creates a subscription, which may contain Zoom or third-party authorization, to call APIs and receive webhooks. Added Apps and their subscriptions can be managed from Apps on Account.
+Add (on behalf of users)	Admins can add any user-level app for all users or specific users, so users don't need to add it themselves. Users receive an in-client notification, and admins can choose whether Zoom also sends an email.
+Disable	Temporarily deactivates an app for all users on the account and blocks all functionality. Admins can re-enable the app at any time.
+Remove	Deactivates an app for all users or specific users. The app must be added again to be used. If the app is still approved, users can add it again themselves.
+Publicly listed and unlisted apps	Admin approval settings are configured separately for apps publicly listed on the Marketplace and unlisted apps. Exemptions can allow Zoom-created apps or apps developed by your members to skip admin approval.
+
+Admins can combine approval and adding apps on behalf of users. For example, add a basic suite of apps for everyone, while approving other apps for users with specific needs.
+
+App types in the Zoom Marketplace
+
+Marketplace apps can be filtered by the role required to install them: Account admins (account-level apps) or Any user (user-level apps). The required role appears in the Requirements section of each app listing.
+
+ 
+App type	Who can authorize	What the app can do	Example
+Account-level app	Account admins, for all users on the account	Access Zoom APIs on behalf of any user on the account; let an admin manage data on behalf of users on the account	LTI Pro
+User-level app	Individual users, if approved by an admin when approval is required	Access Zoom APIs and data for the authorizing user, and for other users they have shared access permissions for	Virtual Backgrounds
+Understanding App permissions, OAuth scopes, and end-user data
+
+Every Marketplace listing shows the permissions and OAuth scopes the app requests. These describe what the app can access on your account and what actions it can take on your behalf. Both account-level and user-level apps ask the authorizing admin or user to approve these scopes.
+
+Permissions describe, in plain language, the data an app can view or manage after you authorize it. Each permission corresponds directly to the OAuth scopes the app requests. For example, the Workday app requests read-only permissions.
+
+OAuth scopes define the specific data an app can access or edit. OAuth 2.0 is the industry-standard authorization protocol that lets apps obtain access to user accounts over HTTPS with the user's approval. Zoom uses OAuth to let apps make API requests and subscribe to webhook events for the user who granted access. Scopes limit how much end-user data an app and its developer can access. Refer to the complete list of OAuth scopes and their associated API calls. For example, Workday (an account-level Zoom Chat app) needs user details to match your Zoom and Workday accounts, plus access to the Zoom Chat tab. Virtual Backgrounds needs access to in-meeting and in-webinar settings to apply the selected background.
+
+End-user data includes application data about the end user or people they interacted with through Zoom products, and any metadata collected, transmitted, created, or received from that user through the app. For example:
+
+Virtual Backgrounds (Product Usage): How users and devices interact with Zoom products, which may include when participants join and leave, whether and with whom they sent messages, performance data, and other usage metrics.
+Workday (Profile & Contact Information): Username, display name, picture, email address, phone number, job information, stated locale, account, user ID, contact lists, and other profile information.
+
+The following table shows example mappings. It is not an exhaustive list.
+
+ 
+App type	Required role	Granular OAuth scopes	Permission	End-user data
+User-level app	Any user	User:
+user:read:user , user:update:user , user:read:zak , user:read:email	Profile & Contact Information	User's PMI, phone number, user ZAK token
+User-level app	Any user	Cloud recording: cloud_recording:read:list_user_recordings , cloud_recording:read:recording , cloud_recording:update:recording_settings , cloud_recording:delete:recording	Registration Information	Recording download URL, meeting UUID, play URL
+Account-level app	Account admins	Meeting: meeting:read:meeting:admin , meeting:read:list_meetings:admin , meeting:write:meeting:admin , meeting:update:meeting:admin , meeting:read:list_registrants:admin	Participant Profile & Contact Information	Join link, meeting ID, host email, participant email
+Account-level app	Account admins	Account: account:read:settings:admin , account:update:settings:admin , account:read:account:admin	Account Settings	Account ID, owner email, vanity URL
+
+Refer to the granular scopes overview and the complete list of OAuth scopes for descriptions and the API calls each scope allows.
+
+Using Marketplace for Internal Apps
+
+Zoom Marketplace supports both third-party apps from external developers and internal apps built by users within your own organization for exclusive use on your account. As a Marketplace admin, you can configure approval policies that apply separately to publicly listed apps and internally developed apps, manage the lifecycle of internal apps from creation through approval to internal publication, and ensure that internally published apps are only visible to users within your account. These settings allow you to control which apps are accessible to your users and under what conditions.
+
+How to access the Marketplace admin portal 
+
+Administrators can access the Marketplace admin portal directly from within their  Admin Center. To access the Marketplace admin portal:
+
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Marketplace Management.
+Click one of the following options in the dropdown:
+Apps on account: View and manage all apps currently installed on your account, including the ability to disable or remove apps for all users or specific users/groups.
+App requests: Review and manage app approval requests submitted by users on your account when admin approval is required.
+API dashboard: View API logs and monitor the total number of Open API calls made from each app on your account across all time.
+Events dashboard: View the Webhook and WebSocket calls/events for your account.
+Permissions: Configure admin approval settings for apps, including requiring pre-approval for published apps and setting exceptions for Zoom-built apps or apps created by members in your account.
+Notifications: Control email notifications for app requests, app approvals, and app updates, including notification frequency and designated recipients.
+Billing: Manage billing and payment information for paid apps and subscriptions on your account.
+Manage connectors: Configure and manage connector integrations that link Zoom with other platforms and services.
+
+Alternatively, If Admins are signed in to their account on the Marketplace site, they can click Admin portal in the bottom left corner to go to the Apps on account page in the Marketplace management section of their Admin Center.
+
+How to manage Marketplace apps and their settings
+
+As a Zoom account owner or admin, you have full control over apps installed on your account through the Zoom Marketplace admin portal. From the app settings page, you can control access for specific users and groups, monitor active connections, review activity and call logs, analyze usage data, and configure or remove apps across your entire account.
+
+Learn more about viewing and managing Zoom Marketplace apps on your account and managing settings for individual Marketplace apps.
+
+How to configure admin approval of apps
+
+To have more control over apps used by members of the account, admins can require that all apps be approved by an admin before they can be added by users on the account. The admin can preemptively approve apps that are already cleared for use, while members of the account can request approval for apps, which will notify admins.
+
+With admin approval of apps required for your account, admins can start approving apps for their users to add. 
+
+Learn more about approving apps for users on your account and app approval notifications.
+
+In addition to approving apps for your account, admins can also add apps on behalf of their users.
+
+Marketplace admin dashboards
+
+The Marketplace Dashboard gives Zoom admins a central place to monitor how apps and integrations are used on their account. From the Overview section, admins can see the number of added, created, and approved apps, review how the account's rate limit is distributed among apps, and identify the most used, least used, and failing apps.
+
+Admins can also dig deeper into API and event activity. The APIs tab shows rate limit usage across API tiers along with details on individual API calls, while the Events tab surfaces webhook and websocket activity, including delivery metrics, success and failure trends, and call logs to help troubleshoot issues. Reports from any tab can be exported as a CSV file.
+
+Learn more about using the Marketplace Dashboard.
+
+How to manage permissions for Zoom Marketplace
+
+The Zoom Marketplace gives admins precise control over how users in their account discover, request, and interact with apps. From configuring app request settings and setting pre-approval requirements for published, development, and beta apps, to controlling app visibility and managing IP allow lists, these tools help ensure that only the right apps are accessible to the right people.
+
+Learn more about managing permissions with Zoom Marketplace.
+
+How to manage Marketplace notifications
+
+Account admins can control email notifications for app approval requests from their users, notifications for users when admins approve or add new apps for use, and email notifications for when an app has updates.
+
+Learn more about managing Marketplace notifications.
+
+How to manage Zoom Marketplace purchases and billing information
+
+US-based customers can purchase app licenses directly from the Zoom App Marketplace. Apps available for purchase display a Pricing section on their Marketplace listing. After purchasing, admins can manage licenses, assign or unassign them to users, and adjust plan tiers through the Marketplace Billing page.
+
+Learn more about managing Zoom Marketplace purchases and app licenses.
+
+Was this article helpful?
+Yes
+No
+Allowing Apps access to shared access permissions
+
+When users on an account are given shared access to other user information, such as having scheduling...
+
+Getting started with Zoom Apps
+
+Zoom Apps combine your favorite apps with the power of video communications by allowing you to access...
+
+Adding and removing Marketplace Apps for personal use
+
+The Zoom Marketplace helps you find apps that can integrate with Zoom to enhance your experience with...
+
+Managing app requests and pre-approvals
+
+The Zoom Marketplace helps you find apps that integrate with Zoom to enhance your experience. Users can...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

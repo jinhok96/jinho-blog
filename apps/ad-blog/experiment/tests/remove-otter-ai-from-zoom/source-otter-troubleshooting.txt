@@ -1,0 +1,715 @@
+# 가져온 시각: 2026-12-12T17:30:34Z
+# 원본: https://help.otter.ai/hc/en-us/articles/14149727495831-Troubleshooting-Notetaker
+# API: https://help.otter.ai/api/v2/help_center/articles/14149727495831.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-11-17T17:11:56Z · edited_at: 2026-11-17T17:11:56Z
+
+Troubleshooting Notetaker
+
+Troubleshoot common Otter Notetaker issues, including meeting join errors, recording permission problems, invalid meeting links, calendar syncing issues, and unexpected disconnections. This guide explains how to find your Notetaker error message, identify why Notetaker could not join or record a Zoom, Google Meet, or Microsoft Teams meeting, and resolve the issue.
+
+Check for meeting platform disruptions
+
+Occasionally, server outages or service disruptions on your meeting platform may prevent Otter Notetaker from joining or recording meetings. Before troubleshooting your settings, check whether your meeting platform is experiencing an outage.
+
+- Zoom status page
+
+- Microsoft Teams service status
+
+- Google Workspace status dashboard
+
+Tip: If your meeting platform reports an active disruption, wait until the service is restored before trying again.
+
+Find your Notetaker error message
+
+If Otter Notetaker did not join or record your meeting, review the meeting event on your Otter homepage to find the error message. The message can help you identify what went wrong and how to fix it.
+
+- Go to your Otter homepage and locate the meeting in your calendar.
+
+- 
+
+Check whether the meeting event displays an error message.
+
+[image: Notetaker error message displayed on an Otter calendar event]
+
+- 
+
+If the error message is not visible, click the meeting event where Notetaker did not join, then select Open Conversation.
+
+[image: Open Conversation option for a meeting event]
+
+Note: If you cannot find the meeting event, scroll through your calendar to locate the events for that day.
+
+- 
+
+Review the Notetaker message to identify the error.
+
+[image: Notetaker error message inside an Otter conversation]
+
+- Find the corresponding error message in the troubleshooting sections below and follow the recommended steps.
+
+Recording permission errors
+
+These errors occur when meeting recording permissions prevent Notetaker from recording a meeting. Review the corresponding error message below.
+
+Host disabled recording for this meeting The Zoom host has disabled local recording permissions
+
+This error occurs when the Zoom meeting host has disabled local recording permissions, preventing Notetaker from recording the meeting.
+
+[image: Host disabled recording for this meeting error]
+
+How to resolve:
+
+- Contact the Zoom meeting host.
+
+- Ask the host to review the meeting's recording permissions.
+
+- Have the host enable the necessary recording permissions for Notetaker.
+
+- If the meeting is already in progress, try manually adding Notetaker after the permissions have been updated.
+
+Note: This error applies only to Zoom meetings. Learn more about Zoom requirements for Notetaker.
+
+Host denied recording access The meeting host declined Notetaker's recording request
+
+This error occurs when the Zoom host denies Notetaker permission to record the meeting.
+
+[image: Host denied recording access error]
+
+How to resolve:
+
+- Contact the meeting host.
+
+- Ask the host to approve Notetaker's recording request when it appears.
+
+- If Notetaker has already left, try manually adding Notetaker to the meeting again.
+
+Note: This error applies only to Zoom meetings. Review the Zoom requirements for Notetaker for additional information.
+
+Meeting access and host errors
+
+Meeting access settings, host approval, and waiting rooms can prevent Notetaker from joining. Find your error message below to learn how to resolve the issue.
+
+Your Notetaker waited for the host to start the meeting, but it was not started The meeting requires the host to join before other participants
+
+Depending on the meeting settings, participants may not be able to join until the host starts the meeting.
+
+Notetaker waits up to 5 minutes and attempts to join up to four times before leaving.
+
+[image: Notetaker waited for the host to start the meeting]
+
+How to resolve:
+
+- Contact the meeting host and confirm the meeting has started.
+
+- Ask the host to allow participants to join before the host, if the meeting platform supports this option.
+
+- If Notetaker has already left, manually add Notetaker after the meeting starts.
+
+Review your meeting platform's settings:
+
+- Zoom — Allow participants to join before host
+
+- Google Meet — Meeting access settings
+
+- Microsoft Teams — Meeting policies
+
+Tip: If the meeting starts after Notetaker has left, you can manually add Notetaker to the meeting.
+
+Your Notetaker was unable to join the following meeting because the host removed it The meeting host removed Notetaker or prevented it from participating
+
+The meeting host may have removed Notetaker or prevented it from joining through the meeting's access settings.
+
+[image: Notetaker removed from the meeting]
+
+How to resolve:
+
+- Contact the meeting host.
+
+- Ask the host to allow Notetaker to participate in the meeting.
+
+- If a waiting room is enabled, ask the host to admit Notetaker.
+
+- Try manually adding Notetaker again after confirming the host's permission.
+
+Tip: You can notify the meeting host in advance that Notetaker will join. Review Notify the meeting host below.
+
+Your Notetaker waited for the host to admit it, but was not admitted from the waiting room Notetaker was not admitted before the waiting period expired
+
+Some meetings require the host to approve participants before they can join.
+
+If Notetaker remains in the waiting room without being admitted, it continues attempting to join for approximately 12 minutes before leaving.
+
+[image: Notetaker waiting for the host to admit it]
+
+How to resolve:
+
+- Contact the meeting host.
+
+- Ask the host to check the waiting room or participant list.
+
+- Have the host admit Notetaker into the meeting.
+
+- If Notetaker has already left, manually add it again.
+
+For additional guidance, review your meeting platform's waiting room settings:
+
+- Google Meet waiting room management
+
+- Zoom waiting room management
+
+- Microsoft Teams waiting room management
+
+[image: Meeting participant admission settings]
+
+Join URL requires user to sign into conferencing app The meeting requires authentication before participants can join
+
+Notetaker cannot join meetings that require participants to sign in to the conferencing application.
+
+The meeting must allow external guests to join without requiring authentication.
+
+[image: Meeting requires sign-in authentication]
+
+How to resolve:
+
+- Contact the meeting host.
+
+- Ask the host to review the meeting's authentication and external participant settings.
+
+- If permitted by the organization's security policies, update the meeting to allow external guests.
+
+- Try adding Notetaker again.
+
+For Zoom meetings, review Zoom authentication requirements.
+
+Note: Authentication settings vary by meeting platform and organization. Contact the meeting host or administrator if you cannot change these settings.
+
+Unable to join. Meeting reached maximum attendee capacity The meeting platform reports that its participant limit was reached
+
+Some meeting platforms limit the number of participants or concurrent meetings. If the meeting reaches its capacity, Notetaker may be unable to join.
+
+How to resolve:
+
+- Contact the meeting host and confirm the participant limit.
+
+- Check whether the meeting has reached its maximum capacity.
+
+- If space becomes available, try adding Notetaker again.
+
+Meeting has not reached capacity? If your meeting has not reached its capacity, the error may originate from the meeting platform. Contact the platform's support team to investigate.
+
+- Contact Zoom Support
+
+- Contact Google Meet Support
+
+- Contact Microsoft Teams Support
+
+Tip: You can try manually adding Notetaker after confirming the meeting allows additional participants.
+
+Meeting link and credential errors
+
+Invalid meeting URLs, incorrect meeting IDs, missing passcodes, or meeting authentication requirements can prevent Notetaker from joining. Find the matching error below.
+
+Conferencing URL is not valid The meeting URL is missing, incorrect, or unsupported
+
+Otter Notetaker supports meeting URLs for Zoom, Google Meet, and Microsoft Teams.
+
+If the conferencing URL is invalid or does not belong to a supported meeting platform, Notetaker cannot join.
+
+On your Otter homepage calendar, supported meetings display a meeting platform icon, a join option, and a Notetaker toggle.
+
+[image: Supported and unsupported meeting events in the Otter calendar]
+
+How to resolve:
+
+- Copy the meeting URL from your calendar invitation.
+
+- Open an incognito or private browser window.
+
+- Paste the URL into the browser and confirm that it opens the correct meeting platform.
+
+- Check for missing characters, incorrect meeting IDs, or other errors in the URL.
+
+- If the URL is incorrect, update the meeting invitation with the correct link.
+
+Test your conferencing URL in Otter:
+
+- Copy the meeting URL.
+
+- Go to the Otter homepage.
+
+- Paste the URL into the Paste meeting URL to record field.
+
+- If Otter cannot recognize the URL, you may see Conferencing URL is not valid.
+
+[image: Conferencing URL is not valid error in Otter]
+
+A meeting URL generally includes the meeting platform, meeting identifier, and any required passcode information.
+
+[image: Example of a meeting URL format]
+
+Tip: Use the built-in meeting schedulers in Google Calendar or Microsoft Outlook to generate properly formatted meeting links.
+
+Your meeting ID is Invalid The meeting ID or required credentials are incorrect
+
+Notetaker cannot join if the meeting ID, passcode, or other required credentials are incorrect.
+
+[image: Invalid meeting ID error]
+
+How to resolve:
+
+- Open the original meeting invitation.
+
+- Verify the meeting ID and passcode.
+
+- Copy the meeting link directly from the conferencing platform.
+
+- Update the calendar event with the correct meeting URL.
+
+If your meeting requires a passcode, make sure the meeting URL includes the embedded passcode when supported by your conferencing platform.
+
+[image: Meeting URL with embedded passcode]
+
+Learn more about embedding a meeting passcode in a Zoom invitation link.
+
+Note: Passcode requirements vary by meeting platform. Review your conferencing platform's settings for additional details.
+
+Meeting is set in the future The meeting link is associated with a meeting that cannot start yet
+
+Notetaker may be unable to join when the conferencing platform reports that the meeting is scheduled for another time.
+
+This may occur when:
+
+- The meeting is scheduled for a future date and has not started.
+
+- The conferencing platform rejects a previously scheduled meeting link.
+
+How to resolve:
+
+- Confirm the meeting's scheduled date and time.
+
+- Verify that the host has started the correct meeting.
+
+- If necessary, generate a new conferencing link.
+
+- Update the calendar invitation with the new meeting URL.
+
+Tip: If the meeting is already in progress, you can manually add Notetaker using the correct meeting URL.
+
+Conferencing link requires a valid password or a signed in user to join this meeting The meeting requires a passcode or authenticated participant
+
+Notetaker may be unable to join if the meeting link does not include a required passcode or if the meeting requires participants to sign in.
+
+How to resolve:
+
+- Confirm whether the meeting requires a passcode.
+
+- If required, use the meeting URL containing the embedded passcode.
+
+- Ask the host to review authentication requirements and external guest access.
+
+- If permitted by the organization's security policies, ask the host to adjust the meeting access settings.
+
+[image: Example of meeting URL with passcode]
+
+For Zoom meetings, see embedding meeting passcodes in invitation links.
+
+Note: Not all conferencing platforms support the same authentication or passcode settings.
+
+Meeting ended or Notetaker disconnected
+
+Notetaker may leave a meeting before it ends because of silence detection, recording limits, meeting host actions, or conferencing platform issues.
+
+Host ended meeting before Notetaker was able to join The meeting ended before Notetaker could connect
+
+This message appears when the host ends the meeting before Notetaker successfully joins.
+
+How to resolve:
+
+- Contact the host to confirm the meeting's start and end times.
+
+- Verify the calendar event contains the correct schedule.
+
+- Notify the host that Notetaker will be joining future meetings.
+
+Meeting ended due to silence, recorded successfully Notetaker left after detecting an extended period of silence
+
+Notetaker automatically leaves a meeting after detecting approximately 12 continuous minutes of silence.
+
+If the meeting continues beyond its scheduled end time, the silence threshold is reduced to 5 minutes.
+
+How to resolve:
+
+- Check whether participants were speaking during the period when Notetaker stopped recording.
+
+- Verify that your microphone and meeting audio were functioning correctly.
+
+- Open the Otter conversation to review when transcription stopped.
+
+- If the recording stopped unexpectedly, contact Otter Support.
+
+Note: Notetaker sends a meeting chat message approximately one minute before leaving due to silence.
+
+Notetaker left due to max transcription time limit The recording reached the four-hour transcription limit
+
+Notetaker has a four-hour recording and transcription limit for a single conversation. Once the limit is reached, Notetaker stops recording and transcribing.
+
+How to resolve:
+
+- Open the conversation to review the recorded transcript.
+
+- If the meeting continues beyond four hours, manually add Notetaker again.
+
+- Notetaker can start a new recording for the remaining portion of the meeting.
+
+Otter was unable to launch Microsoft Teams Notetaker could not open or connect to the Teams meeting
+
+This error may occur because of a Microsoft Teams service disruption or an invalid meeting URL.
+
+How to resolve:
+
+- Check the Microsoft service status for active disruptions.
+
+- Copy the Microsoft Teams meeting URL.
+
+- Open the URL in an incognito or private browser window.
+
+- Confirm the link launches the correct Teams meeting.
+
+- If the issue continues, contact Otter Support.
+
+Calendar syncing errors
+
+Notetaker cannot automatically join a scheduled meeting if the calendar event does not sync to Otter.
+
+Ensure your calendar meeting event is syncing over to Otter Check missing meetings and manually refresh your calendar
+
+If a meeting is missing from your Otter calendar, Notetaker may not automatically join it.
+
+How to resolve:
+
+- Go to your Otter homepage.
+
+- Review the calendar section for your upcoming meeting.
+
+- If the meeting is missing, click the Resync button at the top of the calendar.
+
+- Wait for your calendar to refresh, then check whether the meeting appears.
+
+- If the meeting is still missing, follow the calendar troubleshooting guide.
+
+[image: Resync calendar events on the Otter homepage]
+
+Note: Update your calendar events at least 30 minutes before the scheduled meeting to allow time for syncing. If the meeting starts in less than 30 minutes, we recommend manually adding Notetaker at the meeting start time.
+
+System errors
+
+Some Notetaker errors are caused by conferencing system or connection issues that cannot be resolved by changing your meeting settings.
+
+If you encounter any of the following error messages, contact Otter Support for assistance.
+
+Otter failed while transcribing meeting An error interrupted meeting transcription
+
+Otter encountered an error while transcribing your meeting. Check whether a partial transcript is available in the conversation.
+
+If the issue continues, contact Otter Support.
+
+Otter was unable to join your meeting Notetaker could not connect to the meeting
+
+Notetaker encountered an issue while attempting to join. Verify that the meeting is active and the conferencing URL is valid. If the error continues, contact Otter Support.
+
+Zoom restarted while joining your meeting The conferencing application restarted during connection
+
+Zoom restarted while Notetaker was attempting to join. Check for an active Zoom service disruption and try manually adding Notetaker again.
+
+If the error continues, contact Otter Support.
+
+Otter failed to stream meeting audio, retrying Notetaker encountered an audio streaming issue
+
+Otter encountered a problem receiving or streaming meeting audio. Review the conversation to see whether transcription resumed.
+
+If the problem persists, contact Otter Support.
+
+Otter is unable to customize your Otter participant Notetaker encountered a participant configuration error
+
+Otter encountered an issue configuring the Notetaker participant in the meeting.
+
+Contact Otter Support for further assistance.
+
+Otter is unable to listen to your meeting audio Notetaker could not access meeting audio
+
+Notetaker encountered an issue accessing the meeting audio. Confirm that meeting audio is functioning correctly.
+
+If the issue continues, contact Otter Support.
+
+Conferencing App restarted while joining your meeting The conferencing application restarted during connection
+
+The conferencing application restarted while Notetaker was joining. Check your meeting platform's service status.
+
+If the issue continues, contact Otter Support.
+
+Otter missed the transcription window of your meeting Notetaker could not begin transcription during the meeting
+
+Otter was unable to begin transcription within the available meeting window.
+
+Verify the meeting's scheduled time and contact Otter Support if the error continues.
+
+Otter left your meeting pre-maturely, we are investigating Notetaker disconnected unexpectedly
+
+Notetaker left the meeting unexpectedly. Review the conversation for any recorded content.
+
+Contact Otter Support and include the meeting date and error message.
+
+Otter.ai was unable to join the meeting Notetaker encountered a meeting connection error
+
+Otter was unable to connect to the conferencing meeting. Verify that the meeting link is valid and the meeting is active.
+
+If the issue persists, contact Otter Support.
+
+Otter is unable to enter your email to join The meeting requires information Notetaker could not provide
+
+Notetaker encountered an issue while attempting to provide the information required to join the meeting.
+
+Contact Otter Support for assistance.
+
+Otter re-enabled audio Notetaker reported an audio state change
+
+This message indicates that Otter re-enabled meeting audio. Review the conversation to confirm transcription continued.
+
+If you notice missing audio or transcript content, contact Otter Support.
+
+Otter is prevented from joining your meeting at the moment Notetaker could not join the meeting
+
+Notetaker was unable to join due to a conferencing or connection restriction.
+
+Verify the meeting link and access settings. If the issue continues, contact Otter Support.
+
+Otter was unable to launch Zoom Notetaker could not open the Zoom meeting
+
+Notetaker encountered an issue launching Zoom. Check the Zoom service status and verify that the meeting URL is valid.
+
+If the error persists, contact Otter Support.
+
+Otter was unable to authenticate Zoom user Zoom authentication could not be completed
+
+Otter encountered an authentication issue with Zoom. Check the meeting's authentication requirements.
+
+If the issue continues, contact Otter Support.
+
+Otter is unable to communicate with Zoom Otter could not communicate with the Zoom service
+
+Otter encountered a communication issue with Zoom. Check the Zoom status page for service disruptions.
+
+If Zoom is operating normally and the issue persists, contact Otter Support.
+
+Otter lost connection to the meeting Notetaker disconnected from the conferencing platform
+
+Notetaker lost its connection to the meeting. Check whether the meeting is still active.
+
+If the meeting is in progress, try manually adding Notetaker again.
+
+Contact Otter Support if the issue continues.
+
+Your Notetaker waited too long for client to ask it to transcribe meeting Notetaker could not start transcription in time
+
+Notetaker was unable to start transcription within the expected time window.
+
+Contact Otter Support for assistance.
+
+Meeting ended for unknown_reasons, transcription was successful The meeting ended, but transcription completed successfully
+
+The meeting ended for an unspecified reason, but Otter reports that transcription was successful.
+
+Open the Otter conversation and review the transcript. If any expected content is missing, contact Otter Support.
+
+Otter encountered an issue with your meeting invitation The meeting invitation could not be processed
+
+Otter encountered an issue processing the meeting invitation. Verify that the calendar event contains a valid conferencing URL.
+
+If the error continues, contact Otter Support.
+
+Conferencing system is reporting that this meeting does not exist The meeting platform could not locate the meeting
+
+The conferencing platform could not find the meeting associated with the provided link.
+
+How to resolve:
+
+- Verify the meeting ID and URL.
+
+- Confirm the meeting has not been canceled or replaced.
+
+- Ask the host to provide an updated meeting link if necessary.
+
+- Update the calendar event with the correct URL.
+
+Conferencing URL link missing The calendar event does not contain a conferencing link
+
+Notetaker could not identify a supported conferencing URL in the meeting invitation.
+
+How to resolve:
+
+- Open the calendar invitation.
+
+- Confirm it includes a valid Zoom, Google Meet, or Microsoft Teams meeting link.
+
+- If the link is missing, add the correct conferencing URL.
+
+- Save the updated calendar event and allow it to sync to Otter.
+
+Prevent Notetaker from missing future meetings
+
+Review these recommendations to help Notetaker join and record future meetings successfully.
+
+Notify the meeting host Let hosts know that Notetaker will be joining their meetings
+
+You can configure Notetaker to notify meeting hosts 24 hours in advance that it will join their meeting. This helps hosts recognize Notetaker and admit it when meeting approval is required.
+
+- Go to Account Settings > Meetings.
+
+- Review your Notetaker meeting settings.
+
+- Configure the available host notification options for your meetings.
+
+[image: Notetaker setting for notifying meeting hosts]
+
+Tip: Learn more about managing your Notetaker settings.
+
+Recommended meeting settings Review meeting access settings that may prevent Notetaker from joining
+
+Meeting settings vary by conferencing platform. Where available and permitted by your organization's policies, consider the following:
+
+- 
+Allow participants to join before the host: Helps Notetaker join when the host has not yet entered the meeting.
+
+- 
+Review waiting room settings: Ensure the host can recognize and admit Notetaker.
+
+- 
+Allow external participants: Ensure the meeting does not require unsupported authentication.
+
+- 
+Review recording permissions: Make sure Notetaker can record the meeting when host approval is required.
+
+- 
+Use a valid conferencing URL: Generate the meeting link directly from the conferencing platform.
+
+Note: Some meeting settings may be controlled by your organization's administrator. Contact the meeting host or IT administrator if you do not have permission to change them.
+
+Manually add Notetaker to a meeting Add Notetaker when it misses a scheduled meeting
+
+If Notetaker did not automatically join a meeting, you can try manually adding it using the meeting URL.
+
+- Copy the meeting URL from the meeting invitation.
+
+- Go to the Otter homepage.
+
+- Find the Paste meeting URL to record field.
+
+- Paste the meeting URL.
+
+- Press Enter/Return or select the microphone icon to add Notetaker.
+
+[image: Paste meeting URL to record field on the Otter homepage]
+
+[image: Example of entering a meeting URL]
+
+Tip: For detailed instructions, see Manually add Notetaker to a meeting.
+
+FAQs
+
+Find answers to frequently asked questions about Otter Notetaker troubleshooting and meeting errors.
+
+How do I stop Notetaker from sending messages in the meeting chat? Turn off live transcript and summary messages
+
+Notetaker can send messages in the video meeting chat to share the live transcript and summary. You can disable these messages without stopping Notetaker from transcribing your meetings.
+
+- Go to Account Settings > Meetings.
+
+- Locate the Notetaker chat messages section.
+
+- Toggle off Send live transcript and summary.
+
+[image: Turn off Notetaker live transcript and summary chat messages]
+
+Notetaker will continue transcribing meetings but will no longer send these live transcript and summary messages in the meeting chat.
+
+Learn more about managing Notetaker meeting chat messages.
+
+Why didn't Notetaker join my meeting? Common reasons Notetaker cannot join automatically
+
+Notetaker may be unable to join a meeting for several reasons, including:
+
+- The meeting host has not started the meeting.
+
+- Notetaker was not admitted from the waiting room.
+
+- The host removed Notetaker from the meeting.
+
+- The meeting URL is incorrect or unsupported.
+
+- The meeting requires participant authentication.
+
+- The calendar event did not sync to Otter.
+
+- The conferencing platform is experiencing an outage.
+
+Check the Notetaker error message to identify the specific issue and follow the corresponding troubleshooting steps.
+
+Why did Notetaker leave my meeting early? Understand silence detection, recording limits, and disconnections
+
+Notetaker may leave a meeting before it ends if:
+
+- It detects approximately 12 continuous minutes of silence.
+
+- The meeting runs beyond its scheduled end time and the silence threshold is reduced to 5 minutes.
+
+- The conversation reaches the four-hour transcription limit.
+
+- The host ends the meeting or removes Notetaker.
+
+- A meeting platform or connection error occurs.
+
+Open the Otter conversation to review the recording and any associated error messages.
+
+Can I add Notetaker again after it leaves a meeting? Rejoin an active meeting using the meeting URL
+
+Yes. If the meeting is still in progress and its access settings allow Notetaker to join, you can try manually adding Notetaker again.
+
+Go to the Otter homepage and paste the meeting link into the Paste meeting URL to record field.
+
+See Manually add Notetaker to a meeting for more information.
+
+Why isn't my scheduled meeting appearing in Otter? Troubleshoot calendar synchronization issues
+
+Your meeting may be missing because the calendar event has not synced to Otter.
+
+Open your Otter homepage and select the calendar's Resync option.
+
+If the event still does not appear, review the calendar troubleshooting guide.
+
+Tip: Update calendar events at least 30 minutes before the meeting when possible.
+
+Does the meeting host need to approve Notetaker? Understand host admission and recording permissions
+
+Depending on the conferencing platform and meeting settings, the host may need to admit Notetaker from a waiting room or approve recording access.
+
+For Zoom meetings, review the Zoom requirements for Notetaker.
+
+You can also configure host notifications in your Notetaker settings to let meeting hosts know in advance that Notetaker will be joining.
+
+Contact Otter Support
+
+If Notetaker continues to experience issues after following the troubleshooting steps above, contact the Otter Support Team for additional assistance.
+
+To help us investigate, include the following information when submitting your request:
+
+- The exact Notetaker error message
+
+- The date and time of the affected meeting
+
+- The conferencing platform (Zoom, Google Meet, or Microsoft Teams)
+
+- A screenshot of the error message, if available
+
+- A brief description of the troubleshooting steps you already tried
+
+ Contact Otter Support

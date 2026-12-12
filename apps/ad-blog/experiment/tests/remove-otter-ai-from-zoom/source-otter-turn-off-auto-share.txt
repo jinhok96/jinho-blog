@@ -1,0 +1,82 @@
+# 가져온 시각: 2026-12-12T17:28:00Z
+# 원본: https://help.otter.ai/hc/en-us/articles/14952683922711-Turn-off-automatic-sharing-for-meeting-notes
+# API: https://help.otter.ai/api/v2/help_center/articles/14952683922711.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-11-04T21:28:59Z · edited_at: 2026-11-04T21:28:59Z
+
+Turn off automatic sharing for meeting notes
+
+You can turn off automatic sharing in Otter to prevent your meeting notes and conversations from being automatically shared with calendar event guests. By setting your default sharing preference to Don't share - keep meeting notes private, you can control who has access to your meeting notes and choose when to share conversations with others.
+
+Note: Turning off automatic sharing does not prevent you from manually sharing conversations after a meeting. You can manage conversation sharing permissions or stop sharing a conversation at any time.
+
+Turn off automatic sharing for meeting notes
+
+To prevent meeting notes from being automatically shared with calendar event guests, update your default sharing preference in Otter. This setting applies to calendar event recordings created manually or through Otter Notetaker, unless you have customized the sharing settings for an individual event.
+
+- On the Otter Home page, navigate to the Meetings tab panel and click AI Notetaker settings.
+
+- 
+
+Under Share meeting notes with, select Don't share - keep meeting notes private.
+
+[image: Otter AI Notetaker settings showing Don't share - keep meeting notes private selected]
+
+- Your default automatic sharing preference is now set to Don't share - keep meeting notes private. Calendar event conversations will no longer be automatically shared with meeting guests unless an individual event has a customized sharing setting.
+
+Note: Changing your default sharing preference does not override calendar events for which you previously customized automatic sharing. Review these events individually to ensure their sharing settings match your preferences. See Review individual calendar meetings for instructions.
+
+This setting applies to calendar events recorded manually or through Otter Notetaker.
+
+Manage automatic sharing in Account Settings
+
+You can also update your default automatic sharing preference directly from Account Settings → Meetings. Under Default audience for shared notes, select Don't share - keep meeting notes private.
+
+[image: Otter Account Settings Meetings page showing default audience for shared notes]
+
+Tip: Want to keep automatic sharing enabled, but limit sharing to meeting guests with the same email domain? Select Same domain guests instead. Learn more about automatically sharing meeting notes with internal guests.
+
+Review individual calendar meetings
+
+Updating your default automatic sharing preference affects calendar events that do not have individually customized sharing settings. If you previously changed the automatic sharing preference for a specific calendar event, that event will retain its existing setting until you update it manually.
+
+Review your upcoming calendar events to ensure meeting notes are not automatically shared with guests.
+
+- Go to the Otter Home page and open the Meetings tab panel.
+
+- Select the calendar event you want to review to open its meeting settings.
+
+- 
+
+Locate the event's automatic sharing preference and select Don't share - keep meeting notes private to prevent the conversation from being automatically shared with meeting guests.
+
+[image: Individual calendar event settings in Otter showing automatic sharing preferences]
+
+- Repeat these steps for any other calendar events with previously customized sharing settings.
+
+FAQs
+
+Does turning off automatic sharing affect existing calendar events?
+
+Turning off automatic sharing updates the default preference for calendar events that do not have individually customized sharing settings.
+
+Events with previously customized sharing settings will retain those preferences. You must update those events individually if you want to disable automatic sharing.
+
+See Review individual calendar meetings for instructions.
+
+Can I still manually share conversations after turning off automatic sharing?
+
+Yes. Turning off automatic sharing only changes how conversations are shared automatically with calendar event guests. You can still manually share conversations with other users or channels after a meeting.
+
+Learn more about sharing conversations in Otter.
+
+Does turning off automatic sharing affect meetings recorded by Otter Notetaker?
+
+Yes. Your default automatic sharing preference applies to calendar event conversations recorded manually or through Otter Notetaker.
+
+If an individual calendar event has a customized sharing preference, that setting takes precedence over your account-level default.
+
+Does turning off automatic sharing remove access to conversations I've already shared?
+
+No. Changing your default automatic sharing preference does not revoke access to conversations that have already been shared.
+
+To remove someone's access to an existing conversation, you must update that conversation's sharing permissions. Learn how to stop sharing a conversation.

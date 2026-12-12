@@ -1,0 +1,54 @@
+# 가져온 시각: 2026-12-12T17:28:16Z
+# 원본: https://help.otter.ai/hc/en-us/articles/360048787653-Record-a-Zoom-meeting
+# API: https://help.otter.ai/api/v2/help_center/articles/360048787653.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-11-23T15:59:52Z · edited_at: 2026-02-06T01:07:03Z
+
+Record a Zoom meeting
+
+Switching between apps makes it harder to stay focused. Notes, action items, and recordings end up scattered across tools, causing unnecessary context switching. Otter brings everything together in one place with multiple ways to record Zoom meetings, so you can stay focused and keep moving forward.
+
+Otter Notetaker (recommended)
+
+Plan: Notetaker is available for all Otter plans and Zoom plans 🎉
+
+Otter Notetaker automatically joins your meeting as a participant to record and transcribe in real time, capture slides, provide powerful AI-generated summaries, and enable participants to use Otter AI Chat to gain deeper insight during the meeting.
+
+Notetaker can join meetings you host, and those you're invited to via calendar events synced to Otter. You can also manually add Notetaker to ad-hoc meetings. Review the following articles to get started with setting up Notetaker. 
+
+- Set up Notetaker to join your Zoom meetings
+
+- Connect your Calendar and Contacts to Otter
+
+- Manage Notetaker Conversation Share Settings
+
+- Manage your Notetaker settings
+
+Tip: You only need to connect your account once to Zoom for all Notetakers to join seamlessly for each meeting. 
+
+Other ways to record a Zoom meeting
+
+Otter Desktop App (Mac & Windows)
+
+The Otter Desktop app (Mac and Windows) lets you record Zoom meetings directly, without relying on a Notetaker bot. It captures meeting audio locally, supports using headphones during the meeting, and provides easy controls to pause or stop recording. With built-in meeting reminders and full access to your transcripts, the desktop app provides a flexible way to record Zoom meetings.
+
+- Install the Otter Desktop App
+
+Otter Live Notes
+
+Plan: Otter Live Notes is available only with the Otter Business plan and requires a Zoom Pro, Business, or Enterprise plan.
+
+Record all meetings that you are the host of, scheduled or ad-hoc. Through Zoom’s live streaming function, Otter Live Notes will record and transcribe the meeting in real time. Meeting participants can view the transcript through the automatically generated link during the meeting. 
+
+- Set up Otter Live Notes
+
+Note: Otter Live Notes only works with Zoom meetings that you are the host of and does not support meetings that you're a participant of. We recommend using Otter Notetaker to record meetings you host and attend. 
+
+Otter Zoom Cloud Sync Recordings
+
+Plan: Cloud Sync recordings are available only with the Otter Business plan and require a Zoom Pro, Business, or Enterprise plan.
+
+If you're simply looking to transcribe your Zoom cloud recordings to Otter, we offer a simple way to sync them to your Otter account. Once your Zoom meeting has ended and the cloud recording has finished processing, Otter automatically transcribes the audio, and the transcript is saved to your Otter account under My Conversations.
+
+- Set up Otter Zoom Sync
+
+Note: Syncing Zoom cloud recordings only works with Zoom meetings that allow for recording. If the meeting host does not allow cloud recording, this feature will not work. If you want real-time transcription, we recommend using Otter Notetaker.

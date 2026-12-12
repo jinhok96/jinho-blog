@@ -1,0 +1,92 @@
+# 가져온 시각: 2026-12-12T17:30:21.855Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059819
+Providing consent to be recorded
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059819
+
+Providing consent to be recorded
+Home
+Zoom Meetings Support
+Settings and Configuration
+Participant settings and configuration
+Recordings
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Providing consent to be recorded
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Italiano
+日本語
+한국어
+Português (Brasil)
+Русский
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-11-09
+Copy Permalink
+In this article
+Requirements
+How to provide consent to be recorded
+How to troubleshoot issue with providing consent to custom disclaimer
+
+When joining a meeting that is already being recorded or the host begins recording, participants are asked to provide consent. Depending on the account, admins can adjust this consent notification to only affect external participants, or apply to all meeting participants, internal or external alike. You can also customize this notification according to your liking. Participants already in the meeting with active audio and video when the host starts recording will be prompted for consent without changes to their settings.
+
+Requirements for providing recording consent
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+Zoom mobile app for Android or iOS: Global minimum version or higher
+
+Note: Version 5.17.1 introduced simplified consent notifications, moving the prompt to the top of the meeting window and reducing its size to maintain focus on the meeting. Custom disclaimers will still appear in the middle of the window, not at the top banner.
+
+How to provide consent to be recorded
+
+For most devices, when you join a recorded meeting and are prompted for consent, you can either:
+
+Click OK to grant consent.
+Click Cancel or Leave, then Leave Meeting to opt out and exit the meeting.
+Zoom Rooms for Touch
+H.323/SIP
+
+When you join a recorded meeting and are prompted for consent, you can either:
+
+Tap Continue to provide consent.
+Tap No, Leave Meeting to opt out and exit the meeting.
+
+When you join a recorded meeting and are prompted for consent, you can either:
+
+Tap # to provide consent.
+Tap * to opt out and exit the session.
+How to troubleshoot issue with providing consent to custom disclaimer
+
+For meetings with customized disclaimers, if you have no option to leave or opt out of joining a recorded meeting, review the following setting:
+
+Additional Body Text: Ensure that the custom disclaimer is added to this section.
+Was this article helpful?
+Yes
+No
+Joining a Zoom meeting
+
+There are multiple ways to join a Zoom meeting. You can join a meeting through an email or calendar invite,...
+
+Changing your virtual background image
+
+When enabled, the virtual background feature allows you to display an image or short video as your background...
+
+Using the Zoom for Google Workspace add-on
+
+With the Zoom for Google Workspace add-on, you can seamlessly schedule, join, and manage meetings directly...
+
+Scheduling meetings
+
+Zoom offers multiple methods to schedule a meeting. A host has control over the options for their scheduled...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

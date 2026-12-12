@@ -1,0 +1,151 @@
+# 가져온 시각: 2026-12-12T17:29:14.878Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063640
+Enabling or disabling computer recording
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063640
+
+Enabling or disabling computer recording
+Home
+Zoom Meetings Support
+Getting started and setting up
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Enabling or disabling computer recording
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-10-15
+Copy Permalink
+In this article
+Requirements
+How to enable computer recording
+Account
+Group
+User
+
+Account owners and admins can enable or disable computer recording capabilities in the Zoom web portal. This feature allows hosts and participants to record meetings directly on their devices. Recordings can include video, shared content, audio files, chat messages, and closed captions. This feature is available to both free and paid subscribers.
+
+Requirements for enabling or disabling computer recordings
+Basic (free) account or above
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+Account owner or admin privileges to modify settings at the account or group levels
+
+Note: Computer recording is not supported on iOS, iPad, or Android devices. See cloud recording for paid accounts if you are using a mobile device.
+
+How to enable or disable Record to computer files
+Account
+
+To enable or disable computer recording for all users in the account:
+
+Sign in to the Zoom web portal as an admin with the ability to edit account settings.
+In the navigation menu, click Account Management then Account Settings.
+Click the Recording & Transcript tab.
+Under General, click the Record to computer files toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) Select the check boxes to enable or disable additional features, then click Save:
+Who can request host permission to record?
+Internal meeting participants: Allow internal users to start computer recording automatically.
+
+(Optional) Auto approve their permission requests: Automatically approve users' requests to start computer recording.
+External meeting participants: Allow external users to start computer recording automatically.
+(Optional) Auto approve their permissions requests: Automatically approve the user's request to start computer recording.
+Meeting participants with specified domains: Allow users with specified domains to start computer recording automatically.
+Note: Enter or provide the domain(s) you want to have permission to start computer recording automatically from the box provided. Use commas to separate multiple domains.
+
+(Optional) Auto approve their permission requests: Automatically approve users' requests to start computer recording.
+Other settings
+Save chat messages from the meeting/webinar: Allow hosts to save in-meeting chat messages in the computer recording files.
+Save closed caption as a VTT file: Allow hosts to save closed caption files in computer recordings.
+
+(Optional) If you want to prevent all users in your account from changing this setting, click the lock  icon, and then click Lock to confirm the setting.
+Group
+
+To enable or disable computer recording for a group of users:
+
+Sign in to the Zoom web portal as an admin with the privilege to edit user groups.
+In the navigation menu, click User Management then Groups.
+Click the applicable group name from the list.
+Click the Recording & Transcript tab.
+Under General, click the Record to computer files toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at the account level and needs to be changed at that level.
+(Optional) Select the check boxes to enable or disable additional features, then click Save:
+Who can request host permission to record?
+Internal meeting participants: Allow internal users to start computer recording automatically.
+
+(Optional) Auto approve their permission requests: Automatically approve users' requests to start computer recording.
+External meeting participants: Allow external users to start computer recording automatically.
+(Optional) Auto approve their permissions requests: Automatically approve the user's request to start computer recording.
+Meeting participants with specified domains: Allow users with specified domains to start computer recording automatically.
+Note: Enter or provide the domain(s) you want to have permission to start computer recording automatically from the box provided. Use commas to separate multiple domains.
+
+(Optional) Auto approve their permission requests: Automatically approve users' requests to start computer recording.
+Other settings
+Save chat messages from the meeting/webinar: Allow hosts to save in-meeting chat messages in the computer recording files.
+Save closed caption as a VTT file: Allow hosts to save closed caption files in computer recordings.
+(Optional) To prevent all users in the group from changing this setting, click the lock  icon, and then click Lock to confirm the setting.
+User
+
+To enable or disable computer recording for your own use:
+
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+Click the Recording tab.
+Under General, click the Record to computer files toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level, and you will need to contact your Zoom admin.
+(Optional) Select the check boxes to enable or disable additional features, then click Save:
+Who can request host permission to record?
+Internal meeting participants: Allow internal users to start computer recording automatically.
+
+(Optional) Auto approve their permission requests: Automatically approve users' requests to start computer recording.
+External meeting participants: Allow external users to start computer recording automatically.
+(Optional) Auto approve their permissions requests: Automatically approve the user's request to start computer recording.
+Meeting participants with specified domains: Allow users with specified domains to start computer recording automatically.
+Note: Enter or provide the domain(s) you want to have permission to start computer recording automatically from the box provided. Use commas to separate multiple domains.
+
+(Optional) Auto approve their permission requests: Automatically approve users' requests to start computer recording.
+Other settings
+Save chat messages from the meeting/webinar: Allow hosts to save in-meeting chat messages in the computer recording files.
+Save closed caption as a VTT file: Allow hosts to save closed caption files in computer recordings.
+Was this article helpful?
+Yes
+No
+Joining a Zoom meeting
+
+There are multiple ways to join a Zoom meeting. You can join a meeting through an email or calendar invite,...
+
+Changing your virtual background image
+
+When enabled, the virtual background feature allows you to display an image or short video as your background...
+
+Using the Zoom for Google Workspace add-on
+
+With the Zoom for Google Workspace add-on, you can seamlessly schedule, join, and manage meetings directly...
+
+Scheduling meetings
+
+Zoom offers multiple methods to schedule a meeting. A host has control over the options for their scheduled...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

@@ -1,0 +1,173 @@
+# 가져온 시각: 2026-12-12T17:28:08Z
+# 원본: https://help.otter.ai/hc/en-us/articles/13675989227543-Manage-your-Otter-Notetaker-settings
+# API: https://help.otter.ai/api/v2/help_center/articles/13675989227543.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-11-28T14:40:54Z · edited_at: 2026-11-03T21:09:19Z
+
+Manage your Otter Notetaker settings
+
+Customize your Otter Notetaker settings for your meeting needs. You can manage your Notetaker settings to control attendance, notifications, sharing, screen captures, and more.
+
+Meeting Settings
+
+Otter provides multiple access points to manage your meeting and Notetaker settings.
+
+- Access all Notetaker settings on the Account Settings →  Meetings page. 
+
+- Quick access to share settings on the homepage Meetings tab.
+
+You have control over the following settings: 
+
+- Auto-share settings
+
+- Auto-join settings
+
+Auto-share settings
+
+These settings only apply to conversations recorded through a calendar event, including Otter Notetaker automatically set to auto-join an event, or by clicking record, and manually selecting the calendar event.
+
+[image: Record a calendar event.png]
+
+Manage the default conversation share settings for your calendar event recordings.
+
+[image: default audience for shared notes.png]
+
+All event guests
+
+- Automatically share the conversation with all guest participants on the calendar event invite.
+
+Same domain guests
+
+This setting will only be available for Workspace domains that are not generic (e.g., Gmail.com, Yahoo.com, Outlook.com, iCloud.com, etc.)
+
+- Automatically share the conversation with all guest participants on the calendar event invite who share your Workspace domain.
+
+- e.g., Workspace domain is otter.ai. The conversation will be shared with all guest participants on the calendar event invite with an email ending in @otter.ai, regardless of whether they have an Otter account or not.
+
+Note: Your Workspace may have more than one domain. Admin emails will determine the domains in your Workspace. e.g., Admin 1 has an email ending @otter.ai, while Admin 2 has an email ending @beaverly.ai. Conversations will be shared with the calendar event guest participants, ending in either email domain.
+
+Workspace members
+
+- Automatically share the conversation with all guest participants on the calendar event invite who are members of your Workspace.
+
+- Review the members in your Workspace in Workspace > Manage Workspace > Members.
+
+Don’t Share
+
+- Keep meeting notes private.
+
+- Conversations recorded through the calendar event will not be shared with anyone. You will need to share your conversations manually or set the automatic sharing for each calendar event.
+
+Default permission level
+
+Control the permission level for shared calendar event conversations.
+
+[image: default permission level.png]
+
+Viewer:
+
+- Can only view and playback the conversation
+
+- Cannot edit, add, or view Takeaways
+
+- Export option is only available if toggled on by the conversation owner
+
+Collaborator:
+
+- Users can edit, view, playback, and export the conversation
+
+- Users can edit, add, and view Takeaways
+
+- Users can also share the conversation if toggled on by the conversation owner
+
+Tip: Learn more about sharing a conversation.
+
+ Allow Collaborators to share 
+
+[image: allow collaborators to share.png]
+
+Manage the default setting for allowing Collaborators to share a conversation. Toggling this setting On will allow Collaborators to share the conversation with other users.
+
+Collaborator Share Example:
+
+- Gordan recorded a calendar event
+
+- Gordan shares it with Juniper with Collaborator permission
+
+- Gordan shares it with Lyla with Viewer permission
+
+- Juniper is allowed to share the conversation with other users
+
+- Lyla is only allowed to view and playback the conversation, but not share the conversation with other users
+
+Manage individual calendar event share settings
+
+You can manage individual settings for each calendar event. On the Otter Homepage, manage your events through the Meeting or Calendar tab.
+
+[image: manage individual event calendar settings.png]
+
+Otter mobile app
+
+Access your auto-share conversation settings on the mobile app by tapping on Account > Account Settings > Meeting settings. Setting choices will reflect across the mobile app and web browser.
+
+Note: The ‘Workspace members’ option is only available on the iOS mobile app and web browser at this time. It is not yet available on the Android mobile app, but will be coming in future updates. To select this setting, manage through the iOS mobile app or sign in to Otter on a Web browser.
+
+[image: mobile settings.png]
+
+Auto-join settings
+
+This setting controls the default behavior of when your Notetaker will automatically join and record a calendar event with a valid Zoom, Google Meet, or Microsoft Team meeting URL.
+
+[image: default auto-join.jpg]
+
+You have up to 5 settings you can manage, depending on your account. 
+
+Note: The external and internal meeting settings only apply to users in a Workspace with a business domain. 
+
+- 
+Meetings with a video link: Notetaker will automatically join all calendar events with a valid Zoom, Google Meet, or Microsoft Teams meeting URL. 
+
+- 
+Meetings where I am the host: Notetaker will only join calendar events where you are the event organizer.
+
+- 
+External meetings outside your domain: Notetaker will only join calendar events where at least 1 calendar guest is outside of your Workspace domain.
+
+- 
+Internal meetings within your domain: Notetaker will only join calendar events where all calendar guests are within your Workspace domain.
+
+- 
+Meetings I manually select: Notetaker will only join calendar events that you have manually toggled auto-join ON.
+
+[image: available settings.png]
+
+Note: Learn more about sharing permissions or how to stop sharing a conversation.
+
+Chat message settings
+
+Manage how your Notetaker interacts during the meeting. Notetaker can send a link to the live transcript and summary for easy access.
+
+Tip: Learn about all the ways you can use Otter Chat to generate content. 
+
+Send live transcript and summary
+
+During your meeting, Notetaker can send message notifications via chat. Toggling this setting On will prompt Otter at the beginning of the meeting to send a chat message that includes a URL to the live transcript, and reminders to add agenda items or notes. Participants of the meeting can view the live transcript through the conversation link.
+
+Note: For both auto-joined and manually added Notetaker meetings, the chat message will be sent a few minutes after Notetaker successfully joins (e.g., Notetaker successfully joins the meeting at 4:36 PM; the message will be sent a few minutes after).
+
+Right before the meeting ends, Notetaker will send another message with a summary and action items.
+
+Send pre-recording emails
+
+Notify calendar event guests that your Notetaker will be joining and recording the meeting. 
+
+Note: If you are in an Enterprise Workspace, this setting will be controlled by your admin.
+
+If toggled On, Notetaker will send an email to all calendar guests 5-10 minutes before the scheduled calendar event, notifying participants that your Notetaker will be joining and recording the meeting.
+
+Below is a preview of the email a calendar guest will receive:
+
+Tip: Manage which meetings Notetaker joins on your home page calendar.  
+
+Auto-capture meeting screens
+
+Notetaker can automatically capture your meeting slides through our Automated Slide Capture feature. Have the option to review both the transcript and meeting slides.

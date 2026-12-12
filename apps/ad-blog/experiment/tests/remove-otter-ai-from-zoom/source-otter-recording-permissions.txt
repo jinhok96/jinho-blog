@@ -1,0 +1,156 @@
+# 가져온 시각: 2026-12-12T17:28:05Z
+# 원본: https://help.otter.ai/hc/en-us/articles/39339238308503-Recording-Permissions-with-Otter
+# API: https://help.otter.ai/api/v2/help_center/articles/39339238308503.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-12-09T22:58:22Z · edited_at: 2026-08-24T22:03:45Z
+
+Recording Permissions with Otter
+
+AI meeting assistants like Otter Notetaker make it easier than ever to capture, summarize, and act on what happens in meetings — but with that capability comes real responsibility. Recording laws vary significantly by location: some jurisdictions require only that the person making the recording is aware of it (single-party), while others require that every participant in the meeting is notified and provides permission (all-party). States like California, Illinois, and Florida, along with many international jurisdictions, fall into the all-party recording requirements category.
+
+Even in single-party environments, proactively notifying participants that a meeting is being recorded builds trust, reduces friction, and reflects well on your organization. For teams operating across multiple geographies, it’s often simplest to apply all-party practices universally rather than managing exceptions by region.
+
+This guide explains how Otter provides recording notices at each stage of a meeting, what controls are available to enterprise admins to strengthen compliance practices, and best practices to help your team remain compliant.
+
+How Otter Notifies Meeting Participants
+
+Otter provides a recording notice both before and during meetings. Understanding each layer helps you determine what's sufficient for your jurisdiction and where you may want to add additional safeguards.
+
+Before the Meeting How participants are notified in advance, including calendar invites and pre-meeting communications
+
+Pre-recording email notifications
+
+When enabled, Otter sends an email to all guests of any calendar event that Notetaker is scheduled to join before the meeting. This email notifies recipients that the meeting will be recorded, giving them the opportunity to raise concerns before the session begins.
+
+Workspace admins can set this as the default for all members via Manage Workspace → Settings. Toggle on Send pre-recording emails.
+
+At the account level, each member can ensure that Send pre-recording emails is enabled via Account Settings > Meetings.
+
+Note: Pre-recording emails is one of the strongest signals of intent available to you before a meeting starts. For teams operating under all-party recording permission requirements, this setting is strongly recommended.
+
+For Microsoft Teams: Explicit pre-meeting recording permissions via Otter for Outlook
+
+For Teams users, Otter offers an additional — and more robust — pre-meeting recording permissions request mechanism through the Otter for Outlook extension. When configured, an Otter meeting link is embedded directly into Outlook calendar invites. Before any participant can enter the Teams meeting, they are routed to a recording permissions page where they must actively acknowledge and agree to being recorded.
+
+This is affirmative, individual permission — not just notification. Each participant sees the meeting name, the recording workspace domain (e.g., acme.com), and a customizable disclaimer before clicking Join. Setup instructions are in the Microsoft Teams section below.
+
+Note: The Otter for Outlook extension requires the Microsoft Enterprise license. Contact your Otter account manager to enable this feature for your workspace.
+
+During the Meeting What participants see and hear when Otter joins and recording begins
+
+Once a meeting begins, Otter Notetaker provides notice through two visible, participant-facing signals:
+
+1. Notetaker appears as a named participant
+
+Otter Notetaker joins as a named participant — visible to everyone in the meeting participant list. Its presence makes it unambiguous that AI-assisted recording is active.
+
+2. In-meeting chat announcement
+
+When Notetaker joins, it posts a message in the meeting chat with a link to the live transcript. This message is visible to all attendees and serves as an active, in-session notice that the meeting is being recorded and transcribed. Members can manage the chat announcement setting in Account Settings > Meetings.
+
+Admin recommendation: The in-meeting chat announcement is the primary mechanism by which Notetaker notifies all participants during a session. It should remain enabled for all members. Workspace admins should not lock this setting off organization-wide.
+
+If a Participant Does Not Provide Recording Permissions What happens if a participant declines or objects to being recorded
+
+If a meeting participant objects to being recorded after Notetaker has joined, the meeting host can remove Notetaker from the session at any time. In Zoom and Microsoft Teams, this is done by removing Notetaker as a participant — the same way you would remove any other attendee. The meeting continues unrecorded by Otter. Learn more about removing Otter Notetaker during a meeting.
+
+For recurring meetings where a participant has standing objections, consider excluding those meetings from Notetaker auto-join or manually controlling when Notetaker is sent. Learn more about managing recurring meetings.
+
+Admin Configuration for Recording Compliance
+
+Otter provides admins with controls to help standardize recording practices across teams. These settings allow you to configure how and when recording notices are delivered, supporting consistent compliance across your organization.
+
+Manage Auto-Join Settings Control when and how Otter Notetaker automatically joins meetings
+
+Auto-join controls which meetings Otter Notetaker automatically attends for members in your Workspace. Admins can set a default and optionally lock it so members cannot override it.
+
+- 
+
+Navigate to Manage Workspace → Settings and click Edit next to Auto-join setting for workspace members.
+
+- Select the appropriate default. Options include:
+
+- Meetings with a video conference link (default)
+
+- Meetings where the member is the host
+
+- External meetings (includes guests outside your org)
+
+- Internal meetings only
+
+- Meetings the member manually selects
+
+- 
+
+Toggle Lock default auto-join setting if you want to prevent members from changing this individually. Click Confirm.
+
+For organizations with stricter policies, consider defaulting to Meetings the member manually selects, giving hosts full control over when Notetaker is present.
+
+Manage Notetaker Access Per Member Set permissions for who can use Otter Notetaker across your organization
+
+Admins can disable Notetaker entirely for individual members where appropriate.
+
+- Navigate to Manage Workspace → Members.
+
+- 
+
+In the Notetaker column, toggle access on or off per member. When toggled off, the member cannot use auto-join or manually send Notetaker to meetings.
+
+Platform-Specific Setup
+
+Recording notice behavior depends on how Otter integrates with each meeting platform (such as Zoom, Google Meet, or Microsoft Teams). Reviewing platform-specific setup ensures recording notices are configured correctly and function as expected across different meeting environments.
+
+[image: zoom.png] Zoom How recording notices and Otter Notetaker behavior work in Zoom meetings
+
+Zoom requires a specific configuration to allow Otter Notetaker to join and record meetings hosted by your users. Learn more about setting up Notetaker to join your Zoom meetings.
+
+- Sign in to your Zoom account. Go to Settings → Recording tab.
+
+- Toggle ON Record to computer files.
+
+- Under "Who can request host permission to record?", check External meeting participants.
+
+- Check Auto approve their permission request.
+
+- 
+
+Click Save.
+
+Review: "Auto approve their permission request" means Notetaker does not require manual host approval each time it joins. Verify with your legal team that this is appropriate for your jurisdiction before enabling.
+
+Once configured, members can connect Zoom to Otter via Account Settings → Integrations. Click Add next to Zoom.
+
+[image: google meet.png] Google Meet How recording notices and Otter Notetaker behavior work in Google Meet
+
+No additional Google-side recording configuration is required for Notetaker to join. Notetaker appears as a named participant and sends a chat message upon joining, providing in-session notice to all attendees.
+
+IT Note: Verify that your Google Workspace admin policy does not restrict external bots or apps from joining Meet sessions. Check Google Admin Console → Apps → Google Workspace → Meet if Notetaker fails to join.
+
+[image: microsoft teams.png] Microsoft Teams Explicit Recording Permissions via Otter for Outlook
+
+Note: The Otter for Outlook extension requires the Microsoft Enterprise license. Contact your Otter account manager to enable this feature for your workspace.
+
+The Otter for Outlook extension adds a pre-meeting recording permissions page to your Teams meeting workflow. Every participant must click through and accept recording before they can enter the meeting — providing a clear, affirmative recording permission that goes beyond implicit notice.
+
+Setup: Follow the 2 steps in our Microsoft Teams Recording Permissions article to set up this Outlook extension.
+
+Once you have set up the extension for your workspace and members have connected their calendars, they can begin to add Otter meeting links to their calendar events. When participants click the link in their calendar invite, they see the meeting name, your organization's domain, and a recording disclaimer. They must click Join to accept recording permissions before entering the Teams meeting.
+
+Otter for Outlook extension manages the recording permissions page link in your calendar invite. Notetaker auto-join and auto-share settings are configured separately in Manage Workspace → Settings for the workspace or individually in Account Settings → Meetings.
+
+Customization: The recording disclaimer shown on the permissions page can be customized to reference your organization's specific policies. Contact your Otter account manager to configure this.
+
+Best Practices for All-Party Recording Permissions Environments
+
+Layer your permission signals. Relying on a single notification method is riskier than combining several. The strongest approach is: pre-recording email + Notetaker join announcement + (for Teams) the Otter for Outlook recording permissions page.
+
+Include a recording notice in calendar invite descriptions. Even without the Otter for Outlook extension, a brief note in the meeting description — e.g., "This meeting will be recorded and transcribed using Otter.ai" — provides advance notice and sets expectations.
+
+Admit Notetaker after all participants have joined. If using manual Notetaker join rather than auto-join, waiting until all attendees are present ensures everyone sees Notetaker appear as a participant and has the opportunity to object before recording begins.
+
+Enable pre-recording emails for recurring external meetings. If your team regularly meets with clients, partners, or candidates, pre-recording emails are a straightforward way to ensure external participants receive consistent advance notice — especially in all-party authorization jurisdictions.
+
+Consult legal counsel before deployment. Recording permission requirements vary by country, state, and context. The configuration options described here provide meaningful safeguards, but your legal team should confirm what’s required for your specific use cases and geographies.
+
+Need more help?
+
+If you encounter issues during setup, contact our Otter Support Team. For Enterprise features not visible in your Workspace, contact your Otter account manager.

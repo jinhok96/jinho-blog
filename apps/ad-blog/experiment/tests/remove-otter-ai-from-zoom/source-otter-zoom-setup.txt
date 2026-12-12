@@ -1,0 +1,281 @@
+# 가져온 시각: 2026-12-12T17:28:15Z
+# 원본: https://help.otter.ai/hc/en-us/articles/19504911385495-Set-up-Otter-Notetaker-to-join-your-Zoom-meeting
+# API: https://help.otter.ai/api/v2/help_center/articles/19504911385495.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-12-10T18:54:21Z · edited_at: 2026-12-10T18:54:21Z
+
+Set up Otter Notetaker to join your Zoom meeting
+
+You can set up Otter Notetaker to join and record Zoom meetings hosted by members of your organization by approving Otter in the Zoom App Marketplace, configuring Zoom recording permissions, and connecting individual Zoom accounts to Otter. Once configured, Otter Notetaker and other participants' Notetakers can join and record supported meetings without requiring manual approval of every recording request.
+
+This setup involves three steps: a Zoom account admin approves and authorizes Otter, the admin configures the organization's recording permissions, and individual members connect their Zoom accounts through Otter's Integrations settings.
+
+Note: These instructions cover the standard Zoom setup for organizations. If you're having trouble with Otter Notetaker joining a meeting hosted by someone else, see Otter Notetaker is not joining my Zoom meeting.
+
+Before you begin
+
+Before setting up Otter Notetaker for Zoom, make sure your organization meets the following requirements:
+
+- 
+Zoom account admin access: A Zoom account admin must be able to approve applications in the Zoom App Marketplace and manage account-level recording settings.
+
+- 
+Otter account: Individual members must have an Otter account to connect their Zoom accounts through Integrations.
+
+- 
+Zoom recording permissions: The standard setup requires Record to computer files and recording permissions for external meeting participants to be enabled.
+
+Tip: If your organization does not allow Record to computer files, an alternative admin-managed setup may be available. See Set up Notetaker without enabling local recording below.
+
+Set up Notetaker to join Zoom meetings
+
+Complete the following three steps to set up Otter Notetaker for Zoom. A Zoom account admin must first approve Otter in the Zoom App Marketplace and configure the required recording permissions. Once the admin setup is complete, individual members can connect their Zoom accounts to Otter.
+
+Note: Zoom may update the names, locations, and availability of its settings. Refer to Zoom's documentation for the latest instructions.
+
+🔗 Step 1: Add and authorize Otter in Zoom App Marketplace (admins) Approve Otter for your organization and authorize the required permissions
+
+A Zoom account admin must add and authorize Otter through the Zoom App Marketplace. This allows the admin to approve Otter for users in the organization and grant the permissions needed for the Zoom integration.
+
+- 
+
+Sign in to the Otter.ai - Meeting Summary, AI Chat listing in the Zoom App Marketplace using your Zoom account admin credentials. Click Add for others to begin approving Otter for your organization.
+
+[image: Zoom App Marketplace listing for Otter showing the Add for others option]
+
+Note: The Zoom App Marketplace interface and available options may vary depending on your organization's Zoom settings and permissions. Refer to Zoom's documentation for the latest instructions on adding and approving applications.
+
+- 
+
+In the App approval and authorization window, configure the following settings:
+
+- 
+All users on your account (recommended): Select this option to approve Otter for all users in your Zoom account.
+
+- 
+I'd like to authorize this app on behalf of some or all of these approved users: Check this option to allow the admin to authorize Otter on behalf of approved users.
+
+Click Confirm to continue.
+
+[image: Zoom App approval and authorization window showing approval for all users and admin authorization]
+
+- 
+
+On the Zoom authorization page, select All users to authorize Otter for everyone in your Zoom account.
+
+Review the requested permissions under Manage app permissions.
+
+- Under Optional Permissions → Control where this app starts, leave the following options unchecked:
+
+- Meetings users own
+
+- Meetings users attend
+
+- Internally hosted meetings
+
+- Externally hosted meetings
+
+- 
+
+Click Allow to authorize the integration.
+
+[image: Zoom authorization page showing Otter app permissions and the Allow button]
+
+Once authorized, Otter is approved for the selected users in your Zoom account. Next, configure the organization's Zoom recording permissions before members connect their accounts to Otter.
+
+⚙️ Step 2: Configure Zoom recording settings (admins) Enable account-level recording permissions for Otter Notetaker
+
+A Zoom account admin must configure the organization's recording settings to allow Otter Notetaker to join and record Zoom meetings hosted by users in the account.
+
+- Sign in to the Zoom Admin Center using your Zoom account admin credentials.
+
+- In the left navigation menu, go to Settings → Recording & Transcript.
+
+- 
+
+Under General, configure the following recording settings:
+
+- 
+Record to computer files: Toggle ON to allow recording to computer files.
+
+- 
+External meeting participants: Under Who can request host permission to record?, enable this option to allow Otter Notetaker to request recording permission.
+
+- 
+Auto approve their permission requests: Enable this option under External meeting participants to automatically approve Notetaker's recording requests without requiring manual approval from the meeting host.
+
+[image: Zoom Admin Center Recording and Transcript settings showing local recording and external participant permissions]
+
+- Verify that all three settings are enabled to complete the configuration.
+
+Tip: The Auto approve their permission requests setting is optional. If disabled, meeting hosts must manually approve Notetaker's recording requests when they join. Enabling this setting allows Notetaker to record without requiring manual approval.
+
+Important: The Record to computer files setting must be enabled for Otter Notetaker to join and record meetings using this standard Zoom setup. If your organization cannot enable local recording, see the alternative Zoom recording setup for admins.
+
+👤 Step 3: Connect your Zoom account to Otter (members) Connect your individual Zoom account to enable Otter Notetaker
+
+After your Zoom account admin has approved Otter and configured the required recording permissions, each member must connect their individual Zoom account to Otter through Integrations.
+
+- 
+
+Sign in to Otter and go to Integrations → Discovery. Click Connect next to Zoom.
+
+[image: Otter Integrations Discovery page showing the Zoom Connect button]
+
+- Sign in to Zoom using the Zoom account you use to host meetings and complete any requested authorization.
+
+- 
+
+Once authorization is complete, your Zoom account is connected to Otter.
+
+[image: Otter Zoom integration showing a successfully connected Zoom account]
+
+Once connected, Otter Notetaker and other participants' Notetakers can automatically join and record supported Zoom meetings you host, subject to your organization's recording permissions.
+
+Note: You can leave More Zoom integrations turned off if you only need Otter Notetaker. This setting is used for additional features, including Zoom Live Notes and Zoom Sync.
+
+[image: Otter Zoom integration settings showing the More Zoom integrations option]
+
+🔄 Alternative: Set up Notetaker without enabling local recording (admins) For organizations that cannot enable Zoom's Record to computer files setting
+
+If your organization does not allow the Record to computer files setting in Zoom, an alternative setup using Zoom third-party recording may be available.
+
+This configuration allows Otter Notetaker to record supported Zoom meetings hosted by members of your organization without requiring individual meeting hosts to enable local recording. Instead, an authorized admin configures Zoom (Notetaker Recording Admin) to provide recording authorization across the workspace.
+
+Note: This is a specialized setup intended for organizations that cannot enable local recording. It requires approval from Zoom, configuration by Otter, and coordination with your Otter account manager. It is not necessary for organizations using the standard Zoom setup described above.
+
+If your organization needs this alternative, follow the admin setup guide:
+
+ 🔗 Set up Notetaker for Zoom without enabling local recording (admins)
+
+Manage your Zoom connection
+
+You can manage your connected Zoom account through Otter's Integrations settings. Follow the steps below to disconnect your Zoom account or reconnect it when needed.
+
+🔌 Disconnect your Zoom account from Otter Remove your connected Zoom account through Integrations
+
+You can disconnect your Zoom account from Otter at any time through Integrations. Disconnecting removes the connection between your individual Zoom account and Otter, so Otter will no longer use that integration to access your Zoom meetings.
+
+Note: Disconnecting your individual Zoom account does not remove Otter's organization-wide approval in the Zoom App Marketplace or change your organization's Zoom recording settings.
+
+- 
+
+Go to Integrations and select your connected Zoom account.
+
+- 
+
+In the Zoom integration details window, click Disconnect.
+
+- 
+
+In the confirmation window, click Yes, remove to disconnect your Zoom account from Otter.
+
+Your Zoom account is now disconnected from Otter. To reconnect it later, follow Step 3: Connect your Zoom account to Otter.
+
+FAQs
+
+Can Otter Notetaker record a Zoom meeting if the host is not present?
+
+Yes. Otter Notetaker can join and record a Zoom meeting even if the host has not yet joined, provided the required Zoom recording settings and Otter integration setup have been completed.
+
+The Zoom account admin must configure the organization's recording permissions, and the meeting host must connect their Zoom account to Otter. With automatic approval enabled, Notetaker can record without requiring the host to be present to approve each recording request.
+
+Note: Meetings hosted by Zoom Rooms are not currently supported through this setup. See Can Notetaker join meetings hosted by Zoom Rooms? for more information.
+
+Can Notetaker join meetings hosted by Zoom Rooms?
+
+No. Meetings hosted by Zoom Rooms are not currently supported through this setup because the Zoom Rooms host cannot approve the required recording permissions for Notetaker.
+
+To allow Notetaker to record, make sure the meeting is scheduled by a supported individual Zoom host who has connected their Zoom account to Otter and whose organization has completed the required recording configuration.
+
+You can also reassign host privileges to another participant who has connected their Zoom account to Otter.
+
+Does the host need to approve Notetaker recording every time?
+
+No, not if the organization's Zoom account admin has enabled automatic approval of recording requests and the meeting host has connected their Zoom account to Otter.
+
+If automatic approval is disabled or the required setup has not been completed, Zoom may require the meeting host to manually approve Notetaker's recording request when it joins a meeting.
+
+If the host does not have an Otter account, they will generally need to click Allow Recording when Notetaker requests permission. For additional troubleshooting, see Otter Notetaker is not joining my Zoom meeting.
+
+If multiple Notetakers join a meeting, does the host need to approve each one?
+
+No, not if the Zoom account admin has enabled automatic approval of recording requests and the meeting host has completed the required Otter integration setup. Multiple Notetakers can join and record without requiring separate recording approvals.
+
+If automatic approval is not configured, Zoom may display an Allow Recording request when each Notetaker joins.
+
+In this case, the host has two options:
+
+- 
+Approve each Notetaker individually: Click Allow Recording for each Notetaker requesting permission.
+
+- 
+Approve all future requests in the current meeting: Select Apply these permissions to all future requests in this meeting when approving the first Notetaker. Additional Notetakers joining that meeting will not require separate approval.
+
+[image: Zoom Allow Recording dialog with the option to apply recording permissions to future requests]
+
+Note: Selecting Apply these permissions to all future requests in this meeting only applies to the current meeting. It does not automatically approve recording requests in future meetings.
+
+Can meeting participants approve recording requests instead of the host?
+
+No. Only the Zoom meeting host can approve Notetaker's recording permission request.
+
+Meeting participants do not receive the host's Allow Recording permission prompt. However, participants may receive Zoom's standard recording consent notification when recording begins.
+
+Can a Zoom co-host approve Notetaker recording requests?
+
+No. A Zoom co-host cannot approve Notetaker's recording permission request while they remain a co-host. Only the primary meeting host receives the Allow Recording prompt.
+
+If the co-host becomes the primary host, they can approve new recording permission requests during that meeting.
+
+Co-hosts may still receive Zoom's standard recording consent notification when recording begins.
+
+If a co-host becomes the primary host, can they approve Notetaker recording?
+
+Yes. If a Zoom co-host becomes the primary meeting host, they can approve new recording permission requests from Notetakers that join afterward.
+
+This permission applies while they are the primary host of the current meeting. If Notetaker requires recording approval, the new host will receive the appropriate Zoom permission prompt.
+
+Do I need to approve Notetaker recording when attending Zoom meetings on mobile?
+
+It depends on whether you're the meeting host and whether your organization has completed the required Zoom setup.
+
+- 
+If you're the host and automatic approval is enabled: Notetakers can join and record without requiring you to manually approve each request.
+
+- 
+If you're the host and automatic approval is disabled: You may need to approve Notetaker's recording permission through the Zoom mobile app.
+
+- 
+If you're a meeting participant: You cannot approve recording on behalf of the host, but you may receive Zoom's recording consent notification.
+
+If you receive a recording permission request as the host, review it and approve Notetaker's request to allow recording.
+
+[image: Zoom mobile app showing a recording permission request for the meeting host]
+Meeting hosts and participants may also be asked to consent to the meeting being recorded through Zoom's standard recording notification.
+
+[image: Zoom mobile recording consent notification]
+Tap the info icon in the notification to view additional recording details.
+
+[image: Zoom mobile recording notification showing recording details]
+
+Can I leave automatic approval of recording requests disabled?
+
+Yes. Your Zoom account admin can leave Auto approve their permission requests unchecked in the organization's recording settings.
+
+The External meeting participants permission is required for the standard setup, but automatic approval is optional.
+
+If automatic approval is disabled, meeting hosts must manually approve Notetaker's recording requests when hosting meetings.
+
+A Zoom account admin can manage this setting in the Zoom Admin Center → Settings → Recording & Transcript. Under General, locate External meeting participants and configure Auto approve their permission requests.
+
+[image: Zoom Admin Center recording settings showing automatic approval for external meeting participants]
+
+When Notetaker joins a meeting and requests recording permission, the meeting host must click Allow Recording to approve it.
+
+[image: Zoom meeting recording permission prompt showing the Allow Recording option]
+
+Tip: Ask your Zoom account admin to enable automatic approval if you want Notetaker to join and record meetings without requiring manual approval of each recording request.
+
+Can I reconnect my Zoom account after disconnecting it?
+
+Yes. You can reconnect your Zoom account at any time by going to Integrations and connecting Zoom again. Follow Step 3: Connect your Zoom account to Otter for detailed instructions.

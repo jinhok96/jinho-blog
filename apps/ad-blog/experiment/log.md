@@ -2,6 +2,107 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-13 · 주간 SEO 점검
+
+점검 시각: 2026-12-13 02:22 KST (일요일 02시 세션이 먼저 하는 점검. 2026-12-04 결정으로 일요일도 일반 세션이라 점검 뒤 새 글). 기준 `origin/main` c3189a6. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(12-06 ~ 12-12) `main`에 머지된 글·코드 — 새 글 6편(`turn-off-ai-assistant-adobe-acrobat` 12-07, `turn-off-claude-memory` 12-08, `claude-incognito-mode` 12-09, `turn-off-galaxy-ai` 12-10, `microsoft-copilot-memory` 12-11, `turn-off-zoom-ai-companion` 12-12 예약), 역링크·정정(`opt-out-of-ai-training` FAQ), `ads.txt` 추가(#409), 대시보드 지표 커밋. 데이터: `weekly_checks.py`(6개 도구 모두 종료 코드 0, source_diff 789초) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검(curl: robots·sitemap·리디렉트·canonical·JSON-LD) + GitHub Actions 실행 이력. searchfit-seo 스킬은 이번 세션에 없음 → README '주간 SEO 점검' 항목(저장소 `seo-audit` 기술·On-Page, `ai-seo` 인용 구조와 같은 내용)을 직접 확인. Skill 도구로 스킬을 불러오지는 않음.
+
+**문제 (심각도별)**
+
+- 높음
+  - **예약 공개가 `createdAt`보다 몇 시간~반나절 늦음**: `turn-off-zoom-ai-companion`(`createdAt` 12-12 10:18 UTC)이 7시간 넘게 지난 17:45 UTC에도 **404**, sitemap 글 31편(저장소 공개 대상 32편). `scheduled-publish.yml`(cron `17 * * * *`, 매시)의 실제 실행은 12-04 ~ 12-12 9일 동안 19회(하루 약 2회), 간격 6~15시간(마지막 12-12 08:14 UTC) — 실행은 모두 성공이고 문제는 GitHub 예약 실행 빈도. '매일 다른 시각 공개'(2026-12-04 사용자 결정)가 '다음 예약 실행 시각 공개'가 됨. 이번 세션 PR 머지 빌드가 Zoom 글을 공개함(`createdAt`이 지남) → 대책(Vercel Cron 또는 페이지 단위 재검증으로 배포 없이 공개)은 개선 작업으로
+  - **색인 정체 계속**: 색인 6/32(19%), 이전 회차 뒤 새 크롤링 없음(가장 최근 12-11 08:19 UTC `image-to-text-offline-free`). Discovered ↔ URL is unknown이 10편에서 서로 바뀜(응답 흔들림, 크롤링 기록 없음). sitemap은 12-12 12:28, rss는 12-11 21:05에 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 보통
+  - **주간 검색 클릭**: 확정 주 4(11-23~29) → 3(11-30~12-06), 12-07~13(미확정) 클릭 0·노출 372. 28일 노출 1,903·클릭 11·평균 32.9위(지운 URL `microsoft-end-of-support-dates` 531회가 아직 창에 남음)
+  - **브라우저 새 판**(app_versions): Chrome 159(글 4편은 158 기준)·Edge 159(3편 158)·Firefox 162(3편 161)·Brave 1.101.63(2편 1.100.62)·NAPS2 8.6.1(`free-offline-ai-tools` 8.5.1) → README 개선 6번 반복 일정(메뉴·버전 재확인)
+  - **1차 출처 비교**(source_diff, 출처 544개 중 바뀜 297): 지운 글 사본 129 + Cloudflare 확인 화면 13(OpenAI) + 살아 있는 글 155. 살아 있는 글 155개 중 72개는 **새 렌더링이 본문을 못 받아 '−'만 나온 오탐**(support.zoom.com ServiceNow·helpx.adobe.com Akamai 403·Zoom 백서 등 — 어제 받은 Zoom 사본 11개도 같음), 나머지 83개도 표본(Anthropic 학습·약관, LinkedIn GAI FAQ, Copilot 개인정보)은 머리글·목록 기호만 다른 형식 차이. **실제 개정 1건**: Claude 도움말 17631495 'Get started with Claude Duet' 전면 개편('message Claude the way you'd message a person' → 'Claude can start work before you ask') — `turn-off-claude-memory`는 배경 링크만이고 Duet 문장 출처는 메모리 도움말이라 고칠 문장 없음. → source_diff가 ServiceNow·Adobe 출처를 사본 저장 때와 같은 방식(`render.cjs`·curl)으로 받게 하거나 기준 사본을 다시 저장해야 다음 점검이 실제 개정만 보여 줌 (지난주 우선순위 3번 계속)
+  - **낡은 상대 시점 문장**(stale_check 13문장 중 고칠 것 2, 지난주와 같음): `/posts/gemini-gems-to-skills` "in the coming weeks"(12-17 Gems 삭제 뒤) · `/posts/ios-27-2-siri-ai-memory` "by the end of the year"(연말 뒤)
+  - **설명 길이**: `/posts/claude-incognito-mode` 설명 162자(기준 140~160). 나머지 지난 7일 글 5편은 156~159자, 제목 45~56자
+  - **외부 링크**: 깨짐 0, 이동 7은 로그인·쿠키 리디렉트 5개 + OpenAI 도움말 문서 이름 변경 2개(`20001047-ads-in-chatgpt` → `…-ads-and-privacy-controls-in-chatgpt`, `8555545-uploading-files-and-audio…` → `…-audio-and-videos…`, 같은 문서) → 다음 개선 세션에 최종 주소로. 확인 불가 46(claude.ai·Meta·Adobe 등, 기존과 같음)
+  - 같은 문장 반복(dup_check): 2편 이상 반복 5개(메뉴 경로·소제목), 글별 겹침 최대 허브 6.2% — 문제 없음
+
+**통과한 항목**
+
+- robots.txt 200(`Allow: /` + sitemap 위치). sitemap `<loc>` **39 = 글 31 + 고정 페이지·홈·카테고리 8**(빠진 1편은 위 예약 공개 지연), `lastmod` 최신 2026-12-11T09:07Z
+- `vercel.json` 리디렉트 3개 모두 308 한 번에 대상 글. `http://` → 308 → `https://`, `www` → 308 → 루트
+- 지난 7일 글 라이브 HTML(`microsoft-copilot-memory`·`turn-off-galaxy-ai`): 자기 참조 canonical, `index, follow`, h1 1개, BlogPosting·BreadcrumbList·FAQPage JSON-LD, og:image(대표 그림에서 만든 JPG)
+- `link_audit.py`: 문제 없음
+- AI 답변 인용(`ai-seo`): 지난 7일 새 글 6편 모두 첫 문단이 답, 요약 표, 실제 하위 검색어 FAQ 3개, 본문 이미지 5~8장 (발행 세션 `prepublish_check.py` FAIL 0)
+- **검색엔진별 유입**(GA4 28일 11-14 ~ 12-12): Google 검색 12세션 · Bing 검색 0 → Bing이 Google의 절반 미만이라 다음 글 주 검색어도 기본(자동완성 3곳) 그대로. 가장 큰 유입은 직접 76·`chatgpt.com`(AI 답변) 43세션
+
+**목표 지표 현재값** (`session_report.py`, 2026-11-14 ~ 12-12)
+
+| 지표 | 현재 (12-13) | 12-06 점검 | 비고 |
+| --- | --- | --- | --- |
+| 색인율 | 6/32 (19%) | 6/25 (24%) | 새 글 7편이 분모에 더해짐, 새 색인 0 |
+| 28일 노출 | 1,903 (클릭 11, CTR 0.6%, 평균 32.9위) | 1,540 (클릭 11) | 지운 URL 노출 포함 |
+| 허브가 있는 클러스터 | 2/2 | 2/2 | |
+| 받는 링크 2개 미만 글 | 0편 | 0편 | |
+
+**다음 세션 할 일 (우선순위)**
+
+1. **예약 공개 지연 대책**: GitHub 예약 실행이 하루 약 2회라 공개가 `createdAt` 뒤 최대 반나절 늦음 → 배포 없이 시각이 지나면 보이게 하는 방법(페이지 재검증) 또는 Vercel Cron으로 배포 훅 호출을 검토하고, 바꾸면 dry run이 아니라 실제 공개 경로로 확인(세션 114 교훈)
+2. **반복 일정**: Chrome 159·Edge 159·Firefox 162·Brave 1.101 새 판 → `turn-off-ai-in-chrome`·`turn-off-copilot-in-edge`·`turn-off-ai-in-firefox`·`turn-off-ai-in-brave`·허브의 메뉴·버전 재확인(릴리스 노트 먼저)
+3. **source_diff 오탐 줄이기**(ServiceNow·Adobe·Samsung 사본을 저장 방식과 같게 다시 받거나 `--save`) + 낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤) + 외부 링크 OpenAI 2곳 최종 주소 + `claude-incognito-mode` 설명 160자 안으로 + 허브 `turn-off-ai-features` 새 글 7편(Acrobat~Otter) 반영 마무리
+
+**사용자가 할 일**
+
+- 없음 (색인 요청은 2026-11-05 결정대로 올리지 않음. AdSense 재신청 조건 미충족: 운영 63일·색인율 19%·주간 클릭 증가 0주)
+
+## 2026-12-13 · 세션 121 (정기 실행, 일반 세션): 주간 SEO 점검 + Otter AI를 Zoom에서 빼기 — 누가 데려왔나별 해결, 호스트 녹화 요청 자동 승인, 떠난 뒤 남는 녹음
+
+일요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편, 일요일은 주간 SEO 점검 먼저). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 120 다음 할 일 1): `turn-off-zoom-ai-companion`(createdAt 12-12 10:18 UTC)이 17:45 UTC에도 404(sitemap 글 31편). `scheduled-publish` 마지막 실행이 12-12 08:14 UTC(성공)로 그 뒤 실행이 없음 — 실패가 아니라 GitHub 예약 실행 빈도 문제(주간 점검 '높음'). 이 세션 PR 머지 빌드에서 공개됨(createdAt이 지남)
+
+**발행**: `remove-otter-ai-from-zoom` — `How to Remove Otter AI From Zoom and Keep It Out` (`ai-settings` 상시 글, 제3자 AI 노트 앱 첫 글, `createdAt` 2026-12-13T13:07Z = 22:07 KST 예약 공개)
+
+- 주 검색어 `remove otter ai from zoom`: 2026-12-12 자동완성 **Google·Bing** 그대로 + YouTube `how to remove otter ai from zoom`(같은 질문 3곳). 하위 `how do i remove otter ai from zoom`(Google·Bing), `remove otter ai notetaker from zoom`·`… meeting`·`… account`(Google), `how to disconnect otter ai from zoom`(Bing), `turn off otter ai in zoom`·`turn off otter ai notetaker`·`how to stop otter ai from recording`·`… from sending emails`(Google·Bing). Trends 0.01(기준 평균 30.02, `trends_compare.py` 비교는 429). 후보 비교: `turn off otter ai`(3곳, 덜 구체적), `stop otter ai from joining meetings`(Google·Bing), `turn off gemini in google photos`(Bing·YouTube how-to + Google), `remove my ai snapchat`(Google·YouTube), `slack ai opt out`(Google·Bing 흩어짐), `turn off improve siri`(Google만). 어제 Zoom 자체 AI 글의 짝(남이 데려온 봇)이라 같은 Zoom 독자 축을 잇고, 승인 전 전문 정보 기준: 봇이 회의에 들어오는 6단계와 단계별 차단 지점·녹음 데이터 처리
+- 상위 결과: Zoom Community 포럼 글 4개 + 경쟁 노트 앱(Fireflies) 블로그, `turn off otter ai`는 Microsoft Q&A·Bitdefender·대학 IT. Otter 공식 도움말 없음 → 빈틈
+- 1차 출처 사본 44개(`tests/remove-otter-ai-from-zoom/`): Otter 도움말 37쪽(**help.otter.ai는 Chromium·curl 모두 Cloudflare 403 → 공개 Help Center API로 본문·갱신일 저장**, `otter_help.py`), Otter 개인정보처리방침(2026-06-16 시행), Zoom 지원 문서 6쪽(KB0063640 컴퓨터 녹화·KB0065566 참가자 관리·KB0061231 보안·KB0062865/KB0060122 Marketplace·KB0059819 녹화 동의)
+- 차별점: ① 누구나 회의 채팅에 **stop otter**(계정 불필요, 모든 Otter Notetaker 퇴장) ② Notetaker 이름 `[이름]'s Notetaker (Otter.ai)`로 누구 것인지 → 해결이 갈림(참가자·호스트·Otter 주인·Zoom 관리자 그래픽) ③ 주인: 자동 참여 **Meetings I manually select**(개별로 켠 일정은 그대로)·캘린더 끊기·Zoom 연결 끊기·Marketplace 앱 제거 ④ 호스트: 대기실·**Allow Recording 거절 → 즉시 퇴장**·Record to computer files 끄기·로그인 필요 회의, 공동 호스트는 승인 불가 ⑤ **호스트가 Zoom을 Otter에 연결하고 외부 참가자 자동 승인을 켜면 남의 Notetaker도 묻지 않고, 호스트가 없어도 녹음**(Otter Zoom 설정 문서) → Zoom 설정 경로로 되돌리기 ⑥ 떠난 뒤: 녹음은 주인 계정에 남음, 자동 공유 4가지·이미 공유한 것은 회수 안 됨, 휴지통 30일, 비식별 음성·전사로 AI 학습 + 데이터 라벨링 업체(끄는 설정은 정책에 없음), 화자 태그로 목소리 학습, 비회원 요청 privacy@otter.ai ⑦ 봇을 빼도 못 막는 것: Otter 데스크톱 앱(참가자 목록에 안 보임)·Zoom 자체 AI
+- 검증 유형 **조사형**(Otter 계정·Zoom 유료 계정 없음, 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 누가 무엇을 할 수 있나·Notetaker가 들어오는 6단계와 차단 지점 / Zoom 지원 문서 캡처 3: 참가자 Remove·녹화 요청 설정·Marketplace 앱 제거, Playwright 2배). alt는 블로그 강의 규칙 `Remove Otter AI from Zoom image N: …`
+- 행동 링크: Otter 도움말이 'Integrations → Meetings tab → Default auto-join settings'에 건 `otter.ai/setting/share-notes`(200) + Zoom 녹화 설정 `zoom.us/profile/setting?tab=recording`(로그인 리디렉트)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `transcribe-audio-offline-free`** 둘째 문단(제3자 노트 앱 1문장, 문단 링크 2 → 3), 허브 `turn-off-ai-features` 'What turning off AI doesn't do' Zoom 줄, `turn-off-zoom-ai-companion` '꺼도 남는 것'에 제3자 노트 앱 줄. 새 글 → 허브·`turn-off-zoom-ai-companion`·`opt-out-of-ai-training`·`transcribe-audio-offline-free`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 48자·주 검색어 맨 앞·h1 = 제목, 설명 153자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, 같은 주제 글 없어 잠식 없음, em dash 0 → 지적 없음)
+- 대표 이미지: 50.7분, 시드 1597567075 — 둥근 분홍 캐릭터가 빈 메모장·연필을 들고 아치 아래 열린 양문(분홍·남색) 밖으로 걸어 나감·왼쪽 남색 스튜디오 마이크(빛 고리)·오른쪽 분홍 자물쇠, 민트 배경, 3/4 시점. 장면의 '로봇'이 둥근 캐릭터로 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀(alt는 실제 그림대로). 생성 중에는 문서 조사·캡처·그래픽·본문만 하고 `pnpm install`(9.7초)만 함께, 빌드는 끝난 뒤
+- 검증: `prepublish_check.py --build` **PASS 62·WARN 5·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 예약 `createdAt`, 1인칭 'I'는 Otter 메뉴 이름 'Meetings I manually select' 6줄, 대표 alt는 블로그 강의 규칙 `… image 1:` 형식, 예약 글이라 빌드 HTML 없음). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 71·WARN 3·FAIL 0** — `<title>`·설명 153자·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.62) → 원래 값으로 되돌림. `pnpm install`이 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림. `extlink_check.py --slug`: 18개 중 정상 5·이동 1(zoom.us 녹화 설정 → 로그인, 행동 링크라 유지)·확인 불가 12(help.otter.ai Cloudflare 403 — 같은 글이 API `html_url`로 있음을 사본 머리말에 기록). `link_audit.py` 문제 없음. 인용 문장은 사본과 문자열 대조(사실 확인표)
+
+**지표 (`daily_metrics.py` 회차 2026-12-12T17:15:57Z, 2026-11-14 ~ 2026-12-12, 이전 회차 2026-12-11T17:15:55Z 대비)**
+
+- 노출 1,886 → **1,903**, 클릭 11 → 11, CTR 0.6%, 평균 순위 32.8 → **32.9** (글별 노출 상위 6: `turn-off-ai-in-chrome` 248·42.4위·클릭 3 / `free-offline-ai-tools` 241·34.0위·클릭 4 / `image-to-text-offline-free` 48·27.1위 / `transcribe-audio-offline-free` 29·54.9위·클릭 1 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 12·8.0위. 지운 URL `microsoft-end-of-support-dates` 531·19.8위·클릭 2 / `convert-publisher-file-to-pdf` 126·50.8위·클릭 1 / `jpg-to-pdf-free` 123·60.6위 / `iphone-duo-sold-out` 110·42.2위 / `merge-pdf-files-free` 105·59.1위 / `convert-heic-to-jpg-free` 45·14.9위 / `compress-image-to-100kb` 19·55.9위 / `free-offline-text-to-speech` 19·17.3위 / `iphone-handoff-verizon-cost` 16·19.8위 / `windows-10-esu-extended` 8·18.2위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `windows-11-24h2-end-of-support` 7·48.1위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 6·10.3위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 4·10.8위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 2·9.5위 / `apple-siri-settlement-claim` 1·10.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 · 12-07~13 0 (미확정, 노출 **372**)
+- sitemap 마지막 다운로드: `rss.xml` 12-10 21:28 → **12-11 21:05**, `sitemap.xml` 12-11 13:33 → **12-12 12:28** UTC
+- URL 검사: 색인 6/31 → **6/32**, Discovered 17 → **15** · URL is unknown 8 → **11**, 미색인 26편 중 Google이 본 링크가 있는 글 20 → 20. 가장 최근 크롤링(색인 페이지) 12-11 08:19 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(rss.xml·sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-13 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 63일/92일(2027-01-11) · 색인율 19%(6/32, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/32(Zoom 글이 sitemap에 없어도 URL 검사 대상에 들어 분모 +1), Discovered 17 → 15 · URL is unknown 8 → 11 — 10편이 두 상태 사이를 서로 바뀌었고 이전 회차 뒤 새 크롤링이 없어 지난 회차들과 같은 URL 검사 응답 흔들림으로 봄. 미색인 26편 중 Google이 본 링크가 있는 글 20 그대로. `sitemap.xml`(12-12 12:28)·`rss.xml`(12-11 21:05)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 노출 1,886 → 1,903, 여전히 지운 URL 몫이 큼(`microsoft-end-of-support-dates` 531). 남긴 글 상위 2편 `turn-off-ai-in-chrome` 42.4위·`free-offline-ai-tools` 34.0위. 12-07~13 주(미확정) 클릭 0·노출 372 — 확정되면 4주 연속 증가 조건은 다시 0부터
+- AdSense 재신청 조건 3개 모두 미충족(운영 63/92일, 색인율 19%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 예약 공개: 2026-12-04 이후 GitHub 예약 실행이 하루 약 2회라 공개 시각이 `createdAt`이 아니라 다음 실행 시각으로 정해짐(주간 점검 '높음'). 이번 글(22:07 KST)도 그 뒤 첫 실행이나 다음 PR 머지 빌드에서 공개됨
+
+**알게 된 것**
+
+- **help.otter.ai는 봇 확인 화면이지만 같은 도메인의 Zendesk 공개 API는 열림**: 글 본문·`updated_at`·`edited_at`·`html_url`이 JSON으로 와서 사본·인용 대조가 됨(`otter_help.py`). 같은 날 언어 없는 글 주소가 `/en-us/`로 301로 바뀜 → 스크립트는 `/en-us/` 주소를 씀. 검색 API(`articles/search.json?query=`)로 관련 문서 목록도 받음 → README 인프라·writing-guide에 추가
+- **제3자 봇을 막는 방법은 봇 회사의 '설치·문제 해결' 문서에 거꾸로 적혀 있음**: Otter Zoom 설정 문서(호스트가 Zoom 연결 + 외부 참가자 자동 승인 → 남의 Notetaker도 묻지 않고 녹음)와 문제 해결 문서(대기실 시간 초과·Host denied recording access → 즉시 퇴장·로그인 필요 회의)가 곧 호스트용 차단 목록 → writing-guide '정확성'에 추가
+- **Otter 문서끼리 메뉴 이름이 섞임**: 12-09 문서는 Integrations → Meetings tab → Default auto-join settings, 옛 문서는 Account Settings > Meetings·Apps → 본문은 최신 이름 + 옛 이름 한 문장(2026-11-22 규칙과 같음)
+- source_diff '바뀜'의 절반은 새 렌더링이 본문을 못 받은 오탐(support.zoom.com ServiceNow는 어제 받은 사본도 '−'만): 저장 때 쓴 방식(`render.cjs` 대기·curl)과 source_diff 렌더러가 다름 → 개선 세션에서 도구를 맞춤
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~120과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(9.7초)
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-zoom-ai-companion`(이 PR 머지 빌드)·`remove-otter-ai-from-zoom`(12-13 22:07 KST 뒤)이 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1번: 예약 공개 지연 대책(배포 없이 시각이 지나면 보이게 하거나 Vercel Cron으로 배포 훅), 실제 공개 경로로 확인
+3. 주간 점검 우선순위 2·3번: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인, source_diff 오탐 정리·낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)·OpenAI 링크 2곳·`claude-incognito-mode` 설명 길이·허브 `turn-off-ai-features` 새 글 7편(Acrobat·Claude 메모리·Claude 시크릿·Galaxy AI·Copilot 메모리·Zoom·Otter) 반영 마무리
+4. 다음 일반 세션 후보: `remove otter ai from teams`(Teams 차단·Outlook 동의 페이지 각도), `otter ai privacy`(비회원 시점), `turn off gemini in google photos`(Google·Bing·YouTube how-to), `turn off now brief`, `turn off chatgpt memory`(Delete and turn off memory 각도)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-12 · 세션 120 (정기 실행, 일반 세션): Zoom AI Companion 끄기 — 이름이 Zoom AI로 바뀐 탭, 역할별 끄는 곳, 꺼도 남는 것(My Notes·녹화 전사·AI chat panel), 회의 데이터 처리
 
 토요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

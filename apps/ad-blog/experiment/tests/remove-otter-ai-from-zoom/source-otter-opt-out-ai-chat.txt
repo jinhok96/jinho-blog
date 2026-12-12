@@ -1,0 +1,24 @@
+# 가져온 시각: 2026-12-12T17:28:14Z
+# 원본: https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat
+# API: https://help.otter.ai/api/v2/help_center/articles/16710185962775.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-08-25T00:47:00Z · edited_at: 2026-04-08T18:09:12Z
+
+Opt out of Otter AI Chat
+
+Otter AI Chat and Topics are part of Otter's AI features. These features can help make your conversations more valuable by using AI. Learn more about AI Chat & Topics. 
+
+Tip: Check out our AI Chat FAQs.
+
+Opting out of AI Chat will remove the AI Chat feature from your workspace. Opting out of AI Chat only affects the conversations owned by your workspace's members.
+
+If an Otter user outside of your workspace shares a conversation with you and they have AI Chat enabled in their account, you will still see the AI Chat tab in that specific conversation. 
+
+Note: Submitting a form below is only for opting out of AI Chat, including AI Chat and Insights. This does not affect any of the other features or integrations. For Otter Notetaker, please manage those settings separately in Account Settings > Meetings, or for integrations, manage those in Integrations. 
+
+Opt out of Otter AI Chat
+
+Note: Ensure you are a workspace admin and that the email submitted in the form matches the email associated with your Otter account. Otherwise, your request may not be processed. Please note that AI Chat can only be opted out at the workspace level, not for individual users.
+
+👉 You can opt out of AI Chat by submitting a request here. 
+
+For details on our data policy, please see our Privacy Policy and Terms of Services.

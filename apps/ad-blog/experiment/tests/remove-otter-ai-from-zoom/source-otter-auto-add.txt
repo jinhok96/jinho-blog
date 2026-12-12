@@ -1,0 +1,76 @@
+# 가져온 시각: 2026-12-12T17:27:56Z
+# 원본: https://help.otter.ai/hc/en-us/articles/13674910923671-Automatically-add-Otter-Notetaker-to-your-meetings
+# API: https://help.otter.ai/api/v2/help_center/articles/13674910923671.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-11-06T16:12:42Z · edited_at: 2025-07-02T19:59:13Z
+
+Automatically add Otter Notetaker to your meetings
+
+Set up Otter Notetaker to automatically join your calendar event meetings. Notetaker will automatically record, transcribe, provide a summary, and share your conversations. To have your Notetaker automatically join your meetings, you will need to connect your calendar. You have the option to connect to both Google and Microsoft accounts.
+
+Tip: Set up Notetaker to join Zoom meetings seamlessly.
+
+Manage your Notetaker auto-join settings
+
+You have up to 5 settings you can manage, depending on your account. 
+
+- 
+Meetings with a video link: Notetaker will automatically join all calendar events with a valid Zoom, Google Meet, or Microsoft Teams meeting URL. 
+
+- 
+Meetings where I am the host: Notetaker will only join calendar events where you are the event organizer.
+
+- 
+External meetings outside your domain: Notetaker will only join calendar events where at least 1 calendar guest is outside of your Workspace domain.
+
+- 
+Internal meetings within your domain: Notetaker will only join calendar events where all calendar guests are within your Workspace domain.
+
+- 
+Meetings I manually select: Notetaker will only join calendar events that you have manually toggled auto-join ON.
+
+Note: The external and internal meeting setting only apply to users in a Workspace with a business domain. 
+
+- Navigate to the Notetaker settings page. You can access your Notetaker settings through Account Settings > Meetings page or through the settings gear icon on the homepage calendar.
+[image: access settings.jpg]
+
+- Next to Default-join settings, click on the drop-down and select the default auto-join option you would like to set.
+[image: available settings 2.jpg]
+
+Connect your calendar 
+
+- Click on Apps on the left navigation menu.
+[image: apps.jpg]
+
+- 
+Under Connect calendars & contacts, click Add next to the calendar you wish to connect.
+
+Note: The email address associated with your Google or Microsoft account does not need to match the email address of your Otter account.
+
+[image: google microsoft calendar connect add.jpg]
+
+- If prompted, sign in to your Google or Microsoft account.
+
+- 
+Click Allow (Google) or Yes (Microsoft) to enable Otter to access your account.
+[image: calendar permissions.jpg]
+
+- Repeat steps 2-4 to add multiple calendars.
+
+- 
+Once connected, your calendar events will be synced to Otter. You will see your calendar events appear on your homepage calendar.
+
+Review the meetings that Notetaker will join
+
+Once connected, review the calendar events that Notetaker will join on your homepage calendar. Notetaker will join meetings that have been toggled on for auto-join. Learn more about managing your calendar meeting events.
+
+[image: otterpilot autojoin.jpg]
+
+FAQs
+
+Can I create a new meeting in Otter? 
+
+- No. 
+
+- Meetings need to be created either in your calendar or Zoom and be synced over for Notetaker to join. 
+
+- For ad-hoc meetings, you can manually add Notetaker.

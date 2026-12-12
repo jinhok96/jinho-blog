@@ -1,0 +1,156 @@
+# 가져온 시각: 2026-12-12T17:29:53.798Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062865
+Adding and removing Marketplace Apps for personal use
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062865
+
+Adding and removing Marketplace Apps for personal use
+Home
+Zoom App Marketplace Support
+Product features
+User features
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Adding and removing Marketplace Apps for personal use
+English (Original)
+English (Original)
+日本語
+This article was updated
+•
+ 2026-11-19
+Copy Permalink
+In this article
+Requirements
+How to add apps from Zoom Marketplace
+Add apps during a meeting or webinar
+Add apps from the Chat tab of the Zoom desktop app
+How to remove an app from Zoom Marketplace
+
+The Zoom Marketplace helps you find apps that can integrate with Zoom to enhance your experience with products such as Meetings, Webinars, Chat, and more. Either in the Zoom Workplace app or the Marketplace site, users can search for different categories of apps, review their features and required permissions, and then add (install) apps for their own use.
+
+After an app is added, users can generally start utilizing it immediately, although some may require an account with that service and additional configuration.
+
+Note: Zoom account admins can control the visibility of the Marketplace tab in the Zoom Workplace app, require apps be approved by a Zoom admin before users can add them, approve or deny user requests for apps yet to be approved, and add apps for users on their behalf. Learn more about admin management of the Zoom Marketplace.
+
+Requirements for adding and removing apps
+Zoom account for installing apps
+Marketplace website
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+
+Note: While many apps can also be used with the Zoom mobile app, currently apps cannot be added through the mobile app. Apps must be first added through the Marketplace or the Zoom desktop app.
+
+How to add apps from Zoom Marketplace
+
+Users can add apps as they need from a variety of different entry points. Apps can be added directly from the Marketplace site or from within the Zoom desktop app. The various options are described below.
+
+Web
+Windows | macOS | Linux
+Add apps directly from the App Marketplace site
+
+The Marketplace site gives users access to all available Apps, which, after being added, can be used in the desktop app.
+
+Sign in to Zoom Marketplace.
+Search for apps by entering text into the search bar, selecting a category, or filtering the apps that are currently displayed.
+Click the name of an app to view more details, such as the app overview, screenshots, requirements, permissions, developer resources, and more.
+At the top of the app listing, click Add.
+You will be prompted to authorize the app to have access to the necessary account information.
+Once authorized, the app will be ready for you to use.
+
+Note: If you see Request instead of Add, your account owner or admin must approve the app before it can be added for use. Click Request to send a request to your account owner/admins.
+
+Add apps from the Apps tab of the Zoom desktop app
+
+Similar to adding apps directly from the Marketplace site, this provides users with the greatest range of apps to browse and add.
+
+Sign in to the Zoom Workplace desktop app.
+In the navigation bar, click the Marketplace tab.
+Note: If you do not see the Marketplace tab, click the More tab , then click Marketplace.
+Search for apps by entering text into the search bar, selecting a category, or filtering the apps that are currently displayed.
+Click the name of an app to view more details, such as the app overview, screenshots, requirements, permissions, developer resources, and more.
+At the top of the app listing, click Add.
+You will be prompted to authorize the app to have access to the necessary account information.
+Once authorized, the app will be ready for you to use.
+
+Note: If you see Request instead of Add, your account owner or admin must approve the app before it can be added for use. Click Request to send a request to your account owner/admins.
+
+Add apps during a meeting or webinar
+
+When adding apps during a meeting or webinar, you will only be presented with apps that are designed to work during a meeting or webinar. This means that some apps, such as those designed for use in Chat, will not be findable and addable through this method.
+
+Start or join a meeting or webinar.
+In the control toolbar, click Apps .
+Note: This may be found under the More option, or potentially disabled for the meeting/webinar host’s account.
+Click the Add Apps tab.
+Click the name of an app to view more details, such as the app overview, screenshots, requirements, permissions, developer resources, and more.
+At the top of the app listing, click Add.
+You will be prompted to authorize the app to have access to the necessary account information.
+Once authorized, the app will be ready for you to use.
+
+Note: If you see Request instead of Add, your account owner or admin must approve the app before it can be added for use. Click Request to send a request to your account owner/admins.
+
+Add apps from the Chat tab of the Zoom desktop app
+
+When adding apps through the Chat side panel, you will only be presented with apps that are designed to work within Chat. This means that some apps, such as those designed for use in meetings and webinars, will not be immediately findable and addable through this method, as the search results have been filtered down to just apps compatible with Chat.
+
+Sign in to the Zoom Workplace desktop app.
+In the navigation bar, click the Chat  tab.
+Note: If you do not see the Chat  tab, click the More tab , then click Chat .
+At the top of the chat side panel, click the More button  , then click  Apps .
+Click Get Apps.
+The Marketplace will open with a filter applied to only show apps supporting Chat
+Click the name of an app to view more details, such as the app overview, screenshots, requirements, permissions, developer resources, and more.
+At the top of the app listing, click Add.
+Note: If you see Request instead of Add, your account owner or admin must approve the app before it can be added for use. Click Request to send a request to your account owner/admins.
+You will be prompted to authorize the app to have access to the necessary account information.
+Once authorized, the app will be ready for you to use in Chat.
+How to remove an app from Zoom Marketplace
+Web
+Windows | macOS | Linux
+
+To remove an app from the Zoom Marketplace site:
+
+Sign in to Zoom Marketplace.
+In the bottom left corner, click My Library.
+Find the desired app.
+Under the Actions column for the desired app, click the More icon .
+Click Remove.
+A Remove App window will appear.
+(Optional) Click the drop-down menu to choose the reason for removing this app.
+Click Remove to confirm the removal of this app.
+
+To remove an app from within the Zoom Workplace app:
+
+Sign in to the Zoom Workplace desktop app.
+In the navigation bar, click the Marketplace tab.
+Note: If you do not see the Marketplace tab, click the More tab , then click Marketplace.
+In the bottom left corner, click My Library.
+Find the desired app.
+Under the Actions column for the desired app, click the More icon .
+Click Remove.
+A Remove App window will appear.
+(Optional) Click the drop-down menu to choose the reason for removing this app.
+Click Remove to confirm the removal of this app.
+Was this article helpful?
+Yes
+No
+Allowing Apps access to shared access permissions
+
+When users on an account are given shared access to other user information, such as having scheduling...
+
+Getting started with Zoom Apps
+
+Zoom Apps combine your favorite apps with the power of video communications by allowing you to access...
+
+Using the Zoom Marketplace as an admin
+
+The Zoom Marketplace allows admins to manage apps installed on your account, manage admin approval and...
+
+Managing app requests and pre-approvals
+
+The Zoom Marketplace helps you find apps that integrate with Zoom to enhance your experience. Users can...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

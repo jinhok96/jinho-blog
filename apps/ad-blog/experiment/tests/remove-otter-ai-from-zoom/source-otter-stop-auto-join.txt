@@ -1,0 +1,30 @@
+# 가져온 시각: 2026-12-12T17:27:53Z
+# 원본: https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings
+# API: https://help.otter.ai/api/v2/help_center/articles/12906714508823.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-12-09T21:21:57Z · edited_at: 2026-05-04T23:21:04Z
+
+Stop Otter Notetaker from automatically joining your meetings
+
+Otter Notetaker is an excellent feature that can automatically join your Zoom, Google Meet, and Microsoft Teams meetings via your synced calendar events and provide real-time transcription. There may be situations where you would like to turn off this feature.
+
+Tip: Need to remove Notetaker from a live meeting? Check out our Remove Notetaker from your Zoom, Google Meet, or Microsoft Teams article.
+
+Toggle off Notetaker's auto-join setting, and Otter will no longer automatically join your synced calendar events. There are multiple ways to access your Notetaker meeting auto-join settings. 
+
+Homepage AI Notetaker Settings Easily access your Notetaker auto-join settings through the homepage
+
+On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select.
+
+Account Settings AI Notetaker Settings Manage your Notetaker settings in your account settings
+
+Click Integrations → Meetings tab → Default auto-join settings and select Meetings I manually select.
+
+Review your calendar events
+
+Note: Previous events that were manually toggled on/off will retain the setting. Toggling auto-join on/off will only affect meetings where you did not manually change the setting. Review your calendar events after managing this setting if you previously changed individual events.
+
+See a quick overview of which individual events you previously toggled auto-join on for on the homepage calendar.
+
+Review your calendar events and verify that Notetaker is toggled off for your upcoming meetings.
+
+Tip: You can still manually toggle Notetaker auto-join on for specific calendar event meetings, or manually add Notetaker on an ad-hoc basis to your meeting.

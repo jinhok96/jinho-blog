@@ -1,0 +1,117 @@
+# 가져온 시각: 2026-12-12T17:28:17Z
+# 원본: https://help.otter.ai/hc/en-us/articles/45163325141911-Why-can-t-Otter-Notetaker-join-my-Zoom-meeting-that-requires-sign-in
+# API: https://help.otter.ai/api/v2/help_center/articles/45163325141911.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-11-19T20:56:23Z · edited_at: 2026-11-19T20:56:23Z
+
+Why can't Otter Notetaker join my Zoom meeting that requires sign-in?
+
+If Otter Notetaker can't join a Zoom meeting because the meeting requires participants to sign in, you can still record and transcribe the meeting using the Otter desktop app. Learn why Notetaker may be unable to join authenticated Zoom meetings, how to record these meetings using Otter, and what Zoom settings may allow Notetaker to join.
+
+Note: This limitation only affects Zoom meetings that require participants to sign in. Otter Notetaker continues to join other supported Zoom, Google Meet, and Microsoft Teams meetings as usual. Your existing recordings are not affected.
+
+Understand why Otter Notetaker can't join some Zoom meetings
+
+Some Zoom meetings require participants to sign in to a Zoom account before joining. Due to changes in how Zoom allows meeting assistants to join, Otter Notetaker can no longer join certain meetings with this requirement. If Notetaker is unable to join for this reason, you'll see the following message on the meeting in Otter:
+
+Notetaker couldn't join because this Zoom meeting requires sign-in
+
+This does not affect meetings that allow participants to join without signing in. Otter Notetaker will continue joining those meetings as usual. If your meeting requires sign-in, we recommend using the Otter desktop app to record and transcribe the meeting instead.
+
+Record with the Otter desktop app (recommended)
+
+Record Zoom meetings directly from your computer, even when sign-in is required. The Otter desktop app captures meeting audio directly from your computer. Because you join the Zoom meeting yourself, Otter can record the meeting without requiring Notetaker to join as a separate participant. 
+
+Follow these steps to record Zoom meetings using the Otter desktop app:
+
+- 
+
+Download the Otter desktop app. Install the app for Mac or Windows. 
+
+ Install the Otter desktop app
+
+- 
+Sign in to Otter. Open the desktop app and sign in using the same Otter account you use on the web.
+
+- 
+Allow the required permissions. Follow the prompts to grant the permissions needed to capture microphone and system audio. 
+
+- 
+
+Enable automatic recording for Zoom. Open the desktop app settings and enable automatic recording for Zoom meetings.
+
+Tip: With automatic recording enabled, Otter can start recording when you join a Zoom meeting on your computer. You do not need to invite Otter Notetaker as a separate meeting participant.
+
+- 
+Join your Zoom meeting. Join the meeting from the same computer where the Otter desktop app is installed.
+
+- 
+
+Confirm that recording has started. Check the Otter desktop app for the recording indicator to confirm that your meeting is being recorded.
+
+Important: Make sure meeting participants are informed that the meeting is being recorded. Follow your organization's recording policies and applicable consent requirements.
+
+Alternative: Change the Zoom sign-in requirement Allow participants to join without signing in, if permitted by your Zoom account 
+
+If you host the Zoom meeting and have permission to manage its security settings, you may be able to allow participants to join without signing in. This can allow Otter Notetaker to join the meeting as usual.
+
+Note: Zoom authentication settings may be controlled by your organization's Zoom account admin. Only change these settings if permitted by your organization's security policies. We recommend having an admin update these settings. Learn more through Zoom's documentation.
+
+- Sign in to your Zoom account.
+
+- Navigate to Settings → Meeting → Security.
+
+- 
+
+Disable the following settings.
+
+- Only authenticated meeting participants and webinar attendees can join meetings and webinars
+
+- Only authenticated users can join meetings from Web client
+
+After updating the settings, verify that the meeting no longer requires participants to sign in before joining.
+
+Tip: If the setting is grayed out or locked, contact your Zoom account admin to determine whether it can be changed. If you're not the meeting host, ask the host about the sign-in requirement or use the Otter desktop app instead.
+
+Other ways to record Record meetings using Otter on the web or mobile 
+
+If you can't use the Otter desktop app, you can also record a Zoom meeting using Otter on the web or the Otter mobile app.
+
+Open Otter and start a recording while your Zoom meeting is in progress. Make sure the meeting audio plays through your device's speakers so Otter can capture the conversation through the microphone.
+
+Tip: When recording through Otter on the web or mobile, avoid using headphones. Audio played through headphones may not be captured by your device's microphone, resulting in missing participant audio.
+
+FAQs
+
+Will this affect Zoom meetings that don't require sign-in? 
+
+No. Otter Notetaker will continue joining Zoom meetings that don't require participants to sign in, as well as supported Google Meet and Microsoft Teams meetings.
+
+Can I record Zoom meetings that I don't host? 
+
+Yes. The Otter desktop app records meeting audio directly from your computer, so you can record meetings you're invited to, including meetings that require Zoom sign-in.
+
+Make sure you follow applicable recording consent requirements and your organization's policies.
+
+Can Otter tell me ahead of time which meetings require sign-in? 
+
+Not currently. If Otter Notetaker attempts to join a meeting that requires sign-in and cannot join, you'll see the following status on the meeting in Otter:
+
+Notetaker couldn't join because this Zoom meeting requires sign-in
+
+To avoid missing a recording, consider using the Otter desktop app for Zoom meetings that may require authentication.
+
+Can I recover a Zoom meeting that Notetaker missed? 
+
+Otter cannot retroactively record a meeting after it has ended. If Notetaker was unable to join, no recording was captured by Notetaker for that meeting.
+
+However, if the meeting was recorded separately, you can import the existing audio or video file into Otter for transcription.
+
+Does this change affect my existing Otter recordings? 
+
+No. Your previously recorded conversations, transcripts, summaries, and other meeting content in Otter are not affected by this Zoom sign-in requirement.
+
+What if my Zoom admin requires participants to sign in? 
+
+If your organization requires Zoom authentication for security reasons, you may not be able to change the meeting's sign-in settings.
+
+We recommend using the Otter desktop app to record and transcribe the meeting directly from your computer without changing your organization's Zoom security settings.

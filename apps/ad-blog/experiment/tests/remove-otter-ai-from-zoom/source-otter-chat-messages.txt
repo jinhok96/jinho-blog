@@ -1,0 +1,26 @@
+# 가져온 시각: 2026-12-12T17:28:03Z
+# 원본: https://help.otter.ai/hc/en-us/articles/25641883141399-Disable-Otter-Notetaker-chat-messages-for-meetings
+# API: https://help.otter.ai/api/v2/help_center/articles/25641883141399.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-12-02T19:45:32Z · edited_at: 2025-07-02T19:58:17Z
+
+Disable Otter Notetaker chat messages for meetings
+
+During an online Zoom, Google Meet, or Microsoft Teams meeting, Otter Notetaker can send chat messages that include a link to the live summary and transcript, takeaways, action items, and Otter Chat questions and answers. You can turn off and disable these Notetaker chat messages anytime. 
+
+[image: chat message.png]
+
+Turn off Notetaker chat messages
+
+Find all of your Notetaker settings on the Account Settings > Meetings page or through the settings gear icon on the Home page calendar:
+
+[image: otterpilot settings overview 1.png]
+
+Under Notetaker chat messages, you have two settings you can manage. Learn more about Notetaker settings. 
+
+- Send live transcript and summary 
+
+- Send Otter Chat Q&A 
+
+Toggle both to OFF to disable Notetaker chat messages during online meetings. 
+
+[image: turn off otterpilot chat messages.png]

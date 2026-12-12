@@ -461,6 +461,16 @@
    "refAvg": 34.45,
    "refMax": 100
   },
+  "remove otter ai from zoom": {
+   "avg": 0.01,
+   "max": 1.0,
+   "measuredAt": "2026-12-12",
+   "points": 92,
+   "raw": 0.01,
+   "recent7": 0.0,
+   "refAvg": 30.02,
+   "refMax": 100
+  },
   "remove phone number from google account": {
    "avg": 0.02,
    "max": 1.0,

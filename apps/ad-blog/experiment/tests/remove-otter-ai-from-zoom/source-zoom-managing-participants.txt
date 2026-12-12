@@ -1,0 +1,411 @@
+# 가져온 시각: 2026-12-12T17:29:28.369Z
+# 원본: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0065566
+Managing participants in a meeting
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0065566
+
+Managing participants in a meeting
+Home
+Zoom Meetings Support
+Product features
+Host features
+Hosting Meetings
+@media only screen and (max-width: 991px){ main { padding-top : 0px !important; } }
+Managing participants in a meeting
+English (Original)
+English (Original)
+Deutsch
+Español
+Français
+Bahasa Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Português (Brasil)
+Polski
+Русский
+Svenska
+Türkçe
+Tiếng Việt
+中文
+繁體中文
+This article was updated
+•
+ 2026-09-28
+Copy Permalink
+In this article
+Requirements
+Features available to hosts and co-hosts for participant management during a meeting
+How to manage permissions for all participants
+How to manage an individual participant
+How to mute or unmute participants
+How to prevent participants from screen sharing
+Order of participants listed in a Zoom meeting
+
+As the host of a Zoom meeting, you can manage participants to control how they interact during the session. By default, participants can share their video, screen, and audio, but you can adjust these settings at any time during a meeting. You can mute participants, control screen sharing, assign co-hosts, manage waiting rooms, and more.
+
+For information about meeting security, review available security settings.
+
+Requirements for managing participants in a Zoom meeting
+Host permissions in the meeting, or co-host permission (set by the host)
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+Zoom mobile app for Android or iOS: Global minimum version or higher
+Zoom Web App
+
+Some options have additional requirements and must be enabled on the web portal or require a specific version of Zoom for full functionality. These features include giving a participant the ability to record to their computer, assigning a co-host, viewing the invitee status, putting a participant on-hold and using the waiting room.
+
+Features available to hosts and co-hosts for participant management during a meeting
+
+Hosts and co-hosts can manage participants during a meeting with the following features:
+
+Mute participants
+Request that a participant mutes or unmutes their audio (with pre-approved consent)
+Stop a participant's video
+Request that a participant start their video
+Prevent participants from screen sharing
+Rename a participant
+View a list of invitees' meeting statuses
+Put a participant on hold (if waiting room is disabled)
+Choose to play an enter or exit chime
+Lock the meeting to prevent anyone new from joining
+Place participants in waiting room or admit/remove participants from the waiting room (waiting room can only be enabled by the host)
+
+Only hosts have access to these features:
+
+Give a participant the ability to record to their computer
+Make a participant the host or a co-host
+Enable waiting room
+How to manage permissions for all participants
+Windows | macOS | Linux
+Android | iOS
+Web App
+Access host tools for participants
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, do one of the following:
+Next to the Participants icon , click the up arrow icon . Then click Host tools for participants.
+Click the Host tools icon , then click Participants.
+(Optional) To quickly stop all participant activities, click Suspend participant activities. This option will turn off all participants' video, audio, Zoom Apps, and ability to share their screen. It also locks the meeting to prevent more participants from joining. This will apply to all participants, including those joined using a Zoom Room.
+Under Allow all participants to, click the toggles next to the following options to enable or disable them for all meeting participants:
+Chat: Allow participants to chat with others during the meeting.
+Rename themselves: Allow participants to rename themselves.
+Unmute themselves: Allow participants to unmute themselves.
+Start video: Allow participants to turn on their video.
+Request host to start Zoom AI: Allow participants to request that you start Zoom AI in the meeting.
+Record to computer (only available to the host): Allow participants to record to their device.
+Request to record to computer (only available to the host): Require participants to request permission from the host to record to their device.
+Note: If Record to computer is enabled, this option will be unavailable.
+Request host to start cloud recording (only available to the host): Allow participants to request that the host starts cloud recording.
+Transcribe in My notes: Allow participants to transcribe the meeting in the My notes feature.
+Host controls available in the Participants list
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, you have access to additional controls:
+Invite: Invite others to join the meeting.
+Mute all: Mute all participants.
+More:
+Ask all to unmute: Prompt participants to unmute themselves.
+Clear all feedback: Clear any feedback, such as meeting reactions or raised hands.
+Mute all upon entry: Mute all participants when they join the meeting.
+Play join and leave sound: Play a sound when participants join and leave the meeting.
+Host tools for participants: Access host controls for managing participants.
+Access host tools for participants
+Sign in to the Zoom mobile app.
+Start a meeting as the host.
+In the meeting controls toolbar, tap the More icon .
+Tap Host tools .
+(Optional) To quickly stop all participant activities, tap Suspend participant activities. This option will turn off all participants' video, audio, Zoom Apps, and ability to share their screen. It also locks the meeting to prevent more participants from joining. This will apply to all participants, including those joined using a Zoom Room.
+Tap Security to manage the following security measures:
+Lock meeting: Locks the meeting, preventing new participants from joining the meeting.
+Waiting room: Enables the waiting room for incoming new participants to be placed in the waiting room.
+Hide all profile pictures: Hide all profile pictures, including the host's. Display names are shown instead.
+Tap Participants, then tap the toggles next to the following options to enable or disable them for all meeting participants:
+Share screen: Allow participants to share their screen.
+Chat with: Allow participants to chat with others during the meeting.
+Rename: Allow participants to rename themselves.
+Unmute: Allow participants to unmute themselves.
+Start video: Allow participants to turn on their video.
+Share whiteboards: Allow participants to share whiteboards.
+Share Notes: Allow participants to share their Notes.
+Record to computer: Allow participants to record to their device.
+Request to record to computer (only available to the host): Require participants to request permission from the host to record to their device.
+Request host to start cloud recording (only available to the host): Allow participants to request that the host starts cloud recording.
+Request host to start Zoom AI: Allow participants to request that you start Zoom AI in the meeting.
+Allow everyone to use the meeting transcript with My Notes: Allow participants to transcribe the meeting in the My Notes feature.
+Access host tools for participants
+Start a meeting on the Zoom Web App as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, click the Host tools icon .
+(Optional) Toggle any of the following security measures as needed:
+Enable waiting room: Enables the waiting room for incoming new participants to be placed in the waiting room.
+Lock meeting: Locks the meeting, preventing new participants from joining the meeting.
+Hide all profile pictures: Hide all profile pictures, including the host's. Display names are shown instead.
+Click Participants.
+(Optional) To quickly stop all participant activities, click Suspend Participant Activities. This option will turn off all participants' video, audio, Zoom Apps, and ability to share their screen. It also locks the meeting to prevent more participants from joining. This will apply to all participants, including those joined using a Zoom Room.
+(Optional) Under Allow participants to, click the toggles next to the following options to enable or disable them for all meeting participants:
+Chat: Allow participants to chat with others during the meeting.
+Rename Themselves: Allow participants to rename themselves.
+Unmute Themselves: Allow participants to unmute themselves.
+Start Video: Allow participants to turn on their video.
+Request Host to Start Cloud Recording: Allow participants to request that the host start cloud recording.
+Click Advanced.
+(Optional) Click Focus mode toggle allow only the host and co-hosts to see all participants' video. When enabled, participants can only see the host, co-hosts, spotlighted participants, and their own video.
+Click AI, then choose from the drop-down menus for the following options:
+Who can ask Zoom AI questions
+Who will receive a summary after this meeting?
+Click My Notes, then click the Allow transcribing in My Notes to enable or disable transcription in participant notes.
+Click Share, then choose from the drop-down menus for the following options:
+How many participants can share at the same time?
+Who can share?
+Who can start sharing when someone else is sharing?
+
+Click Captions, then click the toggles next to the following options to enable or disable them.
+Allow Closed Captioning for this meeting
+Allow only the host to change the caption languageAllow only the host to change the caption language
+Manual captions
+Click Whiteboard, then click the Allow participants to share whiteboard toggle to allow participants to share a whiteboard during the meeting.
+Host controls available in the Participants list
+Start a meeting on the Zoom Web App.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, you have access to additional controls:
+Invite: Invite others to join the meeting.
+Mute All: Mute all participants.
+More:
+Ask all to unmute: Prompt participants to unmute themselves.
+Mute all upon entry: Mute all participants when they join the meeting.
+Play join and leave sound: Play a sound when participants join and leave the meeting.
+Play chat message and raise hand sound: Play a sound when a participant sends a chat message or uses the raise hand feature.
+Show Not Joined Participants:Display participants who were invited to the meeting but have not joined yet.
+Host tools for participants: Access host controls for managing participants.
+How to manage an individual participant
+Windows | macOS | Linux
+Android | iOS
+Web App
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, click the Participants icon .
+Locate the participant you want to manage.
+(Optional) To manage a participant’s audio or video:
+If the participant's audio is currently muted, click the muted icon  to prompt the participant to unmute themselves.
+If the participant's audio is currently unmuted, click the mute icon  to mute their audio.
+If the participant's video is currently off, click the video off icon  to prompt the participant to start their video.
+If the participant's video is currently on, click the video on icon  to stop their video.
+Click the ellipsis icon  to access the following options:
+Chat: Open the chat panel to send messages directly to the participant.
+Stop video/Ask to start video: Stop the participant's video stream or prompt them to start their video.
+Pin/Remove pin: Pin this participant's video so that it is always visible on your screen, or remove the pin. When you pin someone's video, it only affects your personal view and won't change what other participants see.
+Spotlight for everyone: Spotlight up to 9 participants' videos, so that their videos are always visible for all participants in the meeting.
+Allow to multi-pin/Remove permission to multi-pin: Control the ability for participants to multi-pin up to 9 participants' videos to remain visible on their screen throughout a meeting. By default, participants can only pin 1 participant's video at a time.
+Make host (only available to the host): Assign this participant to be the host. There can only be one host.
+Make co-host/Revoke co-host permission (only available to the host): Assign the participant to be a co-host. You can have an unlimited number of co-hosts.
+Rename: Change the participant's name that is displayed to other participants. This change only applies to the current meeting.
+Note: To change your own name that is displayed, hover over your name in the Participants list and click Rename. You can permanently change your name in your profile.
+Assign to type closed captions: Assign this user to manually type closed captions.
+Allow to record to computer: Allow this participant to record the meeting locally on their device.
+Put in waiting room: Place the participant in a virtual waiting room while you prepare for the meeting. The host must enable waiting room for this option to appear.
+Remove: Dismiss a participant from the meeting. They won't be able to rejoin unless you allow participants to rejoin.
+Report: Report a user to Zoom's Trust and Safety team. You will be able to select which user to report and provide details about the problem. You can also upload evidence, such as screenshots.
+Sign in to the Zoom mobile app.
+Start a meeting as the host.
+In the meeting controls toolbar, tap the More icon .
+Tap Participants .
+Tap a participant's name.
+Tap any of the following options to apply or revoke specific permissions:
+(Optional) If the participant is currently muted, tap Ask to Unmute to prompt the participant to unmute themselves, or if the participant is currently unmuted, tap Mute to mute their audio. 
+Stop video/Ask to start video: Stop the participant's video stream or prompt them to start their video.
+Chat: Open the chat panel to send messages directly to the participant.
+Make host (only available to the host): Assign this participant to be the host. There can only be one host.
+Make co-host/Revoke co-host permission (only available to the host): Assign the participant to be a co-host. You can have an unlimited number of co-hosts.
+Rename: Change the participant's name that is displayed to other participants. This change only applies to the current meeting.
+Note: To change your own name that is displayed, tap your name in the Participants list, then tap Rename. You can permanently change your name in your profile.
+Assign to type closed captions: Assign this user to manually type closed captions.
+Allow to record to computer: Allow this participant to record the meeting locally on their device.
+Allow to multi-pin/Remove permission to multi-pin: Control the ability for participants to multi-pin up to 9 participants' videos to remain visible on their screen throughout a meeting. By default, participants can only pin 1 participant's video at a time.
+Put in waiting room: Place the participant in a virtual waiting room while you prepare for the meeting. The host must enable waiting room for this option to appear.
+Remove: Dismiss a participant from the meeting. They won't be able to rejoin unless you allow participants to rejoin.
+Start a meeting on the Zoom Web App.
+In the meeting controls toolbar, click the Participants icon .
+Hover over the name of a participant you want to manage.
+(Optional) If the participant is currently muted, click Ask to Unmute to prompt the participant to unmute themselves, or if the participant is currently unmuted, click Mute to mute their audio.
+Click More for these options:
+Chat: Open the chat window to send messages directly to the panelist.
+Stop video/Ask to start video: Stop the participant's video stream so they are unable to start their video. If the participant hasn't started their video, you will see the Ask For Start Video option.
+Add Pin: Pin a participant's video so it appears as the main video for you during the meeting. This does not affect what other participants see.
+Make Host (only available to the host): Assign the participant to be the host. There can only be one host.
+Make Co-Host (only available to the host): Assign the participant to be a co-host. You can have an unlimited number of co-hosts.
+Rename: Change the participant name that is displayed to other participants. This change only applies to the current meeting.
+Allow to Multi-pin: Allows another participant to use the multi-pin feature. By default, participants can only pin 1 participant's video at a time.
+Note: To change your own name that is displayed, hover over your name in the Participants list and click Rename. You can permanently change your name in your profile.
+Put in Waiting Room: Place the participant in a virtual waiting room while you prepare for the meeting. The host must enable waiting room for this option to appear.
+Remove: Dismiss a participant from the meeting. They won't be able to rejoin unless you allow participants to rejoin.
+Report: Allows you to report a user to Zoom's Trust and Safety team. You will be able to select which user to report and provide details about the problem. You can also upload evidence, such as screenshots.
+How to mute or unmute participants
+
+As the host or co-host in a meeting, you can mute participants to manage background noise and distractions, or ask participants to unmute their audio. Learn more about muting and unmuting participants as the host or co-host.
+
+Windows | macOS | Linux
+Android | iOS
+Web App
+Mute all participants
+
+To mute all participants in the meeting:
+
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, click Mute all.
+A confirmation window will appear.
+(Optional) To prevent participants from unmuting themselves after you mute them, clear the Allow participants to unmute themselves check box in the confirmation window. Participants will not be able to unmute themselves. When they try to unmute their audio, they will receive a notification that the host is not allowing participants to unmute themselves.
+Click Mute all.
+Mute all participants when they join
+
+To mute all participants when they join the meeting:
+
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, click More.
+Click the Mute all upon entry toggle to enable it.
+A confirmation window will appear.
+(Optional) To prevent participants from unmuting themselves after you mute them, clear the Allow participants to unmute themselves check box in the confirmation window. Participants will not be able to unmute themselves. When they try to unmute their audio, they will receive a notification that the host is not allowing participants to unmute themselves.
+Click Continue.
+When participants join the meeting, their audio will be muted. This option will not mute the audio of participants who have already joined.
+Ask all participants to unmute
+
+To ask all participants to unmute themselves:
+
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, click More.
+Click Ask all to unmute.
+Participants will be prompted to unmute their audio. They can choose to stay muted or unmute themselves.
+Mute all participants
+Sign in to the Zoom mobile app.
+Start a meeting as the host.
+In the meeting controls toolbar, tap the More icon .
+Tap Participants .
+In the top-right corner of the Participants panel, tap the ellipsis icon .
+Tap Mute all.
+A pop-up window will appear, giving you the option to allow participants to unmute themselves after you mute them.
+(Optional) To prevent participants from unmuting themselves after you mute them, tap No. Participants will not be able to unmute themselves. When they try to unmute their audio, they will receive a notification that the host is not allowing participants to unmute themselves.
+Mute all participants when they join
+Sign in to the Zoom mobile app.
+Start a meeting as the host.
+In the meeting controls toolbar, tap the More icon .
+Tap Host tools . 
+Tap General.
+Tap the Mute all upon entry toggle to enable it.
+When participants join the meeting, their audio will be muted. This option will not mute the audio of participants who have already joined.
+Ask all participants to unmute
+Sign in to the Zoom mobile app.
+Start a meeting as the host.
+In the meeting controls toolbar, tap the More icon .
+Tap Participants .
+In the top-right corner of the Participants panel, tap the ellipsis icon .
+Tap Ask all to unmute.
+Participants will be prompted to unmute their audio. They can choose to stay muted or unmute themselves.
+Mute all participants
+
+To mute all participants in the meeting:
+
+Start a meeting on the Zoom Web App.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, click Mute all.
+A confirmation window will appear.
+(Optional) To prevent participants from unmuting themselves after you mute them, clear the Allow participants to unmute themselves check box in the confirmation window. Participants will not be able to unmute themselves. When they try to unmute their audio, they will receive a notification that the host is not allowing participants to unmute themselves.
+Click Continue.
+Mute all participants when they join
+
+To mute all participants when they join the meeting:
+
+Start a meeting on the Zoom Web App.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, click More.
+Click Mute all upon entry.
+A confirmation window will appear.
+(Optional) To prevent participants from unmuting themselves after you mute them, clear the Allow participants to unmute themselves check box in the confirmation window. Participants will not be able to unmute themselves. When they try to unmute their audio, they will receive a notification that the host is not allowing participants to unmute themselves.
+Click Continue.
+When participants join the meeting, their audio will be muted. This option will not mute the audio of participants who have already joined.
+Ask all participants to unmute
+
+To ask all participants to unmute themselves:
+
+Start a meeting on the Zoom Web App.
+In the meeting controls toolbar, click the Participants icon .
+At the bottom of the Participants list, click More.
+Click Ask all to unmute.
+Participants will be prompted to unmute their audio. They can choose to stay muted or unmute themselves.
+How to prevent participants from screen sharing
+
+As the host or co-host, you can limit screen sharing to hosts and co-hosts only to prevent meeting participants from sharing their screens. 
+
+Windows | macOS | Linux
+Android | iOS
+Web App
+Sign in to the Zoom desktop app.
+Start a meeting as the host, or join a meeting and be assigned the co-host role by the host.
+In the meeting controls toolbar, next to the Share icon , click the up arrow icon .
+Click Host tools for share.
+Under How many participants can share at a time, select One participant can share at a time.
+Under Who can share, select Host only.
+Sign in to the Zoom mobile app.
+Start a meeting as the host.
+In the meeting controls toolbar, tap the More icon .
+Tap Host tools .
+Tap Participants.
+Tap the Share screen toggle to disable it.
+Start a meeting on the Zoom Web App.
+In the meeting controls toolbar, next to the Share icon .
+, click the up arrow icon .
+Click Host tools for share.
+Under How many participants can share at a time, select One participant can share at a time.
+Under Who can share, select Host Only.
+Click Close.
+Order of participants listed in a Zoom meeting
+
+Names in the Participants panel appear in the following order:
+
+You
+The host (If you’re not the host)
+Co-hosts, if any
+Participants with Raised Hands, in order of first raised to last raised
+Unmuted online participants
+Unmuted dial-in participants
+Muted online participants
+Muted dial-in phones
+
+If there are multiple participants within in a category, the participants will be sorted by their display name as follows:
+
+Special characters (#, $, &, *, ^, ~, etc.) in ASCII order
+Numbers
+Alphabetically (regardless of capitalization)
+
+This means that if 3 participants have the display names #Zoom, 1Zoom, and Zoom, they would be listed in that order within a given category. If they are not all in the same category (1 has their hand raised, another is co-host, and the last is just unmuted), their order would be based on the other participants in their same category.
+
+Was this article helpful?
+Yes
+No
+Joining a Zoom meeting
+
+There are multiple ways to join a Zoom meeting. You can join a meeting through an email or calendar invite,...
+
+Changing your virtual background image
+
+When enabled, the virtual background feature allows you to display an image or short video as your background...
+
+Using the Zoom for Google Workspace add-on
+
+With the Zoom for Google Workspace add-on, you can seamlessly schedule, join, and manage meetings directly...
+
+Scheduling meetings
+
+Zoom offers multiple methods to schedule a meeting. A host has control over the options for their scheduled...
+
+#uiNotificationContainer{ top : 10px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 25px; } .kb-article-wrapper .app-modal-window .modal-dialog { margin-top: 110px; } .kb-article-wrapper .kb-mobile{ letter-spacing: .6px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:1px; } .kb-article-wrapper .kb-mobile .author{ margin-bottom: 17px; } .kb-article-content dl { margin-top: .2em; margin-bottom: .5em; } .kb-article-content dd { line-height: 1.5em; margin-left: 2em; margin-bottom: .1em; } @media only screen and (max-width :992px){ .kb-article-wrapper .kb-desktop{ margin-top:15px; } .kb-article-wrapper .kb-wrapper{ padding : 10px !important; } .kb-article-wrapper .kb-menu-entry{ padding-top: 2px; padding-bottom: 2px; } .kb-article-wrapper .kb-version-info{ margin-top : 5px !important; } .kb-article-wrapper .kb-desktop .kb-number-info{ margin-top : 6px !important; padding-left: 10px; } .kb-article-wrapper .kb-mobile .kb-panel-title-header{ padding-left: 16px; } .kb-article-wrapper .kb-desktop .kb-panel-title-header{ padding-left: 0px; } } @media only screen and (max-width :768px){ .kb-article-wrapper .right-col-padding{ padding-left : 25px !important; } } @media only screen and (max-width: 750px) { .kb-article-wrapper .kb-mobile .author{ margin-bottom: 0px; } } @media only screen and (min-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 750px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 30px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (min-width:768px) and (max-width: 992px) { .kb-article-wrapper .app-modal-window .modal-dialog { width: 600px; } .kb-article-wrapper .control-label{ float :right; } .kb-article-wrapper .left-col-padding{ padding-right : 5px !important; } .kb-article-wrapper .right-col-padding{ padding-left : 5px !important; } } @media only screen and (max-width: 400px) { .pad-right{ padding-right:0px !important; } } @media only screen and (max-width: 376px) { .kb-article-wrapper .kb-mobile{ letter-spacing: 0px; } .kb-article-wrapper .kb-mobile .title-secondary-data{ word-spacing:0px; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating{ margin-top: 17px; display: block; } .kb-article-wrapper .kb-mobile .title-secondary-data .str-rating .pad-right{ display: none; } } /*Versions dropdown screen width adjustment*/ @media only screen and (min-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 410px !important; } .version-menu-list li a,.version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } @media only screen and (max-width: 500px) { .version-menu-list li,.version-menu-list{ font-size: 14px !important; margin: auto; min-width: 200px !important; width:100% !important; } .version-menu-list li a, .version-menu-list li span{ display:block; padding: 3px 10px !important; white-space: normal !important; } } }
+.youtube-player.cookie-error::before { content:"Please allow Functional Cookies through the Cookies Settings in the website footer to view support videos."; position:absolute; color:white; width: 80%; height: 80%; top: 10%; left: 10%; }
+Zoom Community
+
+Join the 500k+ other members in the Zoom Community! Login with your Zoom account credentials and start collaborating.
+
+Start collaborating

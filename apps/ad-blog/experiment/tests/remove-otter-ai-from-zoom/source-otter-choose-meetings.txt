@@ -1,0 +1,53 @@
+# 가져온 시각: 2026-12-12T17:27:55Z
+# 원본: https://help.otter.ai/hc/en-us/articles/26010355877911-Choose-which-meetings-Otter-Notetaker-records
+# API: https://help.otter.ai/api/v2/help_center/articles/26010355877911.json (help.otter.ai HTML은 Cloudflare 403)
+# 문서 갱신일(updated_at): 2026-12-06T08:40:31Z · edited_at: 2026-02-13T19:06:50Z
+
+Choose which meetings Otter Notetaker records
+
+Otter [[NOTETAKER]] can automatically join all calendar events to record and transcribe meetings. If you prefer to manually choose which meetings Otter records, you can disable auto-join and select individual calendar events for recording.
+
+Turn off auto-join
+
+- 
+Sign in to Otter.ai. 
+
+- Go to Integrations > Meetings, then click the Default auto-join settings drop-down menu.
+
+- Select Meetings I manually select.
+
+- 
+
+Only meetings you toggle on auto-join for will be recorded. Make sure to review your calendar events.
+
+Note: If you previously changed the auto-join setting for specific calendar events, those selections will remain unchanged. Only calendar events that have not been modified will follow the updated default meeting settings.
+
+Manage your calendar events
+
+- Go to the homepage calendar.
+
+- 
+
+Click the Meetings or Calendar tab to review your auto-join settings for each event. Turn auto-join on or off as needed for individual calendar events.
+
+Note: To ensure Otter Notetaker automatically joins a meeting, update the auto-join setting at least 30 minutes before the event start time. Changes made less than 30 minutes in advance may prevent Notetaker from joining successfully or on time.
+
+Notetaker will record meetings that are set to auto-join.
+
+Note: Calendar events that were previously adjusted manually will retain their existing auto-join setting. Updating the default auto-join setting only applies to meetings that have not been individually modified. If you previously changed settings for specific events, review those calendar entries to confirm their current configuration.
+
+FAQs
+
+How far in advance should I change the auto-join setting?
+
+- To ensure Otter Notetaker joins a meeting automatically, update the auto-join setting at least 30 minutes before the scheduled start time. Changes made less than 30 minutes before the event may prevent Notetaker from joining on time or successfully.
+
+Does this apply to recurring events?
+
+- Yes. Enabling auto-join for a recurring event once will enable it for the rest of the series. 
+
+Does changing the default setting affect existing meetings?
+
+- Calendar events that were previously adjusted manually will retain their existing auto-join setting. Updating the default auto-join setting only applies to meetings that have not been individually modified. If you previously changed settings for specific events, review those calendar entries to confirm their current configuration.
+
+Tip: You can manually add Notetaker anytime to any ad-hoc meeting or scheduled meeting using the meeting URL.

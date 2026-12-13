@@ -1,0 +1,166 @@
+# 가져온 시각: 2026-12-13T17:27:01.925Z
+# 원본: https://support.google.com/photos/answer/16763021?hl=en&co=GENIE.Platform%3DAndroid
+Use AI to create with Google Photos - Android phone & tablet - Google Photos Help
+https://support.google.com/photos/answer/16763021?hl=en&co=GENIE.Platform%3DAndroid
+
+Use AI to create with Google Photos
+
+Important:
+
+These features aren't available in all regions at this time. Functionality can vary by location. Some features may have additional eligibility requirements.
+The photos you want to edit must be backed up. Learn how to back up photos and videos.
+These features require network connection.
+You can only generate a limited number of photos or videos per day. Purchasing a Google AI plan increases your number of generations.
+
+You can transform your photos with Generative AI through Photo to video, Photo remix, and Video remix. These features may give unexpected or inaccurate results. When you leave feedback, you can help improve Photo to video, Photo remix, and Video remix for everyone.
+
+Eligibility
+You must be at least 13 years old.
+Both Photo remix and Video remix are only available to users 18 years old and over.
+The text prompt feature of Photo to video is initially available only to users 18 years old or over.
+You need a personal Google Account. These features aren’t available to Google Workspace or school accounts.
+You must be in an eligible location to use Photo remix or Video remix.
+Where you can use Photo remix or Video remix
+Argentina
+Bangladesh
+Brazil
+Colombia
+Egypt
+India
+Indonesia
+Japan
+Mexico
+Pakistan
+Philippines
+Turkey
+Terms of Service
+
+You agree that your use of Photo to video, Photo remix, and Video remix are subject to the Google Terms of Service and the Generative AI Prohibited Use Policy.
+
+Android phone & tablet iPhone & iPad
+More
+More
+More
+Remix your photos
+
+Photo remix is a new tool in the “Create” tab. It simplifies the creative process through AI templates to help you reimagine your photos into unique, shareable creations with just one tap.
+
+To begin your creation, you can browse the full selection or select a featured template directly:
+
+On your Android device, open the Google Photos app .
+At the bottom, tap Create .
+Open the “Remix” tool in one of the two ways:
+Find the “Remix your photos” header and select a template.
+Tap Photo remix  and you’ll be directed to the available templates.
+If this is your first time to use the feature, an acknowledgement screen shows to guide you through important information. To proceed, tap Try now.
+To start with a featured template:
+Under the "Remix your photos" header, find the featured template cards.
+Scroll to browse the available templates.
+To browse all available templates:
+Tap View all.
+Scroll to go through every template option.
+To filter templates based on your preference:
+Tap the specific category labels.
+Scroll to go through every template option.
+To try a different creative direction, tap a new category at any time to filter the available templates.
+Tap your chosen template.
+Personalized templates: These are the templates identified with a Badge .
+Insights from your life are used to generate unique and relevant creations.
+Some of these templates don't require you to upload an image. When you select some of these templates, the generation starts immediately.
+To use any badged template, you must first meet the eligibility requirements for Gemini features in Photos.
+All other templates: Specific creative styles or visual effects are applied to generate a photo of you.
+If you select this template, it requires you to add a reference photo before generation begins.
+Tap Add photo.
+To select an existing photo: From the picker view, select a photo. You can refine the view when you search or tap any of the filters.
+To take a new photo with your device’s camera: Tap the Camera thumbnail .
+When you take a photo, you can either accept or reject it. Rejections are irreversible.
+To change the selected photo: Tap Edit .
+Tap Generate.
+To save the video: Tap Save .
+To share the video: Tap Share .
+To get a different result in the same template: Tap Regenerate .
+To share your experience and help us improve: Tap Send feedback.
+Tip: To bring you new creative options, templates are regularly updated. Some templates may change or be removed over time.
+Photo to video
+
+Important: Videos generated through the Photo to video tool may now contain audio.
+
+You can transform your photo into dynamic short video clips using effects or text prompts.
+
+On your Android device, open the Google Photos app .
+At the bottom, tap Create   Photo to video .
+To try out Photo to video, tap Try Now.
+Tap Add photo.
+To select an existing photo: From the picker view, select a photo. You can refine the view when you search or tap any of the filters.
+If you select a landscape photo, the photo is automatically cropped to fit the portrait video format.
+To take a new photo with your device’s camera: Tap the Camera thumbnail .
+When you take a photo, you can either accept or reject it. Rejections are irreversible.
+To change the selected photo: Tap Edit .
+Choose an effect or write a prompt.
+Subtle movements : Add photorealistic motion to the subjects in your photo like waving or smiling.
+I’m feeling lucky : It can sometimes be a subtle movement or it may turn your photo into a video with more movement like dancing or add special effects like confetti or balloons.
+Use text prompts:
+Important: This feature is only available to users 18 years old or over.
+Use the suggested prompt or type a text prompt to describe the movement, scene, or effect you want in your video.
+To edit your current prompt, tap Refine  to return to the prompt box.
+Wait a few moments while your video generates.
+You can find the finished video at the results page.
+To save the video: Tap Save.
+To share the video: Tap Share.
+To share your experience and help us improve: Tap Send feedback.
+
+Tip: The video you created saves to the day you created it and not on the original date the photo was taken.
+
+Remix your videos
+
+Important: Video remix is only available to users 18 years old and over.
+
+With Video remix, you can easily make advanced and creative edits like relighting, background replacement, and stylization.
+
+On your Android device, open the Google Photos app .
+At the bottom, tap Create .
+Open the “Video remix” tool in one of the two ways:
+Under “Remix your videos,” select a template.
+In the "Tools" section, tap Video remix.
+It directs you to the available templates.
+If this is your first time to use the feature, an acknowledgement screen shows to guide you through important information. To proceed, tap Try now.
+Choose a template.
+Reimagine: You can change the background of a video to visuals like a beach sunset or coffee shop.
+Filters: You can apply a relighting effect like golden hour or dreamy glow to a video.
+Art styles: You can apply an artistic style like anime, watercolor, or sketchbook.
+Select the video you want to edit.
+Choose a video under 60 seconds long.
+To edit videos, use the trim handles to select a segment of your video between one and ten seconds long.
+To change your selected video, swipe back to the video picker screen.
+Tap Generate.
+Save or share your edited video:
+To save the video: Tap Save.
+To share the video: Tap Share.
+
+Tips:
+
+You can edit videos that are:
+Filmed in a 9:16 or 16:9 aspect ratio.
+Videos with different aspect ratios are automatically center-cropped.
+Square videos are set to 9:16 by default.
+Backed up.
+If you run out of generations, on your next attempt, you can upgrade to a Google AI subscription for more. If you run out of generations with Google AI Ultra or Google AI Pro, then you’ll have to wait till the next day to use the feature again.
+Moods
+
+Moods allows you to apply unique filters that adapt to your photos.
+
+On your Android device, open the Google Photos app .
+At the bottom, tap Create   Moods.
+Select a photo you wish to transform.
+Browse available templates, then tap one to preview the effect.
+Tap Save to apply the mood and save your creation.
+Related resources
+Edit your photos
+Edit your videos
+Make & edit collages in Google Photos
+Make creations with Google Photos
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

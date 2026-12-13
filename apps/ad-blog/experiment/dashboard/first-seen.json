@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T17:15:57Z",
+ "updatedAt": "2026-12-13T17:15:39Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -116,6 +116,13 @@
    "sitemapSeenAt": "2026-12-07T17:16:07Z",
    "discoveredVia": [
     "/rss.xml"
+   ]
+  },
+  "remove-otter-ai-from-zoom": {
+   "discoveredAt": "2026-12-13T17:15:39Z",
+   "sitemapSeenAt": "2026-12-13T17:15:39Z",
+   "discoveredVia": [
+    "/sitemap.xml"
    ]
   },
   "siri-history-on-iphone": {

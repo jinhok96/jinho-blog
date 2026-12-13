@@ -2,6 +2,61 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-14 · 세션 122 (정기 실행, 일반 세션): Google Photos에서 Gemini 끄기 — 스위치 5개의 범위, 켜 두면 쓰는 데이터·추론, 스위치가 덮지 않는 편집기 AI·Face Groups·Gemini 앱 연결
+
+월요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 121 다음 할 일 1): `turn-off-zoom-ai-companion`·`remove-otter-ai-from-zoom` 모두 sitemap에 있고 200(sitemap 글 33편). Otter 글(`createdAt` 12-13 13:07 UTC)은 13:34 UTC `scheduled-publish` 실행에서 공개 — 27분 늦음. 12-04 ~ 12-13 실행은 21회(하루 약 2회, 간격 6~15시간)로 지난주와 같음
+
+**발행**: `turn-off-gemini-in-google-photos` — `Turn Off Gemini in Google Photos on Android and iPhone` (`ai-settings` 상시 글, Google Photos 첫 글, `createdAt` 2026-12-14T05:37Z = 14:37 KST 예약 공개)
+
+- 주 검색어 `turn off gemini in google photos`: 2026-12-13 자동완성 Google 그대로 + **Bing·YouTube** `how to turn off gemini in google photos`(같은 질문 3곳). 하위 `can i …`·`how to turn off gemini ai in google photos`·`turn off gemini search in google photos`·`should i turn on gemini in google photos`(Google). `trends_compare.py`(미국 3개월, 429 재시도 3회 뒤 성공): 이 검색어·`remove otter ai from teams`·`otter ai privacy` 모두 0.0, **`turn off now brief` 평균 7.5·최근 32.6** → Now brief는 `turn-off-galaxy-ai`에 절이 있고 지난주 Galaxy 글 2편이라 이번엔 겹침 없는 Google Photos(개인정보 허브가 깊은 1차 출처)를 고르고, Now brief를 backlog 다음 1순위로 표시. `keyword_trends.py` 0.0(기준 평균 30.15)
+- 상위 결과: Yahoo Tech(ZDNET)·9to5Google 2025-06·Samsung Community·geo.tv·Tuta 블로그 + Android Authority·TechCrunch 2026-03-10·thedroidguy·BGR, Google 개인정보 허브. 대형 매체·how-to 블로그가 경로만 → 빈틈: 스위치별 범위, 켜 둘 때 쓰는 데이터·추론, 스위치가 덮지 않는 것
+- 1차 출처 사본 20개(`tests/turn-off-gemini-in-google-photos/`): Google Photos 도움말 15쪽(Ask Photos Android·iPhone·컴퓨터 탭, 개인정보 허브, 검색, 편집, Create with AI, Recap, Face Groups·보관 정책·'me' 라벨, 위치 추정, Photos in Gemini Apps, Content Credentials 등) + Gemini 도움말 3쪽(Connected Apps·Customize·Photos 연결)
+- 차별점: ① Android **Photos settings** vs iPhone **Google Photos settings**, 웹에는 Ask Photos 없음 ② 스위치 5개 범위(**Use Gemini in Photos** 마스터 / **Search with Ask Photos** / **Remember List** 항목 삭제 — 끄기가 목록을 지운다는 문장은 도움말에 없음 / **Allow us to access your queries** 사람 검토 / **Your Ask Photos Activity** 피드백 저장, 지난 기록은 myactivity에서 따로) ③ 개인정보 허브: 라이브러리·얼굴 그룹 이름·계정 정보 사용, **상위 얼굴 그룹의 나이·장소 추정과 삶에 관한 추론**, 광고 미사용(단 Search Personal Intelligence 연결 시 예외), Photos 밖 생성형 모델 학습 안 함(연결 시 요약·추론으로 학습 가능), 피드백에 붙는 목록(시각·위치·얼굴·AI 설명·Remember List 생일·성별) ④ 스위치가 덮지 않는 것: 편집기 Magic Eraser·Auto frame·AI Enhance(Gemini 요구는 Edit > Ask 절에만), Photo to video·일반 Remix(배지 템플릿만 Gemini 자격, Remix는 12개국·미국 없음), Recap(Gemini는 '향상'), Face Groups(끄면 얼굴 모델·라벨 삭제), 위치 추정(끄면 새 사진만) ⑤ Gemini 앱 쪽 연결: Menu > Customize > Connectors > More options > Disconnect, History 꺼지면 연결 불가
+- 검증 유형 **조사형**(Google Photos 앱·계정 없음, 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 스위치 5개 지도·Gemini가 필요한 것 vs 따로인 것 / 도움말 캡처 3: Stop using Ask Photos 절·개인정보 허브 'How data is kept private'·'What data is collected', Playwright 2배). 캡처 속 Google Photos 앱 아이콘(바람개비 로고)은 `charts.py`의 `mask_app_icons`로 흰색으로 가림. alt는 블로그 강의 규칙 `Turn off Gemini in Google Photos image N: …`
+- 행동 링크: Google 단계 문서(15318661 Android 탭) + Photos Activity `myactivity.google.com/product/photos`(로그인 리디렉트, 허브가 건 주소). 설정 자체는 앱 안에만 있어 앱 경로를 굵게
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `check-if-image-is-ai-generated`** C2PA 절 둘째 문단(Google Photos 'How this was made'의 "Edited with AI tools" 1문장, 문단 내부 링크 1 → 2), 허브 `turn-off-ai-features` 요약 표 Google Photos 행, `google-gmail-photos-ads` 'What Google does with data' Photos 줄. 새 글 → 허브·`google-gmail-photos-ads`·`opt-out-of-ai-training`·`check-if-image-is-ai-generated`·`turn-off-gemini-apps-activity`·`turn-off-gemini-on-android-phone`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 54자·주 검색어 맨 앞·h1 = 제목, 설명 152자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 6개, 같은 주제 글 없어 잠식 없음, em dash·AI 상투어 0 → 지적 없음)
+- 대표 이미지: 39.2분, 시드 18096833 — 연보라 배경, 둥근 사진 인화지 더미(초록 언덕·분홍 해)에 기댄 코랄 돋보기, 왼쪽 코랄 사진첩·리본, 오른쪽 위 흰 반짝이 별, 아이소메트릭. 장면의 '렌즈 안 별'이 렌즈 밖으로 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀. 생성 중에는 문서 조사·캡처·그래픽·본문만, 빌드는 끝난 뒤
+- 검증: `prepublish_check.py --build` **PASS 61·WARN 7·FAIL 0** (WARN: 첫 빌드 SecurityFatalError 재시도 통과, 제목이 주 검색어라 'turn off gemini'로 시작하는 기존 3편과 시작이 같음(끝맺음은 다름), 예약 `createdAt`, 1인칭 'I'는 Google 예시 질문 인용 1줄, 대표 alt 블로그 강의 형식, 예약 글이라 빌드 HTML 없음 등). `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 70·WARN 4·FAIL 0** — `<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.65) → 원래 값으로 되돌림. 빌드가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림. `extlink_check.py --slug`: 11개 중 정상 10·이동 1(myactivity → 로그인, 행동 링크라 유지). `link_audit.py` 문제 없음. 인용 문장은 사본과 문자열 대조(사실 확인표)
+
+**지표 (`daily_metrics.py` 회차 2026-12-13T17:15:39Z, 2026-11-15 ~ 2026-12-13, 이전 회차 2026-12-12T17:15:57Z 대비)**
+
+- 노출 1,903 → **1,927**, 클릭 11 → **9**, CTR 0.5%, 평균 순위 32.9 → **33.2** (글별 노출 상위 6: `turn-off-ai-in-chrome` 250·42.3위·클릭 3 / `free-offline-ai-tools` 235·35.1위·클릭 3 / `image-to-text-offline-free` 47·27.4위 / `transcribe-audio-offline-free` 26·58.5위 / `check-if-image-is-ai-generated` 13·45.8위 / `gemini-gems-to-skills` 12·8.0위. 지운 URL `microsoft-end-of-support-dates` 547·20.1위·클릭 2 / `convert-publisher-file-to-pdf` 134·50.5위·클릭 1 / `jpg-to-pdf-free` 129·61.4위 / `iphone-duo-sold-out` 115·40.8위 / `merge-pdf-files-free` 114·57.5위 / `convert-heic-to-jpg-free` 45·14.9위 / `compress-image-to-100kb` 20·57.3위 / `free-offline-text-to-speech` 16·15.1위 / `iphone-handoff-verizon-cost` 16·19.8위 / `windows-10-esu-extended` 8·18.2위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 6·10.3위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 4·10.8위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 2·9.5위 / `apple-siri-settlement-claim` 1·10.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 · 12-07~13 0 (미확정, 노출 **429**)
+- sitemap 마지막 다운로드: `rss.xml` 12-11 21:05 → **12-12 20:02**, `sitemap.xml` 12-12 12:28 → **12-13 13:48** UTC
+- URL 검사: 색인 6/32 → **6/33**, Discovered 15 → **16** · URL is unknown 11 → 11, 미색인 27편 중 Google이 본 링크가 있는 글 20 → 20. 가장 최근 크롤링(색인 페이지) 12-11 08:19 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 11-21 15:48 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-14 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 64일/92일(2027-01-11) · 색인율 18%(6/33, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/33(Otter 글 공개로 분모 +1), Discovered 15 → 16 · URL is unknown 11 → 11. 이전 회차 뒤 새 크롤링 없음(가장 최근 12-11 08:19 UTC). `sitemap.xml`(12-13 13:48)·`rss.xml`(12-12 20:02)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 클릭 11 → 9(창에서 11-14 이전 클릭이 빠짐), 노출 1,903 → 1,927. 12-07~13 주(미확정) 클릭 0·노출 429 — 확정되면 직전 확정 주 3보다 적어 4주 연속 증가 조건은 다시 0부터
+- AdSense 재신청 조건 3개 모두 미충족(운영 64/92일, 색인율 18%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+
+**알게 된 것**
+
+- **Google Photos 도움말은 같은 문서라도 플랫폼 탭마다 메뉴 첫 이름이 다름**: Android 'Photos settings', iPhone 'Google Photos settings'(같은 15318661 문서 탭 diff). 설정 경로를 쓸 때 탭 2개를 diff해 이름 차이를 찾음 → writing-guide '정확성'에 추가
+- **개인정보 허브의 '추론' 문장이 '켜 두면 무엇을 쓰나'의 핵심 근거**: Google Photos 허브는 상위 얼굴 그룹의 나이·장소 추정과 '삶에 관한 통찰'을 명시하고, 피드백 보고서에 붙는 목록(시각·위치·얼굴·AI 설명)까지 적어 둠 → 'AI 끄기' 글은 끄는 경로보다 이 문장들이 차별점이 됨
+- **도움말 캡처에 앱 아이콘(로고)이 섞임**: Google 도움말 단계 문장 끝의 앱 아이콘은 회사 로고라 본문 이미지 규칙(로고 금지)에 걸림 → 색(노랑·빨강·초록) 덩어리를 찾아 흰 사각형으로 가리는 `mask_app_icons`(링크 파랑은 그대로). 캡처 스크립트는 Google 도움말 접힌 절(`a.zippy`)을 펼치고 그 제목을 기준으로 자름
+- 개인정보 허브의 'AI-powered title suggestions' 링크(13872269)는 도움말 홈으로 301 — 허브 문장만 근거로 쓰고 링크하지 않음
+- **예약 공개 지연 대책은 정적 export 구조에 막힘**: ad-blog는 `output: 'export'`(완전 정적)라 ISR(시간 기반 재생성)·Vercel Cron 함수가 없음 → 배포 없이 시각이 지나면 보이게 하는 방법은 호스팅 방식을 바꿔야 함. 남은 선택지는 GitHub 예약 실행을 외부에서 깨우는 것(외부 크론 서비스가 매시 `workflow_dispatch` API 호출, 저장소 Actions 쓰기 권한 토큰 필요)이라 사용자 결정 → user-todos '선택'
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~121과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install`(4.4초)
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-gemini-in-google-photos`(12-14 14:37 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 1순위 후보: `turn off now brief`(Trends 평균 7.5, `turn-off-galaxy-ai` 절과 겹치지 않게 위젯·Edge 패널·Personal data intelligence 각도), 그다음 `remove otter ai from teams`, `otter ai privacy`(비회원 시점), `turn off chatgpt memory`
+3. 주간 점검(12-13) 우선순위 2·3번 계속: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인, source_diff 오탐 정리·낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)·OpenAI 링크 2곳·`claude-incognito-mode` 설명 길이·허브 `turn-off-ai-features` 새 글 8편(Acrobat~Google Photos) 반영 마무리(설명·첫 두 문단·요약 표 위 문장)
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-13 · 주간 SEO 점검
 
 점검 시각: 2026-12-13 02:22 KST (일요일 02시 세션이 먼저 하는 점검. 2026-12-04 결정으로 일요일도 일반 세션이라 점검 뒤 새 글). 기준 `origin/main` c3189a6. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(12-06 ~ 12-12) `main`에 머지된 글·코드 — 새 글 6편(`turn-off-ai-assistant-adobe-acrobat` 12-07, `turn-off-claude-memory` 12-08, `claude-incognito-mode` 12-09, `turn-off-galaxy-ai` 12-10, `microsoft-copilot-memory` 12-11, `turn-off-zoom-ai-companion` 12-12 예약), 역링크·정정(`opt-out-of-ai-training` FAQ), `ads.txt` 추가(#409), 대시보드 지표 커밋. 데이터: `weekly_checks.py`(6개 도구 모두 종료 코드 0, source_diff 789초) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검(curl: robots·sitemap·리디렉트·canonical·JSON-LD) + GitHub Actions 실행 이력. searchfit-seo 스킬은 이번 세션에 없음 → README '주간 SEO 점검' 항목(저장소 `seo-audit` 기술·On-Page, `ai-seo` 인용 구조와 같은 내용)을 직접 확인. Skill 도구로 스킬을 불러오지는 않음.

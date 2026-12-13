@@ -1,0 +1,271 @@
+# 가져온 시각: 2026-12-13T17:26:09.620Z
+# 원본: https://support.google.com/photos/answer/6128850?hl=en&co=GENIE.Platform%3DAndroid
+Edit your photos - Android phone & tablet - Google Photos Help
+https://support.google.com/photos/answer/6128850?hl=en&co=GENIE.Platform%3DAndroid
+
+Edit your photos
+
+Add filters, crop photos, and more on your mobile device or computer. To edit photos on your mobile device, use the Google Photos app. Some features aren't available on mobile web.
+
+Tip: If you have backup turned on, your edits will sync to your Google Photos Account. You can check AI info for edited photos. Learn more about AI info.
+
+Android phone & tablet ComputeriPhone & iPad
+More
+More
+More
+Eligibility
+To edit photos with Ask Photos, you must be 18 years old or over.
+You need a personal Google Account. These features aren’t available to Google Workspace or school accounts.
+Before you get started
+
+Download and install the Google Photos app.
+
+Tips:
+To compare your edited photo to the original, tap and hold the image preview.
+To undo changes to an edited photo, tap Edit   Revert.
+If you save your edits in place, you can also adjust individual tools like "Crop" or "Filters" later without starting over.
+You can't undo or adjust changes to photos you save as a copy.
+After you edit a photo, to save changes, at the top, tap Save. You may find 2 options on how to save:
+Save: Saves your changes to the original photo. To save all edits, your device must run Android 11 and up, and you must have backup turned on.
+If you use a device with Android 10 or lower version, you have limited functions, like simple "Crop" or "Rotate." For those edits, you can only use "Save as copy."
+When you use the "Save" option, your edits are adjustable. This means that if you return to edit the photo again, you can fix your previous changes. For example, you can move the brightness slider back and forth or revert to the original at any time.
+You can only use “Save” if:
+You’re signed in to a Google Account.
+You have backup turned on for your account or the photo’s device folder.
+You’re not out of storage.
+You’re not editing a photo in a shared album that you didn’t take.
+The photo is not a RAW photo.
+Save as copy: Makes a new photo with your edits without changes to the original.
+If you're editing a photo in a shared album that you didn't take, you can only use ”Save as copy.”
+Some editing features aren’t supported on 32-bit devices. To use most features, you must have at least 3 GB RAM and Android 11 and up. Other features may require 4 GB or 6 GB RAM.
+Some features are only available on Pixel. If you can’t find the feature you’re looking for, learn more about Google Photos features for Pixel devices.
+To use some editing tools, you must download the tool first. To install, tap the editing tool  Install.
+Make sure you’re connected to Wi-Fi and have available device storage. If you’re having trouble connecting to Wi-Fi, you can use mobile data.
+After you install the editing tool, you may need to close and reopen the photo editor to use it.
+If you have less than 1 GB of device storage:
+You can’t download some editing tools. To make room on your device for editing tools, learn how to free up space.
+Unused editing tools may be removed. You must reinstall the tool to use it again.
+Edit photos with more detail
+
+With the available editing features, you can edit photos to your preference no matter your skill level.
+
+Remove or edit unwanted objects in a photo
+On your Android device, open the Google Photos app .
+Open the photo that you want to edit.
+At the bottom, tap Edit   Search .
+Type your desired editing tool. For example, Magic Eraser.
+With the tool open, tap, draw a circle around, or brush the area of the photo you want to edit.
+To remove your selection, tap Erase.
+To move your selection, tap Move.
+If you want to change the size of your selection, touch and hold, then pinch it with 2 fingers.
+To start over on your selection: Tap Deselect.
+To add or subtract objects from your current selection: Tap Refine selection  Add or Subtract.
+After you finish, tap Done.
+To save your edits, tap Save.
+To save them in place: Tap Save.
+To save a copy of your edits: Tap Save as copy.
+
+Tips:
+
+To remove unwanted distractions, in the “Actions” tab, tap Magic Eraser .
+You can still select and highlight objects directly within Magic Eraser, Move, and conversational editing features.
+To give feedback, tap More   Feedback.
+Use edits suggested by Google Photos
+
+Important: Your device must have at least 3 GB RAM and Android 8.0 and up.
+
+Google Photos suggests edit options based on the type of photo you want to edit.
+On your Android device, open the Google Photos app .
+Open the photo you want to edit.
+At the bottom, tap Edit .
+To apply suggested automatic edits, tap:
+Enhance
+Dynamic
+AI Enhance
+This option uses a combination of different tools to generate multiple results.
+You only need to choose one photo edit from the generated results.
+When you're finished, tap Save.
+
+Tip: Output may vary by device.
+
+Crop or rotate a photo
+On your Android device, open the Google Photos app .
+Open the photo you want to edit.
+At the bottom, tap Edit   Crop.
+Select the tool you want to use:
+Crop: To crop the photo directly from the landing page, touch and hold, then drag the crop handles to the desired size.
+Straighten: To adjust the photo's orientation, tap Straighten .
+Rotate: To rotate a photo 90 degrees, tap Rotate .
+Perspective: To adjust the photo’s angle and depth, tap Perspective .
+Auto frame: To recompose or extend the background of a photo that’s too cropped or not properly framed, tap Auto frame .
+You can access Auto frame through the "Crop" modal.
+Auto frame uses AI to fill in parts of a picture or expand as needed.
+Aspect ratio: To crop the photo to different aspect ratios, like a square, tap Aspect ratio .
+Mirror: To flip the photo, tap Mirror .
+After you finish, tap Checkmark   Save.
+Use features to enhance your photos
+
+Important:
+
+Certain features are only available on Pixel. If you can’t find the editing feature you’re looking for, learn more about Google Photos features for Pixel devices.
+To use Add light and Balance light in the Portrait light tool and improved Unblur, your device must have at least 4 GB RAM.
+
+You can edit your photos in unique ways with select features like portrait blur, Ultra HDR, or enhanced zoom. To make photo enhancements easy for you, editing features are sorted by function.
+
+On your Android device, open the Google Photos app .
+Open the photo you want to edit.
+At the bottom, tap Edit .
+Alternatively, you might need to tap Edit   Tools .
+Select the tools you want to use with your photo and make changes. You can find different editing features categorized within:
+Markup: This includes Pen, Highlight, Redact, Text, and more.
+Filters: This includes Sky and more classic filters.
+Crop: This includes Straighten, Rotate, Perspective, Auto frame, and more.
+Adjust: This includes HDR effect, Portrait light, Brightness, Contrast, Saturation, Warmth, and more.
+Actions: This includes Magic Eraser, Unblur, Best Take, and more.
+When you finish, tap the Checkmark .
+To undo an effect, tap Cancel .
+To save your edits, tap Save.
+To save them in place: Tap Save.
+To save a copy of your edits: Tap Save as copy.
+
+Tips:
+
+To find tools like Brightness, use "Search." At the bottom, tap Edit   Search . From there, enter the tool name.
+To give feedback, tap More   Feedback.
+Draw on, redact, highlight or add text to a photo
+
+Important: When you share a redacted photo, other people cannot undo your edit or uncover the hidden pixels. If you update the original photo, you can undo the edit on your device if you select Revert.
+
+On your Android device, open the Google Photos app .
+Open the photo you want to edit.
+At the bottom, tap Edit   Markup.
+Alternatively, you might need to tap Edit   Tools  Markup.
+To draw: Tap Pen .
+To blur or remove sensitive info: Tap Redact .
+To add highlights: Tap Highlight .
+To add text on top of a photo: Tap Text .
+You can swipe through fonts, adjust alignment, and add background fill or outline to your text.
+To move the text box around, touch and hold it and then drag.
+When you're finished, tap Checkmark .
+To save your edits, choose an option:
+Save: Updates the original photo with your edits.
+Save as copy: Saves a new photo with your edits and keeps the original untouched.
+
+Tip: To give feedback, tap More   Feedback.
+
+Save new shots from your motion photos
+
+When you take a motion photo of a friend or a group, Google Photos will sometimes recommend another shot from your motion photo. You can also pick your favorite shot.
+
+On your Android phone or tablet, open the Google Photos app .
+Open a motion photo.
+Swipe up on the photo.
+Tap Shots in this photo.
+Scroll through the shots in your picture and pick your favorite.
+If you took the photo with a Pixel 3, you might see recommended shots. They will have a white dot over them.
+The original photo will have a gray dot over it.
+To save your edits, tap Save.
+To save them in place: Tap Save.
+To save a copy of your edits: Tap Save as copy.
+
+Tip: To give feedback, tap More   Feedback.
+
+Shots you save appear in your photos next to the original photo.
+
+Create a cinematic photo
+
+Important: Your device must have at least 3 GB RAM and Android 8.0 and up.
+
+On your Android device, open the Google Photos app .
+Tap the photo you want.
+At the top, tap Menu   Create   Cinematic photo .
+At the bottom, tap Save.
+
+Tip: You can also create Cinematic photos another way:
+
+On your Android device, open the Google Photos app .
+At the top, tap Create   Cinematic photo.
+Select a photo.
+At the top, tap Create.
+At the bottom, tap Save.
+Change date & timestamps
+Important: When you change the date and time of your photo, Google Photos displays the updated date and time. If you share the photo to other apps or download it, the photo may show the original date and time saved by your camera.
+On your Android device, open the Google Photos app .
+Tap a photo.
+At the top, tap More   About .
+Alternatively, you can swipe up.
+Next to the date and timestamp, tap Edit .
+Choose a new date and time.
+Tap Save.
+
+Tips:
+
+Photos taken before 4 AM are sorted into the previous day.
+You can only change the date and timestamps in the Photos app for backed up photos.
+Edit photos & videos from shared albums
+On your Android device, open the Google Photos app .
+At the bottom, tap Collections.
+Tap Albums.
+Open a shared album.
+Tap the photo or video that you want to edit.
+To save and share the edited copy, tap Edit   Save.
+A warning dialog will prompt:
+To keep changes private, tap Don't save. You'll need to edit in your gallery instead of in the shared album.
+To keep the edits visible with others in your shared album, tap Save and share.
+
+Tips:
+
+Only the owner of the original photo can edit a photo or video in a shared album.
+When editing shared photos or videos from your gallery:
+To reflect edits to the shared album, edit and tap Save.
+To edit privately, edit and tap Save as copy.
+Make edits with Ask Photos
+Before you start
+
+Important: This feature isn't available in all regions at this time.
+
+Currently, Ask Photos is rolling out to a select number of countries and regions, and is available in several languages. Functionality can vary by location.
+
+To use Ask Photos, you must meet the Gemini features in Photos requirements. Your use of Ask Photos is subject to the Google Terms of Service and the Generative AI Prohibited Use Policy.
+
+Before you can use Ask Photos to edit your pictures for you, you must:
+
+Have Face Groups turned on.
+In "Preferences" in Google Photos Settings, under "Gemini features in Photos," opt in to:
+Use Gemini in Photos
+Ask Photos
+Have location estimates enabled. Learn how to manage your photos’ location.
+Opt in or out of Ask Photos
+Important: When you opt in to Ask Photos, the Search tab is renamed to Ask.
+On your Android device, open the Google Photos app .
+At the top, tap your Profile picture or Initial.
+Tap Photos settings  Preferences  Gemini features in Photos.
+Turn Ask Photos on or off.
+
+Tips:
+
+You can use Ask Photos for more than just edits, such as searching and asking questions. Learn more about Ask Photos features.
+When you opt in to Ask Photos, you may be asked to provide information about your photos. Learn how to confirm your face group and label others.
+If you can't opt in to Ask Photos with the instructions above, you may not yet be eligible to use this feature. Learn more about Ask Photos eligibility.
+Enter, say, or describe the edits you want
+On your Android device, open the Google Photos app .
+Open the photo you want to edit.
+Tap Edit   Ask .
+If you’ve already opted in to Ask Photos: Tap Continue.
+If you haven’t opted in to Ask Photos:
+Tap Continue.
+Follow the on-screen instructions.
+In the text box, type a description of how you want to edit the photo.
+To use voice input, tap Microphone .
+Example prompts you can try include “remove the glare” or “remove distractions from the background.”
+Tap the Enter button.
+Tap Save .
+Related resources
+Edit your videos with Google Photos
+Make creations with Google Photos
+Make and edit collages in Google Photos
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

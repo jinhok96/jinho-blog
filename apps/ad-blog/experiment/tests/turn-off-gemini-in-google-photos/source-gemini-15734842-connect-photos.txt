@@ -1,0 +1,283 @@
+# 가져온 시각: 2026-12-13T17:26:26.874Z
+# 원본: https://support.google.com/gemini/answer/15734842?hl=en&co=GENIE.Platform%3DAndroid
+Search for your photos, videos & more with Gemini Apps - Android phone & tablet - Gemini Apps Help
+https://support.google.com/gemini/answer/15734842?hl=en&co=GENIE.Platform%3DAndroid
+
+Search for your photos, videos & more with Gemini Apps
+
+In Gemini Apps, you can search for specific photos, videos, memories, and more from your gallery apps, like Google Photos, Samsung Gallery, or other third-party gallery apps.
+
+Important: You can still upload photos to your prompts, even if your gallery app isn’t connected. Learn how to upload photos in Gemini Apps.
+
+What you need
+
+To connect gallery apps to Gemini Apps, you need to:
+
+Be 18 or over.
+Sign in to the Gemini app with a personal Google Account. The supported gallery apps aren’t available if you sign in to a work, school, or supervised Google Account. Learn how to sign in to Gemini Apps.
+Have History on. Gemini can’t connect to gallery apps when this setting is off.
+Important: Gallery apps aren’t available in Gemini in Google Messages or in Live chats.
+Android phone & tablet ComputeriPhone & iPad
+More
+More
+More
+Additional requirements to connect Google Photos
+
+Additionally, to connect Google Photos to Gemini Apps, you need to:
+
+Be in a supported country or territory. This feature isn’t available in some United States regions.
+Have the Google Photos app.
+Have these Google Photos settings turned on:
+Face Groups and select which face is yours. Learn how to turn on Face Groups and how to select your face group.
+Estimate missing locations. Learn how to turn on Estimate missing locations.
+Countries & territories where you can connect Google Photos
+
+You can currently connect Google Photos to Gemini Apps in the following countries and territories only:
+
+Algeria
+Angola
+Argentina
+Australia
+Bahrain
+Bangladesh
+Barbados
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Botswana
+Brazil
+Burkina Faso
+Burundi
+Cabo Verde
+Cameroon
+Cayman Islands
+Central African Republic
+Chad
+Chile
+Colombia
+Costa Rica
+Djibouti
+Dominican Republic
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Ethiopia
+Fiji
+Gabon
+Ghana
+Grenada
+Guatemala
+Guinea
+Guyana
+Haiti
+Honduras
+India
+Indonesia
+Iraq
+Jamaica
+Japan
+Jordan
+Kenya
+Kuwait
+Kyrgyzstan
+Lebanon
+Lesotho
+Liberia
+	
+Libya
+Madagascar
+Malawi
+Maldives
+Mali
+Mauritania
+Mauritius
+Mexico
+Morocco
+Mozambique
+Nepal
+New Zealand
+Nicaragua
+Niger
+Oman
+Pakistan
+Palestine
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Qatar
+Rwanda
+Samoa
+Saudi Arabia
+Senegal
+Sierra Leone
+Singapore
+Somalia
+South Africa
+Sri Lanka
+Tajikistan
+The Bahamas
+The Gambia
+Togo
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkmenistan
+Tuvalu
+Uganda
+United Arab Emirates
+United States (except some regions)
+United States Minor Outlying Islands
+Uruguay
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+Connect your gallery to Gemini Apps
+Connect Google Photos
+On your phone or tablet, open the Gemini mobile app  or go to gemini.google.com.
+Make sure you’re signed in to the same account you use with Google Photos.
+Ask the Gemini app to find a photo in your Google Photos library.
+
+Tip: Include @Google Photos in your prompt to make sure it uses the Google Photos app.
+
+If Google Photos isn’t connected and you’re eligible, you’ll get the option to connect it.
+Follow the on-screen instructions.
+Connect OPPO Photos
+Important: The Gemini mobile app supports the OPPO Photos app only on OPPO Reno16 Series devices running Android 16 and up. For now, the OPPO Photos app in Gemini is available in English only.
+Open the Gemini mobile app .
+Ask the Gemini app to find a photo in your OPPO Photos.
+Tip: Include @OPPO Photos in your prompt to make sure it uses the OPPO Photos app.
+If OPPO Photos isn’t connected, you’ll get the option to connect it.
+Follow the on-screen instructions.
+Connect Samsung Gallery
+Important: The Gemini mobile app supports the Samsung Gallery app only on Samsung devices that run OneUI 8.5 and up.
+Open the Gemini mobile app .
+Ask the Gemini app to find a photo in your Samsung Gallery.
+Tip: Include @Samsung Gallery in your prompt to make sure it uses the Samsung Gallery app.
+If Samsung Gallery isn’t connected, you’ll get the option to connect it.
+Follow the on-screen instructions.
+Connect TECNO AI Gallery
+
+Important: The Gemini mobile app supports TECNO AI Gallery only on TECNO POVA Curve 2 5G (also known as Tecno LK7) devices running Android 16 and up. For now, the TECNO AI Gallery app in Gemini is available in English only.
+
+Open the Gemini mobile app .
+Ask the Gemini app to find a photo in your TECNO AI Gallery.
+Tip: Include @TECNO AI Gallery in your prompt to make sure it uses the TECNO AI Gallery app.
+If TECNO AI Gallery isn’t connected, you’ll get the option to connect it.
+Follow the on-screen instructions.
+Connect Xiaomi Gallery
+
+Important: The Gemini mobile app supports the Xiaomi Gallery app only on Xiaomi 17T and 17T Pro devices running Android 16 and up. For now, the Xiaomi Gallery app in Gemini is available in English only.
+
+Open the Gemini mobile app .
+Ask the Gemini app to find a photo in your Xiaomi Gallery.
+Tip: Include @Xiaomi Gallery in your prompt to make sure it uses the Xiaomi Gallery app.
+If Xiaomi Gallery isn’t connected, you’ll get the option to connect it.
+Follow the on-screen instructions.
+
+Tips:
+
+You can disconnect these apps anytime in your Connected Apps settings. Learn how to manage Connected Apps in Gemini.
+You can also say 'Hey Google' to ask Gemini to use a connected app. If 'Hey Google' doesn't work, check if 'Hey Google' and Voice Match are set up.
+Ask for your photos & videos or about them
+
+You can ask Gemini to find photos and videos from your connected gallery apps. When you do this, the search results are provided directly by your gallery app, not Gemini.
+
+Find photos, videos & albums
+
+You can find photos, videos, and albums based on:
+
+Your face groups or relationships you’ve saved in Google Photos
+Your tags or names in third-party gallery apps
+Location or date the photo or video was taken
+Description of what’s in the photo or video
+Your current chat with Gemini
+
+Example prompts:
+
+Find my photos of Alex
+Show my photos from last summer
+Show me recent selfies
+Show my photos from my most recent trip
+Find my photos of landscapes
+Find info in photos & videos from Google Photos
+
+You can ask for important details found in your photos and videos such as:
+
+@Google Photos what themes have we had for Lena’s birthday parties?
+@Google Photos what did we eat at the hotel in Stanly?
+@Google Photos what were some of the things we ate in Mexico City?
+@Google Photos what are the top 10 things we saw on our last trip?
+@Google Photos what’s my driver’s license number?
+Do more with your photos & videos
+Tap a photo to open it in your gallery app.
+Tap a video to open and play it in your gallery app or default player.
+Tap an album from Google Photos to open it in the app.
+Drag and drop a photo from the Gemini on-screen overlay into another app.
+This feature is available on Android phones and tablets only. You can only drag and drop one image.
+
+Important: If Gemini’s response includes photos or videos retrieved from Google Photos, the share or export features only work with the text portion of the response and photos and videos aren't included.
+
+Share & edit photos retrieved from third-party gallery apps
+
+Important: For now, you cannot share an actual video. You can only share the preview image of a video.
+
+Share & copy your photos
+
+To share a single photo:
+
+Touch and hold the photo you want to share.
+Tap Share.
+Follow the on-screen instructions.
+
+To share multiple photos:
+
+Touch and hold a photo you want to share.
+Tap Select.
+Select the photos you want to share.
+Above the photos, tap Share .
+Follow the on-screen instructions.
+
+To copy a photo to your clipboard:
+
+Touch and hold the photo you want to copy.
+Tap Copy.
+Edit your photos, send them in a message & more
+You can add photos as context to your prompt, and then ask Gemini to do things like describe, edit, or send the photo in a message.
+Touch and hold a photo you want to add to your prompt.
+Tap Select.
+Select any other photos you want to add.
+Tap Add selected images .
+Tell Gemini what you want it to do, like edit the photo or send it as a message in Google Messages.
+Tip: You can ask Gemini to send photos to a contact directly after it retrieves them from your gallery app. It'll attach up to 4 images to the message and send them.
+
+Examples:
+
+@[gallery app] Find the best photos from my trip to Seoul last May.
+ Send these all to Mom.
+@[gallery app] Show me the pictures from last summer vacation in Paris.
+ Send them to Devin and mention the 2025 Paris vacation.
+What Gemini Apps can’t do
+
+Gemini Apps can’t perform the following actions:
+
+Use the editing features within the gallery apps.
+Delete photos from gallery apps.
+Add labels, like names or locations, to your photos in your gallery apps.
+Create, edit, or move albums in your gallery apps.
+About your data 
+
+Learn more about how your data is handled when Gemini works with Connected Apps.
+
+Related resources
+Gemini Apps Privacy Hub
+Gemini features in Photos privacy hub
+Use & manage Connected Apps in Gemini
+Give feedback about this article

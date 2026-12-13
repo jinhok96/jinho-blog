@@ -681,6 +681,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off gemini in google photos": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-13",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 30.15,
+   "refMax": 100
+  },
   "turn off gemini on android phone": {
    "avg": 0.01,
    "max": 1.0,

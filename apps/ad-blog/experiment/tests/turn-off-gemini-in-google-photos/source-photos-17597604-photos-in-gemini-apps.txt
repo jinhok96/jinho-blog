@@ -1,0 +1,202 @@
+# 가져온 시각: 2026-12-13T17:27:54.441Z
+# 원본: https://support.google.com/photos/answer/17597604?hl=en&co=GENIE.Platform%3DAndroid
+Search for your photos, videos, & more with Google Photos in Gemini Apps - Android phone & tablet - Google Photos Help
+https://support.google.com/photos/answer/17597604?hl=en&co=GENIE.Platform%3DAndroid
+
+Search for your photos, videos, & more with Google Photos in Gemini Apps
+
+You can search for specific photos, videos, memories, and more from Google Photos in Gemini Apps.
+
+Important: You can still upload photos to your prompts, even if your gallery app isn’t connected. Learn how to upload photos in Gemini Apps.
+
+Android phone & tablet ComputeriPhone & iPad
+More
+More
+More
+What you need
+
+To connect Google Photos to Gemini Apps, you need to:
+
+Sign in to the Gemini app with a personal Google Account. Google Photos isn’t available if you sign in to a work, school, or supervised Google Account. Learn how to sign in to Gemini Apps.
+Have History on. Gemini can’t connect to Google Photos when this setting is off.
+Be 18 or over.
+Be in a supported country or territory. This feature isn’t available in some United States regions.
+Have the Google Photos app.
+Have these Google Photos settings turned on:
+Face Groups and select which face is yours. Learn how to turn on Face Groups and how to select your face group.
+Estimate missing locations. Learn how to turn on Estimate missing locations.
+Important: Gallery apps aren’t available in Gemini in Google Messages or in Live chats.
+Countries & territories where you can connect Google Photos
+
+You can currently connect Google Photos to Gemini Apps in the following countries and territories only:
+
+Algeria
+Angola
+Argentina
+Australia
+Bahrain
+Bangladesh
+Barbados
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Botswana
+Brazil
+Burkina Faso
+Burundi
+Cabo Verde
+Cameroon
+Cayman Islands
+Central African Republic
+Chad
+Chile
+Colombia
+Costa Rica
+Djibouti
+Dominican Republic
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Ethiopia
+Fiji
+Gabon
+Ghana
+Grenada
+Guatemala
+Guinea
+Guyana
+Haiti
+Honduras
+India
+Indonesia
+Iraq
+Jamaica
+Japan
+Jordan
+Kenya
+Kuwait
+Kyrgyzstan
+Lebanon
+Lesotho
+Liberia
+	
+Libya
+Madagascar
+Malawi
+Maldives
+Mali
+Mauritania
+Mauritius
+Mexico
+Morocco
+Mozambique
+Nepal
+New Zealand
+Nicaragua
+Niger
+Oman
+Pakistan
+Palestine
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Qatar
+Rwanda
+Samoa
+Saudi Arabia
+Senegal
+Sierra Leone
+Singapore
+Somalia
+South Africa
+Sri Lanka
+Tajikistan
+The Bahamas
+The Gambia
+Togo
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkmenistan
+Tuvalu
+Uganda
+United Arab Emirates
+United States (except some regions)
+United States Minor Outlying Islands
+Uruguay
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+Connect Google Photos to Gemini Apps
+On your phone or tablet, open the Gemini mobile app  or go to gemini.google.com.
+Make sure you’re signed in to the same account you use with Google Photos.
+Ask the Gemini app to find a photo in your Google Photos library.
+
+Tip: Include @Google Photos in your prompt to make sure it uses the Google Photos app.
+
+If Google Photos isn’t connected and you’re eligible, you’ll get the option to connect it.
+Follow the on-screen instructions.
+Tips:
+You can disconnect Google Photos anytime in your Connected Apps settings. Learn how to manage Connected Apps in Gemini.
+You can also say 'Hey Google' to ask Gemini to use a connected app. If 'Hey Google' doesn't work, check if 'Hey Google' and Voice Match are set up.
+Ask for your photos & videos or about them
+
+You can ask Gemini to find photos and videos from Google Photos. When you do this, the search results are provided directly by Google Photos, not Gemini.
+
+Find photos, videos & albums
+
+You can find photos, videos, and albums based on:
+
+Your face groups or relationships you’ve saved in Google Photos
+Location or date the photo or video was taken
+Description of what’s in the photo or video
+Your current chat with Gemini
+
+Example prompts:
+
+Find my photos of Alex
+Show my photos from last summer
+Show me recent selfies
+Show my photos from my most recent trip
+Find my photos of landscapes
+Find info in photos & videos from Google Photos
+
+You can ask for important details found in your photos and videos such as:
+
+@Google Photos what themes have we had for Lena’s birthday parties?
+@Google Photos what did we eat at the hotel in Stanly?
+@Google Photos what were some of the things we ate in Mexico City?
+@Google Photos what are the top 10 things we saw on our last trip?
+@Google Photos what’s my driver’s license number?
+Do more with your photos & videos
+Tap a photo to open it in Google Photos.
+Tap a video to open and play it in Google Photos.
+Tap an album from Google Photos to open it in the app.
+Drag and drop a photo from the Gemini on-screen overlay into another Google Photos.
+This feature is available on Android phones and tablets only. You can only drag and drop one image.
+Important: If Gemini’s response includes photos or videos retrieved from Google Photos, the share or export features only work with the text portion of the response and photos and videos aren't included.
+What Gemini Apps can’t do
+Use the editing features within Google Photos.
+Add face groups, like names or locations, to your photos in Google Photos.
+Create new albums or edit existing ones in Google Photos.
+About your data 
+
+Learn more about how your data is handled when Gemini works with Connected Apps.
+
+Related resources
+Gemini Apps Privacy Hub
+Gemini features in Photos privacy hub
+Use & manage Connected Apps in Gemini
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

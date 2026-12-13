@@ -1,0 +1,167 @@
+# 가져온 시각: 2026-12-13T17:25:41.531Z
+# 원본: https://support.google.com/photos/answer/6153599?hl=en&co=GENIE.Platform%3DAndroid
+Understand, find & edit your photos' locations - Android phone & tablet - Google Photos Help
+https://support.google.com/photos/answer/6153599?hl=en&co=GENIE.Platform%3DAndroid
+
+Understand, find & edit your photos' locations
+You can use your photos' locations to organize, search, and explore your photos based on where they were taken.
+About your photos’ locations
+
+Your photo may have a location if your device’s camera saves your location with the photo, or if you manually add a location to a photo. Google Photos also estimates your location from information such as landmarks and locations in your other photos.
+
+You can only change or remove estimated locations and locations that you manually added to your photos. If a location was automatically added by your camera, you can’t update or remove the location in Google Photos.
+
+Android phone & tablet ComputeriPhone & iPad
+More
+More
+More
+Manage your photos' location
+
+To manage your photo or video location information, you can either add a location to a photo that doesn't have one or edit or remove an estimated location Photos has added.
+
+Add a location
+
+Important: To add a location on a photo or video, you must back it up first.
+
+On your Android phone or tablet, open Google Photos .
+Open the photo or video.
+Tap More   Add a location .
+Add or select a location from your recent locations.
+Edit or remove an estimated location from a photo
+
+Important: You can only update or remove estimated locations. If the location of a photo or video was automatically added by your camera, you can't edit or remove the location.
+
+On your Android phone or tablet, open Google Photos .
+Open the photo or video.
+Tap More   Edit .
+Add or select a location from your recent locations.
+To remove the estimated location, tap Remove location.
+
+You can also edit the location of multiple photos:
+
+On your Android phone or tablet, open Google Photos .
+Select the photos whose location you want to edit.
+Tap More   Edit location.
+Add or select the location.
+To remove the location, tap Remove location.
+Tip: When you select multiple photos or videos, you may be informed that Google Photos can't edit location information added by your camera. To proceed, deselect those photos or videos.
+Estimate missing locations
+
+Important: If you turn off location estimates, the previously estimated locations aren’t removed, but you can edit or delete them.
+
+On your Android phone or tablet, open Google Photos .
+At the top, tap your account profile photo or initial  Photos settings .
+Tap Privacy  Location options.
+Turn Estimate missing locations on or off.
+Find previously estimated locations
+
+When you turn off estimated locations, Photos won’t estimate locations for new photos. You can manage estimated locations and use previously estimated locations for your new photos.
+
+On your Android phone or tablet, open Google Photos .
+At the top, tap your account profile photo or initial  Photos settings .
+Tap Privacy  Location options  View and manage estimated locations.
+Share a photo with a location
+
+If you share a photo with Google Photos, the location of your photo may be shared if you added it, changed it, or if it was provided by your camera.
+
+You can control if your location is shared in each shared album, link, or conversation you create or join. If you set up partner sharing, all photos you share will include location details. 
+
+The following situations happen if you choose to share the location of your photos: 
+
+If you add a location or edit an estimated location of a photo, and then share it with someone on Google Photos, you also share the location.
+If your camera adds a location and you share that photo on Google Photos, the photo shows the location provided by the camera.
+If you share a photo with a location estimated by Google Photos, the location won't be shared.
+
+This doesn't affect photos or videos you share outside of Google Photos, such as when you download and email them to someone. In this case, the original location your device saved shows without any edits you made in Google Photos.
+
+Even if you hide your photos' locations from people, they can guess the location based on landmarks in your photo.
+
+Share your location details in shared albums
+
+When you add photos to shared albums, you can control if the location details of your photos are shared in each album.
+
+On your Android device, open the Google Photos app .
+At the bottom, tap Collections Albums.
+Select the shared album.
+Tap Share   Options.
+Turn Share photo locations on or off.
+Tap Done.
+
+You can also control if the location details of your photo are shared when you create a new shared album.
+
+On your Android device, open the Google Photos app .
+At the bottom, tap Collections  Albums.
+At the top, tap Create album .
+Add a title and photos to the new album.
+Tap Share  Options.
+Turn on or off Share photo locations.
+Tap Done.
+
+Tip: This option also appears when you share a private album for the first time.
+
+Share your location details in conversations
+
+When you add photos to a new conversation you create, it won’t include location details. Location sharing is turned off by default.
+
+If you started a conversation before August 18, 2021, any photos that you add or previously added to that conversation will show their locations unless you previously turned off location sharing for that conversation.
+
+To share location details for the photos that you add, or have added, to a specific conversation: 
+
+On your Android phone or tablet, open Google Photos .
+At the top, tap your Profile picture or Initial.
+Tap Photos settings  Sharing  Manage sharing activity  Conversations.
+Tap a conversation.
+In the conversation, tap your Profile picture or Initial.
+Turn on Share photo locations.
+Tap Done.
+Share your location details in partner sharing 
+Important: If you set up partner sharing, all photos you share have location details. If you set up partner sharing before August 18, 2021, your photos’ location information will be shared unless you previously disabled this.
+
+To check if you are sharing location details in partner sharing:
+
+On your Android phone or tablet, open Google Photos .
+At the top, tap your Profile picture or Initial.
+Tap Photos settings  Sharing  Partner sharing.
+From “Your partner can access,” you can check if you share location details.
+Tip: If you aren't sharing location details, but would like to, remove your partner and invite them again. 
+Find your photos on a map
+
+Important: The map view only populates with photos that have a location.
+
+You can find the location of your photos and videos on an interactive map.
+
+Find the map view
+To find your photos grouped by location: Tap Collections  Places.
+To open the map view, along with a grid of your photos: Tap a place.
+You can also tap Your map.
+Use the map view
+
+The grid contains the photos in your library that are in the visible map area, including shared photos you've saved.
+
+To change the area of focus: Pinch and zoom the map. 
+To find photos you took in the visible map area: Scroll the grid or tap the heatmap.
+
+Tip: Black dots on the map are photos you took on the same day.
+
+View your Timeline
+You can use the Timeline in your map to check out your photo history. When you scroll through photos in the grid, the path will update to reflect your Timeline for the day in focus.
+This feature is only available if you have Location History data. Learn how to turn Location History on or off.
+To turn the Timeline on or off:
+In map view, tap More .
+Turn on or off Show your personal Timeline.
+Tips:
+You can choose Default, Satellite, or Terrain for your map view.
+To find the entire Timeline path for a certain day, tap Zoom out .
+When you hide the Timeline from your map view, Photos doesn't remove your Location History data. Learn how to delete your Location History.
+Control whether your camera adds location information
+On your Android device, open the Camera app's settings.
+Turn the location setting on or off.
+Important: This setting varies by manufacturer. Learn how to change your location settings on your device.
+Related resources
+Change your camera location settings
+Share photos & videos
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

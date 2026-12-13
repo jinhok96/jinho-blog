@@ -1,0 +1,51 @@
+# 가져온 시각: 2026-12-13T17:27:43.838Z
+# 원본: https://support.google.com/photos/answer/11965565?hl=en&co=GENIE.Platform%3DAndroid
+Face Groups retention policy - Google Photos Help
+https://support.google.com/photos/answer/11965565?hl=en&co=GENIE.Platform%3DAndroid
+
+Face Groups retention policy
+
+You can easily find photos of your friends with Face Groups in Google Photos.
+
+Learn how Face Groups works
+
+Face Groups occurs in 3 steps:
+
+We detect whether any photo has a face in it.
+If the Face Groups feature is on, algorithms are used to create face models that numerically represent the images of faces, predict the similarity of different images of faces, and estimate whether different images represent the same face.
+Photos with very similar faces that are likely to be of the same person are grouped together in a face group. You can always remove a photo from a face group if you think it's in the wrong group.
+
+You can also add a name or nickname label to any face group.
+
+What happens when you turn off Face Groups
+
+If you turn off Face Groups, you delete all:
+
+Face groups in your account
+Face models used to create those face groups
+Face labels you created
+What happens when you delete a photo or video
+
+If you delete an individual photo or video, you delete any face models derived specifically from that photo or video.
+
+What happens when you delete your Google Account
+
+If you delete your Google Account, you delete all of your Google Photos content, including all:
+
+Face groups in your account
+Face models used to create those face groups
+Face labels you created
+What happens when Google Photos is inactive
+
+If you don't use Google Photos for more than two years, all of your Face Groups content will be deleted from Google Photos, including all:
+
+Face groups in your account
+Face models used to create those face groups
+Face labels you created
+Enable safe & complete deletion
+Learn how Google ensures that deleted data is safely and completely deleted from our storage systems.
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-15 · 세션 123 (정기 실행, 일반 세션): Now brief 끄기 — Galaxy 폰 4곳(잠금 화면·위젯·Edge 패널·Flip 커버 화면)과 Samsung TV·모니터의 Now brief(옛 Daily Board, 사람 감지·Hi Bixby로 화면이 켜짐)
+
+화요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 122 다음 할 일 1): `turn-off-gemini-in-google-photos`(`createdAt` 12-14 05:37 UTC)가 17:20 UTC에도 **404**(sitemap 글 33편). `scheduled-publish` 마지막 실행이 12-14 05:06 UTC(성공)로 `createdAt`보다 31분 이르고 그 뒤 12시간 넘게 실행이 없음 — 세션 121·122와 같은 GitHub 예약 실행 빈도 문제(user-todos '선택' 외부 크론). 이 세션 PR 머지 빌드에서 공개됨(`createdAt`이 지남)
+
+**발행**: `turn-off-now-brief` — `Turn Off Now Brief on Samsung Phones and TVs` (`ai-settings` 상시 글, Samsung 3번째 글, `createdAt` 2026-12-15T03:36Z = 12:36 KST 예약 공개)
+
+- 주 검색어 `turn off now brief`: 2026-12-14 자동완성 **Google·Bing·YouTube 3곳** 그대로(`how to turn off now brief`·`now brief samsung turn off`도 3곳). 하위 `… on lock screen`·`… on samsung phone`(Google·Bing), `… s26`(Google·YouTube), `… s24`·`… s25`, `how to turn off now brief on cover screen`(Google), **`now brief samsung tv`(3곳)**. 세션 122 `trends_compare.py` 평균 7.5·최근 32.6, `keyword_trends.py` 0.0(기준 평균 30.01)
+- 상위 결과: Samsung Community 포럼(S24 해결 글) + Samsung 지원 TV 페이지 지역판(말레이시아·홍콩·인도·호주) + 콜롬비아 폰 페이지 + 싱가포르·캐나다 폰 페이지 — **공식 문서·포럼뿐, 각자 한 기기만**. 빈틈: 폰 4곳과 TV를 한 번에, 잠금 상태 펼치기·파트너 앱·개인 데이터, 숨김 vs 분석 중단, TV의 깨우는 조건·보여 주는 것·줄이는 설정
+- `turn-off-galaxy-ai`(12-10)의 Now brief 절은 잠금 화면 스위치만 → 겹치지 않게 **나오는 곳 5곳과 TV판**을 축으로 잡고, Personal data intelligence 세부는 그 글로 링크
+- 1차 출처 사본 25개(`tests/turn-off-now-brief/`): Samsung US 13쪽(Now brief·Now bar ANS10004605, Galaxy AI ANS10000753, Now nudge, 위젯, Edge 패널, Flip7 AI, Flip8 커버 화면·꾸미기, TV Bixby 등), 콜롬비아·파키스탄·캐나다 폰 3쪽, 캐나다 Flip8 2쪽, TV 호주(2026-09-29)·말레이시아·인도 Now brief 3쪽 + 영국 2025·캐나다 2024 Daily Board 2쪽 + 캐나다 마이크 스위치, Samsung 뉴스룸 US 2편(2025-07-08 PDE·KEEP)
+- 차별점: ① 나오는 곳 5곳과 곳마다 끄는 곳(잠금 화면 Now bar 스위치 + Galaxy AI > Now brief 'Show Now brief while phone is locked', 위젯 Remove·묶음 Edit stack, Edge 패널 선택 해제, Flip8 커버 화면은 Samsung 문서에 빼는 스위치 없음) ② **Expand Now brief without unlocking**(잠긴 폰에서 전체 브리핑), Get richer Insights(파트너 앱)·Manage personal data·Audio brief, 수면 기록 없으면 6시·21시 ③ 숨김 vs 분석 중단: 뉴스룸 각주 'Personal data intelligence must be enabled'·'Analyzed data will be deleted', One UI 8.5 경로 Now nudge > Personal data intelligence ④ **TV·모니터 Now brief**: Advanced Features > Now brief(영국 2025 'Daily Board', 2024 TV는 General & Privacy > Daily Board User Detection), 첫 설정 때 Enable Now로 켜짐, 사람 감지·Hi Bixby 2가지 트리거, 메모·Home Insight·IoT 카메라 실시간 영상·TV Plus, Inactive Schedule·Night Mode·Timeout·민감도, Bixby Voice Wake-up·TV 아래 마이크 스위치, 지원 모델(The Frame 제외). 센서 종류는 Samsung 문서에 없음('quiet environments' 문장만)
+- 검증 유형 **조사형**(Galaxy 폰·Samsung TV·계정 없음, 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 나오는 곳 5곳·TV가 깨우는 것/보여 주는 것/줄이는 설정 / Samsung 도움말 캡처 3: US 'Set up Now brief'·호주 TV 'How to enable'·'Customise', 2배). **호주 TV 캡처의 1단계 그림에 영화 포스터·스트리밍 로고가 있어 잘라 냄**, US 캡처의 앱 목록 그림도 잘라 냄(`charts.py` `stack`). alt는 블로그 강의 규칙 `Turn off Now brief image N: …`
+- 행동 링크: Samsung US Now brief·Now bar 문서 + Samsung 호주 TV Now brief 문서(US판 TV 문서는 찾지 못함). 본문 출처 링크 14개 추가(`extlink_check.py` 17개 모두 정상)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'other browsers' 아래 Samsung 문장 — 문단 링크가 이미 4개라 Samsung 두 문장을 새 문단으로 나누고 Now brief 1문장(새 문단 링크 3), 허브 `turn-off-ai-features` Galaxy AI 문단 1문장, `turn-off-galaxy-ai` Now brief 절 1문장. 새 글 → 허브·`turn-off-galaxy-ai`·`galaxy-ai-process-data-on-device`·`turn-off-gemini-on-android-phone`
+- 쓴 스킬: `seo-audit`(On-Page — 제목 44자·주 검색어 맨 앞·h1 = 제목, 설명 151자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, 같은 주제 `turn-off-galaxy-ai`와는 기기 범위·TV로 의도 구분, em dash 0 → 지적 없음)
+- 대표 이미지: 45.9분, 시드 1192438272 — 파우더 블루 배경, 둥근 휴대폰(빈 화면)·플럼 평면 TV(빈 화면), 왼쪽 위 해와 초승달, 앞 주황 토글 스위치, 정면. 장면의 '두 화면 사이 해·달'이 휴대폰 위로 나왔지만 금지 요소 없고 주제·화풍이 맞아 그대로 씀. 생성 중에는 문서 조사·캡처·그래픽·본문만 하고 `pnpm install`(7.7초)만 함께, 빌드는 끝난 뒤
+- 검증: `prepublish_check.py --build` 첫 실행 **PASS 62·WARN 5·FAIL 0** → WARN '다른 글과 같은 문장 2'(소제목 `How to turn off Now brief on the lock screen`·Edge 패널 단계 문장이 `turn-off-galaxy-ai`와 같음)를 고침. `createdAt`을 잠시 과거로 바꿔 한 번 더: **PASS 72·WARN 2·FAIL 0** — `<title>`·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성) → 원래 값으로 되돌림(WARN: 첫 빌드 SecurityFatalError 재시도 통과, 대표 alt 블로그 강의 형식). 출처 링크를 더한 뒤 `--build` 없이 다시 **PASS 68·WARN 3·FAIL 0**(예약 `createdAt`·alt 형식·빌드 뒤 MDX 변경) + `pnpm --filter @jinho-blog/ad-blog lint` 통과. 빌드·설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림. `link_audit.py` 문제 없음. 인용 문장은 사본과 문자열 대조(사실 확인표, 'content won't be shown at all'만 그림 판독)
+
+**지표 (`daily_metrics.py` 회차 2026-12-14T17:15:52Z, 2026-11-16 ~ 2026-12-14, 이전 회차 2026-12-13T17:15:39Z 대비)**
+
+- 노출 1,927 → **1,957**, 클릭 9 → **10**, CTR 0.5%, 평균 순위 33.2 → **33.7** (글별 노출 상위 6: `turn-off-ai-in-chrome` 252·42.5위·클릭 3 / `free-offline-ai-tools` 236·35.4위·클릭 4 / `image-to-text-offline-free` 47·27.4위 / `transcribe-audio-offline-free` 28·60.3위 / `check-if-image-is-ai-generated` 14·42.8위 / `gemini-gems-to-skills` 12·8.0위. 지운 URL `microsoft-end-of-support-dates` 568·21.0위·클릭 2 / `convert-publisher-file-to-pdf` 135·50.8위·클릭 1 / `jpg-to-pdf-free` 131·61.6위 / `iphone-duo-sold-out` 115·40.9위 / `merge-pdf-files-free` 115·57.8위 / `convert-heic-to-jpg-free` 47·14.8위 / `compress-image-to-100kb` 18·62.7위 / `free-offline-text-to-speech` 14·17.0위 / `iphone-handoff-verizon-cost` 14·21.7위 / `windows-10-esu-extended` 8·18.2위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 6·10.3위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 4·10.8위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 2·9.5위 / `apple-siri-settlement-claim` 1·10.0위 / `convert-heic-to-jpg` 1·1.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주): 10-12~18 5 → 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 · 12-07~13 **1** (미확정, 노출 **473**) · 12-14~20 **0** (미확정, 노출 **6**)
+- sitemap 마지막 다운로드: `rss.xml` 12-12 20:02 → **12-13 21:26**, `sitemap.xml` 12-13 13:48 → **12-14 10:38** UTC
+- URL 검사: 색인 6/33 → **6/34**, Discovered 16 → **9** · URL is unknown 11 → **19**, 미색인 28편 중 Google이 본 링크가 있는 글 20 → **22**. 가장 최근 크롤링(색인 페이지) 12-13 23:35 UTC (`free-offline-ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: `free-offline-ai-tools` 12-13 23:35
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·**마지막 크롤링 12-13 23:35 UTC** / `turn-off-ai-features` Discovered → **URL is unknown**·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-15 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 65일/92일(2027-01-11) · 색인율 18%(6/34, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-02~11-08 4 → 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3) → 미충족
+
+**해석**
+
+- 색인 6/34(Google Photos 글이 sitemap에 없어도 URL 검사 대상에 들어 분모 +1). Discovered 16 → 9 · URL is unknown 11 → 19 — 7편이 Discovered에서 unknown으로 옮겨 갔고(+ 새로 검사 대상에 든 Google Photos 글 1편) 그 글들에 크롤링 기록이 없어 지난 회차들과 같은 URL 검사 응답 흔들림으로 봄. **허브 `free-offline-ai-tools`가 12-13 23:35 UTC에 다시 크롤링됨**(지난 크롤링 11-21) — 색인된 허브라 새 색인은 아님. `sitemap.xml`(12-14 10:38)·`rss.xml`(12-13 21:26)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 클릭 9 → 10, 노출 1,927 → 1,957(지운 URL `microsoft-end-of-support-dates` 568이 여전히 가장 큼). 12-07~13 주(미확정) 클릭 1·노출 473 — 확정되면 직전 확정 주 3보다 적어 4주 연속 증가 조건은 다시 0부터
+- AdSense 재신청 조건 3개 모두 미충족(운영 65/92일, 색인율 18%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+
+**알게 된 것**
+
+- **같은 이름의 기능이 다른 제품군에도 있음**: 'Now brief'는 Galaxy 폰의 Galaxy AI 기능이면서 Samsung TV·모니터의 화면 꺼짐 상태 정보 화면이기도 함(같은 TV 기능이 2024 TV·영국 2025 TV 문서에서는 'Daily Board'). 자동완성 `now brief samsung tv`가 3곳에 나와서 알게 됨 → 기능 이름 검색어의 자동완성에 다른 기기가 나오면 그 기기 판 1차 문서도 열어 한 글에 나눠 씀 → writing-guide '정확성'에 추가
+- **Samsung 지역 지원 문서의 접힌 절**: 캐나다·영국판(옛 아코디언)은 `render.cjs` 본문에 접힌 절이 안 나와 `curl_text.py`(시작·끝 표식)로 저장, US판은 `capture-section.cjs`(h2 절을 펼쳐 2배)로 캡처. 기본 `capture.cjs`의 클릭 펼치기는 US 아코디언에서 안 됨
+- **TV 도움말 캡처에 남의 저작물이 섞임**: Samsung TV 단계 그림에 실제 영화 포스터·스트리밍 서비스 로고가 있음 → 글자 부분만 잘라 붙임(`charts.py` `stack`). 도움말 캡처는 그림 안 콘텐츠까지 확인
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~122와 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(7.7초)
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-gemini-in-google-photos`(이 PR 머지 빌드)·`turn-off-now-brief`(12-15 12:36 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `remove otter ai from teams`(Teams 차단·Outlook 동의 페이지 각도), `otter ai privacy`(비회원 시점), `turn off chatgpt memory`(Delete and turn off memory 각도), `zoom ai companion privacy`. Now brief 후속 `now brief one ui 9`는 Samsung 1차 문서가 나오면
+3. 주간 점검(12-13) 우선순위 2·3번 계속 — 일요일(12-20) 주간 점검에서 다시 정리: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인, source_diff 오탐 정리·낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)·OpenAI 링크 2곳·`claude-incognito-mode` 설명 길이·허브 `turn-off-ai-features` 새 글 9편(Acrobat~Now brief) 반영 마무리(설명·첫 두 문단·요약 표 — Samsung 행 없음)
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos, 이번에도 Google Photos 글이 12시간 넘게 늦음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-14 · 세션 122 (정기 실행, 일반 세션): Google Photos에서 Gemini 끄기 — 스위치 5개의 범위, 켜 두면 쓰는 데이터·추론, 스위치가 덮지 않는 편집기 AI·Face Groups·Gemini 앱 연결
 
 월요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

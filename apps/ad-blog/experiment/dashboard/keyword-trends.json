@@ -711,6 +711,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off now brief": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-14",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 30.01,
+   "refMax": 100
+  },
   "turn off zoom ai companion": {
    "avg": 0.01,
    "max": 1.0,

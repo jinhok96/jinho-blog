@@ -1,0 +1,162 @@
+# 가져온 시각: 2026-12-14T17:27:27Z
+# 원본: https://www.samsung.com/ca/support/tv-audio-video/how-to-use-the-daily-board-on-your-samsung-smart-tv/
+# 방법: curl + HTML 글자 추출
+
+Last Update date : Nov 09. 2024
+
+The Daily Board on your Samsung Smart TV lets you use voice commands to check useful information like the weather and status of your connected smart devices when the TV’s screen is turned off. Your TV will detect the presence of users when the screen is off, and then display the Daily Board. You can also use the Daily Board to play music, write memos, use the camera, and apply beautiful wallpapers.
+
+Note: The Daily Board and certain features may not be supported depending on the model or region.
+
+ Daily Board requirements
+
+The following requirements must be met to use the Daily Board:
+
+A 2024 or newer Samsung Smart TV that supports voice wake-up (models Q70 and later). Depending on the product’s characteristics, some models may not support user detection and may only support the Daily Board when voice commands are used.
+
+The TV must be logged into a Samsung Account.
+
+Some features are only available if the TV is registered with the SmartThings app.
+
+ Set up and use the Daily Board
+
+Enable User Detection
+
+Notes:
+
+The User Detection feature will be supported on Samsung 8K TVs (QN900D/QN800D) starting August 2024. For 4K TVs (QN9*D/QN8*D/Q80D/Q70D), support will begin at the end of 2024. However, OLED TVs (S9*D/S85D) will not be supported.
+
+The User Detection menu is only visible on models that support User Detection.
+
+User Detection may not work in quiet environments. You can configure the User Detection sensitivity by selecting Edit in the bottom right of the Daily Board screen, and then selecting Settings.
+
+When setting up your Samsung Smart TV during the initial setup process, you’ll be prompted to enable the Daily Board with User Detection. Select Enable Now to activate it. Once your TV is set up, you’ll be able to use the Daily Board.
+
+When the screen is turned off, this feature can be utilized by detecting the presence of users in the vicinity.
+
+If User Detection wasn't activated during your TV’s initial setup process, it can be enabled later using the Settings menu:
+
+ 1
+ Navigate to Settings, then select All Settings, and then select General & Privacy.
+
+ 2
+ Select Daily Board User Detection, and then select On.
+
+Use Voice commands
+
+Note: Using the Daily Board with voice commands is supported on 2024 Samsung Smart TV models Q70D and later (OLED TV models are included).
+
+You can issue voice commands when you need to view or navigate the Daily Board when the screen is turned off. To use this feature, you will need to set up wake-up options.
+
+ 1
+ Navigate to Settings, then select All Settings, and then select General & Privacy.
+
+ 2
+ Select Voice, and then select Voice Assistant. Select Bixby or Amazon Alexa as your preferred voice assistant.
+
+If you are setting up Bixby for the first time, after selecting Bixby, you will need to select Next, then select Wake up anytime, and then select Close.
+
+If you have previously set up Bixby wake-up, check that it is set to Always. Navigate to Voice, then select Bixby, and then select Hands-free wake-up. Select Always.
+
+If you selected Amazon Alexa, follow the instructions on the next screen to sign into your Amazon account. Then, enable “Hands-free: Anytime” in the Alexa TV app. Navigate to and select Voice, then select Amazon Alexa, and then select Amazon Alexa Settings. Select Settings, then select Device Options, and then select Hands-Free. Select Hands-Free: Anytime.
+
+ 3
+ When the screen is off, saying “Hi, Bixby” or “Alexa” will display the Daily Board screen.
+
+Notes:
+
+The Daily Board screen will automatically turn off after a set time. You can configure the set time by selecting Edit, and then selecting Settings in the bottom right of the Daily Board screen.
+
+You can choose to use either User Detection or voice recognition. Using both features together allows for more convenient voice control.
+
+The supported voice assistant may vary depending on the model and country.
+
+ Use Daily Board widgets
+
+The Daily Board includes useful widgets such as Weather, Memo, SmartThings information (Home Status, Camera, and Energy), Music, and Tips.
+
+Notes:
+
+The supported widgets may vary depending on the model, country, or user environment.
+
+Widget images may differ slightly.
+
+Weather
+
+Allows you to check daily and hourly weather information. Selecting the widget will provide detailed weather information.
+
+Memo
+
+You can input memos and messages using two different methods (explained below). Selecting the widget lets you view a list of previously written memos.
+
+You can write and send messages using the SmartThings app on your phone after registering the TV to the SmartThings app. Open the SmartThings app, and then navigate to the location with your TV. Select your TV’s card, then tap the Featured tab, then tap Daily Board, and then enter the desired message.
+
+If the TV is set to “Always” for Hands-free voice wake-up, you can ask Bixby to write a memo even when the screen is off. For example, you can write a memo by saying “Hi Bixby, add a new note: ‘Happy Birthday.’”
+
+Home Status
+
+Check up on devices registered in the TV’s SmartThings app. Selecting the widget allows you to view Home Status information.
+
+Notes:
+
+You will need to register a device in the SmartThings app to use this feature.
+
+If the connected device does not provide information or is not registered in the TV’s SmartThings app, a guide widget will be provided.
+
+Camera
+
+You can monitor your home and surroundings through the IoT cameras registered in SmartThings. When you select the widget, the real-time camera video will be displayed.
+
+Note: Some camera models may not be supported.
+
+Energy
+
+You can use this widget to check your monthly energy usage and compare it to the previous month’s usage. You will need to enable SmartThings Energy in the SmartThings app on your phone to use this widget. Open the SmartThings app on your phone, then tap the Life tab, and then tap Energy.
+
+Music
+
+When you first launch the music widget, you can select your preferred music service app. If the TV is set to “Always” for Hands-free voice wake-up, you can then ask Bixby to play music at any time.
+
+Notes:
+
+You can only use the Music widget when using Bixby as your voice assistant.
+
+Supported music service apps may vary by model and country.
+
+Supported countries and languages for voice control will continue to be updated.
+
+YouTube is not supported with the Music widget.
+
+Tips
+
+Provides instructions for using the Daily Board.
+
+ Daily Board options and settings
+
+The Daily Board can be customized to suit your preferences. You can change the wallpaper, add or remove widgets, and adjust settings such as Night Mode and Auto Loop.
+
+Change the wallpaper
+
+Select Edit in the bottom right of the Daily Board screen, and then select Wallpaper. Select your desired wallpaper background from the available options.
+
+Add or remove widgets
+
+Select Edit in the bottom right of the Daily Board screen, and then select Widget. Add or remove widgets as desired.
+
+Settings
+
+Select Edit in the bottom right of the Daily Board screen, and then select Settings to configure User Detection, Timeout, Night Mode, Auto Loop, and Tips.
+
+User Detection: You can adjust the User Detection sensitivity and set the Sleep Mode. If the time is set for Sleep Mode, User Detection will not work.
+
+Timeout: The Daily Board screen will automatically turn off after the set time has passed.
+
+Night Mode: Enable Night Mode to prevent the Daily Board from turning on in dark environments, even if a user is detected.
+
+Auto Loop: Used when there are more than two pages of widgets on the Daily Board screen. The screen can automatically switch between the pages during a set time.
+
+Note: User Detection and Night Mode are only available on models that support the User Detection feature.
+
+ Click Here
+
+

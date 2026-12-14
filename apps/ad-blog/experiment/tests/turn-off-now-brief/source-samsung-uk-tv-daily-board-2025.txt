@@ -1,0 +1,363 @@
+# 가져온 시각: 2026-12-14T17:49:06Z
+# 원본: https://www.samsung.com/uk/support/tv-audio-video/how-to-use-the-daily-board-on-your-2025-samsung-smart-tv/
+# 방법: curl + HTML 글자 추출
+
+Daily Board on your Samsung Smart TV displays useful information—such as weather, memos, and the status of devices registered with SmartThings—when the screen is off. It can be activated by user detection or voice commands, and lets you play music, use the camera, and apply wallpapers without turning on the screen.
+
+Note:
+
+Availability of the Daily Board and certain features may vary by model or region.
+
+Feature names and icons may vary or change depending on software updates.
+
+ Compatibility and setup overview
+
+To use the Daily Board, check the following:
+
+A 2025 or newer Samsung Smart TV that supports voice wake-up (models Q8F or above) is required.
+
+The TV is signed in to a Samsung Account.
+
+Some features are only available when your TV is registered in the SmartThings app.
+
+ How to turn on and access the Daily Board
+
+1. Enable the Daily Board during initial setup
+
+When setting up your TV for the first time, you’ll be prompted to turn on the Daily Board with User Detection. Select Enable Now to activate it.
+
+2. Enable the Daily Board from Settings
+
+If the Daily Board wasn’t activated during initial setup, you can turn it on later by:
+
+Step 1. Press the Home button on your TV's remote control, navigate to and select Settings, and then select All Settings.
+
+Step 2. Select Advanced Features, then select Daily Board.
+
+Step 3. Select Enable with User Detection to turn it on.
+
+Note:
+
+You can choose to enable the Daily Board with User Detection, Voice, or both for a more seamless experience.
+
+If Voice is enabled, say “Hi Bixby” or “Alexa” when the screen is off to launch the Daily Board. To check or change this setting, go to:
+
+Edit > Settings > All Settings > Advanced Features > Voice > Hands-free wake-up > select Always.
+
+In quiet environments, User Detection may not work reliably. You can adjust the sensitivity by selecting Edit > Settings from the bottom right of the Daily Board screen.
+
+The Daily Board screen turns off automatically after a set time. To change this, go to Edit > Settings from the same screen.
+
+ Using the Daily Board widgets
+
+The Daily Board includes multiple widgets that help you manage your day.
+
+Note: The supported widgets may vary depending on the model, region, or user environment.
+
+1. Weather: View weekly and hourly forecasts. Tap the widget for detailed information.
+
+2. Memo: Use the Memo widget to write, send, and view memos. Selecting the widget shows a list of previously written messages. To use,
+
+Option 1. Use the SmartThings app
+
+After registering your TV in SmartThings, open the app on your phone. Navigate to the location with your TV, select your TV’s card, tap the Featured tab, then tap Daily Board, and enter your message.
+
+Option 2. Use Bixby voice commands
+
+If the Daily Board is set to Enable with Voice, you can add memos by voice even when the screen is off. For example, say “Hi Bixby, add a new note: ‘Happy Birthday.’”
+
+3. Home Status: The Home Status widget lets you check the status of devices registered in the SmartThings app. If no information is available, a guide widget will appear instead.
+
+Note: This feature becomes available after you register at least one device in the SmartThings app.
+
+4. Camera: Monitor your space through connected IoT cameras. Tap the widget to view the real-time video.
+
+Note:
+
+The widget becomes available when a compatible IoT camera is connected in SmartThings.
+
+Some camera models may not be supported.
+
+5. Energy: View and compare monthly usage. Requires enabling SmartThings Energy in the SmartThings app on your phone. To enable, open the SmartThings app > Life > Energy.
+
+6. Music: You can play music using Spotify Connect on the Spotify app installed on your mobile device. Select your TV from the device list, and the music will play through the Daily Board widget.
+
+Note: Available in countries where the Spotify mobile app is supported.
+
+7. TV Plus: Discover a variety of interesting content recommended by Samsung TV Plus, without turning on your TV.
+
+Note: Available in Samsung TV Plus supported countries.
+
+ Customize your Daily Board
+
+Personalize the Daily Board by updating the wallpaper, adjusting widgets, and managing settings:
+
+1. Select Edit to adjust the settings.
+
+2. Select Wallpaper to choose a background you want, or turn it off.
+
+3. Select Widgets to customize which widgets appear.
+
+4. Select Settings to manage the following:
+
+User Detection: Adjust sensitivity or set Inactive Schedule. The Inactive Schedule disables the user detection feature during the time period you set.
+
+Timeout: Set how long the screen stays on before turning off automatically.
+
+Night Mode: Prevent the Daily Board from turning on in dark environments. When the surroundings are dark, this setting keeps the screen off even if a user is detected.
+
+Auto Loop: Automatically cycle through multiple widget pages.
+
+Tips: View usage instructions.
+
+Widget Auto Adjustment: The widget order is tailored to your usage and the updated information.
+
+The Daily Board is designed to fit around your routine—offering quick access to personalized information and controls without interrupting your day. Whether you're starting your morning or winding down, it keeps your TV quietly useful in the background
+
+Note:
+
+If you’re having trouble with your Samsung Smart TV, check for available software updates.
+
+Screenshots may vary depending on your TV model and software version.
+
+Related Questions
+
+ What is Smart Hub?
+
+ How to register your Samsung TV
+
+ My TV apps won't open
+
+ Yes
+
+ No
+
+ Comments:
+
+ (Optional)
+
+ SUBMIT
+
+Thank you for your feedback!
+
+Please answer all questions.
+
+ Close popup
+
+Contact Info
+
+ Samsung Account
+
+Get connected with Samsung Account. Your gateway to all things Samsung
+
+ Sign in or sign-up
+
+ Help and FAQs
+
+ Troubleshoot and book a repair
+
+Support for your mobile devices, home appliances, TV and computing products
+
+ Learn more
+
+ Contact us
+
+For support buying a product, help with an order or technical product support
+
+ Learn more
+
+ View more 
+
+ Home
+ Home
+
+ Product Help & Support
+ Product Help & Support
+
+ TV & AV 
+ TV & AV 
+
+ How to use the Daily Board on your 2025 Samsung Smart TV
+ How to use the Daily Board on your 2025 Samsung Smart TV
+
+Footer Navigation
+
+Shop
+
+ Open
+
+ Shop Home
+
+ Buy Direct Get More
+
+ AI Living
+
+ SmartThings
+
+ Mobile Shop Picks
+
+ TV Shop Picks
+
+ Home Appliances Shop Picks
+
+ Monitor Shop Picks
+
+ Student & Youth
+
+ Key Workers & Teachers
+
+ Shop App
+
+ Samsung KX LDN
+
+ Samsung Experience Stores
+
+ Affiliate Partner Programme
+
+ Explore
+
+Product
+
+ Open
+
+ Galaxy Smartphone
+
+ Galaxy Tab
+
+ Galaxy Book
+
+ Galaxy Watch
+
+ Galaxy Buds
+
+ TVs
+
+ Projectors
+
+ Sound Devices
+
+ Refrigerators
+
+ Dishwashers
+
+ Laundry
+
+ Vacuum Cleaners
+
+ Monitors
+
+ Memory & Storage
+
+ Accessories
+
+Support
+
+ Open
+
+ Support Home
+
+ Manual & Software
+
+ Search Support
+
+ Shop FAQ
+
+ Delivery & Installation
+
+ Troubleshoot & Book a Repair
+
+ Track My Repair
+
+ Warranty Information
+
+ Regulatory Information
+
+ Repair Cost
+
+ Contact us
+
+ Sign Language Support
+
+ Email CEO
+
+Account
+
+ Open
+
+ Why Samsung Account
+
+ Samsung Rewards
+
+ Samsung Members
+
+ Orders
+
+ My page
+
+ Product Registration
+
+ Vouchers
+
+Sustainability
+
+ Open
+
+ Environment
+
+ Security & Privacy
+
+ Accessibility
+
+ Inclusive Workplace
+
+ Corporate Citizenship
+
+ Corporate Sustainability
+
+ Modern Slavery Act Statement
+
+ Gender Pay Gap Reports
+
+ Online Safety
+
+About Us
+
+ Open
+
+ Company Info
+
+ Business Area
+
+ Brand Identity
+
+ Careers
+
+ Investor Relations
+
+ Newsroom
+
+ Ethics
+
+ Samsung Design
+
+ Tax strategy
+
+Copyright© 1995-2026 Samsung. All rights reserved.
+
+ United Kingdom/English
+
+ United Kingdom/English
+
+ Terms and Conditions of Sale
+
+ Privacy
+
+ Cookies
+
+ Website Terms of Use
+
+ Sitemap
+
+ STAY IN THE LOOP?
+
+ Go to Top

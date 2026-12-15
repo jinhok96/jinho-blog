@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:15:52Z",
+ "updatedAt": "2026-12-15T17:15:45Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -238,7 +238,14 @@
    ]
   },
   "turn-off-gemini-in-google-photos": {
-   "firstSeenLinkAt": "2026-12-13T23:35:17Z"
+   "firstSeenLinkAt": "2026-12-13T23:35:17Z",
+   "discoveredAt": "2026-12-15T17:15:45Z",
+   "feedSeenAt": "2026-12-15T17:15:45Z",
+   "sitemapSeenAt": "2026-12-15T17:15:45Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
   },
   "turn-off-gemini-on-android-phone": {
    "firstSeenLinkAt": "2026-11-06T08:36:50Z",
@@ -255,6 +262,7 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
+  "turn-off-now-brief": {},
   "turn-off-zoom-ai-companion": {}
  }
 }

@@ -1,0 +1,57 @@
+# 가져온 시각: 2026-12-15T17:38:05.041Z
+# 원본: https://faq.whatsapp.com/810657551906035
+About Meta Business Agent behaviors in chats | WhatsApp Help Center
+https://faq.whatsapp.com/810657551906035/?cms_platform=android
+
+Help Center
+English (US)
+Get Started
+Chats
+Connect with Businesses
+Voice and Video Calls
+Communities
+Channels
+Privacy, Safety, and Security
+Accounts and Account Bans
+Payments
+Setting Up Payments
+Payments and Requests
+Security and Privacy
+WhatsApp for Business
+ 
+About Meta Business Agent behaviors in chats
+Copy link
+More
+Android
+iOS
+Note:
+This feature is currently only available in limited countries to select businesses. It might not be available to you yet. If you are unable to turn on Meta Business Agent using the steps in this article, you can add yourself to the waitlist here.
+At this time, not all languages are supported. The language that Meta Business Agent uses is determined by your business's phone number.
+How Meta Business Agent behaves in a chat in which it is present can vary. Depending on the settings you selected during onboarding, Meta Business Agent may default to either responding to customer questions or learning from your responses to customer questions in a given chat.
+How to tell if Meta Business Agent is present in a chat
+If Meta Business Agent is present in a chat, regardless of whether it is actively responding to customer questions or simply learning from your responses to customer questions, that chat will feature the  icon, both within the chat itself and on the Chats tab.
+If a chat does not feature the  icon, this means that Meta Business Agent is not present in that chat. It can neither respond to customer questions nor learn from your responses to customer questions.
+How to respond manually when Meta Business Agent is actively responding
+If Meta Business Agent is actively responding to customer questions in a chat and you would prefer to respond manually:
+Open the chat in which you would prefer to respond manually.
+Tap Respond manually.
+How to unmute Meta Business Agent when Meta Business Agent is in learning mode
+If Meta Business Agent is in learning mode in a chat and you would like it to begin responding to customer questions on your behalf:
+Open the chat in which you would like to unmute Meta Business Agent.
+Tap .
+How to unmute Meta Business Agent when Meta Business Agent detects a question that it can answer
+If Meta Business Agent is in learning mode and detects that a customer has asked a question that it is able to answer, the  icon will expand to read See AI reply. Tap See AI reply to view the response that Meta Business Agent has generated. If you are satisfied with Meta Business Agent's response, tap Turn on AI replies to unmute Meta Business Agent and have it send the message.
+Use WhatsApp
+Features
+WhatsApp Web
+Download
+About Us
+Business
+Security
+Privacy & Terms
+Get In Touch
+Contact Us
+© 2026 WhatsApp
+Does this answer your question?
+Yes
+No

@@ -1,0 +1,77 @@
+# 가져온 시각: 2026-12-15T17:28:42.004Z
+# 원본: https://faq.whatsapp.com/1633311857350571
+How to download your Private Processing report | WhatsApp Help Center
+https://faq.whatsapp.com/1633311857350571/?cms_platform=android
+
+Help Center
+English (US)
+Get Started
+Chats
+Connect with Businesses
+Voice and Video Calls
+Communities
+Channels
+Privacy, Safety, and Security
+Accounts and Account Bans
+Payments
+WhatsApp for Business
+Setting Up an Account
+Connecting with Customers
+Business AI Experiences
+Selling Products and Services
+Troubleshooting
+WhatsApp Premium Features
+WhatsApp Business Platform
+ 
+How to download your Private Processing report
+Copy link
+More
+Android
+iOS
+You can create a report of your Private Processing activity to see what your device has sent to Private Processing. Enabling and creating a report of your Private Processing activity is optional. Reports show what requests your device has sent to Private Processing so that you can view your device’s activity. Reports and the data in them, such as the messages you summarized, can only be accessed by you and are only available on your device and not to WhatsApp or Meta.
+Allow Private Processing reports is turned off by default. Once you turn on Allow Private Processing reports and create a report, they’re generated on your device and will show your Private Processing activity for the duration you selected. Once the report is ready, you can download it. When Private Processing reports are turned off, any existing reports will be deleted from your device. You can learn more about Private Processing in this article.
+Note:
+Meta AI and some experiences are currently only available in limited countries and might not be available to you yet, even if others in your country have access.
+At this time, only English, Indonesian, Portuguese, and Spanish are supported.
+Enabling and creating a report of your Private Processing activity is optional. Reports are only available on your device and not to WhatsApp or Meta.
+Enable and request Private Processing reports
+To create a report, you’ll first need to turn on Allow Private Processing reports.
+Go to WhatsApp Settings.
+Tap Account > Request account info.
+Tap turn on Allow Private Processing reports.
+Select how much activity you want to include in the report. You can choose from the:
+Last 15 minutes
+Last 3 days
+Tap Download Private Processing report.
+You can download your report once it’s ready, however, the report will be empty if there hasn’t been any Private Processing activity yet.
+Download your report
+Note: Because this report contains your information, you should be careful about storing, sending, or uploading it to any other services.
+Go to WhatsApp Settings.
+Tap Account > Request account info.
+Tap Download report. A ZIP file will be downloaded to your device. The report will be in JSON format.
+Turn off Private Processing reports
+When you turn off Allow Private Processing reports, reports will no longer be available and any existing report data will be deleted from your device.
+Go to WhatsApp Settings.
+Tap Account > Request account info.
+Turn off Allow Private Processing reports.
+Tap Turn off.
+Note:
+For more information on what’s included in your report, you can learn more in our white paper.
+Meta uses AI chats consistent with Meta’s Privacy Policy. By using this feature, you agree to Meta’s AI Terms of Service. When you share your personal messages with AI features that use Private Processing technology, Meta can’t read or access the messages you have shared.
+Related resources
+About Private Processing
+About message summaries
+Use WhatsApp
+Features
+WhatsApp Web
+Download
+About Us
+Business
+Security
+Privacy & Terms
+Get In Touch
+Contact Us
+© 2026 WhatsApp
+Does this answer your question?
+Yes
+No

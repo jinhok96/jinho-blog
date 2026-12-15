@@ -1,0 +1,55 @@
+# 가져온 시각: 2026-12-15T17:25:53.012Z
+# 원본: https://faq.whatsapp.com/1002544104126998
+About using AI experiences available through WhatsApp | WhatsApp Help Center
+https://faq.whatsapp.com/1002544104126998
+
+Help Center
+English (US)
+Get Started
+Chats
+Connect with Businesses
+Voice and Video Calls
+Communities
+Channels
+Privacy, Safety, and Security
+Accounts and Account Bans
+Payments
+WhatsApp for Business
+Setting Up an Account
+Connecting with Customers
+Business AI Experiences
+Selling Products and Services
+Troubleshooting
+WhatsApp Premium Features
+WhatsApp Business Platform
+ 
+About using AI experiences available through WhatsApp
+Copy link
+We’re inspired by the possibilities that may come from Generative AI and believe they can help people, groups, and communities express ideas and make communicating with businesses more useful.
+We started by introducing ways for people to create stickers, as well as chat with and create images using an AI assistant built by our parent company Meta. You can now chat with AI agents created by you or others.
+AI is fast improving its ways of responding to questions about people, places, and events in numerous languages. However, no matter how realistic these conversations become, talking to AI has different rules and expectations than personal conversations with friends and family. We want people interested in trying out this experimental technology to know some basics and what to expect.
+Chatting with Meta AI through WhatsApp
+The most important thing to know is that your personal messages with friends and family are off limits. Meta AI can read what is shared with it, but your personal messages remain end-to-end encrypted. Only people inside of the chat can read or share them.
+We’ll make chats with AI visually distinct so it’s clear these are different from personal messages and conversations. You have to take action to start the conversation by opening a chat or sending a message to the AI. Only you or a group participant can initiate this, not Meta or WhatsApp. You can read more about this in our white paper.
+When you use Meta AI on WhatsApp, Meta may use your age information from other Meta products to help give you an age-appropriate experience. Talking to Meta AI on WhatsApp does not add your WhatsApp account to your Meta Account.
+What you send to Meta may be used to provide you with accurate responses or to improve Meta’s AI models, so don’t send messages to Meta with information you don’t want it to know. Even still, Meta’s AI is trained to limit the possibility of information about people, like names for example, from showing up in other chats. You have the option to delete your interactions with Meta AI.
+Generative AI is new technology and it’s important to keep in mind that responses may not be accurate or appropriate. Please provide feedback to help improve these systems and responses for yourself and others.
+Chatting with third-party agents through WhatsApp
+You can chat with third-party agents through WhatsApp, including agents that you created on your own, using tools and code developed by third-party developers. You can connect these agents to your WhatsApp account so that you can chat with them through WhatsApp.
+Third-party agents will only be able to access what you share with them.
+Every WhatsApp message is protected by the same Signal encryption protocol that secures messages before they leave your device. When you message a third-party agent, your message is delivered securely to the destination chosen by the agent.
+Third-party agents use a secure service from Meta to manage chats. WhatsApp considers messages end-to-end encrypted when they’re sent directly between devices controlled by the people sending and receiving the message on WhatsApp. Because messages with third-party agents are managed by a service from Meta on behalf of the agent, these conversations are not considered end-to-end encrypted.
+Use WhatsApp
+Features
+WhatsApp Web
+Download
+About Us
+Business
+Security
+Privacy & Terms
+Get In Touch
+Contact Us
+© 2026 WhatsApp
+Does this answer your question?
+Yes
+No

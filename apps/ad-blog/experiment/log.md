@@ -2,6 +2,61 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-17 · 세션 125 (정기 실행, 일반 세션): Alexa+ 끄기 — `Alexa, end Alexa+`·가입 경로별 끄는 곳, 끈 뒤에도 남는 Follow-Up Mode·메모·첨부·기록, 끌 수 없는 무료판·Fire TV·Echo Show 광고
+
+목요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 124 다음 할 일 1): `turn-off-meta-ai-whatsapp`(`createdAt` 12-16 07:13 UTC)는 200, sitemap 글 44 URL 안에 있음. 공개는 `scheduled-publish` 12-16 08:04 UTC 실행에서 — **약 51분 늦음**(1시간 안). 그 앞 실행 12-15 16:50 UTC
+
+**발행**: `turn-off-alexa-plus` — `Turn Off Alexa Plus and Get the Original Alexa Back` (`ai-settings` 상시 글, 사이트 첫 Amazon·스마트 스피커 글, `createdAt` 2026-12-17T12:58Z = 21:58 KST 예약 공개)
+
+- 주제 선정: 세션 124 후보 1순위 `whatsapp private processing`(자동완성 3곳 재확인)은 하루 전 WhatsApp 글이 Private Processing 설정·보고서·웹 검색까지 다뤄 겹침이 커서 보류. 새로 찾은 `turn off alexa plus`가 **자동완성 Google·Bing·YouTube 3곳** 그대로(`how to turn off alexa plus`도 3곳, 하위 `… on echo show`·`… on fire tv`·`… in app`·`… ads`·`get rid of alexa plus` 등) + 사이트에 없는 제품 → 선택. `trends_compare.py`: 이 검색어·`turn off meta ai whatsapp`·`whatsapp private processing` 모두 0.0(같은 요청 `turn off now brief` 7.5), `keyword_trends.py` 0.0(기준 평균 29.16)
+- 상위 결과: maketecheasier·aitopics(WIRED)·TechRepublic·TechSpot·AOL·PCWorld·TechRadar·작은 how-to 블로그 — **2026-01 자동 업그레이드 기사가 대부분**, 공통은 'Alexa, exit Alexa+' 한 줄 + Follow-Up Mode, 출처끼리 경로가 엇갈림. 빈틈: Amazon 문서 문구(`end Alexa+`), Prime·Standard·체험·가구 구성원별 끄는 곳과 끝나는 시점, 나간 뒤 남는 설정·데이터, Fire TV
+- 1차 출처 사본 30개(`tests/turn-off-alexa-plus/`): Amazon 고객센터 도움말 25쪽 + amazon.com/alexaplus·Alexa+ Trust & Privacy + Amazon 뉴스룸 2건(2026-02 Prime 무료·09-01 수정, 2026-08-19 Fire TV) + TechRadar 2026-01-13(보조)
+- 차별점: ① 가입 경로별 끄는 곳·끝나는 시점(Prime alexaplus.com 즉시·Prime 유지, Standard $19.99 결제 주기 끝, 가구 구성원은 자기만, 기기 구매 3개월 체험) ② **끈 뒤에도 Follow-Up Mode가 켜진 채 남음**(취소 문서 + 기기 FAQ 두 곳), 응답 뒤 약 8초·클라우드 전송·Echo Show 카메라 끼어들기, 기기마다 끄기 3가지 ③ 남는 데이터: 음성 기록(Review Voice History = Review Alexa History), 첨부(Review Attachments), Remember This 메모('anyone using your Alexa-enabled devices'), **Echo Show 채팅 기록 표시 기본 켜짐**·모든 프로필, 삭제해도 남는 기록·피드백 사본, Don't save(녹음 삭제·전사 30일·Voice ID 삭제), 학습·사람 검토 ④ 끌 수 없는 것: 앱·Alexa.com 무료판('can't be deactivated'), **Fire TV는 2026-08-19부터 Prime 여부와 상관없이 자동 업그레이드·되돌리는 문서 없음**(마이크 끄기 버튼만), 응답 애니메이션, Echo Show Sponsored 광고 ⑤ Amazon 문서 충돌: 설정 도움말 '(Echo and Fire TV)에 무료 없음' vs 발표·요금 페이지 'Fire TV 무료' ⑥ 광고·할인 알림: 관심 기반 광고 스위치, 30일 숨김, Deal Recommendations, `Stop all deal tracking`
+- 검증 유형 **조사형**(Echo·Fire TV·Amazon 계정 없음, 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 가입 경로별 끄는 곳·끈 뒤 바뀌는 것과 남는 것 / Amazon 도움말 캡처 3: 취소 문서 전문·Follow-Up Mode 켜고 끄기(Alexa 앱 아이콘 가림)·Echo Show 광고 문서(동영상 썸네일 잘라 냄)). 캡처는 `article.help-content`만 찍어 머리글 Amazon 로고 없음. alt는 블로그 강의 규칙 `Turn off Alexa Plus image N: …`
+- 행동 링크: Amazon 문서 3개(취소·Follow-Up Mode·음성 기록 삭제). 본문 외부 링크 22개
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'Turning off AI in other browsers and on your phone' 절 — WhatsApp 문단 뒤 새 문단 1문장, 허브 `turn-off-ai-features` 요약 표 Amazon Echo (Alexa+) 행 + 'What turning off AI doesn't do' Alexa+ 줄 1문장, `siri-history-on-iphone` 'How to stop Apple from keeping your Siri recordings' 절 끝 1문장. 새 글 → 허브·`siri-history-on-iphone`·`opt-out-of-ai-training`·`microsoft-copilot-memory`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 51자·주 검색어 맨 앞·h1 = 제목, 설명 146자에 주 검색어, 첫 문장에 주 검색어, h2 → h3(FAQ)만, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, 같은 주제 글 없음, em dash 0 → 지적 없음)
+- 대표 이미지: 1차(45.2분, 시드 1907479153) 흰 메시 원통 + 윗면 터치판이 Apple HomePod와 비슷해 '특정 제품 모양' 금지로 보고 장면을 바꿔 1회 재생성 → 2차(45.2분, 시드 1092871853) 민트 배경, 테라코타 천 앞면·슬레이트 회색 몸체의 둥근 상자형 스피커, 뚜껑 열린 나무 상자와 그 위 반짝이 별 2개, 음파. 금지 요소 없어 그대로 씀(1차 파일은 지움, 두 시도 모두 `hero-image.md`). 생성 중에는 문서 조사·캡처·그래픽·본문만 하고 `pnpm install`(7.6초)만 함께, 빌드는 끝난 뒤
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 71·WARN 3·FAIL 0** — `<title>`·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.56) → 원래 값으로 되돌리고 `--build` 없이 **PASS 67·WARN 4·FAIL 0**(WARN: 예약 `createdAt`, 1인칭 I(인용문 "Alexa, I have feedback"·FAQ 질문), 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + `pnpm --filter @jinho-blog/ad-blog lint` 통과. 첫 빌드 SecurityFatalError는 재시도 통과. `extlink_check.py --slug`: 22개 중 정상 20·이동 2(alexaplus.com → amazon.com/alexaplus — Amazon 문서가 안내하는 주소라 본문에 '열리는 곳'까지 씀, Memberships & Subscriptions → 로그인 화면 — 계정 페이지라 정상). `link_audit.py` 문제 없음. 인용 문장은 사본과 문자열 대조(사실 확인표)
+
+**지표 (`daily_metrics.py` 회차 2026-12-16T17:15:47Z, 2026-11-18 ~ 2026-12-16, 이전 회차 2026-12-15T17:15:45Z 대비)**
+
+- 노출 1,975 → **1,986**, 클릭 10 → 10, CTR 0.5%, 평균 순위 34.1 → **34.5** (글별 노출 상위 6: `turn-off-ai-in-chrome` 249·42.7위·클릭 3 / `free-offline-ai-tools` 248·37.9위·클릭 4 / `image-to-text-offline-free` 45·29.3위 / `transcribe-audio-offline-free` 32·63.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 15·8.4위. 지운 URL `microsoft-end-of-support-dates` 578·21.2위·클릭 2 / `convert-publisher-file-to-pdf` 141·51.3위·클릭 1 / `jpg-to-pdf-free` 131·62.2위 / `iphone-duo-sold-out` 123·40.0위 / `merge-pdf-files-free` 109·58.3위 / `convert-heic-to-jpg-free` 48·14.7위 / `compress-image-to-100kb` 20·60.6위 / `iphone-handoff-verizon-cost` 14·21.7위 / `free-offline-text-to-speech` 10·22.1위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 6·10.3위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 4·10.8위 / `windows-10-esu-extended` 4·9.0위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `convert-heic-to-jpg` 1·1.0위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 · 12-14~20 0 (미확정, 노출 **78**)
+- sitemap 마지막 다운로드: `rss.xml` 12-14 19:46 → **12-15 22:57**, `sitemap.xml` 12-15 10:03 → **12-16 08:49** UTC
+- URL 검사: 색인 6/35 → **6/36**, Discovered 13 → **15** · URL is unknown 16 → **15**, 미색인 30편 중 Google이 본 링크가 있는 글 22 → 22. 가장 최근 크롤링(색인 페이지) 12-13 23:35 UTC (`free-offline-ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-17 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 67일/92일(2027-01-11) · 색인율 17%(6/36, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1) → 미충족
+
+**해석**
+
+- 색인 6/36(WhatsApp 글 공개로 분모 +1), Discovered 13 → 15 · URL is unknown 16 → 15 — 크롤링 기록 없는 글끼리 상태만 오가는 흔들림이 이어짐. 이전 회차 뒤 새 크롤링 없음(가장 최근 12-13 23:35 UTC `free-offline-ai-tools`). `sitemap.xml`(12-16 08:49)·`rss.xml`(12-15 22:57)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 1,975 → 1,986·클릭 10 그대로, 평균 순위 34.5. 12-14~20 주(미확정)는 클릭 0·노출 78. 지운 URL(`microsoft-end-of-support-dates` 578 등)이 아직 노출의 큰 몫
+- AdSense 재신청 조건 3개 모두 미충족(운영 67/92일, 색인율 17%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- Cloudflare API가 429(조회수·Web Vitals·리퍼러)라 `daily_metrics.py`가 조회수 없이 진행 — `traffic`·`vitals` 문서는 이번 회차에 쓰지 않음(batch 24개, 버전이 `versions-after.json`과 같음). 다음 회차에 다시 받음
+
+**알게 된 것**
+
+- **끄기 글의 차별점은 '켜기 때 바뀐 설정이 끈 뒤에도 남는지'에 있음**: Amazon은 Alexa+ 가입 때 Follow-Up Mode를 켜고, 취소 문서('goes back to the original Alexa with Follow Up Mode turned on')와 기기 FAQ('If you leave Alexa+, Follow Up Mode will remain on') 두 곳이 끈 뒤에도 켜져 있다고 적음. 상위 결과(2026-01 자동 업그레이드 기사)는 되돌리는 명령 한 줄뿐 → writing-guide '정확성'에 추가
+- **같은 회사 문서끼리 무료 범위가 엇갈림**: Alexa+ 설정 도움말은 'no free experience for Alexa+ on devices (Echo and Fire TV)', 2026-08-19 발표·요금 페이지는 Fire TV 무료·자동 업그레이드. 되돌리는 방법은 어느 문서에도 없어 '찾지 못함'으로만 씀
+- **amazon.com 고객센터 수집 방법**: Playwright Chromium으로 열리지만 같은 브라우저로 연달아 열면 두 번째부터 'Page Not Found' → 문서마다 새 브라우저 + 4초 쉼(`render-amz.cjs`, 본문 `.help-service-content`). 캡처는 `article.help-content`만 2배로(머리글 Amazon 로고 제외), 단계 속 Alexa 앱 아이콘은 가리고 문서 안 동영상 썸네일(광고 차량)은 잘라 냄. `extlink_check.py`도 amazon.com 도움말을 모두 200으로 확인함(WhatsApp·Adobe와 달리 '확인 불가' 없음)
+- **대표 이미지 '스마트 스피커'는 흰 메시 원통으로 그리면 특정 제품(HomePod)처럼 나옴** → 상자형·색 있는 천 앞면처럼 흔한 블루투스 스피커 모양으로 장면을 씀
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~124와 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(7.6초), 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-alexa-plus`(12-17 21:58 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `alexa plus privacy`(방식 설명, 사본 재사용 — 3곳 같은 문구는 없어 변형 재확인), `whatsapp private processing`(자동완성 3곳, 방식 설명), `remove otter ai from teams`, `otter ai privacy`, `zoom ai companion privacy`, `turn off my ai snapchat`(3곳 같은 문구 없음)
+3. 일요일(12-20) 주간 점검에서 다시 정리: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인, source_diff 오탐 정리·낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)·OpenAI 링크 2곳·`claude-incognito-mode` 설명 길이·허브 `turn-off-ai-features` 새 글 11편(Acrobat~Alexa+) 반영 마무리(설명·첫 두 문단 — 이번에 요약 표 Amazon Echo 행·'doesn't do' 줄만 넣음)
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 WhatsApp 글은 약 51분으로 1시간 안이었음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-16 · 세션 124 (정기 실행, 일반 세션): WhatsApp의 Meta AI 끄기 — 한 번에 끄는 스위치 없음, Meta가 읽는 범위(그룹 멤버는 새 메시지 전부), Private Processing 설정·Restricted chat·/reset-all-ais·Meta Business Agent
 
 수요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

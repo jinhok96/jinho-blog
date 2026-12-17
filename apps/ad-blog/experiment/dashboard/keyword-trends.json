@@ -771,6 +771,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "whatsapp private processing": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-17",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 28.62,
+   "refMax": 100
+  },
   "windows 10 esu enroll option missing": {
    "avg": 0.0,
    "max": 0.0,

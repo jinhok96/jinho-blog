@@ -1,0 +1,6 @@
+findings 28
+severity {'Medium': 4, 'Informational': 12, 'Low': 4, 'High': 8}
+status {'Resolved': 16, 'Unresolved': 8, 'Partially': 4}
+High [(7, 'Remote attestation lacks freshness', 'Resolved'), (8, 'Reported AMD SEV-SNP TCB', 'Resolved'), (10, 'SEV-SNP attestation is not bound to', 'Partially'), (13, 'CVMs can be compromised via', 'Resolved'), (17, 'Malicious hypervisors can inject', 'Resolved'), (18, 'Lack of CVM image reproducibility', 'Partially'), (20, 'Transparency namespacing not', 'Resolved'), (28, 'GPU LLMs do not verify NVIDIA', 'Resolved')]
+unresolved [(4, 'Clients can be targeted by', 'Informational'), (5, 'Sensitive inference-related data can', 'Low'), (6, 'Tracked attributes may pose', 'Informational'), (12, 'The system is vulnerable to SNDL', 'Informational'), (16, 'LLM inference output size is not', 'Low'), (19, 'Private artifact digests do not', 'Low'), (26, 'LLM tokenization may leak user', 'Informational'), (27, 'Binary transparency relies on a', 'Informational')]
+partially [(9, 'Client does not enforce all available', 'Informational'), (10, 'SEV-SNP attestation is not bound to', 'High'), (18, 'Lack of CVM image reproducibility', 'High'), (24, 'Unpatched Mbed TLS and OpenSSL', 'Informational')]

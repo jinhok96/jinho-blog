@@ -1,0 +1,88 @@
+# 가져온 시각: 2026-12-17T17:18:22.922Z
+# 원본: https://faq.whatsapp.com/715385484388016/?cms_platform=android
+About restricted chat | WhatsApp Help Center
+https://faq.whatsapp.com/715385484388016/?cms_platform=android
+
+Help Center
+English (US)
+Get Started
+Chats
+Connect with Businesses
+Voice and Video Calls
+Communities
+Channels
+Privacy, Safety, and Security
+Accounts and Account Bans
+Payments
+WhatsApp for Business
+Setting Up an Account
+Connecting with Customers
+Business AI Experiences
+Selling Products and Services
+Troubleshooting
+WhatsApp Premium Features
+WhatsApp Business Platform
+ 
+About restricted chat
+Copy link
+More
+Android
+iOS
+Web
+Mac
+Windows
+Note:
+On the latest version of WhatsApp, Advanced chat privacy is being replaced by a new and expanded Restricted chat. Restricted chat includes an additional control that prevents people from using linked devices in chats. This update helps prevent the use of unofficial clients or AI agents in chats.
+If you currently have Advanced chat privacy turned on in a chat, that chat will not update to Restricted chat automatically.
+Restricted chat is currently only available on the latest version of WhatsApp.
+Restricted chat can only be turned off or on on your primary device.
+You can limit how other users can share your messages and media outside of WhatsApp. In group chats, group admins can enable restricted chat. In individual chats, either participant can enable restricted chat. When Restricted chat is enabled for a chat, people in the chat:
+Can’t save media from this chat to their device gallery automatically.
+Can’t export the chat.
+Can’t use Meta AI features in this chat.
+Can’t use linked devices for this chat. This helps to prevent people in the chat from using unofficial clients or AI agents to access it.
+Participants in the chat must enable Restricted chat for each individual or group chat you want to apply this setting to. Once it’s turned on, Restricted chat applies to all messages in the chat. In group chats, group admins can enable restricted chat. In individual chats, either participant can enable restricted chat.
+If you previously turned on advanced chat privacy in an individual or group chat, you can update to restricted chat. This further limits the use of unofficial clients or AI agents in chats. Chats with advanced chat privacy turned on will not update to restricted chat automatically.
+Update from advanced chat privacy to restricted chat for individual chats
+Tap the chat you want to edit.
+Tap Advanced chat privacy.
+Tap Upgrade > Continue.
+Note: If you turn Advanced chat privacy off, the setting will appear as Restricted chat going forward.
+Update from advanced chat privacy to restricted chat for groups
+Tap the chat you want to edit.
+Tap Advanced chat privacy.
+Tap Upgrade > Continue.
+Note: If you turn Advanced chat privacy off, the setting will appear as Restricted chat going forward.
+Note: Your personal messages and calls are always protected with end-to-end encryption.
+Meta AI can only access the messages people choose to send it. This is true whether restricted chat is on or off.
+Enable or disable restricted chat for individual chats
+Anyone in the chat can turn this setting on or off.
+Tap the chat you want to edit.
+Tap  > View contact > Restricted chat.
+Turn on or off Restricted chat.
+Enable or disable restricted chat for groups
+This setting applies to every member of the group. Group admins can update this setting.
+Tap the chat you want to edit.
+Tap Restricted chat.
+Turn on or off Restricted chat.
+Note:
+Users who aren’t on the latest version of WhatsApp may still be able to use unofficial clients or AI agents in chats. When enabling this feature, you won’t be notified if someone in the chat isn’t on the latest version of WhatsApp.
+Restricted chat isn’t available in chats with businesses that choose to use WhatsApp's parent company, Meta, to securely store messages and respond to customers on its behalf. Learn more in this article.
+Related resources
+How to change your privacy settings
+How to change group privacy settings
+About Meta AI
+Use WhatsApp
+Features
+WhatsApp Web
+Download
+About Us
+Business
+Security
+Privacy & Terms
+Get In Touch
+Contact Us
+© 2026 WhatsApp
+Does this answer your question?
+Yes
+No

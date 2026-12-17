@@ -1,0 +1,37 @@
+The Trail of Bits Blog	https://blog.trailofbits.com/
+	https://trailofbits.com/
+Trail of Bits	https://blog.trailofbits.com/authors/trail-of-bits/
+audits	https://blog.trailofbits.com/categories/audits/
+trusted-execution-environment	https://blog.trailofbits.com/categories/trusted-execution-environment/
+cryptography	https://blog.trailofbits.com/categories/cryptography/
+meta	https://blog.trailofbits.com/categories/meta/
+The challenge of using AI with end-to-end encryption	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#the-challenge-of-using-ai-with-end-to-end-encryption
+Key lessons for TEE deployments	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#key-lessons-for-tee-deployments
+Lesson 1: Never trust data outside your measurement	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#lesson-1-never-trust-data-outside-your-measurement
+Lesson 2: Do not trust data outside your measurement (have we already mentioned this?)	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#lesson-2-do-not-trust-data-outside-your-measurement-have-we-already-mentioned-this
+Lesson 3: Correctly verify security patch levels	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#lesson-3-correctly-verify-security-patch-levels
+Lesson 4: Attestations need freshness guarantees	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#lesson-4-attestations-need-freshness-guarantees
+How Meta fixed the remaining issues	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#how-meta-fixed-the-remaining-issues
+Beyond individual vulnerabilities: Systemic challenges in TEE deployment	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#beyond-individual-vulnerabilities-systemic-challenges-in-tee-deployment
+The path forward for securely deploying TEEs	https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/#the-path-forward-for-securely-deploying-tees
+now-public audit	https://github.com/trailofbits/publications/blob/master/reviews/2025-08-meta-whatsapp-privateprocessing-securityreview.pdf
+Remote Attestation with Exported Authenticators	https://datatracker.ietf.org/doc/draft-fossati-seat-expat/
+audit report	https://github.com/trailofbits/publications/blob/master/reviews/2025-08-meta-whatsapp-privateprocessing-securityreview.pdf
+webinar	https://watch.getcontrast.io/register/trail-of-bits-after-wiretap-and-battering-ram-what-changes-for-tee-based-blockchain-infrastructure
+negative testing	https://en.wikipedia.org/wiki/Negative_testing
+full audit report	https://github.com/trailofbits/publications/blob/master/reviews/2025-08-meta-whatsapp-privateprocessing-securityreview.pdf
+X	https://x.com/trailofbits
+LinkedIn	https://linkedin.com/company/trail-of-bits
+GitHub	https://github.com/trailofbits
+Mastodon	https://infosec.exchange/@trailofbits
+Hacker News	https://news.ycombinator.com/from?site=trailofbits.com
+Don't let TEEs break your MPC September 25, 2026 Combining threshold signature schemes with trusted execution environments (TEEs) can strengthen MPC deployments, as long …	https://blog.trailofbits.com/2026/09/25/dont-let-tees-break-your-mpc/
+How Trail of Bits helps verify the integrity of your Signal chats August 11, 2026 Signal recently launched Automatic Key Verification, a feature that helps validate that your chats are secure without …	https://blog.trailofbits.com/2026/08/11/how-trail-of-bits-helps-verify-the-integrity-of-your-signal-chats/
+A few notes on AWS Nitro Enclaves: KMS integration August 5, 2026 This blog post details security risks to consider when integrating AWS Nitro Enclaves with AWS KMS.	https://blog.trailofbits.com/2026/08/05/a-few-notes-on-aws-nitro-enclaves-kms-integration/
+Unpatched critical vulnerabilities in orjson	https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+A patching playbook built from 500+ merged fixes	https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
+Answering your questions about Anthropic's lattice cryptography results	https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+After Binance, check what your signing systems can approve	https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/
+The cryptography behind electronic voting (and why paper ballots are still essential)	https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/
+Hugo	https://gohugo.io/
+Roadster	https://github.com/mansoorbarri/roadster/

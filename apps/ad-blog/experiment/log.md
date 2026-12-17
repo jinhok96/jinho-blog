@@ -2,6 +2,63 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-18 · 세션 126 (정기 실행, 일반 세션): WhatsApp Private Processing 설명 — 봉인된 서버(TEE) 5단계, 밖으로 나가는 웹 검색 질의(평문), Trail of Bits 감사 28건, 보고서 필드
+
+금요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 125 다음 할 일 1): `turn-off-alexa-plus`(`createdAt` 12-17 12:58 UTC)는 200, sitemap 글 45 URL 안에 있음. 공개는 `scheduled-publish` 12-17 15:07 UTC 실행에서 — **약 2시간 9분 늦음**(그 앞 실행 07:20 UTC)
+
+**발행**: `whatsapp-private-processing` — `WhatsApp Private Processing and What Meta Can and Can't See` (`ai-settings` 상시 글, WhatsApp 2번째 글, `createdAt` 2026-12-18T05:49Z = 14:49 KST 예약 공개)
+
+- 주제 선정: 세션 124·125가 올린 후보 중 자동완성 3곳 그대로인 것은 `whatsapp private processing`뿐(2026-12-17 재확인. `alexa plus privacy` Google·Bing, `turn off follow up mode alexa` 3곳 같은 문구 없음, `remove otter ai from teams` Google·Bing 변형, `turn off my ai snapchat` 3곳 같은 문구 없음). 이틀 전 `turn-off-meta-ai-whatsapp`과 겹침은 **의도를 '끄는 법' vs '방식 설명'으로 나눠** 풀고(끄는 단계는 그 글로 링크), AdSense 승인 전 '전문 정보' 기준에 맞음. `trends_compare.py` 429 3회 실패, `keyword_trends.py` 0.0(기준 평균 28.62)
+- 상위 결과: Meta 엔지니어링 블로그(2025-04-29)·Meta 백서 PDF·Bitdefender·The Hacker News·Yahoo·Business Today·Beebom(비판)·WABetaInfo — **2025-04~05 출시 소식이 대부분**. 빈틈: 백서 V4(2026-12-09)의 웹 검색 질의 평문 전송, 보고서 필드, Trail of Bits 감사(2026-04-07 공개) 결과, Incognito chat·side chat·그룹·홀로그램으로 넓어진 범위
+- 1차 출처 사본 20개(`tests/whatsapp-private-processing/`): WhatsApp Help Center 12개 문서(설정 문서는 Android·iPhone·Web·Windows 탭, Mac 탭은 리디렉트 반복 오류) + WhatsApp 블로그(Incognito Chat 2026-05-13) + **Meta 기술 백서 PDF 50쪽 V4**(SHA-256 `e32d08ae…`) + Meta 엔지니어링 블로그 + **Trail of Bits 감사 보고서 PDF 119쪽**(raw.githubusercontent.com, SHA-256 `19cb1779…`)·블로그 + Apple Private Cloud Compute 블로그(2024-06-10, FAQ 비교)
+- 차별점: ① 백서 기준 5단계를 쉬운 말로(익명 자격 증명 → 제3자 중계 OHTTP로 IP 숨김 → 공개 로그(현재 Cloudflare)와 지문 대조 → 임시 키 암호화 → 저장 안 함) + 단계마다 '누가 무엇을 보나' ② **밖으로 나가는 것**: 웹 검색 질의는 TEE 밖 Meta 인프라로 평문(100자·질문당 5개·계정과 연결 안 함, 기본 켜짐, Incognito·side chat·PP 그룹에만), 일반 Meta AI 채팅은 Meta가 받아 개선에 씀 ③ **Trail of Bits 감사**: 2025-02 6명·출시 전, 28건(높음 8·중간 4·낮음 4·정보 12), 16 해결·4 부분·8 미해결 — `count_findings.py`로 표를 세어 블로그 숫자와 일치 확인, 높음 중 부분 해결 2건(Meta 전용 기기 묶기·이미지 재현성), 감사 범위는 요약 앱(Incognito·side chat은 그 뒤) ④ 백서 위협 모델 '하드웨어 업체 공모는 범위 밖', 'Sensitive IP executables'는 공개 로그 대신 제3자 감사 ⑤ 보고서 필드(전화번호 국가 코드·대화 이름·메시지·응답·증명, 잠긴 채팅 제외, 없어진 메시지 가림) ⑥ 쓰는 기능 6가지와 켜는 방식 표 ⑦ 기기 안 처리·PP·일반 채팅 비교, Apple PCC와 차이
+- 검증 유형 **조사형**(WhatsApp 앱·계정 없음, 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 3: 요청이 가는 길·남는 것과 나가는 것·감사 28건 / 캡처 2: Help Center 'How it works'·'Web search' 절, 백서 37쪽 보고서 필드 표 — 아래 Meta 로고·쪽 번호 잘라 냄). alt는 블로그 강의 규칙 `WhatsApp private processing image N: …`
+- 행동 링크: Meta 문서 3개(About Private Processing·보고서 받기·백서 PDF). 본문 외부 링크 고유 11개
+- 역링크 4곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'other browsers' 절 WhatsApp 문단 끝 1문장(문단 링크 2), 허브 `turn-off-ai-features` 'What turning off AI doesn't do' Meta AI 줄 1문장(`link_audit` 허브 누락 지적으로), `turn-off-meta-ai-whatsapp` 요약·글쓰기 절 Private Processing 문단 1문장, `galaxy-ai-process-data-on-device` 보관 약속 문단 1문장. 새 글 → 허브·`turn-off-meta-ai-whatsapp`·`galaxy-ai-process-data-on-device`·`free-offline-ai-tools`·`claude-incognito-mode`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 59자(WARN, 정확성 위해 유지)·주 검색어 맨 앞·h1 = 제목, 설명 159자에 주 검색어, 첫 문장에 주 검색어, h2 11 → h3(FAQ) 3, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, `turn-off-meta-ai-whatsapp`과는 의도 구분, em dash·AI 상투어 0 → 지적 없음)
+- 대표 이미지: 37.8분, 시드 1312015901 — 따뜻한 피치 배경, 틸 말풍선·자물쇠가 유리관 입구에, 유리관이 봉인된 유리 상자(틸 서버 블록 위 빛나는 구슬)로 이어짐, 앞에 누운 차콜 네이비 휴대폰(노치, 로고 없음)과 열쇠, 아이소메트릭. 말풍선이 관 위에 떠 있지만 금지 요소 없어 그대로 씀. 생성 중에는 문서 조사·캡처·그래픽·본문만 하고 `pnpm install`만 함께, 빌드는 끝난 뒤
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` — 첫 실행 **빌드 FAIL**: 표 칸의 `{Number} unread messages`(Help Center 원문 표기)를 MDX가 자바스크립트 식으로 읽어 전역 `Number` 함수를 넘김('Functions cannot be passed directly to Client Components') → 문장으로 바꿔 다시 **PASS 72·WARN 2·FAIL 0**(`<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.68)) → 원래 값으로 되돌리고 `--build` 없이 **PASS 67·WARN 4·FAIL 0**(WARN: 제목 59자, 예약 `createdAt`, 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + `pnpm lint` 통과. 첫 실행 WARN '다른 글과 같은 문장'(보고서 단계 문장이 `turn-off-meta-ai-whatsapp`과 같음)은 고침. `extlink_check.py --slug`: 11개 중 정상 3·**확인 불가 8**(faq.whatsapp.com·blog.whatsapp.com·ai.meta.com 400, github.com 403 — 모두 이번 세션 Playwright·curl로 열어 사본 저장). `link_audit.py` 문제 없음(허브 누락 지적 1건은 허브 역링크로 해결). 인용 문장은 사본과 문자열 대조, 감사 숫자는 스크립트(사실 확인표)
+
+**지표 (`daily_metrics.py` 회차 2026-12-17T17:05:43Z, 2026-11-19 ~ 2026-12-17, 이전 회차 2026-12-16T17:15:47Z 대비)**
+
+- 노출 1,986 → **1,981**, 클릭 10 → **8**, CTR 0.4%, 평균 순위 34.5 → **34.4** (글별 노출 상위 6: `free-offline-ai-tools` 249·37.7위·클릭 3 / `turn-off-ai-in-chrome` 246·42.8위·클릭 2 / `image-to-text-offline-free` 43·30.4위 / `transcribe-audio-offline-free` 32·63.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 15·8.4위. 지운 URL `microsoft-end-of-support-dates` 583·21.3위·클릭 2 / `convert-publisher-file-to-pdf` 145·51.9위·클릭 1 / `jpg-to-pdf-free` 131·62.2위 / `iphone-duo-sold-out` 127·39.1위 / `merge-pdf-files-free` 100·57.7위 / `convert-heic-to-jpg-free` 46·15.0위 / `compress-image-to-100kb` 20·60.6위 / `iphone-handoff-verizon-cost` 14·21.7위 / `free-offline-text-to-speech` 8·21.6위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `windows-10-esu-extended` 3·10.0위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 · 12-14~20 0 (미확정, 노출 **97**)
+- sitemap 마지막 다운로드: `rss.xml` 12-15 22:57 → **12-16 20:42**, `sitemap.xml` 12-16 08:49 → **12-17 05:19** UTC
+- URL 검사: 색인 6/36 → **6/37**, Discovered 15 → **11** · URL is unknown 15 → **20**, 미색인 31편 중 Google이 본 링크가 있는 글 22 → 22. 가장 최근 크롤링(색인 페이지) 12-13 23:35 UTC (`free-offline-ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-18 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 68일/92일(2027-01-11) · 색인율 16%(6/37, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1) → 미충족
+
+**해석**
+
+- 색인 6/37(Alexa+ 글 공개로 분모 +1), Discovered 15 → 11 · URL is unknown 15 → 20 — 크롤링 기록 없는 글끼리 상태만 오가는 흔들림이 이어짐. 이전 회차 뒤 새 크롤링 없음(가장 최근 12-13 23:35 UTC `free-offline-ai-tools`). `sitemap.xml`(12-17 05:19)·`rss.xml`(12-16 20:42)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 1,986 → 1,981·클릭 10 → 8, 평균 순위 34.4. 12-14~20 주(미확정)는 클릭 0·노출 97. 지운 URL(`microsoft-end-of-support-dates` 583 등)이 아직 노출의 큰 몫
+- AdSense 재신청 조건 3개 모두 미충족(운영 68/92일, 색인율 16%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차는 Cloudflare도 읽혀 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **'회사도 못 본다'는 기술의 설명 글은 회사 기술 백서의 예외 문장과 외부 감사가 차별점**: Help Center는 'no one, not even Meta or WhatsApp'만 되풀이하지만 백서 V4 38쪽은 웹 검색 질의를 TEE 밖 Meta 인프라로 평문 전송한다고 적었고(100자·5개, 기본 켜짐), 31쪽 위협 모델은 하드웨어 업체 공모를 범위 밖으로 둠. 상위 결과(2025 출시 기사)는 둘 다 다루지 않음. Trail of Bits 감사 보고서 표를 스크립트로 세어 블로그 숫자(28·8·16·4·8)와 맞춤 → writing-guide '정확성'에 추가
+- **두 단 PDF**: `pdftotext` 기본 출력은 두 단을 줄마다 섞음 → 쪽마다 왼쪽·오른쪽 단을 잘라 추출(`pdf_columns.sh`), 표가 있는 쪽은 `-layout`. 백서 표 캡처는 `pdftoppm -r 150` 뒤 표만 잘라 Meta 로고·쪽 번호 제외
+- **Trail of Bits 감사 PDF는 raw.githubusercontent.com으로 받음**(github.com 주소는 `extlink_check.py`에 403이지만 독자용 링크는 github.com 그대로)
+- **MDX 본문의 중괄호**: 도움말 원문 표기 `{Number}`를 그대로 쓰면 MDX가 식으로 읽어 빌드가 'Functions cannot be passed directly to Client Components'로 실패 → 중괄호가 든 원문 표기는 문장으로 풀어 씀
+- faq.whatsapp.com 설정 문서의 Mac 탭(`?cms_platform=mac`)은 Chromium에서 ERR_TOO_MANY_REDIRECTS, meta.com/help(AI 안경 홀로그램 문서)는 /ai-glasses/로 리디렉트돼 열 수 없었음 → 홀로그램은 WhatsApp About 문서의 한 줄만 씀
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~125와 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `whatsapp-private-processing`(12-18 14:49 KST 뒤 첫 `scheduled-publish` 실행)이 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `whatsapp incognito chat meta ai`(**자동완성 3곳**, 사본 재사용 — `whatsapp-private-processing`과 겹치지 않게 쓰는 법·일반 채팅과 차이), `alexa plus privacy`(Google·Bing), `remove otter ai from teams`, `otter ai privacy`, `zoom ai companion privacy`, `turn off my ai snapchat`(3곳 같은 문구 없음)
+3. 일요일(12-20) 주간 점검에서 다시 정리: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인, source_diff 오탐 정리·낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)·OpenAI 링크 2곳·`claude-incognito-mode` 설명 길이·허브 `turn-off-ai-features` 새 글 12편(Acrobat~Private Processing) 반영 마무리(설명·첫 두 문단 — 이번에 'doesn't do' Meta AI 줄 1문장만 넣음)
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 Alexa+ 글은 약 2시간 9분 늦음)
+5. V11 사이트 전체 판정 12-31
+
+
 ## 2026-12-17 · 세션 125 (정기 실행, 일반 세션): Alexa+ 끄기 — `Alexa, end Alexa+`·가입 경로별 끄는 곳, 끈 뒤에도 남는 Follow-Up Mode·메모·첨부·기록, 끌 수 없는 무료판·Fire TV·Echo Show 광고
 
 목요일 02:15 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

@@ -1,0 +1,148 @@
+---
+title: WhatsApp Private Processing and What Meta Can and Can't See
+description: "WhatsApp Private Processing runs Meta AI summaries and Incognito chats on sealed servers Meta can't read. Web searches leave in plaintext. What an audit found."
+category: ai-tools
+createdAt: 2026-12-18T05:49:00Z
+updatedAt: 2026-12-18T05:49:00Z
+tags:
+  - Meta AI
+  - WhatsApp
+  - privacy
+  - security
+---
+
+![WhatsApp private processing image 1: illustration of a teal chat bubble with a padlock at the mouth of a clear glass tube that leads into a sealed glass cube holding a glowing orb on a teal server block, with a dark smartphone lying in front and a small key, on a warm peach background](./images/whatsapp-private-processing/private-processing-hero.webp)
+
+**Meta's pages: [About Private Processing](https://faq.whatsapp.com/2089630958184255) · [Download your Private Processing report](https://faq.whatsapp.com/1633311857350571) · [Private Processing technical white paper (PDF)](https://ai.meta.com/static-resource/private-processing-technical-whitepaper)**
+
+WhatsApp Private Processing is the system Meta uses to run some Meta AI features, such as summaries of unread messages, writing help and Incognito chats with Meta AI, on sealed servers that Meta says neither it nor WhatsApp can read. Your phone encrypts the messages for one locked-down server, checks that server's software against a public log before sending anything, and the server keeps no copy after the session ends. Two things fall outside that promise: when Meta AI needs to look something up, its search query leaves the sealed server in plaintext to Meta and a search engine, and ordinary Meta AI chats that don't use Private Processing are readable by Meta.
+
+An outside audit supports the core claim with caveats. Trail of Bits, which Meta hired before launch, found 28 issues, including 8 rated high severity. Meta fully fixed 6 of the high-severity issues and partly fixed the other 2, and the auditors said they found no sign that user data was available to Meta during processing.
+
+On December 17, 2026, we read Meta's 50-page Private Processing white paper (version 4, dated December 9, 2026), the Trail of Bits audit report and blog post, and 12 WhatsApp Help Center articles. We didn't install WhatsApp, so everything below comes from those documents, not from our own phone.
+
+## What is WhatsApp Private Processing?
+
+WhatsApp Private Processing is a server-based system built on Trusted Execution Environments, or TEEs, that lets Meta AI process your messages off your phone without Meta or WhatsApp being able to read them. A TEE is a walled-off part of a server where the processor keeps memory encrypted and blocks everyone else, including the host computer's operating system, the system administrators and anyone with physical access to the machine, according to the definition Meta quotes from the Confidential Computing Consortium.
+
+Meta built it for AI models that need server graphics chips, for cases where, in its words, "on-device processing capabilities are insufficient." The [white paper](https://ai.meta.com/static-resource/private-processing-technical-whitepaper) says the goal is to keep "the same level of privacy afforded by end-to-end encryption and on-device processing," while admitting it "is backed by different technology which requires different security guarantees." The servers use AMD EPYC processors with AMD's SEV-SNP protection and NVIDIA H100 graphics chips in confidential computing mode. Meta first described the system in an [April 29, 2025 engineering post](https://engineering.fb.com/2025/04/29/security/whatsapp-private-processing-ai-tools/).
+
+![WhatsApp private processing image 2: WhatsApp Help Center section How it works, saying Private Processing is built on a Trusted Execution Environment, that requests include only data useful for the request and are sent encrypted, that nothing is stored after the session, that writing help and summaries can be turned off in Settings, and that Restricted chat stops others using these features, followed by the Web search in Private Processing section saying Web search is turned on by default](./images/whatsapp-private-processing/help-how-it-works.webp)
+
+## Which WhatsApp features use Private Processing?
+
+Six WhatsApp features run on Private Processing as of December 2026, and you turn them on in different ways:
+
+| Feature | How it starts | What WhatsApp says about storage |
+| --- | --- | --- |
+| Message summaries | Turn on **Private Processing features**, then tap the count of **unread messages** above them in a chat | Only you see the summary, and it disappears when you scroll away or leave the chat |
+| Writing help | Same switch, then ask for **Rephrase**, **Professional**, **Funny**, **Supportive** or **Proofread** | Your draft is processed "without any data being stored" |
+| Incognito chat with Meta AI | Starting an Incognito chat | Not saved, and by default the chat disappears when you exit |
+| Side chat with Meta AI | Starting a side chat next to a conversation | Nothing stored after the session |
+| Meta AI with Private Processing in a group | A group member adds it | Handles new messages in that group only, and admins can remove it |
+| Holograms | Listed on WhatsApp's About page | Not stored after the call ends; we found no help page with more detail |
+
+The **Private Processing features** switch in **Settings > Chats > Private Processing** is off by default and controls only summaries and writing help. Incognito chat, which WhatsApp [announced on May 13, 2026](https://blog.whatsapp.com/introducing-incognito-chat-with-meta-ai-a-completely-private-way-to-chat-with-ai) as rolling out "over the coming months," uses Private Processing whenever you start one. WhatsApp's [About Private Processing page](https://faq.whatsapp.com/2089630958184255) says the features are available only in some countries and, for now, only in English, Indonesian, Portuguese and Spanish.
+
+## How Private Processing works, step by step
+
+A Private Processing request goes from your phone through an outside relay to one sealed server, and your phone verifies that server before it sends any message. The white paper describes five steps:
+
+![WhatsApp private processing image 3: diagram of the four stops a request passes. Your phone gets an anonymous pass proving it is a real WhatsApp app. A third-party relay passes the request on and sees your IP address but not the message. Meta's gateway routes it to a sealed server and sees an encrypted request but not your IP or message. The sealed server, using AMD and NVIDIA chips, sees the message only during the session. Before sending, the phone compares the server's code fingerprint with a public log run by Cloudflare, and after the reply the server keeps no copy](./images/whatsapp-private-processing/private-processing-request-path.webp)
+
+1. **An anonymous pass.** Your phone first gets an anonymous credential that proves the request comes from a genuine WhatsApp app without saying which account sent it.
+2. **A relay that hides your address.** The request travels through a third-party relay using a method called Oblivious HTTP, which hides your IP address from Meta and WhatsApp. The relay can pass the request along but can't open it. The keys for this step come from a third-party content network, currently Fastly.
+3. **A check before sending.** Meta's load balancer picks a sealed server without knowing who you are. The server proves what software it's running with a fingerprint signed by the chip, and your phone compares that fingerprint with a public log run by a third party, currently Cloudflare. The Trail of Bits audit confirms that the WhatsApp app "refuses to connect to enclaves that show evidence of tampering."
+4. **An encrypted request.** Your messages are encrypted with a temporary key that only your phone and that one server hold, so Meta's own network sees only scrambled data.
+5. **A reply, then nothing kept.** The answer comes back encrypted for your phone. The white paper says the sealed server "does not manage any storage" and doesn't keep access to your messages after the session.
+
+## Can Meta read messages sent to Private Processing?
+
+No, according to Meta, and the independent audit found no evidence that it could. Trail of Bits wrote that it "did not find any indication that user data is available to Meta during server-side processing or retained after processing is complete." WhatsApp's [message summaries page](https://faq.whatsapp.com/876471037953289) makes the same promise for the AI's answer: no one, "not even Meta or WhatsApp," can read your messages or Meta AI's response.
+
+That promise rests on trusting the chips and on outside checking, and both have limits Meta and its auditors put in writing:
+
+- **The chip makers.** Meta's threat model says that defeating the chip-based verification "would require collusion with our hardware vendors and is therefore out of scope." In plain terms, the system assumes AMD and NVIDIA aren't working against you.
+- **Physical attacks.** Trail of Bits warned that "advanced attackers may be able to use physical methods to compromise specific CPU chips," and its finding on tying the system to Meta-only machines is still only partly fixed.
+- **Public checking.** The auditors found that the server software images can't be rebuilt from public source code, which makes it hard for the general public to confirm the logged software is what it claims to be. That finding is also partly fixed.
+- **A few private programs.** The white paper says some "Sensitive IP executables" aren't published in the open log. Instead, a third-party auditor reviews each one and publishes a report before it handles user data.
+
+## What leaves the sealed server: web search
+
+Web search is the one part of Private Processing that sends text out of the sealed server in a form Meta can read. When Meta AI decides your question needs current information, such as news or a sports score, a model inside the sealed server writes a search query from your prompt "and relevant conversation context." The white paper says it "sends it in plaintext to Meta infrastructure outside of the TEE," and Meta passes it to outside search engines.
+
+![WhatsApp private processing image 4: chart of what stays sealed and what leaves. Summaries and writing help go to the sealed server encrypted and aren't stored. Incognito chats and side chats go to the sealed server and aren't stored after the session. A question that needs web facts sends a search query out of the sealed server in plaintext to Meta, up to 5 queries of 100 characters, not linked to your account. A Private Processing report is made on your phone and only you can open it. A regular Meta AI chat or @Meta AI mention isn't Private Processing, and Meta receives the prompts and may use them to improve its AI](./images/whatsapp-private-processing/private-processing-what-leaves.webp)
+
+Meta lists four limits on these searches. Queries aren't linked to your identity, each is capped at 100 characters, Meta AI can send at most five per question, and you can see the exact search terms in the chat and in your Private Processing report. WhatsApp's help page adds that "search queries may be used to improve search results."
+
+Web search is turned on by default and applies to Incognito chats, side chats and groups where Meta AI with Private Processing is a member, according to WhatsApp's [web search settings page](https://faq.whatsapp.com/1493496052558860). Summaries and writing help aren't on that list. To stop it, go to **Settings > Chats > Private Processing** and turn off **Web search**; Meta AI then answers only from what it learned in training.
+
+Regular Meta AI chats are a separate case. When you message Meta AI directly or mention @Meta AI in a chat without Incognito, WhatsApp's [AI experiences page](https://faq.whatsapp.com/1111412106858632) says Meta "receives your prompts, AI messages, and feedback" and uses them "to improve its AI quality." Our guide to [turning off Meta AI in WhatsApp](/posts/turn-off-meta-ai-whatsapp) covers how to keep those chats out of your conversations.
+
+## What the independent security audit found
+
+Trail of Bits found 28 security issues in Private Processing before it launched, and Meta fixed most of the serious ones. Six consultants reviewed the design, servers and code from February 3 to February 28, 2025, checked Meta's fixes in April and May, and delivered the final report on August 26, 2025. The firm made the report public with a [blog post on April 7, 2026](https://blog.trailofbits.com/2026/04/07/what-we-learned-about-tee-security-from-auditing-whatsapps-private-inference/).
+
+![WhatsApp private processing image 5: bar chart of the 28 audit findings by severity and status. High severity: 6 fixed and 2 partly fixed, 8 total. Medium: 4 fixed. Low: 1 fixed and 3 not fixed. Informational: 5 fixed, 2 partly fixed and 5 not fixed, 12 total](./images/whatsapp-private-processing/private-processing-audit-findings.webp)
+
+By our count of the report's summary table, 16 issues were fixed, 4 were partly fixed and 8 were left unfixed. The 8 unfixed issues are all rated low or informational, and Trail of Bits says Meta explained each decision in an appendix. The high-severity problems Meta fixed included ones that could have let an insider slip extra code into a sealed server after its fingerprint was taken, let a malicious host feed it fake hardware settings, let an old chip lie about its security patch level, or let a stolen proof of identity be reused indefinitely.
+
+Among the issues left unfixed, the size of Meta AI's answer isn't padded, users could in theory be singled out by region, traffic recorded today could in theory be decrypted by future quantum computers, and the public log depends on one trusted operator. The audit also predates Incognito chat and side chat: it focused on the app that summarizes chats.
+
+## What's in a Private Processing report
+
+A Private Processing report is a file your phone creates that shows exactly what it sent to Private Processing and how the sealed server proved itself. WhatsApp's [report page](https://faq.whatsapp.com/1633311857350571) gives these steps:
+
+1. Go to WhatsApp **Settings**.
+2. Tap **Account > Request account info**.
+3. Turn on **Allow Private Processing reports**, which is off by default.
+4. Pick how much activity to include, **Last 15 minutes** or **Last 3 days**, and tap **Download Private Processing report**.
+
+The report arrives as a ZIP file containing a JSON file, a plain-text data format, and WhatsApp says only you can open it. Turning **Allow Private Processing reports** off deletes any reports already on your phone.
+
+![WhatsApp private processing image 6: table from page 37 of Meta's white paper listing the key fields of the transparency report, including type of request, request timestamp, app version, locale, timezone offset, phone number country code, message content, conversation type and name, web search consent state, the Private Processing response, attestation details for the AMD hardware and Cloudflare signatures](./images/whatsapp-private-processing/whitepaper-report-fields.webp)
+
+The report holds more than you might expect. According to the white paper's field list, it includes the messages sent for processing, Meta AI's answer, the conversation's name, your phone number's country code, your time zone and app version, alongside the technical proof that a genuine AMD-based sealed server handled the request. Messages that are no longer available are redacted, and messages in locked chats are left out. WhatsApp warns you to "be careful about storing, sending, or uploading it to any other services."
+
+## Private Processing vs on-device AI and regular Meta AI chats
+
+Private Processing sits between AI that never leaves your phone and AI that runs on a company's ordinary servers:
+
+| Where the AI runs | Do your messages leave the phone? | Who can read them |
+| --- | --- | --- |
+| On your device | No | Only you |
+| WhatsApp Private Processing | Yes, encrypted for one sealed server | Meta says no one, but web search queries reach Meta in plaintext |
+| Regular Meta AI chat | Yes | Meta, which may use them to improve its AI |
+
+If you want AI that never sends your text anywhere, settings such as [Galaxy AI's Process data only on device](/posts/galaxy-ai-process-data-on-device) or the [free offline AI apps we tested on a PC](/posts/free-offline-ai-tools) keep everything on your own hardware. Private chat modes in other chatbots work differently from WhatsApp's, as our look at [what Claude's incognito mode still keeps](/posts/claude-incognito-mode) shows.
+
+## Should you turn on Private Processing features?
+
+- **If you never use Meta AI:** leave **Private Processing features** off, which is the default. Your messages go to Private Processing only if you turn it on, start an Incognito or side chat, or someone adds Meta AI with Private Processing to a group you're in.
+- **If you want summaries but worry about what leaves the server:** WhatsApp's web search page lists only Incognito chats, side chats and Private Processing groups, not summaries or writing help, so the plaintext search queries shouldn't come from them.
+- **If you use Incognito chats with Meta AI:** turn off **Web search** if your questions include names or details you wouldn't type into a search engine.
+- **If a chat must never reach any AI:** turn on **Restricted chat** for that conversation. WhatsApp says it stops other people using Private Processing features on your messages there.
+- **If you want proof of what your phone sent:** turn on **Allow Private Processing reports** before using the features, download a report, then turn reports off to delete it.
+
+For the AI switches in your other apps, see our guide to [turning off AI in Chrome, Gmail, Word and more](/posts/turn-off-ai-features).
+
+## How we checked
+
+- **Meta:** the [Private Processing for WhatsApp technical white paper](https://ai.meta.com/static-resource/private-processing-technical-whitepaper) (50 pages, version 4 updated December 9, 2026, downloaded December 17, 2026) and the April 29, 2025 engineering post. We pulled the report field list from page 37 and the web search rules from page 38.
+- **Trail of Bits:** the [audit report](https://github.com/trailofbits/publications/blob/master/reviews/2025-08-meta-whatsapp-privateprocessing-securityreview.pdf) (119 pages, final version August 26, 2025) and the April 7, 2026 blog post. We counted the findings by severity and status with a script over the report's summary table, and the totals match the blog post: 28 issues, 8 high, 16 fixed, 4 partly fixed and 8 unfixed.
+- **WhatsApp Help Center (12 articles, December 17, 2026):** About Private Processing, the Private Processing settings page (Android, iPhone, Web and Windows tabs), web search settings, the report page, message summaries and how to summarize, writing help, Incognito chat, side chat, Meta AI with Private Processing in groups, Restricted chat and AI experiences, plus WhatsApp's May 13, 2026 Incognito Chat announcement.
+- **Not checked:** we didn't install WhatsApp, use the features or open a real report, and we can't verify the sealed servers ourselves. Features vary by country, language and app version.
+
+## FAQ
+
+### Why is WhatsApp Private Processing not showing or not available?
+
+Usually because of your language, country or device. As of December 2026, WhatsApp supports Private Processing features only in English, Indonesian, Portuguese and Spanish and only in some countries, and it may reach others in your country first. The switch is also off until you turn it on in **Settings > Chats > Private Processing**. On WhatsApp Web the settings page says the feature is "only available on certain devices," and the Windows app doesn't have it. The summary option appears only once a chat has enough unread messages.
+
+### Is Private Processing the same as Apple's Private Cloud Compute?
+
+They follow the same idea but aren't the same system. Apple [announced Private Cloud Compute on June 10, 2024](https://security.apple.com/blog/private-cloud-compute/) for Apple Intelligence, with the same goals of processing that keeps no data and that outside researchers can verify. Apple runs it on its own Apple silicon servers and said it would publish the software image of every production build for researchers, while Meta's system runs on AMD and NVIDIA chips and, according to Trail of Bits' 2025 report, its server software couldn't be rebuilt from public sources.
+
+### How do you turn off Private Processing?
+
+Go to **Settings > Chats > Private Processing** and turn off **Private Processing features** to remove summaries and writing help, and turn off **Web search** on the same screen. Incognito and side chats use Private Processing only when you start one. Our guide to [turning off Meta AI in WhatsApp](/posts/turn-off-meta-ai-whatsapp) covers the rest, including Restricted chat and deleting Meta AI's copy of your chats.

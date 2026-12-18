@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:05:43Z",
+ "updatedAt": "2026-12-18T17:05:48Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -288,6 +288,13 @@
    "discoveredVia": [
     "/rss.xml",
     "/sitemap.xml"
+   ]
+  },
+  "whatsapp-private-processing": {
+   "discoveredAt": "2026-12-18T17:05:48Z",
+   "feedSeenAt": "2026-12-18T17:05:48Z",
+   "discoveredVia": [
+    "/rss.xml"
    ]
   }
  }

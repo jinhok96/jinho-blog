@@ -1,0 +1,111 @@
+# 가져온 시각: 2026-12-18T17:29:52.740Z
+# 원본: https://www.facebook.com/help/1350183752800816/
+How to edit, disable or enable a group AI in a Facebook group | Facebook Help Center
+https://www.facebook.com/help/1350183752800816/
+
+Help Center
+English (US)
+Using Facebook
+Login, Recovery and Security
+Managing Your Account
+Privacy and Safety
+Policies
+Reporting
+Reporting Abuse
+Reporting a Problem with Facebook
+Reporting a Privacy Violation
+ 
+How to edit, disable or enable a group AI in a Facebook group
+Copy link
+More
+Computer Help
+How do I edit Facebook group AI?
+How do I disable Facebook group AI?
+How do I enable Facebook group AI?
+How do I view Facebook group AI insights?
+I have a different question
+This feature currently isn’t available for everyone, in all regions, or in all groups.
+Group admins can edit a group AI that people can chat with one-to-one to get answers and information. For example, the admin of a private baking group can edit a group AI so that members can ask it for popular cookie recipes shared in the group. If your group is eligible for a group AI, you'll find that it's enabled by default, but you can disable it at any time. If you don't see the option to add this feature to a group you manage, it may be because it's not available in your region or for your group.
+As a group admin, you can:
+Disable the AI.
+Re-enable the AI.
+Edit the AI, including its name, description and tagline.
+Add instructions for how the AI should or shouldn't respond.
+Create a welcome message and add ice breakers for one-to-one chats with the AI.
+Add FAQs so the AI can answer questions frequently asked in the group the way you want them answered.
+View insights about the AI.
+Disable your group's AI
+From your group, tap  Manage.
+Scroll down and tap Your group’s AI below Tool shortcuts. You might have to tap See all tools.
+Tap  and select Disable. Tap Disable to confirm.
+Re-enable your group's AI
+From your group, tap  Manage.
+Scroll down and select Your group’s AI below Tool shortcuts. You might have to tap See all tools.
+Tap Enable.
+Edit your group's AI
+From your group, tap  Manage.
+Scroll down and select Your group’s AI below Tool shortcuts. You might have to tap See all tools.
+Tap Edit to change the AI name, tagline and description.
+Name: The name appears to anyone who can see your group.
+Tagline: The tagline appears to anyone who can see your group.
+Description: The description informs the personality and behavior of your AI and how it chats with people (for example, “You are an assistant dedicated to answering questions in this Facebook group”). The description is only visible to admins.
+Tap Knowledge to add instructions and frequently asked questions.
+Instructions: Add instructions for how the AI should respond, like how it speaks or what it says in certain scenarios (for example, “You provide accurate and helpful information to answer the user’s question”).
+Group FAQs: Add questions that are frequently asked in the group and answer them in the way you want the AI to respond.
+Tap Conversation to add a welcome message and icebreakers.
+Welcome message: Decide how the AI greets people in a chat.
+Icebreakers: Give people suggested prompts to start the conversation with your group’s AI.
+For public groups, tap Capabilities, then turn on or turn off Search to allow or not allow the AI to search the internet and share recent information.
+View insights about your group's AI
+From your group, tap  Manage.
+Scroll down and select Your group’s AI below Tool shortcuts. You might have to tap See all tools.
+Tap Insights.
+View metrics like the number of times the AI answered a question about a post and the number of chats started with the AI.
+How group AI works in public and private groups
+In public groups, anyone can find the AI and anyone on Facebook can chat with it. In private groups, anyone can find the AI, but only members of the group can chat with the AI.
+The group’s AI is for giving answers and information to people in one-to-one chats. It won’t interact in the group directly.
+If someone is removed or banned from a Facebook group, they may still be able to see content previously sent in the one-to-one chats that they’ve started with Meta AI or other AIs while they were a member of the group.
+More things to know
+Similar to other chats, interactions with AI are subject to our Community Standards and Terms of Service.
+An AI’s response may be inaccurate or inappropriate and should not be used to make important decisions.
+Meta uses your interactions with AIs to improve AI at Meta. If the AIs cannot answer your query, Meta shares the messages you send to AI and general information, like your region, with select partners so you can get better results. Visit our Meta AI Terms of Service to learn more.
+Meta AI uses your location information to give you more relevant responses. Your location information is based on things like the settings you've chosen on your device, or your activity across our products. Learn more about how to manage your location in the Privacy Center.
+Other information from your profile such as your age and gender, and interests based on your activity across our products, such as the types of content, including ads, you view or interact with and how you interact with it, will be used to help personalize your interactions with AI. Learn more about how Meta uses this information in the Privacy Center. You can also see how information is used across your accounts in the same Accounts Center and export your information. Learn how to Export a copy of your information.
+Depending on your prompt, the content generated may go against our Community Standards or Terms of Service of Meta's platforms. Sharing AI-generated content on our platforms that go against these standards will be treated the same as sharing other content that go against our standards. If you share generated content that goes against our standards, your content may be removed and your account may be restricted or disabled. Learn more about the Community Standards and Terms of Service on:
+Facebook, Messenger and Instagram
+WhatsApp
+Depending on your region, your interactions with AI products can be used to personalize content and ads.
+Edits to a group’s AI (for example, editing the name, description or tagline) are reviewed by Meta to ensure they comply with the Meta AI Studio Policy.
+AI responses may be generated from group content, like posts and comments, and include links to posts, consistent with Meta’s Privacy Policy.
+Meta’s AI Terms apply to the feature and its use.
+Learn more about how Meta uses information for generative AI models.
+Was this helpful?
+Yes
+No
+Related Articles
+Add or remove a group expert in a Facebook group you admin
+Add, edit or delete rules for a Facebook group you admin
+Pause a Facebook group you admin
+How to chat with a Facebook group's AI
+Add and manage features for a Facebook group you admin
+Other ways to get help
+Chat with Meta AI support assistant
+Resolve issues, make changes and get support in real time
+About
+Privacy
+Terms and Policies
+Ad Choices
+Careers
+Cookies
+Create Ad
+Create Page
+© 2026 Meta
+Feedback
+Want personalized support?
+Log in
+Get help with editing, disabling, or enabling group AI in a Facebook group you admin
+Facebook group admins can manage a group AI that provides one-on-one chat support for members. Admins can enabl… Learn more
+How do I edit Facebook group AI?
+How do I disable Facebook group AI?
+How do I enable Facebook group AI?
+By using this service, you agree to Meta's AI terms. Your interactions with AIs will be used to improve AI at Meta.

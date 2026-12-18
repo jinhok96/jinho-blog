@@ -711,6 +711,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off meta ai facebook": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-18",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 32.87,
+   "refMax": 100
+  },
   "turn off meta ai instagram": {
    "avg": 0.02,
    "max": 1.0,

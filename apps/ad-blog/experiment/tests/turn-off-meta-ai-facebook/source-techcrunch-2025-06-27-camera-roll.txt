@@ -1,0 +1,249 @@
+# 가져온 시각: 2026-12-18T17:36:56.530Z
+# 원본: https://techcrunch.com/2025/06/27/facebook-is-asking-to-use-meta-ai-on-photos-in-your-camera-roll-you-havent-yet-shared/
+Facebook is asking to use Meta AI on photos in your camera roll you haven't yet shared | TechCrunch
+https://techcrunch.com/2025/06/27/facebook-is-asking-to-use-meta-ai-on-photos-in-your-camera-roll-you-havent-yet-shared/
+
+Skip to content
+TechCrunch Desktop Logo
+Latest
+Startups
+Venture
+Apple
+Security
+AI
+Apps
+Disrupt
+Events
+Podcasts
+Newsletters
+Site Search Toggle
+Mega Menu Toggle
+Topics
+
+Latest
+
+AI
+
+Amazon
+
+Apps
+
+Biotech & Health
+
+Climate
+
+Cloud Computing
+
+Commerce
+
+Crypto
+
+Enterprise
+
+EVs
+
+Fintech
+
+Fundraising
+
+Gadgets
+
+Gaming
+
+Google
+
+Government & Policy
+
+Hardware
+
+Instagram
+
+Layoffs
+
+Media & Entertainment
+
+Meta
+
+Microsoft
+
+Privacy
+
+Robotics
+
+Security
+
+Social
+
+Space
+
+Startups
+
+TikTok
+
+Transportation
+
+Venture
+
+More from TechCrunch
+
+Staff
+
+Events
+
+Startup Battlefield
+
+StrictlyVC
+
+Newsletters
+
+Podcasts
+
+Videos
+
+Partner Content
+
+TechCrunch Brand Studio
+
+Contact Us
+
+IMAGE CREDITS:
+JONATHAN RAA/NURPHOTO / GETTY IMAGES
+AI
+Facebook is asking to use Meta AI on photos in your camera roll you haven’t yet shared
+Sarah Perez
+11:31 AM PDT · June 27, 2025
+
+Facebook is asking users for access to their phone’s camera roll to automatically suggest AI-edited versions of their photos — including ones that haven’t been uploaded to Facebook yet.
+
+The feature is being suggested to Facebook users when they’re creating a new Story on the social networking app. Here, a screen pops up and asks if the user will opt into “cloud processing” to allow creative suggestions.
+
+As the pop-up message explains, by clicking “Allow,” you’ll let Facebook generate new ideas from your camera roll, like collages, recaps, AI restylings, or photo themes. To work, Facebook says it will upload media from your camera roll to its cloud (meaning its servers) on an “ongoing basis,” based on information like time, location, or themes.
+
+IMAGE CREDITS:SCREENSHOT OF FACEBOOK'S APP, JUNE 2025
+
+The message also notes that only you can see the suggestions, and the media isn’t used for ad targeting.
+
+However, by tapping “Allow,” you are agreeing to Meta’s AI Terms of Service. This allows your media and facial features to be analyzed by AI, it says. The company will additionally use the date and presence of people or objects in your photos to craft its creative ideas.
+
+The creative tool is another example of the slippery slope that comes with sharing our personal media with AI providers. Like other tech giants, Meta has grand AI ambitions. Being able to tap into the personal photos users haven’t yet shared on Facebook’s social network could give the company an advantage in the AI race.
+
+Unfortunately for end users, in tech companies’ rush to stay ahead, it’s not always clear what they’re agreeing to when features like this appear.
+
+VC's Gender Gap is Closing (But Not Fast Enough) with Paige Hendrix Buckner
+0 seconds of 31 minutes, 58 secondsVolume 0%
+ 
+IMAGE CREDITS:SCREENSHOT FROM 'SEASONS OF JASON' ON MASTODON
+(OPENS IN A NEW WINDOW)
+
+According to Meta’s AI Terms around image processing, “once shared, you agree that Meta will analyze those images, including facial features, using AI. This processing allows us to offer innovative new features, including the ability to summarize image contents, modify images, and generate new content based on the image,” the text states.
+
+The same AI terms also give Meta’s AI the right to “retain and use” any personal information you’ve shared in order to personalize its AI outputs. The company notes that it can review your interactions with its AI, including conversations, and those reviews may be conducted by humans. The terms don’t define what Meta considers personal information, beyond saying it includes “information you submit as Prompts, Feedback, or other Content.”
+
+We have to wonder whether the photos you’ve shared for “cloud processing” also count here.
+
+So far, there hasn’t been much backlash about this feature. A handful of Facebook users have stumbled across the AI-generated photo suggestions when creating a new story and raised questions about it. For instance, one user on Reddit found that Facebook had pulled up an old photo (in this case, one that had previously been shared to the social network) and automatically turned it into an anime using Meta AI.
+
+When another user in an anti-AI Facebook group asked for help shutting this feature off, the search led to a section called camera roll sharing suggestions in the app’s Settings.
+
+IMAGE CREDITS:SCREENSHOT OF FACEBOOK'S APP, JUNE 2025
+
+We also found this feature under Facebook’s Settings, where it’s listed in the Preferences section.
+
+On the “Camera roll sharing suggestions” page, there are two toggles. The first lets Facebook suggest photos from your camera roll when browsing the app. The second (which should be opt-in based on the pop-up that requested permission in Stories) is where you could enable or disable the “cloud processing,” which lets Meta make AI images using your camera roll photos.
+
+This additional access to use AI on your camera roll’s photos does not appear to be new.
+
+We found posts from earlier this year where confused Facebook users were sharing screenshots of the pop-up message that appeared in their Stories section. Meta has also published complete Help Documentation about the feature for both iOS and Android users.
+
+Meta’s AI terms have been enforceable as of June 23, 2024; we can’t compare the current AI terms with older versions because Meta doesn’t keep a record, and previously published terms haven’t been properly saved by the Internet Archive’s Wayback Machine.
+
+Since this feature dips into your camera roll, however, it extends beyond what Meta had previously announced, in terms of training its AI on your publicly shared data, including posts and comments on Facebook and Instagram. (EU users had until May 27, 2025, to opt out.)
+
+Reached for comment, Meta spokesperson Maria Cubeta confirmed the feature is a test, saying, “We’re exploring ways to make content sharing easier for people on Facebook by testing suggestions of ready-to-share and curated content from a person’s camera roll.”
+
+“These suggestions are opt-in only and only shown to you – unless you decide to share them – and can be turned off at any time,” she continued. “Camera roll media may be used to improve these suggestions, but are not used to improve AI models in this test.”
+
+The company is currently testing suggestions in the U.S. and Canada.
+
+Updated after publication with Facebook’s comments.
+
+Topics
+
+AI
+Facebook
+meta ai
+privacy
+
+When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.
+
+Sarah Perez
+
+Consumer News Editor
+
+    
+Sarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.
+
+You can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.
+
+View Bio 
+2027
+San Francisco
+
+
+Get an Early Peek at the Next TechCrunch Disrupt
+
+Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.
+
+Sign up for our waitlist
+
+Register Now
+Most Popular
+
+A new kind of cyberattack is targeting coding agents
+
+
+Oracle said it immediately sold Microsoft’s abandoned GPUs
+
+
+Perplexity raises at $35B valuation with participation from Nvidia
+
+
+OpenAI’s Skydive offers high-speed voice-controlled computer use
+
+
+Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams
+
+
+This iPhone app re-creates the iPod — and turns the Duo into an iTunes library
+
+
+The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’
+
+
+Loading the next article
+X
+LinkedIn
+Facebook
+Instagram
+youTube
+Mastodon
+Threads
+Bluesky
+TechCrunch
+Staff
+Contact Us
+Advertise
+Site Map
+Terms of Service
+Privacy Policy
+RSS Terms of Use
+Anthropic
+Nvidia
+Google Titanium
+Tesla Robotaxi
+Tech Layoffs
+ChatGPT
+
+© 2026 TechCrunch Media LLC.
+
+Some areas of this page may shift around if you resize the browser window. Be sure to check heading and document order.

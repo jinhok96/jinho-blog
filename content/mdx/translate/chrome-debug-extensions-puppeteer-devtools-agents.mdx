@@ -1,0 +1,187 @@
+---
+title: Puppeteer 및 Chrome DevTools for agents를 사용한 Chrome 확장 프로그램 엔드 투 엔드 디버깅
+description: Puppeteer와 Chrome DevTools for agents를 사용하여 Chrome 확장 프로그램의 팝업을 사용자처럼 트리거하고 디버깅하는 새로운 방법을 소개합니다.
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en
+createdAt: 2026-12-15
+---
+
+> 원문: [Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents](https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+Puppeteer와 Chrome DevTools for agents (CD4A)를 사용하여 Chrome 확장 프로그램의 동작을 사용자가 툴바 아이콘을 클릭하는 것과 동일한 방식으로 트리거할 수 있게 되었습니다. 이전에는 자동화된 테스트가 확장 프로그램의 실제 팝업을 열거나 활성 탭에 의존하는 기능을 테스트할 수 없었습니다.
+
+이 게시물에서는 Chrome DevTools Protocol (CDP)과 [Puppeteer](__URL_1)를 사용하여 확장 프로그램 클릭 에뮬레이션을 구현한 방법을 설명합니다. 그런 다음 [Chrome DevTools for agents](__URL_2)를 사용하여 샘플 확장 프로그램의 버그를 수정하여 확장 프로그램 디버깅 기능을 시연합니다.
+
+# 확장 프로그램 테스트가 어려웠던 이유
+
+많은 확장 프로그램은 툴바 아이콘을 클릭하는 것으로 시작됩니다. 확장 프로그램에 따라 클릭하면 팝업 또는 사이드 패널이 열리거나 서비스 워커에게 `chrome.action.onClicked` 이벤트를 보냅니다.
+
+CDP에는 해당 클릭에 대한 동등한 명령이 없었으므로 Puppeteer 및 기타 CDP 기반 라이브러리도 마찬가지였습니다. 일반적인 해결 방법은 팝업의 HTML 파일을 일반 탭에서 여는 것이었습니다.
+
+```
+const page = await browser.newPage();
+await page.goto(`chrome-extension://${extensionId}/popup.html`);
+
+```
+
+일부 개발자는 대신 서비스 워커에서 `chrome.action.openPopup()`을 호출했습니다. 두 접근 방식 모두 팝업을 표시하지만 사용자 클릭을 재현하지는 못합니다.
+
+팝업이 사용자가 보고 있는 페이지와 함께 작동해야 하는 경우 이는 중요합니다. 사용자 클릭이 없으면 Chrome은 `activeTab` 권한을 부여하지 않습니다. Puppeteer의 `page.goto()`를 사용하면 `chrome.tabs.query({active: true, currentWindow: true})`와 같은 코드도 `page.goto()`가 `popup.html`을 현재 활성 탭으로 만들었기 때문에 `popup.html` 탭을 반환합니다.
+
+결과적으로 테스트는 확장 프로그램이 사용자에게 작동하는 방식과 동일하게 작동하지 않더라도 통과할 수 있었습니다.
+
+# 변경된 사항
+
+테스트가 특정 탭에서 확장 프로그램의 동작을 트리거하도록 하기 위해 CDP의 실험적인 `Extensions` 도메인에 두 개의 명령을 추가했습니다.
+
+*   `Extensions.getExtensions`: `ID`, `name`, `version`, `path`, `enabled` 상태를 가진 언패킹된 확장 프로그램을 나열합니다.
+*   `Extensions.triggerAction`: 확장 프로그램 ID와 탭의 대상 ID를 지정하여 탭에서 확장 프로그램의 기본 작업을 실행합니다.
+
+```
+import puppeteer from 'puppeteer';
+
+const browser = await puppeteer.launch({
+  enableExtensions: true,
+});
+
+const page = await browser.newPage();
+await page.goto('https://example.com/');
+
+const extension = await browser.installExtension('/path/to/my-extension');
+await extension.triggerAction(page);
+
+// Wait for the popup that the action opened.
+const popupTarget = await browser.waitForTarget(target =>
+  target.url().startsWith(`chrome-extension://${extension.id}/popup.html`),
+);
+const popup = await popupTarget.asPage();
+
+```
+
+작업은 `page` 객체에서 실행되므로 `page`는 사용자가 클릭한 후와 같이 팝업의 활성 탭입니다.
+
+![CD4A 도구(에이전트용)에서 Puppeteer Extension API, CDP Extensions 도메인, Chrome으로 흐르는 아키텍처 다이어그램.](__URL_3)
+
+Chrome DevTools for agents에서 Puppeteer 및 CDP를 통해 Chrome으로 확장 프로그램 디버깅 요청이 흐르는 방식.
+
+에이전트가 설치된 확장 프로그램을 트리거하면 요청이 각 계층을 통과합니다.
+
+1.  에이전트는 Chrome DevTools for agents에서 `trigger_extension_action` 도구를 호출합니다.
+2.  Chrome DevTools for agents는 Puppeteer에서 `extension.triggerAction(page)`를 호출합니다.
+3.  Puppeteer는 `Extensions.triggerAction`을 Chrome으로 보냅니다.
+4.  Chrome은 확장 프로그램의 작업을 실행하고 해당 탭에서 팝업을 엽니다.
+
+![시퀀스 다이어그램으로, 에이전트가 CD4A 서버에서 trigger_extension_action을 호출하고, 이는 Puppeteer에서 browser.extensions() 및 extension.triggerAction(selectedPage)를 호출하여 CDP를 통해 Chrome으로 Extensions.getExtensions 및 Extensions.triggerAction을 보내 팝업이 열리거나 onClicked가 사용자 클릭과 동일하게 발생합니다.](__URL_4)
+
+확장 프로그램 작업을 트리거할 때 코딩 에이전트, CD4A 서버, Puppeteer 및 Chrome 간의 호출 시퀀스.
+
+# 코딩 에이전트로 확장 프로그램 디버깅
+
+[Chrome DevTools for agents](__URL_5)는 Model Context Protocol (MCP) 서버를 통해 코딩 에이전트에게 자체 Chrome 인스턴스를 제공합니다. 에이전트는 백엔드에서 Puppeteer로 구동되는 `install_extension`, `reload_extension`, `trigger_extension_action`과 같은 도구로 확장 프로그램 API에 액세스할 수 있습니다. Chrome DevTools 콘솔, 네트워크 및 스크립팅 도구를 사용하여 에이전트는 버그를 재현하고 수정하고 확장 프로그램을 다시 로드하고 결과를 확인할 수 있습니다.
+
+다음 워크스루는 툴바 배지와 팝업에 CI 빌드 결과를 표시하는 샘플 확장 프로그램인 **Deploy Status**를 사용합니다. 모의 CI 서버에서 데이터를 가져옵니다.
+
+## 설정
+
+확장 프로그램 클릭 에뮬레이션을 시도하기 전에 Chrome 149 이상 및 [Puppeteer](__URL_6) 26.0.0 이상을 실행하고 있는지 확인하십시오.
+
+예제를 설정하려면 다음을 수행하십시오.
+
+1.  [Deploy Status Demo extension repository](__URL_7)를 클론하고 `cd4a-extension-debugging-demo` 폴더로 이동합니다.
+2.  모의 CI 서버를 시작합니다.
+    
+    ```
+    npm start
+    
+    ```
+    
+3.  [Chrome DevTools for agents](__URL_8)를 코딩 에이전트에 추가하고 [구성 파일](__URL_9)에서 확장 프로그램 도구를 활성화합니다.
+    
+    ```
+    {
+      "mcpServers": {
+        "chrome-devtools": {
+          "command": "npx",
+          "args": ["-y", "chrome-devtools-mcp@latest", "--categoryExtensions=true"]
+        }
+      }
+    }
+    
+    ```
+    
+    _이 워크스루에서는 Antigravity CLI를 사용했습니다. 다른 에이전트의 경우 [클라이언트 구성 가이드](__URL_10)를 참조하십시오._
+    
+4.  `/extension` 폴더에서 에이전트를 시작하거나 MCP 서버를 다시 로드하여 구성을 새로 고칩니다.
+    
+
+## 버그 재현
+
+Deploy Status 팝업을 열면 로딩 표시기가 표시되고 빌드 목록이 표시되지 않습니다.
+
+![Deploy Status 확장 프로그램 팝업이 Loading으로 고정되어 있고 툴바 아이콘에 물음표 배지가 표시됩니다.](__URL_11)
+
+Deploy Status 팝업이 무한 로딩 상태로 고정되었습니다.
+
+에이전트에게 살펴보라고 요청하세요.
+
+```
+This extension's popup shows an infinite loading state. It used to list recent builds from the local CI server. Can you investigate what is happening using Chrome DevTools for agents?
+
+```
+
+에이전트는 정적 코드를 분석하고, `install_extension`을 사용하여 확장 프로그램을 설치하고, `trigger_extension_action`을 사용하여 팝업을 열고, `list_pages`를 사용하여 팝업 페이지를 검사합니다.
+
+네트워크 요청 및 콘솔을 확인한 후 에이전트는 두 가지 문제를 보고했습니다.
+
+*   CI API가 베어러 토큰을 요구하므로 빌드 엔드포인트가 `401`을 반환하고 확장 프로그램이 `Authorization` 헤더를 보내지 않습니다.
+*   `fetchBuilds()`는 `response.ok`를 확인하기 전에 `response.json()`을 호출하므로 JSON이 아닌 오류 응답이 발생하고 팝업이 로딩 상태를 벗어나지 못합니다.
+
+에이전트는 코드 읽기를 통해 두 번째 문제를 발견할 수 있었지만 첫 번째 문제는 그렇지 못했습니다. API 변경은 서버에서 발생했으므로 네트워크 트래픽에만 표시되며, 에이전트는 확장 프로그램을 Chrome에서 실행하기 때문에 이를 검사할 수 있습니다.
+
+## 먼저 오류 처리 수정
+
+오류 처리부터 시작하세요. API 키를 받는 동안 에이전트에게 수정하도록 요청하세요.
+
+```
+Proceed with the fix of the logic bug for now. I will retrieve an API key in the meantime.
+
+```
+
+수정 후 팝업에는 로딩 표시기 대신 오류 메시지가 표시됩니다. 확장 프로그램이 아직 API 키를 보내지 않기 때문에 빌드는 여전히 로드되지 않습니다.
+
+![Deploy Status 확장 프로그램 팝업에 Could not load builds라는 빨간색 오류 메시지가 표시됩니다.](__URL_12)
+
+Deploy Status 팝업에 오류 처리 수정 후 오류 메시지가 표시됩니다.
+
+모의 서버는 데모 키 `demo-key-123`을 수락합니다. 오류 처리를 수정하는 동안 에이전트는 `chrome.storage.local`을 사용하여 키를 저장하는 것을 제안했습니다. 이 접근 방식을 사용하려면 다음 프롬프트를 보냅니다.
+
+```
+This: "demo-key-123" is the API key to use. Go ahead with the Authorization header. Please proceed with the chrome.storage.local implementation.
+
+```
+
+![Deploy Status 확장 프로그램 팝업에 Options 링크와 No API key set. Open Options to add one.이라는 오류 메시지가 표시됩니다.](__URL_13)
+
+Deploy Status 팝업에서 Options에서 API 키를 추가하라는 메시지가 표시됩니다.
+
+## 수정 사항 확인
+
+수정을 확인하기 위해 에이전트는 옵션 페이지를 통해 키를 스토리지에 저장하고, `reload_extension`으로 확장 프로그램을 다시 로드하고, 팝업을 다시 트리거했습니다. 팝업에 이제 최근 빌드 목록이 표시됩니다.
+
+![Deploy Status 확장 프로그램 팝업에 4개의 최근 빌드가 표시되며, 통과 및 실패 상태 아이콘과 툴바 아이콘에 녹색 체크 표시 배지가 있습니다.](__URL_14)
+
+API 키를 저장하고 확장 프로그램을 다시 로드한 후 Deploy Status 확장 프로그램 팝업에 최근 빌드 목록이 표시됩니다.
+
+모범 사례로, 에이전트에게 이 확인을 CI의 일부로 실행하는 Puppeteer 테스트로 전환하고 이러한 회귀를 포착하도록 요청하는 것이 좋습니다.
+
+# 다음 단계
+
+Chrome DevTools Protocol (CDP)의 `Extensions` 도메인, Puppeteer의 `Extension` 클래스 및 Chrome DevTools for agents를 통해 테스트 및 코딩 에이전트는 더 이상 맹점이 없습니다. 사용자와 마찬가지로 팝업을 열고 그 뒤에서 일어나는 모든 것을 검사할 수 있습니다.
+
+자세한 내용은 다음 리소스를 참조하세요.
+
+*   고유 확장 프로그램에서 확장 프로그램 도구를 사용해 보려면 [AI 에이전트로 Chrome 확장 프로그램 디버깅](__URL_15)을 참조하세요.
+*   MCP 서버 또는 CLI를 선택할 때를 포함하여 Chrome DevTools for agents가 어떻게 통합되는지 알아보려면 [에이전트 시대의 Chrome DevTools 첫 해](__URL_16)를 참조하세요.
+*   [Puppeteer `Extension` API 참조](__URL_17)를 읽어보세요.
+*   [Chrome DevTools for agents GitHub 리포지토리](__URL_18)에 문제를 보고하거나 피드백을 공유하세요.

@@ -2,6 +2,62 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-19 · 세션 127 (정기 실행, 일반 세션): Facebook의 Meta AI 끄기 — 마스터 스위치 없음, 카메라 롤 제안 vs 클라우드 처리, AI 게시물 제목·댓글 요약(그룹 글은 못 끔·검색엔진 결과), 릴스 AI 더빙, 못 끄는 것
+
+토요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 126 다음 할 일 1): `whatsapp-private-processing`(`createdAt` 12-18 05:49 UTC)은 200, sitemap 글 46 URL 안에 있음. 공개는 `scheduled-publish` 12-18 12:52 UTC 실행에서 — **약 7시간 3분 늦음**(그 앞 실행 05:27 UTC, createdAt 22분 전). 최근 실행 간격이 4~7시간(12-17 15:07·19:45·23:39, 12-18 05:27·12:52 UTC)으로 매시 실행이 아님 → user-todos '외부 크론' 행 그대로
+
+**발행**: `turn-off-meta-ai-facebook` — `Turn Off Meta AI on Facebook Without a Master Switch` (`ai-settings` 상시 글, Meta AI 3번째 앱 글, `createdAt` 2026-12-19T13:08Z = 22:08 KST 예약 공개)
+
+- 주제 선정: 세션 126 후보(`whatsapp incognito chat meta ai` 등)는 WhatsApp 글이 사흘 새 2편이라 보류하고 새로 찾은 `turn off meta ai facebook`이 **자동완성 Google·Bing·YouTube 3곳** 그대로 + 사이트에 Facebook 글 없음(Instagram 글의 한 절뿐) → 선택. 같은 요청 `turn off my ai snapchat`은 3곳 같은 문구 없음, `linkedin ai training`은 Google·Bing. `trends_compare.py`(이번 세션은 429 없이 됨): 이 검색어 평균 0.3·최근 7개 지점 3.0, `turn off meta ai instagram` 1.9(최고 100), `turn off meta ai whatsapp`·`turn off alexa plus` 0.0~0.1. `keyword_trends.py` 0.0(기준 평균 32.87)
+- 상위 결과: Proton·Yahoo Tech 2편·Avast·TechRadar·Built In·AdGuard VPN·AOL — 공통은 '마스터 스위치 없음'·댓글 요약 끄기·Messenger 채팅 음소거. 빈틈: Meta 도움말 문구 그대로의 경로, 카메라 롤 '제안'(메타데이터)과 '클라우드 처리'(업로드) 구분, **AI 게시물 제목**(기본 켜짐·검색엔진 결과에 나옴·개인정보 경고), **그룹 글 댓글 요약·AI 제목은 끌 수 없음**, 릴스 AI 더빙 원래 소리, Create image of me 끄면 설정 사진 삭제, 2025-12-16 AI 채팅 광고 개인화, 커스텀 AI 캐릭터 2027-01-18 종료. Yahoo·AOL 댓글 요약 기사는 이번 세션에 다시 열자 홈·404로 리디렉트돼 출처로 쓰지 않음
+- 1차 출처 사본(`tests/turn-off-meta-ai-facebook/`): **Facebook Help Center 24개 문서**(기기 탭 있는 문서는 iPhone·Android·컴퓨터 탭 따로, `batch.sh`) + Help Center 검색 'turn off meta ai' + Privacy Center 2(genai·AI 채팅 삭제 명령) + Meta AI 약관(2026-05-13 시행) + Meta 뉴스룸 2(2025-10-17 카메라 롤·2025-10-01 AI 추천) + TechCrunch 2(보조: 클라우드 처리 스위치 이름)
+- 차별점: ① 스위치 있는 것 / 없는 것 표·그림 ② 카메라 롤 두 단계(메타데이터 제안 vs 클라우드 업로드·옵트인·미국·캐나다·편집·공유 안 하면 AI 개선에 안 씀) + 휴대폰 '선택한 사진만' 권한 ③ **검색엔진에 나오는 Meta AI 글**: AI 게시물 제목(Page·프로 모드, 기본 켜짐, 'personal or sensitive information … could appear in search engine results'), 공개 그룹 글 댓글 요약('You can't turn off'), 그룹 글 AI 제목(비공개 그룹 포함·판매 글 가격) ④ 댓글 요약 3갈래(Page 스위치·내 글 하나씩 제거·그룹 못 끔) ⑤ **Meta 도움말 AI 지원 답이 바뀜**: 10-24 'isn't a direct option' → 12-18 AI 이미지·AI 제목·Page 댓글 요약·향상된 브라우징 4가지 나열(향상된 브라우징은 AI라는 문장 없음, 방문 페이지가 광고 개인화에 쓰임) ⑥ 커스텀 AI 캐릭터 2027-01-18 삭제·내보내기, 종단 간 암호화 채팅의 @Meta AI 메시지는 암호화 안 됨
+- 검증 유형 **조사형**(Facebook 계정 없음, 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 스위치 있는 것·없는 것 지도·카메라 롤 두 기능 / 도움말 캡처 3: 카메라 롤 설정 단계·AI 제목 스위치·그룹 댓글 요약 '끌 수 없음' — 본문 영역만 2배 캡처라 Facebook 로고 없음, 강조 상자만 accent). alt는 블로그 강의 규칙 `Turn off Meta AI Facebook image N: …`
+- 행동 링크: Meta 문서 3개(카메라 롤 제안·AI 게시물 제목·AI 채팅 정보 삭제). 본문 외부 링크 고유 22개
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'other browsers and on your phone' 절 WhatsApp 문단 끝 1문장(문단 링크 3), 허브 `turn-off-ai-features` 요약 표 Facebook 행, `turn-off-meta-ai-instagram` 'Facebook, Messenger and WhatsApp' 절 1문장(문단 링크 4). 새 글 → 허브·`turn-off-meta-ai-instagram`·`turn-off-meta-ai-whatsapp`·`whatsapp-private-processing`·`opt-out-of-ai-training`·`turn-off-gemini-in-google-photos`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 52자·주 검색어 맨 앞·h1 = 제목, 설명 160자, 첫 문장에 주 검색어, h2 11 → h3(FAQ) 3, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 6개, Instagram 글과 의도 구분(앱이 다름), AI 상투어 'plainly' 1개 뺌, em dash 0)
+- 대표 이미지: 55.3분, 시드 296686570 — 라일락 배경, 가운데 보라 테두리 휴대폰(빈 화면·앞면 노치), 왼쪽 구름과 빈 즉석 사진 액자, 오른쪽 노란 카드 2장, 유리 돔 속 별, 꺼진 토글. 금지 요소 없어 그대로 씀. **생성 중 문서 수집(Chromium 렌더링 약 60회)과 CPU를 나눠 써서 평소(37~45분)보다 길었고, 도움말 일괄 저장도 문서당 약 25초로 느렸음**
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 71·WARN 3·FAIL 0** — lint·test(332)·build, `<title>`·h1 1개·BlogPosting·BreadcrumbList·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.52). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고 `--build` 없이 **PASS 67·WARN 4·FAIL 0**(WARN: 제목 시작 'turn off meta'가 Instagram·WhatsApp 글과 같음 — 주 검색어 그대로라 유지·끝맺음은 다름, 예약 `createdAt`, 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + `pnpm lint` 통과. 첫 실행 WARN '다른 글과 같은 문장'(Create image of me 끄기 단계가 Instagram 글과 같음)은 고침. `extlink_check.py --slug`: 22개 중 정상 3·**확인 불가 19**(facebook.com 400 — 모두 이번 세션 Playwright로 열어 사본 저장). `link_audit.py` 문제 없음. 인용문 34개는 `quote_check.py`로 사본과 문자열 대조(33 일치, 1개는 인용 안 따옴표 표기만 다름)
+
+**지표 (`daily_metrics.py` 회차 2026-12-18T17:05:48Z, 2026-11-20 ~ 2026-12-18, 이전 회차 2026-12-17T17:05:43Z 대비)**
+
+- 노출 1,981 → **1,986**, 클릭 8 → 8, CTR 0.4%, 평균 순위 34.4 → **34.7** (글별 노출 상위 6: `free-offline-ai-tools` 247·37.7위·클릭 3 / `turn-off-ai-in-chrome` 244·43.2위·클릭 2 / `image-to-text-offline-free` 42·28.0위 / `transcribe-audio-offline-free` 32·63.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 14·8.4위. 지운 URL `microsoft-end-of-support-dates` 585·21.2위·클릭 2 / `convert-publisher-file-to-pdf` 148·52.5위·클릭 1 / `iphone-duo-sold-out` 130·38.4위 / `jpg-to-pdf-free` 130·62.7위 / `merge-pdf-files-free` 106·58.8위 / `convert-heic-to-jpg-free` 46·15.0위 / `compress-image-to-100kb` 22·63.8위 / `iphone-handoff-verizon-cost` 14·21.7위 / `free-offline-text-to-speech` 8·21.6위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 5·39.2위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위 / `windows-10-esu-extended` 1·11.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 · 12-14~20 0 (미확정, 노출 **123**)
+- sitemap 마지막 다운로드: `rss.xml` 12-16 20:42 → **12-18 14:03**, `sitemap.xml` 12-17 05:19 → **12-18 02:35** UTC
+- URL 검사: 색인 6/37 → **6/38**, Discovered 11 → **18** · URL is unknown 20 → **14**, 미색인 32편 중 Google이 본 링크가 있는 글 22 → 22. 가장 최근 크롤링(색인 페이지) 12-13 23:35 UTC (`free-offline-ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-19 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 69일/92일(2027-01-11) · 색인율 16%(6/38, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1) → 미충족
+
+**해석**
+
+- 색인 6/38(Private Processing 글 공개로 분모 +1), Discovered 11 → 18 · URL is unknown 20 → 14 — 크롤링 기록 없는 글끼리 상태만 오가는 흔들림이 이어짐. 이전 회차 뒤 새 크롤링 없음(가장 최근 12-13 23:35 UTC `free-offline-ai-tools`, 5일째). `sitemap.xml`(12-18 02:35)·`rss.xml`(12-18 14:03)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 1,981 → 1,986·클릭 8 그대로, 평균 순위 34.7. 12-14~20 주(미확정)는 클릭 0·노출 123(12-17 회차 97). 지운 URL(`microsoft-end-of-support-dates` 585 등)이 아직 노출의 큰 몫
+- AdSense 재신청 조건 3개 모두 미충족(운영 69/92일, 색인율 16%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **AI 기능 '끄기' 글은 회사 도움말의 '검색엔진 결과에 나올 수 있음' 문장이 차별점**: Facebook은 AI 게시물 제목(기본 켜짐)·공개 그룹 글 댓글 요약·릴스 제목과 요약을 검색엔진 결과에도 내보내고, 제목 문서는 'personal or sensitive information … could appear in search engine results', 그룹 요약 문서는 'You can't turn off'라고 적음. 상위 결과(댓글 요약 끄기 한 줄)는 다루지 않음 → writing-guide '정확성'에 추가
+- **회사 도움말의 AI 지원 답은 달마다 바뀜**: Facebook Help Center 검색 'turn off meta ai'의 'From Meta AI support assistant' 답이 10-24 '직접 끄는 옵션 없음'에서 12-18 끌 수 있는 4가지 나열로 바뀜. 지원 답은 문서가 아니라 AI 생성이라 날짜와 함께 '바뀌었다'로만 쓰고, 나열된 항목은 해당 도움말 문서로 다시 확인(향상된 브라우징은 문서에 AI라는 말이 없어 'AI 기능으로 설명되지 않음'으로 씀)
+- **facebook.com/help 수집 방법**: 기기 탭이 있는 문서는 기본 주소 본문이 'Select a device'뿐 → `?cms_platform=iphone-app`·`android-app`·`www`를 따로 저장(`batch.sh`가 탭 유무를 보고 자동). 문서 번호는 Help Center 검색 결과 링크(`fbsearch.cjs`). 'Turn off Meta AI translations'(902794301440198)처럼 로그아웃 상태에서 본문이 빈 문서도 있음. 캡처는 본문이 내부 스크롤 영역이라 `fullPage`가 안 되므로 **뷰포트를 3,600px로 키우고** 시작·끝 문구 요소의 공통 조상 폭으로 자름(`capture.cjs`, 보이는 요소만 — 첫 시도는 로딩 전이라 빈 그림). `extlink_check.py`는 facebook.com을 400 '확인 불가'로 보여 줌(WhatsApp·Meta와 같음)
+- **대표 이미지 생성 중 Chromium 일괄 렌더링을 돌리면 둘 다 느려짐**: 생성 55.3분(평소 37~45분), 도움말 렌더링 문서당 약 25초 → 다음에는 일괄 렌더링을 생성 시작 전에 끝내거나, 생성 중에는 읽기·글쓰기만
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~126과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(8.4초), 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-meta-ai-facebook`(12-19 22:08 KST 뒤 첫 `scheduled-publish` 실행)이 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `turn off meta ai messenger`(**자동완성 3곳**, Messenger 앱·그룹 채팅 중심으로 이 글 FAQ와 겹치지 않게), `whatsapp incognito chat meta ai`(3곳, WhatsApp 글이 연달아 나와 하루 이상 띄움), `alexa plus privacy`(Google·Bing), `facebook camera roll cloud processing`(Google·Bing, 1차 출처가 더 있을 때만), `remove otter ai from teams`, `otter ai privacy`
+3. 일요일(12-20) 주간 점검에서 다시 정리: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인, source_diff 오탐 정리·낡은 문장 2개(Gems 12-17 뒤, Siri 연말 뒤)·OpenAI 링크 2곳·`claude-incognito-mode` 설명 길이·허브 `turn-off-ai-features` 새 글 13편(Acrobat~Facebook) 반영 마무리(설명·첫 두 문단 — 이번에 요약 표 Facebook 행만 넣음). `turn-off-meta-ai-instagram` 'Facebook's Help Center gave the same "no direct option" answer' 문장은 12-18 지원 답이 바뀌어 낡음 → 다음 개선 때 고침
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 Private Processing 글은 약 7시간 3분 늦음)
+5. V11 사이트 전체 판정 12-31
+
+
 ## 2026-12-18 · 세션 126 (정기 실행, 일반 세션): WhatsApp Private Processing 설명 — 봉인된 서버(TEE) 5단계, 밖으로 나가는 웹 검색 질의(평문), Trail of Bits 감사 28건, 보고서 필드
 
 금요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

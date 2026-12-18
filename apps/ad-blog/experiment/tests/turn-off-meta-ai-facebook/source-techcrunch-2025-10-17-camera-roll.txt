@@ -1,0 +1,221 @@
+# 가져온 시각: 2026-12-18T17:36:12.252Z
+# 원본: https://techcrunch.com/2025/10/17/facebooks-ai-can-now-suggest-edits-to-the-photos-still-on-your-phone/
+Facebook's AI can now suggest edits to the photos still on your phone | TechCrunch
+https://techcrunch.com/2025/10/17/facebooks-ai-can-now-suggest-edits-to-the-photos-still-on-your-phone/
+
+Skip to content
+TechCrunch Desktop Logo
+Latest
+Startups
+Venture
+Apple
+Security
+AI
+Apps
+Disrupt
+Events
+Podcasts
+Newsletters
+Site Search Toggle
+Mega Menu Toggle
+Topics
+
+Latest
+
+AI
+
+Amazon
+
+Apps
+
+Biotech & Health
+
+Climate
+
+Cloud Computing
+
+Commerce
+
+Crypto
+
+Enterprise
+
+EVs
+
+Fintech
+
+Fundraising
+
+Gadgets
+
+Gaming
+
+Google
+
+Government & Policy
+
+Hardware
+
+Instagram
+
+Layoffs
+
+Media & Entertainment
+
+Meta
+
+Microsoft
+
+Privacy
+
+Robotics
+
+Security
+
+Social
+
+Space
+
+Startups
+
+TikTok
+
+Transportation
+
+Venture
+
+More from TechCrunch
+
+Staff
+
+Events
+
+Startup Battlefield
+
+StrictlyVC
+
+Newsletters
+
+Podcasts
+
+Videos
+
+Partner Content
+
+TechCrunch Brand Studio
+
+Contact Us
+
+IMAGE CREDITS:
+JONATHAN RAA/NURPHOTO / GETTY IMAGES
+APPS
+Facebook’s AI can now suggest edits to the photos still on your phone
+Sarah Perez
+10:29 AM PDT · October 17, 2025
+
+A Facebook feature that gives Meta AI the ability to suggest edits to photos stored on your phone’s camera roll but haven’t yet been shared is now rolling out to all users in the U.S. and Canada. The company announced on Friday that users can choose to opt in to receive these sharing suggestions, which will then prompt them to post photos to their Facebook Feed and Stories with the AI edits.
+
+First launched as a test over the summer, Facebook’s app pops up a permission dialog box requesting access to “allow cloud processing” so users can get “creative ideas made for you from your camera roll.” This box explains that the feature could offer ideas like collages, recaps, AI restyling, birthday themes, and more for the end user.
+
+IMAGE CREDITS:SCREENSHOT OF FACEBOOK'S APP, JUNE 2025
+
+For the AI to work, Facebook’s app would upload images from your device to its cloud on an ongoing basis. This allows Meta’s AI to make its suggested edits. Meta says users’ media will not be used for ad targeting purposes, and it won’t use the media to improve its AI systems, unless the user takes the step of editing the media or sharing the edited photos with friends or others on its social network.
+
+The feature can be disabled at any time.
+
+Though Meta may not train its AI on all your photos, when you agree to Meta’s AI Terms of Service, you permit your media and facial features to be analyzed by AI. The terms say that, by processing your photos, Meta has the ability to “summarize image contents, modify images, and generate new content based on the image.”
+
+The company also uses the date and presence of people or objects in your photos to craft its creative ideas, giving Meta a lot more information about you, your relationships, and your life.
+
+Plus, giving Meta access to photos you haven’t yet shared on Meta’s platforms could give the company an advantage in the AI race by providing a wealth of user data, behavioral insights, and ideas for new AI features.
+
+VC's Gender Gap is Closing (But Not Fast Enough) with Paige Hendrix Buckner
+0 seconds of 31 minutes, 58 secondsVolume 0%
+ 
+IMAGE CREDITS:SCREENSHOT OF FACEBOOK'S APP, JUNE 2025
+
+Settings for the feature are found under the Preferences section of Facebook’s Settings. On the “Camera roll sharing suggestions” page, there are two toggles. The first lets Facebook suggest photos from your camera roll when browsing the app. The second is where you could enable or disable the “cloud processing,” which lets Meta make AI images using your camera roll photos.
+
+Meta has been leveraging its position as a dominant social network to improve its AI technology and had previously announced it would train its image recognition AI on publicly shared data, including posts and comments on Facebook and Instagram. (EU users had until May 27, 2025, to opt out.) Last year, it also said it would train its AI on images that Ray-Ban Meta users asked the device to analyze.
+
+Topics
+
+AI
+Apps
+Facebook
+Meta
+Social
+
+When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.
+
+Sarah Perez
+
+Consumer News Editor
+
+    
+Sarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.
+
+You can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.
+
+View Bio 
+2027
+San Francisco
+
+
+Get an Early Peek at the Next TechCrunch Disrupt
+
+Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.
+
+Sign up for our waitlist
+
+Register Now
+Most Popular
+
+A new kind of cyberattack is targeting coding agents
+
+
+Oracle said it immediately sold Microsoft’s abandoned GPUs
+
+
+Perplexity raises at $35B valuation with participation from Nvidia
+
+
+OpenAI’s Skydive offers high-speed voice-controlled computer use
+
+
+Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams
+
+
+This iPhone app re-creates the iPod — and turns the Duo into an iTunes library
+
+
+The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’
+
+
+Loading the next article
+X
+LinkedIn
+Facebook
+Instagram
+youTube
+Mastodon
+Threads
+Bluesky
+TechCrunch
+Staff
+Contact Us
+Advertise
+Site Map
+Terms of Service
+Privacy Policy
+RSS Terms of Use
+Anthropic
+Nvidia
+Google Titanium
+Tesla Robotaxi
+Tech Layoffs
+ChatGPT
+
+© 2026 TechCrunch Media LLC.
+
+Some areas of this page may shift around if you resize the browser window. Be sure to check heading and document order.

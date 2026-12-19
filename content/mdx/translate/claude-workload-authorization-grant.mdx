@@ -1,0 +1,23 @@
+---
+title: "Workload Authorization Grant: 안전한 에이전트 액세스를 위한 개방형 표준"
+description: Workload Authorization Grant(WAG)는 에이전트가 추적 가능한 신원과 범위가 지정된 액세스로 도구 및 시스템에 액세스할 수 있도록 하는 OAuth 기반의 개방형 표준입니다.
+category: claude
+sourceUrl: https://claude.com/resources/articles/workload-authorization-grant
+createdAt: 2026-12-08
+---
+
+> 원문: [Workload Authorization Grant: an open standard for secure agent access](https://claude.com/resources/articles/workload-authorization-grant) — Claude Blog
+> 이 글은 원문의 핵심 내용을 요약한 것입니다. 저작권은 원문 저자에게 있으며, 자세한 내용은 원문에서 확인하세요.
+
+Anthropic은 에이전트가 고유한 단기 자격 증명을 사용하여 도구 및 시스템에 안전하게 액세스할 수 있도록 하는 개방형 표준인 Workload Authorization Grant(WAG)를 출시했습니다. 이는 에이전트 액세스에 대한 더 나은 가시성과 제어를 제공하며, 보안팀이 각 에이전트에 대한 액세스 권한을 관리하고 취소할 수 있도록 합니다.
+
+WAG의 주요 내용은 다음과 같습니다:
+
+*   **개별 에이전트 자격 증명:** 각 에이전트가 공유 API 키나 서비스 계정이 아닌, 자체적이고 단기적인 자격 증명을 받습니다. 이를 통해 어떤 에이전트가 시스템에 접근하는지 명확히 추적할 수 있습니다.
+*   **범위가 지정된 액세스:** 에이전트는 필요한 최소한의 권한만 부여받아 보안을 강화하고 과도한 접근을 방지합니다.
+*   **다양한 시스템 지원:** Claude Tag, Claude Managed Agents와 같은 에이전트 플랫폼뿐만 아니라 Datadog, PostHog의 MCP 서버, Defakto 및 Okta와 같은 ID 제공업체에서도 WAG를 지원합니다.
+*   **개방형 표준:** IETF 초안으로 제안되었으며, OAuth를 기반으로 하여 다양한 플랫폼 및 서비스가 쉽게 통합할 수 있습니다.
+
+CVS Health는 Claude Managed Agents와 통합된 내부 MCP 서버에 WAG를 적용하여 에이전트 배포를 간소화했습니다.
+
+자세한 내용은 원문에서 확인하세요.

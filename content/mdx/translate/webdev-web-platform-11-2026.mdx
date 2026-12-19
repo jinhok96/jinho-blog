@@ -1,0 +1,212 @@
+---
+title: 2026년 11월 웹 플랫폼 신규 기능
+description: "2026년 11월에 Chrome, Firefox 등 웹 브라우저 안정 및 베타 버전에 새롭게 추가된 기능들을 소개합니다."
+category: webdev
+sourceUrl: https://web.dev/blog/web-platform-11-2026?hl=en
+createdAt: 2026-12-14
+---
+
+> 원문: [New to the web platform in November](https://web.dev/blog/web-platform-11-2026?hl=en) — web.dev
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+2026년 11월 안정 및 베타 웹 브라우저에 출시된 흥미로운 기능들을 살펴보세요.
+
+# 안정 브라우저 릴리스
+
+2026년 11월에 Chrome 157, Chrome 158, Firefox 160, Firefox 161이 안정 버전으로 출시되었습니다. 이번 달에는 Safari의 새로운 안정 버전 릴리스는 없었습니다. 이 글에서는 미디어 요소 의사 클래스와 CSS Typed Object Model API가 Baseline Newly available에 포함되는 등 브라우저 전반에 걸쳐 새롭게 추가된 기능들을 살펴봅니다.
+
+## 미디어 요소 의사 클래스가 Baseline이 됩니다
+
+Chrome 158은 미디어 요소 상태 의사 클래스인 `:playing`, `:paused`, `:seeking`, `:buffering`, `:stalled`, `:muted`, `:volume-locked`에 대한 지원을 추가합니다.
+
+이러한 의사 클래스는 현재 재생 및 볼륨 상태에 따라 `<audio>` 및 `<video>` 요소를 일치시키므로, 클래스를 전환하기 위한 JavaScript 이벤트 리스너를 연결하지 않고도 CSS에서 직접 사용자 지정 미디어 표시기를 스타일링할 수 있습니다.
+
+```
+video:buffering {
+  opacity: 0.7;
+}
+
+video:muted {
+  outline: 2px solid var(--muted-accent);
+}
+
+```
+
+미디어 요소 의사 클래스는 Interop 2026의 중점 영역입니다. Chrome 158이 Firefox 및 Safari에 합류함에 따라 이제 Baseline Newly available이 되었습니다.
+
+## CSS Typed Object Model API가 Baseline이 됩니다
+
+Firefox 161은 `CSS.px()` 및 `CSS.em()`과 같은 CSS 숫자 팩토리 함수와 함께 CSS Typed Object Model API에 대한 지원을 추가합니다.
+
+CSS Typed Object Model은 CSS 값을 문자열로 읽고 쓰는 대신, `Element.computedStyleMap()` 및 `HTMLElement.attributeStyleMap`을 통해 이러한 값들을 유형화된 JavaScript 객체로 노출합니다.
+
+```
+const card = document.querySelector('.card');
+card.attributeStyleMap.set('margin-top', CSS.px(24));
+
+const margin = card.computedStyleMap().get('margin-top');
+console.log(margin.value, margin.unit); // 24, "px"
+
+```
+
+`CSSColorValue` 및 `CSSRGB`와 같은 색상 값 인터페이스는 아직 어떤 브라우저에서도 지원되지 않는다는 점에 유의하십시오. Firefox 161이 Chrome 및 Safari에 합류함에 따라 CSS Typed Object Model API와 CSS 숫자 팩토리 함수는 이제 Baseline Newly available입니다.
+
+## Firefox의 `random()` CSS 함수
+
+Firefox 161은 `random()` CSS 함수를 출시하여 Chrome 및 Safari와 함께 모든 주요 브라우저 엔진에서 핵심 지원을 제공합니다.
+
+`random()` 함수는 최소 및 최대 범위 내에서 선택적 단계 증가를 사용하여 무작위 숫자 값을 생성합니다. 또한 선택적 `<random-key>` 매개변수를 전달하여 속성 또는 요소에 걸쳐 생성된 기본 값을 공유할 수 있습니다.
+
+## Chrome의 `text-decoration-inset` CSS 속성
+
+Chrome 157은 Firefox에 이어 `text-decoration-inset` CSS 속성에 대한 지원을 추가합니다.
+
+이 속성은 밑줄, 윗줄 및 취소선 장식이 텍스트 실행 가장자리에서 얼마나 떨어져 삽입되거나 확장되는지를 제어합니다. 단일 값 또는 이중 값 구문에서 `auto`, `<length>`, `<percentage>` 값을 허용하여 시작 및 끝 오프셋을 독립적으로 설정할 수 있으며, 이를 통해 장식 간격을 조정하거나 기본 텍스트 장식을 사용하여 표시 효과를 만들 수 있습니다.
+
+## Chrome의 `text-overflow` 속성에 대한 사용자 지정 문자열
+
+Chrome 157은 Firefox에 이어 `text-overflow` CSS 속성에 `<string>` 값을 지원합니다.
+
+`clip` 또는 `ellipsis`로 제한되는 대신 `"(more)"`와 같은 사용자 지정 문자열을 제공하여 인라인 텍스트가 잘렸을 때 표시할 수 있습니다.
+
+## Chrome의 `position-visibility` 업데이트
+
+Chrome 157은 CSS Working Group에서 복수형 `anchors-valid` 및 `anchors-visible` 키워드에서 이름이 변경된 `anchor-valid` 및 `anchor-visible` 값을 `position-visibility`에 대해 출시합니다.
+
+`anchor-valid` 값은 기본 앵커가 해결되지 않을 때 앵커 위치 요소의 표시를 숨기고, `anchor-visible`은 앵커가 스크롤 아웃되거나 잘렸을 때 요소의 표시를 숨깁니다. Chrome 157은 복수형 키워드를 현재로서는 사용 중단된 별칭으로 유지합니다.
+
+## Chrome 및 Firefox의 추가 CSS 업데이트
+
+Chrome 158 및 Firefox 161은 다음과 같은 여러 추가 CSS 기능을 도입합니다.
+
+*   Chrome 158은 `::highlight()` 의사 요소에 대한 `::highlight(*)` 범용 선택자를 추가하여 이름에 관계없이 모든 사용자 지정 하이라이트를 일치시킵니다. `*`는 0의 특정도를 기여하므로 `::highlight(*)` 내부의 선언은 특정 명명된 하이라이트를 대상으로 하는 규칙이 재정의할 수 있는 기본 스타일 역할을 합니다.
+*   Chrome 158은 `flow-start` 및 `flow-end` 정렬 키워드를 `flex-start` 및 `flex-end`의 값 별칭으로 추가하여, 배치가 역전된 CSS Grid Lanes와 같은 레이아웃 모드에서 논리적 정렬을 지원합니다.
+*   Firefox 161은 `var()`, `attr()`, `env()` CSS 함수를 업데이트하여 첫 번째 매개변수에서 중첩된 임의 치환 함수를 허용합니다. 예를 들어, `var(attr(data-theme-prop type(<custom-ident>)))` 및 `env(var(--safe-area-block-start))`입니다.
+
+**`flow-start` 정렬 키워드**
+
+## Firefox의 압축 사전 전송
+
+Firefox 161은 Chrome에 이어 압축 사전 전송에 대한 지원을 추가합니다.
+
+서버는 `Use-As-Dictionary` HTTP 헤더를 사용하여 응답을 공유 압축 사전으로 표시할 수 있습니다. 일치하는 향후 요청에서 브라우저는 `Available-Dictionary` 요청 헤더와 함께 저장된 사전을 광고하여, 서버가 `dcb` (Brotli) 또는 `dcz` (Zstandard) `Content-Encoding` 값을 사용하여 해당 사전에 대해 응답을 압축할 수 있도록 합니다. 이를 통해 JavaScript 번들처럼 릴리스 간에 거의 변경되지 않는 버전화된 리소스의 전송 크기를 상당히 줄일 수 있습니다.
+
+## HTML `<install>` 요소 및 Web Install API
+
+Chrome 158은 선언적 HTML `<install>` 요소와 Web Install API의 명령형 `navigator.install()` 메서드를 모두 출시합니다.
+
+둘 다 웹사이트가 매니페스트 URL과 선택적 매니페스트 ID를 사용하여 웹 앱(현재 사이트 또는 다른 출처에 대한) 설치를 위한 브라우저 관리 설치 프롬프트를 트리거할 수 있도록 합니다. 이는 사용자 지정 `beforeinstallprompt` 처리를 일관되고 내장된 설치 흐름으로 대체합니다.
+
+**`<install>` 요소**
+
+**`navigator.install()` 메서드**
+
+## Chrome의 HTML-in-canvas
+
+Chrome 157은 HTML-in-canvas를 도입하여 `<canvas>` 요소 내에서 HTML 콘텐츠를 렌더링하는 방법을 사용자 지정하기 위한 새로운 기본 요소를 제공합니다. 레이아웃 관리, 그리기 기능, DOM-to-canvas 동기화를 위한 렌더링 이벤트 및 canvas-to-DOM 동기화를 위한 기하학적 업데이트 기본 요소를 추가합니다.
+
+## Chrome의 위치 기반 HTML 삽입 및 스트리밍 메서드
+
+Chrome 157은 기본적으로 마크업을 정리하고 `insertAdjacentHTML()`을 대체하는 `Element`에 대한 새로운 동적 HTML 삽입 메서드 세트를 추가합니다. `beforeHTML()`, `afterHTML()`, `appendHTML()`, `prependHTML()`, `replaceWithHTML()`입니다.
+
+Chrome 157은 또한 `WritableStream`을 반환하는 스트리밍 HTML 파싱 메서드(`streamHTML()`, `streamAppendHTML()` 및 안전하지 않은 변형)를 추가하고, `Element.setHTMLUnsafe()`에 `runScripts` 옵션을 추가하며, Trusted Types에 대한 `createParserOptions` 지원을 추가합니다.
+
+**위치 기반 HTML 삽입**
+
+**스트리밍 HTML 삽입**
+
+## Chrome 및 Firefox 전반의 WebTransport 업데이트
+
+11월에는 Chrome 158, Firefox 160, Firefox 161에 걸쳐 광범위한 WebTransport 업데이트가 이루어졌습니다.
+
+*   **안정적인 드레인 및 안정성 속성**: Chrome 158은 서버가 세션이 은퇴함을 신호할 때 해결되는 프로미스인 `WebTransport.draining`과 `WebTransport.reliability`, `WebTransport.supportsReliableOnly`를 추가합니다. Firefox 및 Safari에 합류하여 이러한 속성은 이제 모든 주요 브라우저에서 지원됩니다.
+*   **예상 동시 수신 스트림**: Chrome 158과 Firefox 161 모두 `anticipatedConcurrentIncomingUnidirectionalStreams` 및 `anticipatedConcurrentIncomingBidirectionalStreams`와 함께 생성자 옵션을 추가하여, 애플리케이션이 예상 서버 스트림 동시성을 힌트할 수 있도록 합니다. Safari와 함께 이러한 옵션은 이제 모든 주요 브라우저에서 지원됩니다.
+*   **핸드셰이크 헤더 및 데이터그램 스트림 업데이트**: Firefox 160은 `headers` 생성자 옵션 및 `WebTransport.responseHeaders`(Chrome에 합류)를 추가하고, 제거된 비표준 `incomingHighWaterMark` 및 `outgoingHighWaterMark` 속성을 `incomingMaxBufferedDatagrams` 및 `outgoingMaxBufferedDatagrams`로 대체하며, `ReadableStreamBYOBReader` 바이트 스트림 읽기를 위한 `datagramsReadableType` 옵션을 추가하고, `WebTransport.exportKeyingMaterial()`을 업데이트하여 `context`를 요구하고 `outputLength` 인수를 허용합니다.
+
+**`WebTransport.draining`**
+
+**예상 동시 수신 스트림**
+
+## Firefox의 로컬 음성 인식
+
+Firefox 160은 데스크톱 플랫폼에서 Web Speech API의 `SpeechRecognition` 인터페이스에 대한 지원을 도입합니다.
+
+Firefox는 오디오를 원격 서버로 전송하지 않고 40개 언어로 사용자의 장치에서 로컬로 음성-텍스트 변환을 처리합니다. 클라우드 인식 및 Firefox for Android는 지원되지 않습니다.
+
+## Firefox의 사용자 지정 클립보드 형식
+
+Firefox 161은 Async Clipboard API(`Clipboard.write()` 및 `Clipboard.read()`)에서 사용자 지정 클립보드 형식에 대한 지원을 추가하며, Chrome에 합류합니다.
+
+사용자 지정 형식은 `"web "` 접두사가 붙은 MIME 유형을 사용합니다. 예를 들어 `"web text/x-my-format"`이며, 이를 쓴 페이지와 동일한 출처를 공유하는 페이지만 읽을 수 있습니다.
+
+## Firefox의 `NavigationTransition.to` 속성
+
+Firefox 161은 Navigation API에서 `NavigationTransition.to` 속성을 추가하며, Chrome에 합류합니다.
+
+이 속성은 진행 중인 네비게이션의 `NavigationDestination`을 반환하여, `navigate` 이벤트 핸들러 외부의 코드(예: `navigateerror` 리스너)가 네비게이션의 목적지를 검사할 수 있도록 합니다.
+
+## Chrome의 전역 개인 정보 보호 제어
+
+Chrome 157은 해당 사용자를 위해 전역 개인 정보 보호 제어에 대한 지원을 추가합니다. 사용자가 개인 정보 설정 활성화하면 Chrome은 나가는 요청에 `Sec-GPC: 1` HTTP 요청 헤더를 추가하고 `navigator.globalPrivacyControl`을 `true`로 설정하여, 웹사이트가 프로그래밍 방식으로 옵트아웃 요청을 감지할 수 있도록 Firefox에 합류합니다.
+
+## Chrome 및 Firefox의 SVG 업데이트
+
+Chrome 158과 Firefox 161은 모두 SVG 기능을 확장합니다.
+
+*   Chrome 158은 SVG `<textPath>` 요소에 `side` 속성(Firefox에 합류)을 지원하여, `side="right"`를 설정하여 경로 데이터를 역전시키지 않고 텍스트가 경로를 따라가는 방향을 역전시킬 수 있도록 합니다. 이 릴리스는 또한 `<object>` 및 `<embed>` 요소에 내장된 SVG 문서에 `object-fit` 및 `object-position`을 적용합니다.
+*   Firefox 161은 SVG `<image>`, `<script>`, `<feImage>` 요소(및 `SVGImageElement.referrerPolicy`, `SVGScriptElement.referrerPolicy`, `SVGFEImageElement.referrerPolicy`)에 대한 `referrerpolicy` 속성을 지원하며, `<image>`에 대한 속성 지원은 Chrome에 합류하여 리소스 가져오기 시 참조자 정보를 제어합니다.
+
+**SVG `<textPath>` `side` 속성**
+
+**SVG `<image>` `referrerpolicy` 속성**
+
+## Chrome의 `focus-without-user-activation` Permissions Policy 지시어
+
+Chrome 158은 `Permissions-Policy` HTTP 응답 헤더 및 `<iframe>` `allow` 속성에 대해 `focus-without-user-activation` 지시어를 추가합니다.
+
+임베디드 프레임에 대해 거부되면, 해당 프레임이 일시적 사용자 활성 상태를 가지거나 이미 하위 트리 내에서 포커스를 보유하고 있지 않는 한, 프로그래밍 가능한 포커스 변경(요소 포커스, 자동 포커스, 창 포커스 및 대화 상자 및 팝오버에 대한 포커스 단계 포함)이 차단됩니다. 클릭이나 탭과 같은 사용자 시작 포커스는 영향을 받지 않습니다.
+
+## Chrome의 긴 애니메이션 프레임 스타일 및 레이아웃 기간
+
+Chrome 157은 `PerformanceLongAnimationFrameTiming` 인터페이스를 `styleDuration` 및 `forcedStyleDuration` 측정값으로 확장하여, 긴 애니메이션 프레임을 진단할 때 스타일 및 레이아웃 작업을 구별하는 데 도움이 됩니다.
+
+## Chrome의 `OfflineAudioContext` 증분 렌더링
+
+Chrome 158은 `OfflineAudioContext`에 증분 렌더링을 추가하여, 전체 출력 버퍼를 미리 할당하는 대신 청크 단위로 오디오 그래프를 처리할 수 있도록 합니다. 이를 통해 대량의 오디오 데이터를 처리할 때 메모리 요구 사항을 줄일 수 있습니다.
+
+## Android용 Chrome의 언어 감지기 API 및 WebHID
+
+Chrome은 기존 데스크톱 API 두 가지를 Android용 Chrome에 제공합니다.
+
+*   Chrome 157은 Android에서 내장 AI API인 `LanguageDetector`를 노출하여, 웹 앱이 클라우드 엔드포인트를 호출하지 않고 로컬로 텍스트 언어를 감지할 수 있도록 합니다.
+*   Chrome 158은 Android 17 (API 레벨 37) 이상에서 WebHID API를 제공하여, 웹 앱이 USB 및 Bluetooth를 통해 인간 인터페이스 장치와 통신할 수 있도록 합니다.
+
+**`LanguageDetector` API**
+
+**WebHID API**
+
+## 기타 API 및 플랫폼 업데이트
+
+Chrome 157, Firefox 160, Firefox 161 전반에 걸쳐 여러 다른 API 및 호환성 업데이트가 이루어졌습니다.
+
+*   **서비스 워커의 `ProgressEvent`**: Chrome 157은 서비스 워커에서 `ProgressEvent`를 노출하여, Firefox 및 Safari에 합류하여 완전한 워커 지원을 제공합니다.
+*   **Background Fetch에 대한 CORS 강제 적용**: Chrome 157은 Background Fetch API 요청에 대해 교차 출처 리소스 공유(CORS)를 강제 적용하여 표준 `fetch()` 요청과 동일한 보안 정책을 따르도록 합니다.
+*   **WebRTC 키 프레임 요청**: Firefox 161은 `RTCRtpSender.setParameters()`에 선택적 `setParameterOptions` 매개변수를 추가하여, Chrome에 합류하여 송신자가 인코딩 매개변수를 업데이트하는 동안 인코더 키 프레임을 요청할 수 있도록 합니다.
+*   **Chrome 157의 Web Bluetooth 및 WebGPU**: Chrome 157은 `BluetoothRemoteGATTServer`가 연결 수준 이벤트를 디스패치하기 위해 `EventTarget`에서 상속되도록 하고, WebGPU 셰이딩 언어(`atomic-vec2u-min-max`)에서 `atomic<vec2u>`에 대한 64비트 원자 최소 및 최대 연산을 추가합니다.
+*   **Firefox 160의 호환성 및 미디어 업데이트**: Firefox 160은 레거시 `::-webkit-input-placeholder` 의사 요소를 `::placeholder`의 별칭으로 지원하고, 웹 콘텐츠에서 비표준 `MozScrolledAreaChanged` 이벤트를 제거하고, FLAC, MP3 및 PCM 오디오에 대한 Matroska 재생을 지원합니다.
+
+**`ProgressEvent` 워커 지원**
+
+**`RTCRtpSender.setParameters()` 인코딩 옵션**
+
+# 베타 브라우저 릴리스
+
+베타 브라우저 버전은 브라우저의 다음 안정 버전에 포함될 기능에 대한 미리 보기를 제공합니다. 새로운 기능이나 제거 사항이 사이트에 영향을 미칠 수 있는 경우, 전 세계에 릴리스되기 전에 테스트하기 좋습니다. 새로운 베타 버전은 Chrome 159, Chrome 160, Firefox 163, Safari 27.3입니다.
+
+Chrome 159 베타는 `accent-color`와 정렬되는 `AccentColor` 및 `AccentColorText`, 단일 축 스크롤 컨테이너에 대한 스크롤 스냅 전파, 첨부된 스타일시트가 없을 때 `CSSImportRule.styleSheet`가 `null`을 반환하는 기능, `background-*` longhand에 대한 배경 레이어 수 독립성을 추가합니다. 또한 HTML Sanitizer API의 `javascriptURLs` 옵션, `Supports-Loading-Mode`를 사용한 교차 출처 iframe 사전 렌더링, `SpeechRecognitionResult` 타임스탬프(`speechStartTime` 및 `speechEndTime`), 프로미스 반환 `MediaSession.setMicrophoneActive()` 및 `setCameraActive()`, 그리고 `datagramsReadableType`, 우선 순위가 지정된 쓰기 가능한 데이터그램 스트림, `congestionControl`, `exportKeyingMaterial()`, `WebTransportReceiveStream`을 포함하는 WebTransport 추가 기능을 포함합니다.
+
+Chrome 160 베타는 CSS `corner` 단축어 및 각 코너 및 가장자리 하위 단축어, `CSSPseudoElement.selectorText`, 정규식 버퍼 경계 이스케이프(`\A`, `\z`, `\Z`)를 도입합니다. 또한 Canvas 2D 고동적 범위 `toneMapping` 및 향상된 `TextMetrics`, `<camera>`, `<microphone>`, `<geolocation>` 기능 요소에 대한 아이콘 전용 `displayhint` 속성, Prompt API에 대한 `samplingMode` 사전 설정, `AudioWorklet`에 대한 공유 `MessagePort`, `WebTransport.getStats()`, `WebTransportError` 직렬화, `BluetoothRemoteGATTServer.maxWriteWithoutResponseSize`를 추가합니다. Chrome 160 베타는 비표준 `RTCPeerConnection.createDTMFSender()` 메서드도 제거합니다.
+
+Firefox 163 베타는 CSS `ident()` 임의 치환 함수, OpenType `avar2` 가변 글꼴 렌더링(`tech(variations-avarv2)`), `IntersectionObserver.delay`, `drag` 이벤트의 실제 포인터 좌표, `AudioWorkletGlobalScope.performance`, WebGPU `texture-component-swizzle`, `getDisplayMedia()`가 화면 공유를 시작한 후 사용자 활성화 복원, HTTP `Link` 헤더로 로드된 스타일시트에 대한 `crossorigin` 지원을 추가합니다.
+
+Safari 27.3 베타는 상당한 업데이트입니다. CSS 추가 사항에는 `@function` 사용자 지정 함수, `if()`, `ident()`, `inherit()`, `random-item()`, `calc-mix()`, `attr()`, `corner-shape`, `text-decoration-inset`, `text-overflow: <string>`, `hyphenate-limit-chars`, 접두사 없는 `user-select` 및 `hyphenate-limit-lines`, `object-view-box`, `@supports at-rule(...)` 및 `named-feature()`, `HighlightRegistry.highlightsFromPoint()`, 컨테이너 쿼리의 `sibling-index()` 및 `sibling-count()`가 포함됩니다. HTML 및 JavaScript 추가 사항에는 `headingoffset` 및 `headingreset`, `popover="hint"`, 뷰포트 `<meta>` 요소의 `interactive-widget`, `Origin-Agent-Cluster`, `Temporal`, 명시적 리소스 관리(`Symbol.dispose`), `import defer`, 텍스트 모듈 가져오기, 새로운 `Iterator` 도우미(`zip()`, `zipKeyed()`, `chunks()`, `windows()`, `join()`, `includes()`)가 포함됩니다. Web API 및 미디어 추가 사항에는 `fetch()`의 스트리밍 요청 본문, `NavigationTransition.to` 및 네비게이션 사전 커밋 핸들러, `QuotaExceededError`, `<dialog>`의 닫기 감시자 및 `closedby`, IndexedDB `getAllRecords()`, WebCodecs `ImageDecoder` API, WebGPU 하위 그룹, WebAssembly Memory64 및 완화된 SIMD가 포함됩니다. Safari 27.3 베타는 적응형 다크 모드(옵트아웃은 `color-scheme: only light` 사용)와 Web Inspector의 네트워크 스로틀링도 도입합니다.

@@ -3,7 +3,7 @@
 일요일 개선 세션이 README '주간 SEO 점검'을 하기 전에 실행한다. 판단(우선순위·고칠 것)은 세션이 이 보고를 읽고 정하고,
 이 스크립트는 데이터만 모은다. 각 도구의 출력을 그대로 한 파일에 모으고 도구별 결과 줄 수·종료 코드·소요 시간을 요약한다.
 
-실행: python3 -I apps/ad-blog/experiment/tools/weekly_checks.py --out {스크래치패드}/weekly.md [--skip source_diff,extlink] [--timeout 900]
+실행: python3 -I apps/ad-blog/experiment/tools/weekly_checks.py --out {스크래치패드}/weekly.md [--skip source_diff,extlink] [--timeout 900] (source_diff는 최소 2400초)
 
 순서 (도구별 시간 제한 안에서, 실패해도 다음 도구로):
 1. link_audit      — 클러스터·내부 링크 문제 (`link_audit.py --only-problems`)
@@ -35,6 +35,9 @@ CHECKS = [
     ('app_versions', [sys.executable, '-I', str(TOOLS / 'app_versions.py'), '--only-outdated']),
     ('source_diff', ['node', str(TOOLS / 'source_diff.cjs')]),
 ]
+# 도구별 최소 시간 제한(초). source_diff는 글마다 출처 사본이 늘어 2026-12-13 789초 → 12-20 900초 초과로 중단됨
+# (출처 약 550개 + 그 주 새 글 6편, 대표 이미지 생성과 CPU를 나눔) → 40분까지 기다림
+MIN_TIMEOUT = {'source_diff': 2400}
 
 
 def node_env() -> dict:
@@ -65,11 +68,12 @@ def main() -> None:
             continue
         print(f'[{name}] 실행 중…', flush=True)
         t0 = time.time()
+        limit = max(args.timeout, MIN_TIMEOUT.get(name, 0))
         try:
-            res = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=args.timeout, env=env)
+            res = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=limit, env=env)
             text, code = (res.stdout + ('\n' + res.stderr if res.stderr.strip() else '')).strip(), res.returncode
         except subprocess.TimeoutExpired as e:
-            text, code = ((e.stdout or b'').decode() if isinstance(e.stdout, bytes) else (e.stdout or '')) + f'\n(시간 제한 {args.timeout}초 초과로 중단)', 'timeout'
+            text, code = ((e.stdout or b'').decode() if isinstance(e.stdout, bytes) else (e.stdout or '')) + f'\n(시간 제한 {limit}초 초과로 중단)', 'timeout'
         secs = round(time.time() - t0)
         lines = [ln for ln in text.splitlines() if ln.strip()]
         summary.append(f'| {name} | {code} | {len(lines)} | {secs}s |')

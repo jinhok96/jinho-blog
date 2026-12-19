@@ -611,6 +611,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off ai in youtube": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-19",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 32.2,
+   "refMax": 100
+  },
   "turn off alexa plus": {
    "avg": 0.0,
    "max": 0.0,

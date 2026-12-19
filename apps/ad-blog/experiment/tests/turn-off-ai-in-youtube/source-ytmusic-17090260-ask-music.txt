@@ -1,0 +1,124 @@
+# 가져온 시각: 2026-12-19T17:28:10.295Z
+# 원본: https://support.google.com/youtubemusic/answer/17090260?hl=en
+Ask Music for music and podcasts - YouTube Music Help
+https://support.google.com/youtubemusic/answer/17090260?hl=en
+
+Ask Music for music and podcasts
+
+Ask Music is a Generative AI collaborative tool in YouTube Music, designed to make your YouTube Music experience more personal. Beyond creating custom radio mixes and playlists for any mood, you can also use it to discover new artists and podcasts. You can even reflect on your listening history, such as your top songs, or dive deeper by asking factual questions about music or artists.
+
+Ask Music for music
+
+Whether you want music that makes you feel warm and fuzzy on a rainy day or an upbeat playlist for your cardio workout, Ask Music allows you to create a personalized experience just for you.
+
+How Ask Music works
+
+From the app’s header:
+
+Tap Ask Music  in the upper right corner.
+Tap on one of the features within Ask Music such as "Create a mix" or "Discover artists" or use voice  or text to tell the app what you’d like to listen to or ask a question.
+Scroll up in Ask Music to revisit recent conversations and recommendations.
+
+Note: Ask Music uses a large language model (LLM), to interpret your requests. In addition to generating customized mixes and playlists, Ask Music supports informational deep dive queries about music and podcasts, as well as your watch history.
+
+Quality and accuracy may vary. We've incorporated safeguards into our AI tools, which aim to avoid the generation of inappropriate content. As such, we may block prompts or outputs that violate our policies, or those that touch on sensitive topics. We're constantly learning and we want to improve this feature, so submit feedback if you find an issue.
+Generate a custom mix with Ask Music
+
+Use AI to turn an idea into a customized music experience by describing what you want to hear. To get started:
+
+Open YouTube Music.
+Tap Ask Music  in the upper-right corner (or tap “Ask any way you like” on your Home tab )
+Enter a prompt that describes a mood, activity, or listening experience.
+Tap  to listen to your custom experience. Creating a mix won't interrupt what's currently playing.
+
+You can start a new experience at any time by tapping .
+
+Ask Music for podcasts
+
+You can use Ask Music in YouTube Music to discover podcast shows and episodes using natural language. Describe what you want to hear, and our conversational AI will provide tailored recommendations based on your interests.
+
+Discover podcasts with Ask Music
+Open YouTube Music.
+Tap Ask Music  in the upper-right corner (or tap the Podcasts button on your Home tab  and then tap “Ask any way you like”).
+Use voice  or text to tell the app what type of podcast you’d like to listen to.
+Enter a prompt or use your voice to describe a topic, genre, or mood. For example, you can ask for "intellectual podcasts about tech" or "podcasts about pop culture."
+Interact with recommendations
+
+Once you receive a recommendation, you can refine your discovery or save content for later:
+
+Explore suggestions: Tap the suggestion chips or follow-up prompts at the bottom of the interface to continue the conversation.
+Save for later: Add a recommended episode to your Saved podcasts playlist or save a show to your Library.
+Eligibility & availability
+Membership: Ask Music is available for YouTube Premium and YouTube Music Premium members at this time.
+Age & account requirements: Ask Music is not currently available for supervised accounts. In the EU and certain other markets, users must be 18 or older.
+Devices: This feature is currently available on mobile devices only.
+Languages: Available in all languages supported by the YouTube Music app.
+Locations: Available in all countries and regions where YouTube Music Premium is supported. Please note that availability may change in the future.
+Frequently asked questions
+Why is Ask Music only available for Premium members?
+We are currently launching Ask Music for Premium and Music Premium members only on the YouTube Music app.
+How does Ask Music work?
+
+Ask Music uses a large language model (LLM), a machine learning technology, to interpret and respond to your query, such as what you want to hear or what you want to know about a particular song.
+
+Ask Music grounds its suggestions in YouTube Music’s licensed catalog, prioritizing official releases, and does not create synthetic music, voice clones, or unofficial remixes.
+
+What data is collected? How is it used?
+
+To provide you with this conversational experience and tailored suggestions, Ask Music may pull the following information into the LLM:
+
+Your current query and recent conversational history within the active Ask Music session.
+Your broader listening and watch history, including your top artists, top songs, and top podcast shows.
+Information about the currently playing media, mix, or playlist.
+Identifiers or metadata about items currently on your screen, such as the playlist detail page if a playlist was just created in the chat.
+Information from Google Search.
+
+Ask Music will also collect data around your use of the tool, including the queries and feedback you submit on responses you receive. This data helps us to provide, improve, and develop our products and services.
+
+To help with quality and improve our products, human reviewers may read, give notes on, and process your conversations with this tool. We take steps to protect your privacy, including disconnecting your conversations from your Google Account before reviewers see them, and using automated tools to remove personal info like email addresses and phone numbers.
+
+What data is stored?
+
+When you use Ask Music, we save data around your use of the tool, including the queries and feedback you submit on responses you receive. This data helps us to provide, improve, and develop our products and services.
+
+Your conversation history retention follows your YouTube Search History settings. You can review and delete past Ask Music conversations from your My Activity page.
+
+Deleting your Ask Music activity won’t delete your YouTube search or watch history.
+
+When you use Ask Music to tweak your content recommendations, we may store those music preferences until you change or remove them. You can manage your music preferences from the My Activity page.
+
+Conversations that have been reviewed by human reviewers may be kept separately for up to 3 years.
+
+Can I access previous mixes or playlists generated by Ask Music?
+
+Yes, if you have saved them, previous mixes and playlists will be available in your library and from the player page of the song that is part of one of your previous mixes or playlists.
+
+How do I submit feedback about Ask Music?
+
+To submit feedback:
+
+On a response or generated card, tap thumbs down where you can share your feedback details.
+
+To report a response for legal reasons:
+
+On a response or generated card, tap thumbs down.
+Tap the “report legal issues” link at the bottom of the screen.
+
+You can also send general product feedback at yt.be/help/feedback (select “Conversational AI tool”).
+
+The feedback is:
+
+Reviewed by specially trained teams. Human review is necessary to help identify, address, and report potential problems raised in feedback, including as required under applicable laws.
+Used consistent with our Privacy Policy. YouTube uses this data to provide, improve, and develop YouTube products, services, and machine-learning technologies, as explained in more detail in our Privacy Policy.
+
+If you’d like to view feedback you’ve submitted about YouTube AI tools & features, please visit the My Activity page.
+
+Does Ask Music use my conversations to show me ads?
+
+No, your Ask Music conversations aren’t being used to show you ads. Ask Music is only available to Premium and Music Premium members, so there will be no ads in this experience. To learn about how we keep our users’ data private, safe, and secure, read our Privacy and Security Principles.
+
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

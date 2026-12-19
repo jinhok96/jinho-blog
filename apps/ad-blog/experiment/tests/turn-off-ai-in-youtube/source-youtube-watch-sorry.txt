@@ -1,0 +1,7 @@
+# 가져온 시각: 2026-12-19T17:30:55Z
+# 원본: https://www.youtube.com/watch?v=cmGMlzXlbUQ
+# 로그인 없음, Playwright Chromium (yt-probe.cjs) — 첫 요청부터 google.com/sorry로 이동. 우회하지 않음 (yt-watch.cjs도 같은 이유로 #movie_player 없음)
+URL https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DcmGMlzXlbUQ
+About this page
+
+Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen?

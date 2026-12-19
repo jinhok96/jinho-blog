@@ -2,6 +2,122 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-20 · 주간 SEO 점검
+
+점검 시각: 2026-12-20 02:12 KST (일요일 02시 세션이 먼저 하는 점검. 2026-12-04 결정으로 일요일도 일반 세션이라 점검 뒤 새 글). 기준 `origin/main` bcb6535. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(12-13 ~ 12-19) `main`에 머지된 글·코드 — 새 글 6편(`turn-off-gemini-in-google-photos` 12-14, `turn-off-now-brief` 12-15, `turn-off-meta-ai-whatsapp` 12-16, `turn-off-alexa-plus` 12-17, `whatsapp-private-processing` 12-18, `turn-off-meta-ai-facebook` 12-19 예약), 역링크, 대시보드 지표 커밋. 데이터: `weekly_checks.py`(5개 도구 종료 코드 0, **source_diff 900초 시간 제한 초과** → 같은 세션에서 따로 다시 실행, 아래) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검(curl: robots·sitemap·리디렉트·canonical·JSON-LD) + GitHub Actions `scheduled-publish` 실행 이력. searchfit-seo 스킬은 이번 세션에 없음 → README '주간 SEO 점검' 항목을 직접 확인하고, 새 글은 저장소 `seo-audit` 스킬(Skill 도구) On-Page로 점검.
+
+**문제 (심각도별)**
+
+- 높음
+  - **색인 정체 계속**: 색인 6/39(15%), 이전 회차 뒤 새 크롤링 없음(가장 최근 12-13 23:35 UTC `free-offline-ai-tools`, 6일째). Discovered 18 · URL is unknown 15 — 크롤링 기록 없는 글끼리 상태만 오감. 허브 `turn-off-ai-features`는 URL is unknown → **Discovered(sitemap.xml)**로 바뀜(크롤링 기록 없음). `sitemap.xml`(12-19 01:20)·`rss.xml`(12-19 14:08)은 매일 받아 감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+  - **주간 검색 클릭 감소**: 확정 주 4(11-23~29) → 3(11-30~12-06) → **1(12-07~13)**, 12-14~20(미확정) 클릭 0·노출 155. 28일 노출 2,006·클릭 8·평균 34.8위 — 노출의 큰 몫이 아직 지운 URL(`microsoft-end-of-support-dates` 585 등)
+- 보통
+  - **반복 일정 3주째 미처리**(app_versions): Chrome 159.0.8154.112(글 4편 158 기준)·Edge 159(3편 158)·Firefox 162.0.1(3편 161·160)·Brave 1.101.67(2편 1.100.62)·NAPS2 8.6.1(`free-offline-ai-tools` 8.5.1). 2026-12-04부터 매일 일반 세션이라 개선 작업이 밀림
+  - **허브 `turn-off-ai-features` 갱신 밀림**: 새 글 14편(Acrobat 12-07 ~ YouTube 12-20)이 요약 표 행으로만 들어가고 설명·첫 두 문단·개수는 그대로(3주째)
+  - **source_diff 시간 초과**: 출처 사본 821개(12-13 약 544개) + 대표 이미지 생성과 CPU를 나눠 900초 안에 끝나지 못함(12-13 789초) → `weekly_checks.py`에 source_diff 최소 시간 제한 2400초를 넣음(이번 세션). 같은 세션에서 따로 다시 실행한 결과는 아래 'source_diff 재실행'
+  - **낡은 문장**(stale_check 13문장 중 고칠 것 1): `/posts/gemini-gems-to-skills` 12-17 Gems 삭제 일정이 지났는데 '12-17 전에 할 일' 중심 → **이번 세션 갱신**. `/posts/ios-27-2-siri-ai-memory` 'by the end of the year'는 12-31 뒤
+  - **외부 링크**: 깨짐 0, 이동 11 = 로그인·쿠키 리디렉트 9 + OpenAI 도움말 문서 이름 변경 2(`20001047-ads-in-chatgpt` → `…-ads-and-privacy-controls-in-chatgpt`, `8555545-uploading-files-and-audio…` → `…-audio-and-videos…`) → **이번 세션 최종 주소로**. 확인 불가 90(Meta·Adobe·claude.ai·help.otter.ai 등 기존 도메인)
+  - **설명 길이**: `/posts/claude-incognito-mode` 162자 → **이번 세션 155자**. 지난 7일 새 글 6편은 155~160자
+  - **예약 공개 지연**: `turn-off-meta-ai-facebook`(createdAt 12-19 13:08 UTC)은 14:14 실행에서 공개(1시간 6분), 그 앞 Private Processing 글 7시간 3분. 실행 간격 4~7시간 → user-todos '외부 크론'(선택) 그대로
+  - 같은 문장 반복(dup_check): 2편 이상 반복 5개(메뉴 경로·소제목), 글별 겹침 최대 `turn-off-galaxy-ai` 6.8% — 문제 없음
+
+**통과한 항목**
+
+- robots.txt 200(`Allow: /` + sitemap 위치). sitemap `<loc>` **47 = 글 39 + 고정 페이지·홈·카테고리 8**, `lastmod` 최신 2026-12-19T13:08Z(Facebook 글 포함)
+- `vercel.json` 리디렉트 3개 모두 308 한 번에 대상 글. `http://` → 308 → `https://`, `www` → 308 → 루트
+- 지난 7일 글 라이브 HTML(`turn-off-meta-ai-facebook`): 자기 참조 canonical, `index, follow`, BlogPosting·BreadcrumbList·FAQPage JSON-LD
+- `link_audit.py`: 문제 없음
+- AI 답변 인용(`ai-seo` 기준): 지난 7일 새 글 6편 모두 첫 문단이 답, 요약 표, 실제 하위 검색어 FAQ 3개, 본문 이미지 5장 이상 (발행 세션 `prepublish_check.py` FAIL 0)
+- **검색엔진별 유입**(GA4 28일 11-21 ~ 12-19): Google 검색 10세션 · Bing 검색 0 → Bing이 Google의 절반 미만이라 다음 글 주 검색어도 기본(자동완성 3곳) 그대로. 가장 큰 유입은 직접 164·AI 답변(`chatgpt.com` 등) 41세션
+
+**source_diff 재실행** (같은 세션, 대표 이미지 생성이 끝난 뒤 `timeout 2400`): 종료 코드 0, **출처 821개 · 바뀜 569 · 확인 불가 92**. 바뀜 569 = 지운 글 사본 132 + 새 렌더링이 본문을 못 받은 것(봇 확인·빈 본문, +1줄 이하) 35 + 옛 사본이 빈 것 14 + 살아 있는 글 388. 살아 있는 글 388개도 **렌더러 차이가 크게 섞임**: 오늘 저장한 YouTube 블로그 사본 2개가 머리글('Copy link'·'Search with AI')·'MORE LIKE THIS' 같은 페이지 장식 차이만으로 '바뀜'에 나옴(저장 때 `render-blog.cjs`는 `article`만, source_diff는 페이지 전체) — 글별로 Facebook 62·WhatsApp 39·Otter 37·Acrobat 28·Now brief 22개가 많은 것도 같은 원인으로 보임. 오탐을 거르지 못해 이번 세션은 실제 개정을 찾지 않음 → source_diff가 사본 저장 때와 같은 본문 영역(`article`·`main`·도움말 본문)만 비교하게 고치거나 기준 사본을 `--save`로 다시 저장하는 일을 다음 개선 작업으로(12-13 점검 우선순위 3번과 같음). 참고로 지워진 도움말 16370674는 source_diff 렌더링에서 'This page doesn't exist in YouTube Help. It may be deleted because the feature doesn't exist anymore'로 나옴
+
+**목표 지표 현재값** (`session_report.py`, 2026-11-21 ~ 12-19)
+
+| 지표 | 현재 (12-20) | 12-13 점검 | 비고 |
+| --- | --- | --- | --- |
+| 색인율 | 6/39 (15%) | 6/32 (19%) | 새 글 7편이 분모에 더해짐, 새 색인 0 |
+| 28일 노출 | 2,006 (클릭 8, CTR 0.4%, 평균 34.8위) | 1,903 (클릭 11) | 지운 URL 노출 포함 |
+| 허브가 있는 클러스터 | 2/2 | 2/2 | |
+| 받는 링크 2개 미만 글 | 0편 | 0편 | |
+
+**다음 세션 할 일 (우선순위)**
+
+1. **반복 일정**(3주째): Chrome 159·Edge 159·Firefox 162·Brave 1.101 새 판 → `turn-off-ai-in-chrome`(색인)·`turn-off-copilot-in-edge`·`turn-off-ai-in-firefox`·`turn-off-ai-in-brave`·허브의 메뉴·버전 재확인(릴리스 노트 먼저). 매일 일반 세션이라 밀리므로 다음 세션은 새 글 조사 전에 1편이라도 처리
+2. **허브 `turn-off-ai-features` 새 글 14편 반영**: 설명·첫 두 문단·개수·'doesn't do' 절을 Acrobat~YouTube까지 맞춤(writing-guide 허브 갱신 규칙)
+3. **source_diff 오탐 줄이기**(사본 저장 때와 같은 본문 영역만 비교하거나 기준 사본 `--save`) 뒤 실제 개정 확인 + 낡은 문장 Siri 'by the end of the year'(12-31 뒤)
+
+**사용자가 할 일**
+
+- 없음 (색인 요청은 2026-11-05 결정대로 올리지 않음. AdSense 재신청 조건 미충족: 운영 70일·색인율 15%·주간 클릭 증가 0주. 예약 공개 외부 크론은 기존 선택 항목 그대로)
+
+## 2026-12-20 · 세션 128 (정기 실행, 일반 세션): 주간 SEO 점검 + YouTube의 AI 끄기 — 기본 언어·Audio track·Quality로 끌 수 있는 것, 도움말이 '못 끔'이라 적은 AI 요약·댓글 주제, Ask YouTube 대화 45일·검토본 3년, 나이 추정 AI + Gems 글 12-17 뒤 갱신
+
+일요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편, 일요일은 주간 SEO 점검 먼저). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 127 다음 할 일 1): `turn-off-meta-ai-facebook`(`createdAt` 12-19 13:08 UTC)은 200, sitemap 글 39 URL 안에 있음. 공개는 `scheduled-publish` 12-19 14:14 UTC 실행에서 — **약 1시간 6분 늦음**(그 앞 실행 07:57 UTC)
+
+**발행**: `turn-off-ai-in-youtube` — `Turn Off AI in YouTube and the Parts That Stay On` (`ai-settings` 상시 글, 사이트 첫 YouTube 글, `createdAt` 2026-12-20T07:59Z = 16:59 KST 예약 공개)
+
+- 주제 선정: 세션 127 후보 `turn off meta ai messenger`(3곳)는 Facebook 글 FAQ('Can I turn off Meta AI in Facebook Messenger?')와 같은 질문이고 Meta AI 글이 사흘 연속이라 미룸, `whatsapp incognito chat meta ai`(3곳)는 WhatsApp 글 2편과 겹침. 새로 찾은 `turn off ai in youtube`가 **자동완성 Google·Bing·YouTube 3곳** 그대로 + 사이트에 YouTube 글 없음 → 선택. 같은 요청에서 `turn off ai mode`(3곳)는 색인된 Chrome 글 'AI Mode and AI Overviews' 절과 겹쳐 제외, `turn off rufus`·`turn off copilot in teams`·`turn off gemini in google messages`·`turn off ai in linkedin`·`… notion`은 Google·Bing만. `trends_compare.py`(429 없이 됨): 이 검색어 평균 0.3·최근 1.4, `turn off ask youtube` 0.2·최근 1.7, **`youtube auto dubbing turn off` 4.3·최고 100·최근 14.4**(→ 다음 글 후보), `turn off meta ai messenger` 0.0, `turn off ai mode` 19.3. `keyword_trends.py` 0.0(기준 평균 32.2)
+- 상위 결과: vozo.ai(AI 요약 끄기, 확인 안 된 '실험 기능 토글')·BGR 2편(AI 콘텐츠 줄이기·AI 더빙)·Plugged In·change.org 청원·DeleteMe·확장 프로그램 판매 블로그 — 공통은 '마스터 스위치 없음'·오디오 트랙·Not interested. 빈틈: 도움말이 직접 '못 끔'이라 적은 기능(요약·댓글 주제), Ask YouTube 2종·Ask Music의 보관·사람 검토, 나이 추정 AI, Super resolution 되돌리기, 실험은 Premium일 때만 끄기, AI 라벨은 거르지 않음
+- 1차 출처 사본(`tests/turn-off-ai-in-youtube/`): **YouTube Help 17개 + YouTube Music Help 1개**(기본 언어·실험 기능은 컴퓨터·Android·iPhone 탭 따로) + YouTube 블로그 2편(2025-07-29 나이 추정·2025-10-29 Super resolution) + youtube.com/new 로그인 없는 화면. 도움말 16370674('Ask for videos any way you like')는 검색 결과에 있지만 'Sorry, this page can't be found'
+- 차별점: ① 도움말 기준 '설정 있음 / 끄는 스위치 없음' 표·그림 ② Ask YouTube 시청 중(계정 연결 대화 45일 자동 삭제)·검색(My Activity, 검색창 기록 삭제는 최근 대화만)·Ask Music(YouTube 검색 기록 설정을 따름) — 셋 다 사람 검토본 최대 3년·광고 미사용 비교 그림 ③ AI 더빙: 기본 언어 원리(원래 오디오가 기본 언어면 번역 안 함) + 컴퓨터·앱 경로 + Audio track, expressive speech ④ 제목 번역은 언어·위치·최근 시청 신호(크리에이터용 문서) ⑤ Super resolution(블로그 'AI-powered', 1080p 미만)과 화질 메뉴 ⑥ 나이 추정: 생년월일과 무관, 신호(검색 유형·시청 범주·계정 기간), 18세 미만 보호, 신분증·카드·셀카 확인 ⑦ 크리에이터 스위치 4개(자동 더빙·화질 향상·AI 사용 공개·제3자 학습)
+- 검증 유형 **조사형**: **youtube.com 시청 페이지가 headless Chromium 첫 요청부터 `google.com/sorry`('unusual traffic')** → 우회하지 않고 도움말 기준으로 쓰고 첫머리·How we checked에 밝힘. youtube.com/new·검색 결과는 열림. 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: 설정 있음·없음 지도, Ask 3종 데이터 비교 / 도움말 캡처 3: 기본 언어 단계, '끌 수 없음' 답 2개 묶음(FAQ를 눌러 펼친 뒤 `capture-faq.cjs`), Super resolution 노트). alt는 블로그 강의 규칙 `Turn off AI in YouTube image N: …`
+- 행동 링크: 기본 언어 도움말·My Activity YouTube·youtube.com/new. 본문 외부 링크 고유 19개
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'AI Mode and AI Overviews' 절 AI Overviews 문단 끝 1문장(Ask YouTube, 문단 링크 1 → 2), **색인된 `check-if-image-is-ai-generated`** FAQ 'Do social media sites keep Content Credentials?' 끝 1문장(YouTube가 C2PA로 AI 라벨, 링크 2 → 3), 허브 `turn-off-ai-features` 요약 표 YouTube 행. 새 글 → 허브·`turn-off-ai-in-chrome`·`check-if-image-is-ai-generated`·`opt-out-of-ai-training`·`turn-off-gemini-apps-activity`·`turn-off-gemini-in-google-photos`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 49자·주 검색어 맨 앞·h1 = 제목, **설명에 주 검색어 문구가 없어 'no switch to turn off AI everywhere'로 고침**(160자), 첫 문장에 주 검색어, h2 → h3(번역 절·FAQ), 이미지 파일 이름·alt·WebP, 설명형 내부 링크 7개, 같은 주제 글 없음, em dash·AI 상투어 0)
+- 대표 이미지: 54.1분, 시드 151691054 — 파우더 블루 배경, 받침대 위 둥근 머스터드 기기(빈 딥 플럼 원형 화면)에 플럼 헤드폰, 오른쪽 노랑 말풍선(반짝이 2개), 왼쪽 반짝이 별. 장면의 태블릿·놓인 헤드폰·다이얼이 다르게 나왔지만 글자·로고·YouTube 상표 모양 없어 그대로 씀. 생성 중 도움말 렌더링·캡처(Chromium 약 30회)와 CPU를 나눠 평소보다 길었음
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 71·WARN 4·FAIL 0** — lint·test(332)·build, `<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.64). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고 `--build` 없이 **PASS 67·WARN 5·FAIL 0**(WARN: 제목 시작 'turn off ai'가 6편과 같음 — 주 검색어 그대로라 유지·끝맺음은 다름, 예약 `createdAt`, 대표 alt 블로그 강의 형식, 삭제된 도움말 기록 사본이 짧음(의도), 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. `extlink_check.py --slug`: 19개 중 정상 18·이동 1(My Activity 로그인, 행동 링크라 유지). `link_audit.py` 문제 없음. 인용문은 `quote_check.py`·문자열 대조로 사본과 일치(대문자로 시작하는 원문 3곳은 인용도 대문자로)
+
+**개선 작업** (주간 점검 '보통' 항목 중 작은 것, 기존 글은 한 글에 한 가지만)
+
+| 글·파일 | 바꾼 내용 | `updatedAt` | 검증 기록 |
+| --- | --- | --- | --- |
+| `gemini-gems-to-skills` (색인) | 12-17 Gems 삭제 일정 뒤 기준으로: 첫 문단(삭제를 과거형, 남은 일 = 스킬 확인·자기 사본으로 파일 보충), 확인 날짜 12-19 추가, 'When do Gems go away?' 첫 문장·표 기준일, 일정 그림 아래 문단(FAQ 인용 'your Gems and their files will no longer be available'), `## What to do before December 17` → `## What to do now that personal Gems are gone`. Gemini 도움말 18560919·Workspace 관리자 가이드를 Chromium으로 다시 저장(`tests/gemini-gems-to-skills/sources-2026-12-20/`): FAQ는 여전히 '12-17 삭제' 일정 그대로, 공유 권한·100 MB·Canvas 미지원·업무 2027-03·학교 2027-06 같음. 계정이 없어 실제 삭제는 'according to Google's schedule'로 | 2026-12-19T17:44Z | 없음(정확성 갱신, 지표 목적 아님) |
+| `chatgpt-reference-chat-history`·`transcribe-audio-offline-free` | OpenAI 도움말 링크 2개를 이름이 바뀐 최종 주소로(둘 다 200) | 그대로 | - |
+| `claude-incognito-mode` | 설명 162 → 155자('your' 뺌) | 그대로 | - |
+| `turn-off-meta-ai-instagram` | 'Facebook's Help Center gave the same "no direct option" answer' 뒤에 '10월 기준, 12-18에는 지원 답이 4가지를 나열'로 시점 추가(세션 127 사본) | 그대로 | - |
+| `tools/weekly_checks.py` | source_diff 최소 시간 제한 2400초(`MIN_TIMEOUT`) | - | - |
+
+**지표 (`daily_metrics.py` 회차 2026-12-19T17:05:40Z, 2026-11-21 ~ 2026-12-19, 이전 회차 2026-12-18T17:05:48Z 대비)**
+
+- 노출 1,986 → **2,006**, 클릭 8 → 8, CTR 0.4%, 평균 순위 34.7 → **34.8** (글별 노출 상위 6: `free-offline-ai-tools` 249·37.7위·클릭 3 / `turn-off-ai-in-chrome` 247·42.3위·클릭 2 / `image-to-text-offline-free` 42·28.0위 / `transcribe-audio-offline-free` 32·63.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 13·8.3위. 지운 URL `microsoft-end-of-support-dates` 585·21.2위·클릭 2 / `convert-publisher-file-to-pdf` 156·53.4위·클릭 1 / `jpg-to-pdf-free` 131·62.3위 / `iphone-duo-sold-out` 130·38.4위 / `merge-pdf-files-free` 113·57.9위 / `convert-heic-to-jpg-free` 45·15.3위 / `compress-image-to-100kb` 25·64.2위 / `iphone-handoff-verizon-cost` 14·21.7위 / `free-offline-text-to-speech` 7·23.7위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위 / `windows-10-esu-extended` 1·11.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 · 12-14~20 0 (미확정, 노출 **155**)
+- sitemap 마지막 다운로드: `rss.xml` 12-18 14:03 → **12-19 14:08**, `sitemap.xml` 12-18 02:35 → **12-19 01:20** UTC
+- URL 검사: 색인 6/38 → **6/39**, Discovered 18 → 18 · URL is unknown 14 → **15**, 미색인 33편 중 Google이 본 링크가 있는 글 22 → 22. 가장 최근 크롤링(색인 페이지) 12-13 23:35 UTC (`free-offline-ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown → **Discovered**(sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-20 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 70일/92일(2027-01-11) · 색인율 15%(6/39, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1) → 미충족
+
+**해석**
+
+- 색인 6/39(Facebook 글 공개로 분모 +1), Discovered 18 · URL is unknown 15 그대로. 허브 `turn-off-ai-features`가 처음으로 Discovered(sitemap.xml) — 크롤링은 아직 없음. 이전 회차 뒤 새 크롤링 없음(가장 최근 12-13 23:35 UTC, 6일째). 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 1,986 → 2,006·클릭 8, 평균 순위 34.8. 12-14~20 주(미확정)는 클릭 0·노출 155. 확정 주 클릭이 4 → 3 → 1로 줄어 4주 연속 증가 조건은 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 70/92일, 색인율 15%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **같은 회사의 AI 대화 기능도 보관 규칙이 기능마다 다름**: Ask YouTube 시청 중은 계정 연결 대화 45일 뒤 자동 삭제, 검색은 My Activity에서 지우고 검색창 기록 삭제는 '최근 대화만', Ask Music은 'YouTube Search History 설정을 따름' — 사람 검토본은 셋 다 계정과 분리해 최대 3년. 상위 결과는 다루지 않음 → writing-guide '정확성'에 추가
+- **도움말 FAQ의 'Can I turn off …? No.' 답이 가장 강한 근거**: AI 요약(14089423)·댓글 주제(14239105) 모두 'you can't turn off'. 접힌 FAQ는 `capture.cjs`(a.zippy 펼치기)로는 안 펼쳐져 질문을 눌러 펼치는 `capture-faq.cjs`를 만듦
+- **youtube.com 시청 페이지는 자동화 브라우저 첫 요청부터 Google 'unusual traffic' 확인 화면** → 우회하지 않음(README 인프라 기록). 검색 결과·youtube.com/new는 열림
+- **Trends에서 하위 검색어가 메인보다 훨씬 클 수 있음**: `youtube auto dubbing turn off` 평균 4.3(최근 14.4) vs `turn off ai in youtube` 0.3. 자동완성 3곳 규칙으로 메인을 고르고, 큰 서브는 다음 글(backlog)로
+- 매일 일반 세션이 되면서 주간 점검의 '보통' 항목(브라우저 새 판·허브 갱신)이 3주째 밀림 → 이번 세션은 대표 이미지 생성 시간(54분)에 작은 항목 5개를 처리. 큰 항목은 다음 세션이 새 글 조사 전에
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~127과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(8.8초), 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-ai-in-youtube`(12-20 16:59 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2: Chrome 159·Edge 159·Firefox 162·Brave 1.101 재확인(1편이라도), 허브 `turn-off-ai-features` 새 글 14편 반영(설명·첫 두 문단·개수)
+3. 다음 일반 세션 후보: `youtube auto dubbing turn off`(Trends 4.3·최근 14.4, Google·Bing + YouTube 변형 — 이 글 절보다 시청자 쪽 깊게, 같은 문장 반복 없이), `turn off ask youtube`(3곳), `youtube ai age verification`(3곳), `turn off meta ai messenger`(3곳, Facebook 글 FAQ와 겹치지 않는 각도가 있을 때만), `whatsapp incognito chat meta ai`(3곳)
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 Facebook 글은 약 1시간 6분 늦음)
+5. V11 사이트 전체 판정 12-31
+
+
 ## 2026-12-19 · 세션 127 (정기 실행, 일반 세션): Facebook의 Meta AI 끄기 — 마스터 스위치 없음, 카메라 롤 제안 vs 클라우드 처리, AI 게시물 제목·댓글 요약(그룹 글은 못 끔·검색엔진 결과), 릴스 AI 더빙, 못 끄는 것
 
 토요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

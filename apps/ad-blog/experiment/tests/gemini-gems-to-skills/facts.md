@@ -92,3 +92,16 @@
 - 글 변경: 첫 두 문단(지난 날짜 → 과거형, 12-17 전 할 일), 일정 표 기준일, 유료 플랜 절 요구 조건(Keep Activity 행 삭제·설명 문장), 이전 안 되는 것 표(기준일·공유 행), '모두 옮겨야 하나' 절 → 'What to do before December 17' 단계 목록, FAQ 공유 답, Connected Apps 링크 앵커에서 '83' 삭제(칼럼은 90개로 갱신됨)
 - 측정은 다시 돌리지 않음 (이름·파일 규칙 그대로). 직접 확인 못 한 것은 그대로: Gemini 로그인 화면
 - 12-17 삭제 뒤 다시 갱신 필요 (log.md 세션 111 다음 할 일)
+
+## 2026-12-20 KST 갱신 (세션 128, 12-17 삭제 일정 뒤)
+
+`sources-2026-12-20/`: Gemini 도움말 18560919(전환 FAQ)·Workspace 관리자 가이드를 Playwright Chromium(`../turn-off-ai-in-youtube/render.cjs`)으로 다시 저장. 12-04 사본은 curl 추출이라 줄 diff 대신 문장 대조.
+
+| 확인 | 결과 |
+| --- | --- |
+| FAQ 일정 | 여전히 'December 17, 2026: Gems are removed from Gemini Apps. You'll no longer be able to access your Gems.' (미래형 그대로, 갱신일 표시 없음) |
+| 파일 | 'you can download your files from Gems before December 17, 2026. After this, your Gems and their files will no longer be available in Gemini Apps.' |
+| 유지 | 공유 권한 이전('Sharing permissions automatically carry over'), 100 MB, Canvas·Deep Research 미지원, Customize > Skills 경로, 업무 2027-03-01·학교 2027-06-01(관리자 가이드 'No sooner than') |
+
+- 글 변경: 첫 문단(12-17 삭제를 과거형, 남은 일 = 스킬 확인·자기 사본으로 파일 보충), 둘째 문단 확인 날짜 12-19 추가, 'When do Gems go away?' 첫 문장·표 기준일, 일정 그림 아래 문단(FAQ 인용), Workspace 문단 끝, '## What to do before December 17' → '## What to do now that personal Gems are gone'(단계 2·3을 삭제 뒤 기준으로). `updatedAt` 갱신
+- 계정이 없어 실제로 지워졌는지는 확인하지 못함 → 본문은 'according to Google's schedule'로 씀. 되찾는 방법은 Google 문서에 없음('describe no way')

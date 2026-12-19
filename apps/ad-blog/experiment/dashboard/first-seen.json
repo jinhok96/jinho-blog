@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:05:48Z",
+ "updatedAt": "2026-12-19T17:05:40Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -186,7 +186,15 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
-  "turn-off-alexa-plus": {},
+  "turn-off-alexa-plus": {
+   "discoveredAt": "2026-12-19T17:05:40Z",
+   "feedSeenAt": "2026-12-19T17:05:40Z",
+   "sitemapSeenAt": "2026-12-19T17:05:40Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
+  },
   "turn-off-apple-intelligence-iphone": {
    "firstSeenLinkAt": "2026-11-22T00:22:11Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
@@ -257,6 +265,7 @@
     "/rss.xml"
    ]
   },
+  "turn-off-meta-ai-facebook": {},
   "turn-off-meta-ai-instagram": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
    "discoveredAt": "2026-11-04T21:54:53Z",
@@ -293,6 +302,7 @@
   "whatsapp-private-processing": {
    "discoveredAt": "2026-12-18T17:05:48Z",
    "feedSeenAt": "2026-12-18T17:05:48Z",
+   "sitemapSeenAt": "2026-12-19T17:05:40Z",
    "discoveredVia": [
     "/rss.xml"
    ]

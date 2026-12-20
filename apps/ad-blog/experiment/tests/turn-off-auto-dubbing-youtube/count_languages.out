@@ -1,0 +1,8 @@
+원래 언어 행 수: 30
+영어로 더빙되는 원래 언어: 29 ['Arabic', 'Bengali', 'Chinese', 'Chinese (Traditional)', 'Dutch', 'Farsi', 'French', 'German', 'Hebrew', 'Hindi', 'Indonesian', 'Italian', 'Japanese', 'Korean', 'Malayalam', 'Polish', 'Portuguese', 'Punjabi', 'Romanian', 'Russian', 'Spanish', 'Swahili', 'Tamil', 'Telugu', 'Thai', 'Turkish', 'Ukrainian', 'Urdu', 'Vietnamese']
+  그중 영어 더빙이 expressive speech(*): 13 ['Arabic', 'Bengali', 'French', 'German', 'Hindi', 'Indonesian', 'Italian', 'Korean', 'Portuguese', 'Russian', 'Spanish', 'Telugu', 'Ukrainian']
+영어 원본 → 더빙 언어 수: 20 ['Arabic', 'Bengali', 'Dutch', 'French*', 'German*', 'Hebrew', 'Hindi*', 'Indonesian*', 'Italian*', 'Japanese', 'Korean', 'Malayalam', 'Polish', 'Portuguese*', 'Punjabi', 'Russian', 'Spanish*', 'Tamil', 'Telugu', 'Ukrainian']
+  그중 expressive(*): ['French*', 'German*', 'Hindi*', 'Indonesian*', 'Italian*', 'Portuguese*', 'Spanish*']
+영어가 아닌 언어끼리: {'Hindi': ['Bengali'], 'Korean': ['Indonesian'], 'Portuguese': ['Spanish'], 'Spanish': ['Arabic', 'Portuguese']}
+expressive speech가 붙는 더빙 언어: 8 ['English', 'French', 'German', 'Hindi', 'Indonesian', 'Italian', 'Portuguese', 'Spanish']
+표에 나오는 언어 전체(Chinese·Chinese (Traditional) 따로): 30

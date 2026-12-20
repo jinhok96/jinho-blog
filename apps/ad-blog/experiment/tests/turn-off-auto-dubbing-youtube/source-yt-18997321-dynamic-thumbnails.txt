@@ -1,0 +1,75 @@
+# 가져온 시각: 2026-12-20T17:17:47.701Z
+# 원본: https://support.google.com/youtube/answer/18997321?hl=en
+Use Dynamic Thumbnails - YouTube Help
+https://support.google.com/youtube/answer/18997321?hl=en
+
+Use Dynamic Thumbnails
+
+The Dynamic thumbnails feature lets you upload up to three custom thumbnails and optional paired titles for a single video. YouTube then shows each viewer the optimal thumbnail option to maximize watch time. Instead of running a temporary A/B Test to find one winner for everyone, this feature runs continuously until stopped.
+
+Note: For any video, you can choose between a standard A/B Test and Dynamic thumbnails. Only one experiment can run on a video at a time.
+Eligibility requirements
+Desktop only: You can view Dynamic thumbnails results on a mobile device, but setup and management must be done on a computer.
+Enable advanced features: You must unlock access to advanced features to use this tool. Learn how to unlock access to advanced features.
+Video formats: The feature works on new and existing long-form videos (public or unlisted) and past live streams. Shorts, ongoing live streams, Made for Kids videos, and age-restricted videos are not eligible.
+Translated content: If you use localized audio tracks or translated titles, viewers in those languages will see your default thumbnail (Thumbnail 1 in your setup). Dynamic thumbnails only run for your video's primary language.
+Note: Your content must follow our Community Guidelines or you may lose access to this feature.
+Run Dynamic thumbnails
+
+You can set up Dynamic thumbnails for new uploads and existing videos in YouTube Studio on a computer.
+
+Sign in to YouTube Studio
+Choose an option:
+For a new upload: From the upper right corner, click CREATE   Upload videos and select your video file. In Details, navigate to the Thumbnail section and click Experiments.
+For an existing video: From the left menu, click Content and select your video. In the Thumbnail section, click Experiments.
+From the left menu, click Content and select your video.
+In the thumbnail section, click Experiments.
+Choose Dynamic thumbnails in the guided two-step setup.
+Upload 2 or 3 custom thumbnails with optional paired titles, then click Done.
+Note: You can't run A/B testing and Dynamic thumbnails at the same time on the same video.
+Review or stop Dynamic thumbnails
+
+You can review your results or stop Dynamic thumbnails at any time in YouTube Studio.
+
+On your computer, sign in to YouTube Studio.
+From the left menu, click Content and select your video.
+Click on the thumbnail and “View Experiment” to review your status and Watch Time gain.
+Click Stop to end continuous optimization.
+
+In YouTube Studio, you will see your video's Watch Time gain once it is statistically significant. Watch time metrics will not appear immediately. The system needs at least 24 hours or 30,000 impressions before it can display reliable Watch Time results. But it will start optimizing your thumbnails from the start.
+
+Recent performance (Last 24 hours), Works best for displays each thumbnail’s impression share—how often YouTube showed that thumbnail over the past 24 hours to viewers.
+
+Note: Impression share shifts over time as audiences change and the system adapts. A low percentage doesn't mean a thumbnail is bad; it may still be the best match for a smaller group of users. If you stop a run, the option with the highest recent impression share becomes your video's default.
+Tips
+
+To get the best results from Dynamic thumbnails, follow these suggestions:
+
+Run diverse experiments: Dynamic thumbnails work best when you provide 2 or 3 clearly different, high-quality thumbnail concepts—such as different hooks, different people or objects, key moments, or visual styles—rather than minor tweaks of the same image.
+Give yourself time: We recommend letting Dynamic thumbnails run for at least 7 days. This timeframe gives the system enough time to adapt to viewer preferences.
+Ensure all images follow custom thumbnail best practices.
+FAQs
+
+How do Dynamic thumbnails differ from A/B testing?
+
+Standard A/B testing runs a temporary test, selects one winning thumbnail, and displays that winner to all viewers.
+
+Dynamic thumbnails use continuous optimization to serve different thumbnails to different audience groups simultaneously. The system adapts as the audience shifts.
+
+Can I test titles with Dynamic thumbnails, and how are they incorporated?
+
+You can pair an optional title with each of your 2–3 thumbnails in the “Experiments” setup. This allows you to run Dynamic thumbnails with thumbnails only or with title-and-thumbnail pairs.
+
+Each title stays paired with its corresponding thumbnail during optimization. If you stop the run, the system will default to the thumbnail and title with the highest impression share.
+
+Why do Dynamic thumbnails optimize for watch time?
+To help your video get high-quality engagement, the system optimizes for overall watch time instead of click-through rate (CTR). Watch time optimization helps ensure your thumbnails accurately represent your content. This approach attracts viewers who stay and watch your video.
+
+Where do Dynamic thumbnails appear?
+
+Dynamic thumbnails are currently served to viewers on the YouTube “Home” page and in the “Watch Next” recommendations. Across all other areas of YouTube—including “Search” results, your "Channel" page, Playlists, TV apps, and external website embeds—viewers will see your video's designated default thumbnail.
+Give feedback about this article
+Was this helpful?
+How can we improve it?
+YesNo
+Submit

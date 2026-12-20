@@ -641,6 +641,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off auto dubbing youtube": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-20",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 31.18,
+   "refMax": 100
+  },
   "turn off claude memory": {
    "avg": 0.0,
    "max": 0.0,

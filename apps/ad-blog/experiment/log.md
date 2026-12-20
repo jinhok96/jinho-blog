@@ -2,6 +2,68 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-21 · 세션 129 (정기 실행, 일반 세션): YouTube 자동 더빙 끄기 — 시청자 스위치 없음, Preferred languages는 '이 언어는 번역 안 함' 규칙, 기본 트랙은 시청 기록, 영어로 더빙되는 29개 언어, AI 더빙 vs 크리에이터 더빙 + Chrome 159 정책 대조
+
+월요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 128 다음 할 일 1): `turn-off-ai-in-youtube`(`createdAt` 12-20 07:59 UTC)는 200, sitemap `<loc>` 48개 안에 있음. 공개는 `scheduled-publish` 12-20 13:23 UTC 실행에서 — **약 5시간 24분 늦음**(그 앞 실행 06:24 UTC, createdAt 1시간 35분 전). 12-20 실행 01:02·06:24·13:23 UTC로 하루 3회 → user-todos '외부 크론' 행 그대로
+
+**발행**: `turn-off-auto-dubbing-youtube` — `Turn Off Auto Dubbing on YouTube as a Viewer` (`ai-settings` 상시 글, 어제 YouTube 글의 키워드 6종 서브, `createdAt` 2026-12-21T06:52Z = 15:52 KST 예약 공개)
+
+- 주제 선정: 세션 128 다음 글 후보 1순위 `youtube auto dubbing turn off`를 다시 확인 → 그 문구는 Google·Bing만, **`turn off auto dubbing youtube`가 Google·Bing·YouTube 3곳** 그대로(더 구체적인 `… android`·`… shorts`는 Google·Bing 2곳) → 주 검색어로. `turn off ask youtube`·`youtube ai age verification`도 3곳이지만 수요가 작음. `trends_compare.py`(두 번 429 뒤 성공): **`turn off auto dubbing youtube` 평균 13.1·최고 100·최근 7개 지점 85.0**, `youtube auto dubbing turn off` 12.7·80.0, `turn off ask youtube` 3.7, `turn off ai in youtube` 2.5 → 최근 급증. `keyword_trends.py` 0.0(기준 평균 31.18)
+- 상위 결과: YouTube 도움말 15569972(크리에이터 끄기 중심)·typecast.ai(더빙 회사)·heise(2025 '못 끔')·Chrome 웹 스토어 확장·Mozilla·Opera 포럼 질문·galaxus·lilachbullock·techbloat. 공통은 Audio track·'시청자 스위치 없음'·확장 프로그램. 빈틈: Preferred languages의 실제 규칙(끄기가 아니라 '이 언어는 번역 안 함'), 설정하지 않으면 시청 기록으로 기본 트랙, 표시 언어와 다른 설정, 언어 쌍 표, 더빙 안 되는 조건, AI 더빙 vs 크리에이터 더빙
+- 1차 출처 사본(`tests/turn-off-auto-dubbing-youtube/`): **YouTube Help 9개**(자동 더빙·기본 언어는 컴퓨터·Android·iPhone 탭 따로, 다국어 오디오·동영상 언어·언어와 위치·자막·Premium 혜택·용어집·Dynamic thumbnails) + YouTube 블로그 3편(2024-12-10 출시·2026-02-04 전체 공개와 Preferred Language·2026-05-15 설명). 문서 번호는 Help Center 검색 화면(`search.cjs`)으로 찾음. 자동 더빙 도움말은 전날 사본과 본문 같음
+- 차별점: ① Preferred languages = '원래 오디오가 목록 언어면 번역 안 함' → 목록에 없는 언어는 계속 더빙, 배우는 언어도 넣으면 원래 소리(제목·설명도 원문) ② 트랙 고르는 순서 그림(목록 → 시청 기록 → 그 언어 트랙 → 직접 고른 트랙 기억) ③ 표시 언어는 브라우저 저장·더빙 설정 아님 ④ **도움말 표를 `count_languages.py`로 셈: 영어로 더빙되는 원래 언어 29개(그중 13개 expressive), 영어 → 20개(7개 expressive), expressive 더빙 언어 8개, 영어 밖 쌍 4행** — 블로그 '27 languages'와 다름을 밝힘 ⑤ 더빙 안 되는 조건(120분·말 없음·지원 안 함·감지 실패·빠른 말·저작권)과 Smart Filtering, 예전 영상도 나중에 더빙·다시 생성 ⑥ AI 더빙('auto-dubbed') vs 크리에이터 다국어 오디오(자동 더빙을 지워야 올림), Facebook 'Meta AI translation'과 비교 ⑦ 크리에이터: 컴퓨터·Studio 앱(Publish manually) 경로, 영상별 게시 취소·삭제(컴퓨터만, 삭제는 되돌릴 수 없음), 원래 언어 고치면 다시 생성, 실험 기능 ⑧ 2024 → 2026 변화 타임라인
+- 검증 유형 **조사형**: youtube.com 시청 페이지가 headless Chromium에 **'Sign in to confirm you’re not a bot'**(12-20은 /sorry) → 우회하지 않고 도움말 기준으로 쓰고 첫머리·How we checked에 밝힘. 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 3: 트랙 고르는 순서·언어 쌍·타임라인 / 도움말 캡처 2: Android 기본 언어 단계(규칙 문장·Languages > Preferred languages 강조), 더빙 안 되는 조건). alt는 블로그 강의 규칙 `Turn off auto dubbing YouTube image N: …`
+- 행동 링크: 기본 언어 도움말·자동 더빙 도움말(언어 표)·YouTube Studio. 본문 외부 링크 고유 11개
+- 역링크 4곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'Turning off AI in other browsers and on your phone' 절 Alexa 문단 뒤 새 1문장 문단('Video apps add AI voices as well…'), `turn-off-ai-in-youtube` 더빙 절 끝 1문장, `turn-off-meta-ai-facebook` 릴스 더빙 절 끝 1문장, 허브 `turn-off-ai-features` 요약 표 'YouTube auto dubbing' 행. 새 글 → 허브·`turn-off-ai-in-youtube`·`turn-off-meta-ai-facebook`·`check-if-image-is-ai-generated`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 44자·주 검색어 맨 앞('on' 한 단어 끼움)·h1 = 제목, 설명 159자에 'turn off auto dubbing', 첫 문장에 주 검색어, h2 12개·h3 4개 순서, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, 어제 글과 주 검색어 다름(겹침은 역링크로 연결, `dup_check` 반복 문장 0·겹침 2.3%), em dash·AI 상투어 0) → 고칠 것 없음
+- 대표 이미지: 46.5분, 시드 347410687 — 연한 코랄 핑크 배경, 가운데 안테나 달린 포레스트 그린 레트로 TV(빈 화면), 위쪽 크림색 빈 말풍선 2개, 왼쪽 그린 스탠드 마이크, 오른쪽 앞 둥근 다이얼. 장면의 두 말풍선 사이 양방향 화살표는 빠졌지만 글자·로고·특정 제품 모양 없어 그대로 씀. 생성 중 도움말 렌더링·캡처·그래픽 작업을 함께 했고 빌드는 생성이 끝난 뒤에 돌림(메모리)
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 73·WARN 3·FAIL 0** — lint·test·build, `<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.64). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고(백업과 diff 같음) `--build` 없이 **PASS 69·WARN 4·FAIL 0**(WARN: 예약 `createdAt`, 대표 alt 블로그 강의 형식, 봇 확인 기록 사본이 짧음(의도), 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. `extlink_check.py --slug`: 11개 중 정상 10·이동 1(YouTube Studio 로그인, 행동 링크라 유지). `link_audit.py` 문제 없음. `dup_check.py` 2편 이상 반복 문장 0(어제 YouTube 글과 겹침 2.3%). 인용문 26개는 `quote_check.py`·문자열 대조로 사본과 일치(짝이 어긋난 8개는 따로 대조)
+
+**개선 작업** (주간 점검 12-20 우선순위 1 '반복 일정' 중 Chrome 정책 부분만, 글은 고치지 않음)
+
+| 대상 | 한 일 | `updatedAt` | 검증 기록 |
+| --- | --- | --- | --- |
+| `turn-off-ai-in-chrome` (색인) | Chromium 소스 `policy_definitions/GenerativeAI/` 목록을 태그 158.0.8127.89(35개)·159.0.8154.112(34개)로 비교: **글이 쓰는 정책 7개 모두 159에 있음**, 빠진 것은 글에서 안 쓰는 `GeminiEnterpriseSettings`(158도 deprecated), 새로 159부터 지원하는 `GeminiChromeFileUploadSettings`(Gemini in Chrome 파일 업로드 허용·차단). 기록 `tests/turn-off-ai-in-chrome/recheck-2026-12-21.md`. 화면(chrome://settings/ai) 재확인은 Chrome 159 실제 빌드로 다음에 | 그대로 | - |
+| 허브 `turn-off-ai-features` | 요약 표에 'YouTube auto dubbing' 행만 추가(새 글 규칙). 설명·첫 두 문단·그림 갱신은 주간 점검 우선순위 2 그대로 남음 | 그대로 | - |
+
+**지표 (`daily_metrics.py` 회차 2026-12-20T17:06:09Z, 2026-11-22 ~ 2026-12-20, 이전 회차 2026-12-19T17:05:40Z 대비)**
+
+- 노출 2,006 → **2,005**, 클릭 8 → 8, CTR 0.4%, 평균 순위 34.8 → **35.4** (글별 노출 상위 6: `turn-off-ai-in-chrome` 244·42.5위·클릭 2 / `free-offline-ai-tools` 242·37.8위·클릭 3 / `image-to-text-offline-free` 42·28.0위 / `transcribe-audio-offline-free` 33·64.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 13·8.3위. 지운 URL `microsoft-end-of-support-dates` 585·21.2위·클릭 2 / `convert-publisher-file-to-pdf` 164·54.1위·클릭 1 / `jpg-to-pdf-free` 133·61.5위 / `iphone-duo-sold-out` 130·38.4위 / `merge-pdf-files-free` 118·59.1위 / `convert-heic-to-jpg-free` 47·15.5위 / `compress-image-to-100kb` 28·64.5위 / `iphone-handoff-verizon-cost` 14·21.7위 / `free-offline-text-to-speech` 7·23.7위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위 / `windows-10-esu-extended` 1·11.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 · 12-14~20 0 (미확정, 노출 **183**)
+- sitemap 마지막 다운로드: `rss.xml` 12-19 14:08 → **12-20 13:56**, `sitemap.xml` 12-19 01:20 → **12-20 00:12** UTC
+- URL 검사: 색인 6/39 → **6/40**, Discovered 18 → **21** · URL is unknown 15 → **13**, 미색인 34편 중 Google이 본 링크가 있는 글 22 → 22. 가장 최근 크롤링(색인 페이지) 12-19 19:06 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: `image-to-text-offline-free` 12-19 19:06
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered(sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-21 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 71일/92일(2027-01-11) · 색인율 15%(6/40, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1) → 미충족
+
+**해석**
+
+- 색인 6/40(YouTube 글 공개로 분모 +1), Discovered 18 → 21 · URL is unknown 15 → 13: 크롤링 기록 없는 글끼리 상태만 옮겨 감. **이전 회차 뒤 새 크롤링 1건**(`image-to-text-offline-free` 12-19 19:06 UTC, 색인 글 재방문) — 미색인 글 첫 크롤링은 여전히 없음. 허브 `turn-off-ai-features` Discovered 그대로. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 2,005·클릭 8, 평균 순위 35.4. 12-14~20 주(미확정)는 클릭 0·노출 183. 확정 주 클릭 4 → 3 → 1로 줄어 4주 연속 증가 조건 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 71/92일, 색인율 15%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **'끄기' 검색어인데 설정은 '이 언어는 그대로' 규칙**: YouTube 시청자에게 자동 더빙 끄기 스위치는 없고, Preferred languages는 '원래 오디오가 목록 언어면 번역 안 함'(13339776). '설정하지 않으면 시청 기록으로 기본 언어'는 시청자 도움말이 아니라 크리에이터용 다국어 오디오 도움말(13338784)과 2026-02-04 블로그에만 있었음 → writing-guide '정확성'에 추가
+- **도움말 표와 블로그 숫자가 다름**: 블로그(02-04) '27 languages', 도움말 표는 원래 언어 30행(중국어·번체 따로) → 표를 스크립트로 세어 날짜와 함께 쓰고 차이를 밝힘
+- **youtube.com 시청 페이지 차단 화면이 바뀜**: 12-20 `google.com/sorry` → 12-21 'Sign in to confirm you’re not a bot'(로그인 요구). 둘 다 우회하지 않음 → README 인프라 기록
+- **Trends에서 서브 검색어가 메인보다 크고 최근 급증**: `turn off auto dubbing youtube` 최근 7개 지점 85.0(평균 13.1) vs `turn off ai in youtube` 17.6 — 블로그 강의 '키워드 6종 따로 쓰기'로 큰 서브를 바로 다음 날 쓴 사례. 발행 4주 뒤 두 글 노출을 비교(H6)
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~128과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`(8.5초), 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-auto-dubbing-youtube`(12-21 15:52 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2: Chrome 159 화면 재확인(정책은 이번 세션 대조 끝, `recheck-2026-12-21.md`)·Edge 159·Firefox 162·Brave 1.101, 허브 `turn-off-ai-features` 새 글 15편(Acrobat ~ 자동 더빙) 반영(설명·첫 두 문단·그림·개수)
+3. 다음 일반 세션 후보: `turn off ask youtube`(3곳), `youtube ai age verification`(3곳, '전문 정보' 설명형), `whatsapp incognito chat meta ai`(3곳), `turn off meta ai messenger`(3곳, Facebook 글 FAQ와 겹치지 않는 각도일 때만). YouTube 글이 이틀 연속이므로 다음은 다른 회사 제품 우선. `youtube preferred language`(3곳)는 이 글과 겹쳐 'not working' 각도일 때만
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 YouTube 글은 약 5시간 24분 늦음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-20 · 주간 SEO 점검
 
 점검 시각: 2026-12-20 02:12 KST (일요일 02시 세션이 먼저 하는 점검. 2026-12-04 결정으로 일요일도 일반 세션이라 점검 뒤 새 글). 기준 `origin/main` bcb6535. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(12-13 ~ 12-19) `main`에 머지된 글·코드 — 새 글 6편(`turn-off-gemini-in-google-photos` 12-14, `turn-off-now-brief` 12-15, `turn-off-meta-ai-whatsapp` 12-16, `turn-off-alexa-plus` 12-17, `whatsapp-private-processing` 12-18, `turn-off-meta-ai-facebook` 12-19 예약), 역링크, 대시보드 지표 커밋. 데이터: `weekly_checks.py`(5개 도구 종료 코드 0, **source_diff 900초 시간 제한 초과** → 같은 세션에서 따로 다시 실행, 아래) + 같은 세션 `session_report.py` 지표 블록 + 라이브 점검(curl: robots·sitemap·리디렉트·canonical·JSON-LD) + GitHub Actions `scheduled-publish` 실행 이력. searchfit-seo 스킬은 이번 세션에 없음 → README '주간 SEO 점검' 항목을 직접 확인하고, 새 글은 저장소 `seo-audit` 스킬(Skill 도구) On-Page로 점검.

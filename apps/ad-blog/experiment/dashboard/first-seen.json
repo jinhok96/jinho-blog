@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:06:09Z",
+ "updatedAt": "2026-12-21T17:05:56Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -190,11 +190,13 @@
    "firstSeenLinkAt": "2026-12-19T19:06:56Z",
    "discoveredAt": "2026-12-20T17:06:09Z",
    "feedSeenAt": "2026-12-20T17:06:09Z",
+   "sitemapSeenAt": "2026-12-21T17:05:56Z",
    "discoveredVia": [
     "/rss.xml"
    ]
   },
   "turn-off-alexa-plus": {
+   "firstSeenLinkAt": "2026-12-21T09:47:47Z",
    "discoveredAt": "2026-12-19T17:05:40Z",
    "feedSeenAt": "2026-12-19T17:05:40Z",
    "sitemapSeenAt": "2026-12-19T17:05:40Z",
@@ -208,6 +210,14 @@
    "discoveredAt": "2026-11-04T21:54:53Z",
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
+  },
+  "turn-off-auto-dubbing-youtube": {
+   "firstSeenLinkAt": "2026-12-21T09:47:47Z",
+   "discoveredAt": "2026-12-21T17:05:56Z",
+   "feedSeenAt": "2026-12-21T17:05:56Z",
+   "discoveredVia": [
+    "/rss.xml"
+   ]
   },
   "turn-off-claude-memory": {
    "discoveredAt": "2026-12-09T17:15:56Z",
@@ -274,7 +284,14 @@
    ]
   },
   "turn-off-meta-ai-facebook": {
-   "firstSeenLinkAt": "2026-12-19T19:06:56Z"
+   "firstSeenLinkAt": "2026-12-19T19:06:56Z",
+   "discoveredAt": "2026-12-21T17:05:56Z",
+   "feedSeenAt": "2026-12-21T17:05:56Z",
+   "sitemapSeenAt": "2026-12-21T17:05:56Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
   },
   "turn-off-meta-ai-instagram": {
    "firstSeenLinkAt": "2026-10-28T23:14:36Z",
@@ -283,6 +300,7 @@
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
   "turn-off-meta-ai-whatsapp": {
+   "firstSeenLinkAt": "2026-12-21T09:47:47Z",
    "discoveredAt": "2026-12-17T17:05:43Z",
    "feedSeenAt": "2026-12-17T17:05:43Z",
    "sitemapSeenAt": "2026-12-17T17:05:43Z",
@@ -292,6 +310,7 @@
    ]
   },
   "turn-off-now-brief": {
+   "firstSeenLinkAt": "2026-12-21T09:47:47Z",
    "discoveredAt": "2026-12-16T17:15:47Z",
    "feedSeenAt": "2026-12-16T17:15:47Z",
    "sitemapSeenAt": "2026-12-16T17:15:47Z",
@@ -301,6 +320,7 @@
    ]
   },
   "turn-off-zoom-ai-companion": {
+   "firstSeenLinkAt": "2026-12-21T09:47:47Z",
    "discoveredAt": "2026-12-16T17:15:47Z",
    "feedSeenAt": "2026-12-16T17:15:47Z",
    "sitemapSeenAt": "2026-12-16T17:15:47Z",
@@ -310,6 +330,7 @@
    ]
   },
   "whatsapp-private-processing": {
+   "firstSeenLinkAt": "2026-12-21T09:47:47Z",
    "discoveredAt": "2026-12-18T17:05:48Z",
    "feedSeenAt": "2026-12-18T17:05:48Z",
    "sitemapSeenAt": "2026-12-19T17:05:40Z",

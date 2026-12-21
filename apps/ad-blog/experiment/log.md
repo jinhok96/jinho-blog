@@ -2,6 +2,62 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-22 · 세션 130 (정기 실행, 일반 세션): Pinterest의 AI 끄기 — 마스터 스위치 없음, AI content·see fewer는 '줄이기 신호'(지원 범주·이미지 Pin·광고 무관), 라벨 판정 3가지, Canvas 학습 끄기의 범위(Navigator-1·방침), 보호자 설정
+
+화요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 129 다음 할 일 1): `turn-off-auto-dubbing-youtube`(`createdAt` 12-21 06:52 UTC)는 200, sitemap `<loc>` 49개 안에 있음. 공개는 `scheduled-publish` 12-21 08:58 UTC 실행에서 — **약 2시간 6분 늦음**(그 앞 실행 02:10 UTC). 12-20~21 실행 간격 4~7시간 → user-todos '외부 크론' 행 그대로
+
+**발행**: `pinterest-turn-off-ai` — `Pinterest Turn Off AI Settings and What Each One Does` (`ai-settings` 상시 글, 사이트 첫 Pinterest 글, `createdAt` 2026-12-22T12:55Z = 21:55 KST 예약 공개)
+
+- 주제 선정: 세션 129 후보(`turn off ask youtube`·`youtube ai age verification`·`whatsapp incognito chat meta ai`·`turn off meta ai messenger`)는 YouTube 사흘째·Meta AI 글이 많아 다른 회사 제품을 먼저 찾음. `demand_check.py suggest`: **`pinterest turn off ai` Google·Bing·YouTube 3곳**(더 구체적인 `… settings`·`… content`·`… images` 등은 Google만), `pinterest ai modified` 3곳(서브 후보), `turn off grok`·`turn off ai in grammarly`·`turn off chatgpt memory`는 3곳 같은 문구 없음. `trends_compare.py`: **`pinterest turn off ai` 평균 10.4·최고 85·최근 7개 지점 61.7**(같은 요청 `turn off auto dubbing youtube` 11.8·74.1, `pinterest ai modified` 0.8, `pinterest ai filter` 1.7). `keyword_trends.py` 0.01(기준 평균 37.68)
+- 상위 결과: Yahoo·Fast Company·AOL·Daily Dot·9to5Mac·online-tech-tips·Tom's Guide·TechCrunch·Engadget·metricool — 대부분 2025-10-16 출시 기사와 따라하기(GenAI interests·⋯ 메뉴·'완전히는 못 없앰'). 빈틈: 지금의 범주 목록(2025-12-12 food and drink), 라벨 판정 방식, 광고 무관, Canvas 학습 끄기의 범위, 2026-11-23 보호자 설정, Assistant·도움말 챗봇
+- 1차 출처 사본(`tests/pinterest-turn-off-ai/`): **Pinterest 도움말 10개**(Refine your recommendations·See fewer AI Pins·Gen AI labels·AI at Pinterest·Manage GenAI settings·privacy and data settings·personalized ads·Pinterest Assistant·GenAI support tools·parental passcode) + 뉴스룸 4편(2025-04-30 라벨·2025-10-16 조절기(12-12 갱신)·2025-10-30 Assistant·**2026-11-23 보호자 설정**) + 개인정보처리방침·이용약관(**둘 다 2026-11-12 시행**). help.pinterest.com은 Playwright `networkidle`에서 일부 글이 도움말 홈으로 넘어가 사본은 curl 원문 `<article>` 추출(`curl_text.py`), 캡처는 `domcontentloaded`로(`capture.cjs`)
+- 차별점: ① 설정별 '바꾸는 것 / 못 바꾸는 것' 표·그림(AI content 탭·⋯ see fewer·Canvas 학습·보호자 설정 / Assistant·광고·라벨은 스위치 없음) ② 'see fewer'는 '추천을 줄이라는 신호'(도움말), 'eligible image Pins'·지원 범주만, 추천 설정은 광고와 무관(도움말 문장) ③ 라벨 판정: IPTC 메타데이터 + 분류기 + 올린 사람 표시, 홍보 Pin 제외, 광고는 ⋯ 정보·미국·캐나다 'How this ad was made' ④ **범주 목록은 도움말에 없고(‘the above categories’) 뉴스룸 갱신 문단에만** ⑤ **Canvas 학습 끄기는 이름이 Canvas만** — AI at Pinterest 모델 공개: Canvas 6억 개 이상·2009년부터 수집·2023-01 무렵 첫 사용, Navigator-1은 2010년부터 공개 콘텐츠·2026-10 이후 AI 기능 사용 데이터, 방침은 'Pins, regardless of when they were posted' → '덮는지 문서에 없음'으로 씀, 18세 미만 자동 제외, EEA 이의 양식 ⑥ Assistant(미국 18세+ iPhone 베타, 끄는 설정 없음)·도움말 챗봇 대화 사람 검토 ⑦ 보호자 설정 'AI-generated content'·암호 잠금
+- 검증 유형 **조사형**: 설정 화면은 로그인 필요(`pinterest.com/settings/…` 302 → 홈), `pinterest.com/about/ai-content-check/`는 로그인 없이 홈 화면만 → 도움말 기준으로 쓰고 첫머리·How we checked에 밝힘. 이미지: AI 대표 이미지(아래) + 본문 6장(그래픽 3: 설정 지도·라벨 → 줄이기 흐름·타임라인 / 도움말 캡처 3: Refine your recommendations 선호 목록·AI labels on Pins·Manage GenAI settings 단계, 강조 상자 accent). alt는 블로그 강의 규칙 `Pinterest turn off AI image N: …`
+- 행동 링크: Refine your recommendations·Manage GenAI settings 도움말·라벨 이의 양식. 본문 외부 링크 고유 11개
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `check-if-image-is-ai-generated`** FAQ 'Do social media sites keep Content Credentials?' 끝 1문장(Pinterest가 IPTC 메타데이터·자체 감지로 라벨, 문단 링크 3 → 4), `opt-out-of-ai-training` LinkedIn 절 끝 1문장(Canvas 체크박스), 허브 `turn-off-ai-features` 요약 표 Pinterest 행. 새 글 → 허브·`opt-out-of-ai-training`·`check-if-image-is-ai-generated`·`turn-off-meta-ai-instagram`·`turn-off-ai-in-youtube`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 56 → 53자(WARN 55자 넘음 → 'Changes' → 'Does')·주 검색어 맨 앞·h1 = 제목, **설명·첫 문장에 'turn off AI' 문구가 없어 'no switch to turn off AI'로 고침**(설명 157자), h2 12개·FAQ h3 3개, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, 같은 주제 글 없음(Pinterest 첫 글), em dash·AI 상투어 0)
+- 대표 이미지: 43.7분, 시드 1142696505 — 세이지 그린 배경, 크림색 둥근 보드에 테라코타 압정으로 꽂은 빈 카드 14장, 둘레 반짝이 별, 오른쪽 깔때기로 떨어지는 카드, 앞쪽 막대. 장면의 '카드 모서리 별'·'슬라이더'가 다르게 나왔지만 글자·로고·Pinterest 상표 모양 없어 그대로 씀. 생성 중 도움말 캡처·그래픽·문서 작업을 함께 했고 빌드는 생성이 끝난 뒤에
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 73·WARN 2·FAIL 0** — lint·test·build, `<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.59). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고(백업과 diff 같음) `--build` 없이 **PASS 68·WARN 3·FAIL 0**(WARN: 예약 `createdAt`, 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. `extlink_check.py --slug`: 11개 모두 정상. `link_audit.py` 문제 없음. `dup_check.py`: 새 글 반복 문장 0·겹침 상위 10 밖. 인용문 30개는 `quote_check.py`·문자열 대조로 사본과 일치(짝이 어긋난 2개는 따로 대조)
+
+**지표 (`daily_metrics.py` 회차 2026-12-21T17:05:56Z, 2026-11-23 ~ 2026-12-21, 이전 회차 2026-12-20T17:06:09Z 대비)**
+
+- 노출 2,005 → **2,014**, 클릭 8 → 8, CTR 0.4%, 평균 순위 35.4 → **36.3** (글별 노출 상위 6: `turn-off-ai-in-chrome` 247·43.7위·클릭 2 / `free-offline-ai-tools` 243·37.6위·클릭 3 / `image-to-text-offline-free` 44·27.7위 / `transcribe-audio-offline-free` 33·64.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 12·8.5위. 지운 URL `microsoft-end-of-support-dates` 578·21.1위·클릭 2 / `convert-publisher-file-to-pdf` 194·56.5위·클릭 1 / `jpg-to-pdf-free` 129·61.5위 / `iphone-duo-sold-out` 128·38.9위 / `merge-pdf-files-free` 118·59.4위 / `convert-heic-to-jpg-free` 48·15.3위 / `compress-image-to-100kb` 31·65.9위 / `iphone-handoff-verizon-cost` 14·21.7위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `free-offline-text-to-speech` 4·24.5위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위 / `windows-10-esu-extended` 1·11.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-19~25 5 → 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 · 12-14~20 0 (미확정, 노출 **237**) · 12-21~27 **0** (미확정, 노출 **2**)
+- sitemap 마지막 다운로드: `rss.xml` 12-20 13:56 → **12-21 16:51**, `sitemap.xml` 12-20 00:12 → **12-21 01:30** UTC
+- URL 검사: 색인 6/40 → **6/41**, Discovered 21 → **16** · URL is unknown 13 → **19**, 미색인 35편 중 Google이 본 링크가 있는 글 22 → **21**. 가장 최근 크롤링(색인 페이지) 12-21 09:56 UTC (`/categories/ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: `/` 12-21 09:47 / `/categories/ai-tools` 12-21 09:56
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered → **URL is unknown**·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-22 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 72일/92일(2027-01-11) · 색인율 15%(6/41, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-09~11-15 2 → 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1) → 미충족
+
+**해석**
+
+- 색인 6/41(자동 더빙 글 공개로 분모 +1), Discovered 21 → 16 · URL is unknown 13 → 19: 크롤링 기록 없는 글끼리 상태만 옮겨 감. 이전 회차 뒤 새 크롤링은 홈(12-21 09:47)·`/categories/ai-tools`(09:56) 2곳 — 목록 페이지 재방문이지 미색인 글 첫 크롤링은 아님. 허브 `turn-off-ai-features`는 Discovered → **URL is unknown**으로 되돌아감. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 2,014·클릭 8, 평균 순위 36.3. 12-14~20 주는 클릭 0·노출 237(미확정). 확정 주 클릭 4 → 3 → 1 → (0)이라 4주 연속 증가 조건 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 72/92일, 색인율 15%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **학습 끄기 설정의 이름이 덮는 범위와 회사의 모델 공개 문단이 다름**: Pinterest 체크박스는 'Use your data to train Pinterest Canvas'(이미지 모델 하나)인데, AI at Pinterest 도움말의 모델 공개 절은 Navigator-1도 공개 콘텐츠·AI 기능 사용 데이터로 학습한다고 적었고, 방침은 Pin을 올린 시기와 관계없이 ML·GenAI 모델 학습 → writing-guide '정확성'에 추가. 모델 공개 절의 수치·기간이 상위 결과에 없는 '전문 정보'가 됨
+- **도움말이 '위의 범주'라고 하면서 목록을 싣지 않음**: see-fewer-ai-pins는 목록이 비어 있고 뉴스룸 2025-10-16 글 맨 위 'Update on December 12th, 2025' 문단에만 지금 범주가 있었음
+- **Trends에서 새 회사 검색어가 최근 급증**: `pinterest turn off ai` 최근 7개 지점 61.7(평균 10.4) — 어제 자동 더빙 글(74.1)과 같은 크기. 상위 결과가 2025-10 기사 위주라 '지금 상태' 글의 빈틈이 큼
+- help.pinterest.com: Playwright `networkidle`로 기다리면 일부 글이 홈(`/en`)으로 넘어감, curl 원문은 gzip이라 `--compressed` 필요 → README 인프라 기록
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~129와 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+- 허브 `turn-off-ai-features` 갱신(주간 점검 우선순위 2)은 그림(`ai-off-switch-by-product`)까지 다시 그려야 해 이번 세션에서 일부만 하면 writing-guide '허브 갱신은 함께 고침'에 어긋남 → 표 행만 넣고 남김. Chrome 159 화면 재확인도 12-04 기록이 Windows 실제 빌드라 Linux로 서둘러 비교하지 않음
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `pinterest-turn-off-ai`(12-22 21:55 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2(12-27 일요일 점검 전에 처리할 수 있으면): 허브 `turn-off-ai-features` 새 글 16편(Acrobat ~ Pinterest) 반영(설명·첫 두 문단·그림 `ai-off-switch-by-product`·개수), Chrome 159 화면 재확인(Windows 기준 비교가 어려우면 Linux 빌드로 하되 OS 차이를 기록)·Edge 159·Firefox 162·Brave 1.101
+3. 다음 일반 세션 후보: `pinterest ai modified`(3곳, 라벨 뜻·잘못 붙을 때 — 이 글 라벨 절과 겹치지 않게), `turn off ask youtube`(3곳), `youtube ai age verification`(3곳), `whatsapp incognito chat meta ai`(3곳). 같은 회사 글이 이틀 연속이면 다른 회사 먼저
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 자동 더빙 글은 약 2시간 6분 늦음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-21 · 세션 129 (정기 실행, 일반 세션): YouTube 자동 더빙 끄기 — 시청자 스위치 없음, Preferred languages는 '이 언어는 번역 안 함' 규칙, 기본 트랙은 시청 기록, 영어로 더빙되는 29개 언어, AI 더빙 vs 크리에이터 더빙 + Chrome 159 정책 대조
 
 월요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

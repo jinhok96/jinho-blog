@@ -1,0 +1,26 @@
+# 가져온 시각: 2026-12-22T17:21:54Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/14857131999764-What-happens-if-I-mention-My-AI-in-a-Chat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/14857131999764.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2025-08-08T16:36:48Z · edited_at: 2023-08-08T21:38:39Z
+
+What happens if I mention My AI in a Chat?
+
+If you have access to My AI, you can mention My AI in a Chat with a friend or group and ask it questions from inside that Chat! To mention My AI, type ‘@myai’ and select the My AI option. Continue typing your message and tap Send - My AI will reply to your question in the Chat!
+
+Please Note: My AI is only able to see and respond to messages where it is @mentioned; it does not have access to other messages with your friends or groups nor can it see your conversation history. Your messages mentioning My AI and its responses will be stored until you delete them. You can delete visible messages mentioning My AI and its responses by long pressing on the message, tapping 'Delete,' and confirming. You can also delete content shared with My AI that is no longer visible by following these steps:
+
+- Tap your Profile icon and tap ⚙️ to go to Settings
+
+- Scroll down to "Privacy Controls"
+
+- Tap 'Clear Data'
+
+- Tap 'Clear My AI Data' and confirm
+
+Or
+
+- Tap your Profile icon and tap ⚙️ to go to Settings
+
+- Scroll down to "Account Actions"
+
+- Tap 'Clear My AI Data,' and confirm

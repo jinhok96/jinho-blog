@@ -2,6 +2,61 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-23 · 세션 131 (정기 실행, 일반 세션): Snapchat My AI 끄기 — 끄는 스위치 없음, Clear from Chat Feed는 데이터를 안 지움, Clear My AI Data는 1:1만(그룹·Team Snapchat 제외·30일), 24시간만 답에 쓰고 광고 개인화, 그룹 My AI는 @ 없이 모두 읽음, Snapchat+ 조건이 도움말끼리 다름, Family Center Disable My AI
+
+수요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**예약 공개 확인** (세션 130 다음 할 일 1): `pinterest-turn-off-ai`(`createdAt` 12-22 12:55 UTC)는 200, sitemap `<loc>` 50개 안에 있음. 공개는 `scheduled-publish` 12-22 16:50 UTC 실행에서 — **약 3시간 55분 늦음**(그 앞 실행 08:58 UTC, 12-22 실행 간격 약 7~8시간) → user-todos '외부 크론' 행 그대로
+
+**발행**: `turn-off-my-ai-snapchat` — `How to Turn Off My AI on Snapchat and Clear My AI Data` (`ai-settings` 상시 글, 사이트 첫 Snapchat 글, `createdAt` 2026-12-23T03:57Z = 12:57 KST 예약 공개)
+
+- 주제 선정: 세션 130 후보 중 `pinterest ai modified`는 Pinterest 이틀 연속, YouTube·Meta AI 후보는 최근 글이 많아 다른 회사로. `demand_check.py suggest`: `turn off my ai snapchat`(Google)·`how to turn off my ai on snapchat`(Google·YouTube)·`how to turn off ai in snapchat`(Bing) — 같은 질문이 3곳에 문구만 다름, `snapchat my ai` 3곳, `remove my ai snapchat`·`clear my ai data snapchat` Google·YouTube. 비교 후보 `turn off ai overview google`(3곳·Trends 평균 5.4로 가장 큼)은 허브에 같은 질문의 절이 있고 google.com 결과 화면을 볼 수 없어 후순위 유지, `turn off copilot in teams`(YouTube 끄기 문구 없음·관리자 설정 중심)·`turn off ai in grammarly`(3곳 같은 문구 없음)·`turn off rufus`·`turn off grok`은 뒤로. `trends_compare.py`: `snapchat my ai` 평균 0.2·최근 1.0(같은 요청 `pinterest turn off ai` 0.3·1.0), 긴 문구는 모두 0.0. `keyword_trends.py` 0.0(기준 평균 68.62)
+- 상위 결과: LaptopMag·gHacks(2023-04)·techpoint.africa·Asurion·Android Authority·TechRadar·Dexerto·SlashGear·Distractify·ZDNET·ContentStudio — **대부분 2023년 출시 직후 따라하기**, 'Snapchat+만 없앨 수 있다'와 '이제 모두 가능'이 엇갈림. 빈틈: 지금 도움말 기준 경로, 지우기가 무엇을 안 지우나, 24시간·광고·광고 파트너 공유, 그룹 채팅, 위치·유령 모드, Family Center, 광고 링크, Perplexity·Team Snapchat
+- 1차 출처 사본(`tests/turn-off-my-ai-snapchat/`): **Snapchat 도움말 37개** — My AI 절 4개(Managing 6·Data 5·Chatting 9·Customizing 2)의 **글 22개 전부** + Family Center·Snapchat+·Perplexity·Team Snapchat·My Selfie·생성형 AI·데이터 사용표 등. help.snapchat.com은 Zendesk 공개 API(절 목록·본문·편집일, `snap_help.py`)로 받고 Chromium으로도 열림. Snap **Privacy by Product**(My AI 절)·**개인정보처리방침(2026-09-21 시행)**은 `render.cjs`
+- 차별점: ① 설정별 '바꾸는 것 / 남는 것' 표·그림 ② **Clear from Chat Feed는 데이터를 안 지우고, 메시지를 보내면 돌아옴** ③ **Clear My AI Data는 1:1 채팅만** — 그룹 채팅 메시지·Team Snapchat AI 답장(Clear Conversations)·Perplexity(Clear My Perplexity Data, 기본 14일)는 따로, 서버 삭제 최대 30일 ④ Privacy by Product: 지울 때까지 보관하지만 **답에는 지난 24시간만**, 광고 포함 개인화·**서비스 제공자·광고 파트너 공유**, 데이터 사용표 'Ads (only for content shared with My AI)', 광고 링크 'no way to opt out' ⑤ 읽는 채팅 그림: 1:1 전부·@myai는 언급 메시지만(2023 도움말)·**My AI가 든 그룹은 @ 없이 모든 메시지**(2026-02 도움말)·친구 Snap은 못 봄, Spotlight 댓글 @myai 답은 내 댓글을 지워도 남을 수 있음 ⑥ 위치는 **유령 모드와 무관**(폰 위치 권한 Never + Clear My AI Data) ⑦ **Snapchat+ 조건이 도움말끼리 다름**(단계 글 2025-09 언급 없음·고정 글 2026-06 Snapchat+ 배너 'Pin My AI?'·개요 'unpin/remove it with Snapchat+'·기능 목록 2026-07은 'Create a Bio for My AI'만) ⑧ iPhone 메뉴 이름이 같은 날(2026-09-15) 고친 두 글에서 다름(Clear Data > Clear My AI Data vs Delete Data > Delete My AI Data) ⑨ Family Center **Disable My AI**(저장·처리·답 안 함, 보호자는 내용 못 봄)가 유일한 '끄기' ⑩ My Selfie 광고 사용 끄기·공개 콘텐츠 학습 끄기
+- 검증 유형 **조사형**: Snapchat 설정은 로그인한 휴대폰 앱에서만 열려 직접 실행하지 못함 → 도움말 기준이라고 첫머리·How we checked에 밝힘. 이미지: AI 대표 이미지(아래) + 본문 7장(그래픽 3: 설정 지도·읽는 채팅·데이터 경로 / 캡처 4: unpin or remove·Snap saves content·Family Center·Privacy by Product My AI 절, 강조 상자 accent). alt는 블로그 강의 규칙 `Turn off My AI Snapchat image N: …`
+- 행동 링크: unpin or remove·delete your My AI data·turn off My AI for a teen 도움말. 본문 외부 링크 고유 20개(모두 200)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `check-if-image-is-ai-generated`** FAQ 'Do social media sites keep Content Credentials?' 아래 새 문단(Snapchat AI 이미지의 반짝이 유령 워터마크 — 기존 문단은 링크 4개라 새 문단으로), `turn-off-meta-ai-instagram` 보호자 FAQ 끝 1문장(Family Center Disable My AI 대비), 허브 `turn-off-ai-features` 요약 표 Snapchat My AI 행. 새 글 → 허브·`chatgpt-reference-chat-history`·`pinterest-turn-off-ai`·`opt-out-of-ai-training`·`turn-off-meta-ai-instagram`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 54자·주 검색어 맨 앞·h1 = 제목, 설명 149자·첫 문장에 'turn off My AI', 첫 100단어에 주 검색어, h2 12개·FAQ h3 3개, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, 같은 주제 글 없음(첫 Snapchat 글), em dash·AI 상투어 0)
+- 대표 이미지: 50.2분, 시드 530130960 — 연한 라일락 배경, 흰 카드 더미 위 노란 말풍선(틸 빛), 떠 있는 노란 압정, 코랄 지우개, 노란 자물쇠. 장면의 틸 지우개가 코랄로 나왔지만 글자·로고·Snapchat 유령 모양 없어 그대로 씀. 생성 중 사본·캡처·그래픽·본문 작업을 함께 했고 빌드는 생성이 끝난 뒤에
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 71·WARN 3·FAIL 0** — lint·test·build, `<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.56). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고(백업과 diff 같음) `--build` 없이 **PASS 67·WARN 4·FAIL 0**(WARN: 예약 `createdAt`, 인용 제목 속 'I', 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. `extlink_check.py --slug`: 20개 모두 200. `link_audit.py` 문제 없음. `dup_check.py`: 새 글 반복 문장 0·최대 겹침 0.9%(`pinterest-turn-off-ai`). 인용문 26개는 `quote_check.py`로 사본과 일치(MISS 1개는 FAQ 두 줄에 걸친 따옴표 오인)
+
+**지표 (`daily_metrics.py` 회차 2026-12-22T17:06:00Z, 2026-11-24 ~ 2026-12-22, 이전 회차 2026-12-21T17:05:56Z 대비)**
+
+- 노출 2,014 → **1,987**, 클릭 8 → **7**, CTR 0.4%, 평균 순위 36.3 → **36.7** (글별 노출 상위 6: `turn-off-ai-in-chrome` 245·43.5위·클릭 2 / `free-offline-ai-tools` 242·37.4위·클릭 3 / `image-to-text-offline-free` 41·28.2위 / `transcribe-audio-offline-free` 33·64.2위 / `check-if-image-is-ai-generated` 16·42.6위 / `gemini-gems-to-skills` 12·8.5위. 지운 URL `microsoft-end-of-support-dates` 562·21.5위·클릭 2 / `convert-publisher-file-to-pdf` 194·58.3위 / `iphone-duo-sold-out` 128·38.9위 / `jpg-to-pdf-free` 125·61.4위 / `merge-pdf-files-free` 117·59.6위 / `convert-heic-to-jpg-free` 48·15.5위 / `compress-image-to-100kb` 35·66.1위 / `iphone-handoff-verizon-cost` 14·21.7위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `free-offline-text-to-speech` 3·7.0위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위 / `spotify-family-qr-code-verification` 1·11.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → **12-14~20 0 (확정, 노출 237)** · 12-21~27 **1** (미확정, 노출 **28**)
+- sitemap 마지막 다운로드: `rss.xml` 12-21 16:51 → **12-22 16:13**, `sitemap.xml` 12-21 01:30 → **12-22 04:27** UTC
+- URL 검사: 색인 6/41 → **6/42**, Discovered 16 → **10** · URL is unknown 19 → **26**, 미색인 36편 중 Google이 본 링크가 있는 글 21 → **27**. 가장 최근 크롤링(색인 페이지) 12-21 23:48 UTC (`/categories/software`). 이전 회차 뒤 새로 크롤링된 페이지: `turn-off-ai-in-chrome` 12-21 21:03 / `/categories/software` 12-21 23:48
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-23 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 73일/92일(2027-01-11) · 색인율 14%(6/42, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**해석**
+
+- 색인 6/42(Pinterest 글 공개로 분모 +1), Discovered 16 → 10 · URL is unknown 19 → 26: 크롤링 기록 없는 글끼리 상태만 옮겨 감. 이전 회차 뒤 새 크롤링은 색인된 `turn-off-ai-in-chrome`(12-21 21:03)·`/categories/software`(23:48) — 미색인 글 첫 크롤링은 없음. 미색인 36편 중 Google이 본 링크가 있는 글은 21 → 27로 늘었음. 주제 통합(12-03) 효과는 V11(12-31)에 판정
+- 28일 노출 1,987·클릭 7, 평균 순위 36.7. **12-14~20 주가 확정되며 클릭 0(노출 237)** — 확정 주 클릭 4 → 3 → 1 → 0. 4주 연속 증가 조건 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 73/92일, 색인율 14%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **'유료 구독자만 된다'는 상위 결과 주장을 같은 회사 도움말 4곳이 서로 다르게 적음**: Snapchat My AI 고정 해제·지우기 단계 글은 구독을 언급하지 않고, 고정 글은 Snapchat+ 배너 스위치, 개요는 아직 'with Snapchat+', Snapchat+ 기능 목록은 bio만 → 편집일과 함께 나란히 쓰고 '모든 사람에게 적힌 방법'을 먼저 → writing-guide '정확성'에 추가
+- **같은 날 고친 도움말 두 개가 메뉴 이름을 다르게 적음**(Clear Data vs Delete Data, My Selfie도 Clear Selfie vs Delete Selfie) — Snapchat이 'Clear'를 'Delete'로 바꾸는 중으로 보임. 다음 재확인 때 어느 쪽으로 모였는지 봄
+- **Zendesk 도움말은 절 목록 API로 한 기능의 글을 빠짐없이 모을 수 있음**: 처음 검색으로 모은 32개 중 My AI 절 글 5개가 빠져 있었고, 그중 Spotlight 댓글 글에 '내 댓글을 지워도 My AI 답은 남을 수 있음'이 있었음 → '절 전체를 읽었다'고 쓰기 전에 절 목록과 대조
+- '지우기' 글의 차별점은 같은 도움말 데이터 절의 '덮지 않는 것'(그룹 채팅·공식 계정 AI 답장·제3자 챗봇)에서 나옴 — 상위 결과는 Clear My AI Data 한 줄만 다룸
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~130과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-my-ai-snapchat`(12-23 12:57 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2(12-27 일요일 점검 전에 처리할 수 있으면): 허브 `turn-off-ai-features` 새 글 17편(Acrobat ~ Snapchat) 반영(설명·첫 두 문단·그림 `ai-off-switch-by-product`·개수), Chrome 159 화면 재확인·Edge 159·Firefox 162·Brave 1.101
+3. 다음 일반 세션 후보: `snapchat my selfie`(Google·YouTube, 셀피가 어디에 쓰이나 — 이 글 마지막 절과 겹치지 않게), `pinterest ai modified`(3곳), `turn off ask youtube`(3곳), `youtube ai age verification`(3곳), `whatsapp incognito chat meta ai`(3곳). Snapchat 이틀 연속은 피함
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 Pinterest 글은 약 3시간 55분 늦음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-22 · 세션 130 (정기 실행, 일반 세션): Pinterest의 AI 끄기 — 마스터 스위치 없음, AI content·see fewer는 '줄이기 신호'(지원 범주·이미지 Pin·광고 무관), 라벨 판정 3가지, Canvas 학습 끄기의 범위(Navigator-1·방침), 보호자 설정
 
 화요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

@@ -1,0 +1,50 @@
+# 가져온 시각: 2026-12-22T17:21:57Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/55604055803668-How-do-I-use-My-AI-quizzes-and-flashcards
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/55604055803668.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-11-16T23:12:45Z · edited_at: 2026-11-13T01:27:53Z
+
+How do I use My AI quizzes and flashcards?
+
+How do I ask My AI for a quiz or flashcards? 
+
+In your Chat with My AI, describe what you want to study. For example, you can say “quiz me on the solar system” or “make flashcards for Spanish verbs.”
+
+You can also type / above the keyboard and tap Quiz to add /quiz to your message. If you send /quiz without a topic, My AI may create a random trivia quiz.
+
+When My AI detects a homework-style question, it may ask if you want a quiz or flashcards on that subject.
+
+How do I take a My AI quiz?
+
+- When My AI is ready, tap the Lens button in Chat to open the quiz.
+
+- Tap an answer for each multiple-choice question. Swipe left or right to move between questions.
+
+- After you answer, you can see whether you were correct and a short explanation.
+
+- When you finish, you see a summary of your score. You can tap Share to send the quiz to a friend, tap Retry quiz to start over, or return to Chat to continue the conversation.
+
+By default, quizzes include five questions with four answer choices each unless you ask for a different number in Chat.
+
+How do flashcards work?
+
+- Ask My AI for flashcards on a topic, then tap the Lens button in Chat.
+
+- Tap See answer or tap the card to flip it.
+
+- Mark each card Got it or Retry later by tapping the buttons or dragging the card. Cards you mark Retry later come back later in the stack.
+
+- When you finish the stack, you return to your Chat with My AI.
+
+Can I share a quiz or flashcards with friends?
+
+Yes. You can share from the quiz Lens or from Chat. Friends receive the quiz or flashcards in a fresh state so they can take it and see their own results.
+
+If a friend sends you a Snap that includes a quiz, tap the context chip to open My AI with /quiz ready in Chat.
+
+What happens to my quiz and flashcard data?
+
+Prompts to create quizzes or flashcards are not stored with the rest of your My AI messages. Learn more about My AI data in Does Snap save content shared with My AI? and How do I delete my data with My AI?.
+
+Something looks wrong with my quiz or flashcards
+
+My AI is always improving, but responses can be incorrect or incomplete. Do not rely on My AI for graded work or high-stakes decisions. To report a Chat from My AI, press and hold the message and tap Report. See How do I report a Chat received from My AI?.

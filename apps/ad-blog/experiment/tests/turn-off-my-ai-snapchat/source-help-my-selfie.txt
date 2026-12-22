@@ -1,0 +1,80 @@
+# 가져온 시각: 2026-12-22T17:21:55Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/25312335775380-What-is-My-Selfie
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/25312335775380.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-06-17T10:16:08Z · edited_at: 2026-06-10T20:00:45Z
+
+What is My Selfie?
+
+Table of Contents:
+
+- What is My Selfie?
+
+- How do I set up My Selfie?
+
+- How do I change or delete My Selfie?
+
+- What are other choices I have about My Selfie?
+
+‍
+
+What is My Selfie?
+
+My Selfie is a one stop shop for your selfie images that will be used to power generative AI, and other experiences on Snapchat, including ads.
+
+You’ll take selfies with your Snap camera, select images from your camera roll, or if you have a Cameos selfie, it will also be used for My Selfie. These images will be used to understand what you look like to enable you, Snap and your friends to generate novel images of you. If you’re uploading images from the camera roll, only add images of yourself.
+
+After you've successfully onboarded, you may have access to some features powered by My Selfies, like AI Snaps. We are constantly adding features and functionality so stay tuned for more My Selfie features.
+
+‍
+
+How do I set up My Selfie?
+
+You can get started with setting up My Selfie in the ‘My Selfie’ page in your Settings or the AI Snaps tab in Memories!
+
+‍
+
+How do I change or delete My Selfie?
+
+You can change or delete by clearing your My Selfie at any time in your Settings:
+
+- In My Account, tap the gear icon ⚙️ to open Settings
+
+- Tap ‘My Selfie’ under ”My Account”
+
+- Tap ‘Update My Selfie’ or ‘Clear Selfie’
+
+‍
+
+What are other choices I have about My Selfie?
+
+Learn how you can control how your My Selfies are used.
+
+AI Snaps
+To see your My Selfie appear in AI Snaps or generated images make sure AI Snaps is toggled on.
+
+Friends
+For some My Selfie powered features, your Friends can use your My Selfie images and likeness to create new Snaps featuring you and enhanced with generative AI.
+
+To disallow Friends from being able to use your My Selfies:
+
+- In My Account, tap the gear icon ⚙️ to open Settings
+
+- Scroll down to ”App & Privacy” and tap ‘My App’
+
+- Under “Customize Appearance” tap ‘My Selfie‘ 
+
+- Change the ”Who Can Generate with My Selfie” setting to ‘Only Me‘
+
+Ads
+
+To prevent your My Selfie from being used for ads delivered to you:
+
+- In My Account, tap the gear icon ⚙️ to open Settings
+
+- Scroll down to ”App & Privacy” and tap ‘My App’
+
+- Under “Customize Appearance” tap ‘My Selfie‘ 
+
+- Toggle off ‘See My Selfie in Ads’
+
+To learn more about how Snap uses generative AI, check out this page.

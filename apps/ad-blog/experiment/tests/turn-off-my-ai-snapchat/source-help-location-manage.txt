@@ -1,0 +1,58 @@
+# 가져온 시각: 2026-12-22T17:21:52Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/18937463577620-How-can-I-manage-how-my-location-data-is-shared-with-My-AI
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/18937463577620.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2025-11-03T18:53:32Z · edited_at: 2025-10-17T23:17:36Z
+
+How can I manage how my location data is shared with My AI?
+
+My AI only has access to your general location if you share it with Snapchat or chat about it with My AI. If you share your location with Snapchat, then it will be shared with My AI, even in Ghost Mode. Ghost Mode limits sharing your location with friends, not with the Snapchat app.
+
+You can stop sharing your location data and clear your data with My AI to make My AI forget your location.
+
+To turn off location sharing with Snapchat…
+
+On iOS:
+
+- Open 'Settings' on your iOS device
+
+- Scroll down "Privacy and Security"
+
+- Tap 'Location Services'
+
+- Scroll down to Snapchat
+
+- Under "Allow Location Access," choose 'NEVER'
+
+On Android:
+
+- Long press the Snapchat app icon
+
+- Tap 'App info'
+
+- Tap 'Permissions'
+
+- Tap 'Location'
+
+- Choose to "DENY" location permissions
+
+Please Note: If you recently changed your location permissions and turned them off, your location data may still be cached. To clear it, follow the steps below.
+
+To clear your data with My AI…
+
+On iOS:
+
+- Tap your Profile icon and tap the gear icon ⚙️ to go to Settings
+
+- Scroll down to "Privacy Controls"
+
+- Tap 'Clear Data'
+
+- Tap 'Clear My AI Data' and confirm
+
+On Android:
+
+- Tap your Profile icon and tap the gear icon ⚙️ to go to Settings
+
+- Scroll down to "Account Actions"
+
+- Tap 'Clear My AI Data' and confirm

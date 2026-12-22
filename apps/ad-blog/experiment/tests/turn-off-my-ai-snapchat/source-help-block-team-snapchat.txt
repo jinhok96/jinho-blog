@@ -1,0 +1,14 @@
+# 가져온 시각: 2026-12-22T17:23:20Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/39551268766740-Can-I-block-messages-from-Team-Snapchat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/39551268766740.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2025-07-26T01:15:33Z · edited_at: 2025-07-22T15:00:07Z
+
+Can I block messages from Team Snapchat?
+
+It's not possible to block or remove Team Snapchat, or to stop receiving messages from Team Snapchat. However, you can mute chats from Team Snapchat in your Notification Settings:
+
+- In Chat, press and hold on Team Snapchat and tap 'Chat and Notification Settings'
+
+- Tap 'Notification Settings'
+
+- Toggle on "Mute Chats"

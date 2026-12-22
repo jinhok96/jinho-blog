@@ -1,0 +1,18 @@
+# 가져온 시각: 2026-12-22T17:21:52Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/15051407058068-How-My-AI-Uses-Location-Data
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/15051407058068.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2025-08-08T16:11:14Z · edited_at: 2023-09-12T20:26:30Z
+
+How My AI Uses Location Data
+
+My AI uses Snapchat’s knowledge of your location and the places around you to provide you personalized place recommendations when you ask for them while chatting with My AI.
+
+So if you happen to share your location with Snapchat and ask My AI, "What are good Italian restaurants near me?" it can return suggestions that are both delicious and just a short walk or bike ride away!
+
+Does being in Ghost Mode prevent My AI from providing nearby place recommendations?
+
+When in Ghost Mode, your location is invisible to your friends on SnapMap. But, My AI may still have access to your location because you’ve granted it to the Snapchat app, which allows My AI to give you nearby place recommendations.
+
+Please Note: My AI does not collect any new location information from you. It only has access to your location if you’ve already granted location permission to Snapchat and start chatting with My AI. But if you haven’t shared your location with Snapchat, then My AI can’t provide nearby place recommendations to you since it won’t know your location.
+
+For more information about how to manage My AI’s access to your location data, see: How can I manage how my location data is shared with My AI?

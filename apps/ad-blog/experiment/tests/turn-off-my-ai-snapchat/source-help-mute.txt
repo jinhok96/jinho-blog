@@ -1,0 +1,14 @@
+# 가져온 시각: 2026-12-22T17:21:51Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/26890345383316-How-do-I-mute-notifications-from-My-AI
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/26890345383316.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-11-16T23:12:15Z · edited_at: 2026-11-13T20:03:55Z
+
+How do I mute notifications from My AI?
+
+Here’s how to mute notifications from My AI:
+
+- On the Chat screen, press and hold on My AI
+
+- Tap ‘Notification Settings’
+
+- Toggle on ‘Mute Chats’ and/or ‘Mute Calls’ and choose how long you want them to be muted for

@@ -1,0 +1,30 @@
+# 가져온 시각: 2026-12-22T17:21:51Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/15586639780116-Does-My-AI-remember-our-conversations
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/15586639780116.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-05-05T13:42:00Z · edited_at: 2026-05-01T17:02:41Z
+
+Does My AI remember our conversations?
+
+Snapchat stores your conversations with My AI, but My AI won’t remember details from your prior conversations with it over time. Stored conversations help us improve My AI and keep your chat history available to you.
+
+To delete your My AI data…
+
+On iOS:
+
+- Tap your Profile icon and tap ⚙️ to go to Settings
+
+- Scroll down to "Privacy Controls"
+
+- Tap 'Delete Data'
+
+- Tap 'Delete My AI Data' and confirm
+
+On Android:
+
+- Tap your Profile icon and tap ⚙️ to go to Settings
+
+- Scroll down to "Account Actions"
+
+- Tap 'Delete My AI Data,' and confirm
+
+Please Note: It can take up to 30 days to delete the relevant My AI data from Snapchat servers.

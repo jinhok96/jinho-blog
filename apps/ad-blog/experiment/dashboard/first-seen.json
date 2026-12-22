@@ -1,8 +1,9 @@
 {
- "updatedAt": "2026-12-21T17:05:56Z",
+ "updatedAt": "2026-12-22T17:06:00Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
+   "firstSeenLinkAt": "2026-12-21T21:03:35Z",
    "discoveredAt": "2026-12-07T17:16:07Z",
    "feedSeenAt": "2026-12-07T17:16:07Z",
    "sitemapSeenAt": "2026-12-08T17:16:00Z",
@@ -26,6 +27,7 @@
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
   "claude-incognito-mode": {
+   "firstSeenLinkAt": "2026-12-21T21:03:35Z",
    "discoveredAt": "2026-12-11T17:15:55Z",
    "feedSeenAt": "2026-12-11T17:15:55Z",
    "sitemapSeenAt": "2026-12-11T17:15:55Z",
@@ -53,6 +55,7 @@
    "crawledAt": "2026-10-14T19:12:53Z"
   },
   "galaxy-ai-process-data-on-device": {
+   "firstSeenLinkAt": "2026-12-21T21:03:35Z",
    "discoveredAt": "2026-12-06T17:15:56Z",
    "feedSeenAt": "2026-12-07T17:16:07Z",
    "sitemapSeenAt": "2026-12-06T17:15:56Z",
@@ -118,6 +121,7 @@
     "/rss.xml"
    ]
   },
+  "pinterest-turn-off-ai": {},
   "remove-otter-ai-from-zoom": {
    "firstSeenLinkAt": "2026-12-13T23:35:17Z",
    "discoveredAt": "2026-12-13T17:15:39Z",
@@ -143,6 +147,7 @@
    "crawledAt": "2026-10-11T15:47:35Z"
   },
   "turn-off-ai-assistant-adobe-acrobat": {
+   "firstSeenLinkAt": "2026-12-21T21:03:35Z",
    "discoveredAt": "2026-12-07T17:16:07Z",
    "feedSeenAt": "2026-12-07T17:16:07Z",
    "sitemapSeenAt": "2026-12-09T17:15:56Z",
@@ -215,11 +220,13 @@
    "firstSeenLinkAt": "2026-12-21T09:47:47Z",
    "discoveredAt": "2026-12-21T17:05:56Z",
    "feedSeenAt": "2026-12-21T17:05:56Z",
+   "sitemapSeenAt": "2026-12-22T17:06:00Z",
    "discoveredVia": [
     "/rss.xml"
    ]
   },
   "turn-off-claude-memory": {
+   "firstSeenLinkAt": "2026-12-21T21:03:35Z",
    "discoveredAt": "2026-12-09T17:15:56Z",
    "feedSeenAt": "2026-12-10T17:15:46Z",
    "sitemapSeenAt": "2026-12-09T17:15:56Z",

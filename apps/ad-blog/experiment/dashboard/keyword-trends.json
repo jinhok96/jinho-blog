@@ -860,6 +860,16 @@
    "recent7": 0.0,
    "refAvg": 34.44,
    "refMax": 100
+  },
+  "youtube ai age verification": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-23",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 74.66,
+   "refMax": 100
   }
  },
  "reference": "remove background",

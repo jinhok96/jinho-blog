@@ -2,6 +2,61 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-24 · 세션 132 (정기 실행, 일반 세션): YouTube AI 나이 인증 — 생년월일과 무관한 18세 이상/미만 추정, 신호 목록이 문서마다 다름(결제 수단은 계정 도움말에만), 11개국 + EEA·캐나다 2026-09-14, 18세 미만 판정 시 바뀌는 15가지, 방법별 보관(신분증 확인 뒤 삭제·카드는 법적 필요만큼), 셀카는 계정 인증 도움말에 단계 없음
+
+목요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-23T17:05:55Z, 별도 커밋). 이번 세션부터 대시보드 batch는 `mcp__claude-artifacts__db_write_files`(파일 28개 한 번에, `shared_live: "public"` 필요 — 처음 호출은 'unstated_audience' 422로 아무것도 안 씀) → 결과 버전이 `versions-after.json`과 같음
+
+**예약 공개 확인** (세션 131 다음 할 일 1): `turn-off-my-ai-snapchat`(`createdAt` 12-23 03:57 UTC)는 200, sitemap `<loc>` 51개 안에 있음. 공개는 `scheduled-publish` 12-23 10:09 UTC 실행에서 — **약 6시간 12분 늦음**(그 앞 실행 02:25 UTC, 12-23 실행 02:25·10:09·17:22) → user-todos '외부 크론' 행 그대로
+
+**발행**: `youtube-ai-age-verification` — `YouTube AI Age Verification for Adults Flagged as Teens` (`ai-settings` 상시 글, `createdAt` 2026-12-24T10:37Z = 19:37 KST 예약 공개)
+
+- 주제 선정: 세션 131 후보 중 Snapchat 이틀 연속(`snapchat my selfie`)은 피함. `demand_check.py suggest`: `youtube ai age verification`·`pinterest ai modified`·`whatsapp incognito chat meta ai`·`turn off ask youtube` 모두 3곳. `trends_compare.py`: 긴 문구는 모두 0.0~0.3, 짧은 `youtube age verification` 평균 4.0·최근 15.6(같은 요청 `pinterest turn off ai` 3.2·14.7, `pinterest ai modified` 0.1·0.0) → 수요가 가장 크고, AdSense 승인 전 '전문 정보'(AI가 데이터로 무엇을 판정하나) 기준에도 맞음. YouTube 3번째 글이지만 앞 글(`turn-off-ai-in-youtube`)의 나이 추정 절은 2문단뿐. `keyword_trends.py` 0.0(기준 평균 74.66)
+- 상위 결과: Yahoo(Variety)·PC Gamer·9to5Google 2편·Kiplinger·eWeek·Tom's Guide·TechRadar 2편·GMA·ABC7·CBS·Bloomberg Law — **모두 2025년 7~9월 미국 출시 뉴스**, '데이터를 어떻게 보관하나 밝히지 않음'(Kiplinger·eWeek). 빈틈: 지금 국가 목록, 캐나다, 방법별 보관 문장, 셀카 단계 유무, 크리에이터·Google 전체 변경, 법정 연령 확인과의 구분
+- 1차 출처 사본(`tests/youtube-ai-age-verification/`): **Google 도움말 9개**(YouTube 16422785·9891124·3159776·10070779·16758081, Google 계정 10071085·11061638·1333913, Google Play 18753591) + **블로그 3편**(YouTube 2025-07-29, Google 2025-07-30, Google 캐나다 2026-09-14). Playwright로 8쪽을 받은 뒤 9번째(11061638)에서 google.com/sorry('unusual traffic') → 우회하지 않고 기본 curl 원문 HTML의 본문만 추출(`curl_help.py`). 몇 분 뒤 캡처(`capture.cjs`)는 다시 됨. Wayback Machine CDX·available API는 응답 없음·429 → 국가 목록이 언제 늘었는지는 확인 못 함
+- 차별점: ① **신호 목록이 문서마다 다름** — YouTube 블로그(검색 종류·시청 범주·계정 기간), Google 블로그(검색 정보·시청 범주), Google 계정 도움말(계정 기간·활동·**결제 수단 등록 여부**), 캐나다 블로그 '새 정보를 모으지 않음' ② 2026-12-23 기준 **11개국 + EEA**(Australia·Brazil·Canada·Indonesia·Malaysia·Singapore·Switzerland·Turkey·UAE·UK·US), 캐나다 2026-09-14 ③ 18세 미만 판정 시 YouTube 시청 8·채널 3(새 업로드 비공개·세로 라이브 선물·알림)·Google 전체 4(SafeSearch·광고 개인화·Maps 타임라인·Play 성인 앱) ④ **방법별 보관**: 신분증 '확인 뒤 삭제'·생년월일은 결제 프로필·계정에 저장·'검증 서비스 개선·사기 방지'에 쓸 수 있음·수동 검토 최대 4일(그동안 카드 막힘), 카드 '법·규제상 필요만큼 보관'·승인 보류 1~14영업일, 디지털 ID Android만 ⑤ **셀카**: YouTube 도움말 2곳·Google 블로그 2편은 말하지만 Google 계정 인증 도움말(10071085)은 지역 설정 4개 + 기본 모두 셀카 단계 없음 ⑥ AI 추정이 아닌 나이 확인(EU·EEA·스위스·영국 AVMSD, 호주 선언·16세 미만 로그아웃 2025-12-10, 계정 최소 연령 14일·30일) ⑦ Google은 메일·전화로 신분증을 묻지 않음 → 링크 말고 계정에서 직접
+- 검증 유형 **조사형**: 나이 추정·인증 화면은 로그인한 Google 계정에서만 보여 직접 실행하지 못함 → 첫머리·How we checked에 밝힘. 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 3: 추정 → 보호 → 인증 흐름·18세 미만 변경·방법별 보관 / 캡처 2: 16422785 도입부(가운데 삽입 영상 썸네일의 YouTube 로고는 잘라 냄)·10071085 'How ID age verification works', 강조 상자 accent). alt는 블로그 강의 규칙 `YouTube AI age verification image N: …`
+- 행동 링크: Google 계정 생일(`myaccount.google.com/birthday`)·나이 인증(`myaccount.google.com/age-verification`, 11061638이 건 주소 그대로 — 로그인 화면으로 이동)·16422785. 본문 외부 링크 고유 13개(모두 200, 계정 2개는 로그인 화면)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'Video apps add AI voices as well' 문단 끝 1문장(링크 1 → 2개), `turn-off-ai-in-youtube` 나이 추정 절 끝 1문장, 허브 `turn-off-ai-features` 요약 표 YouTube auto dubbing 아래 새 행. 새 글 → 허브·`turn-off-ai-in-youtube`·`turn-off-auto-dubbing-youtube`·`opt-out-of-ai-training`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 55자·주 검색어 맨 앞·h1 = 제목, 설명 157자·첫 문장에 주 검색어, 첫 100단어에 주 검색어, h2 10개·h3 8개(FAQ 3), 이미지 파일 이름·alt·WebP, 설명형 내부 링크 4개, 같은 질문의 글 없음, em dash·AI 상투어 0)
+- 대표 이미지: 61.1분, 시드 1711892290 — 연한 아쿠아 배경, 가운데 받침대 위 탠저린 테두리 모니터(빈 네이비 화면), 앞에 기댄 네이비 돋보기, 왼쪽 모래시계, 오른쪽 사람 실루엣 배지 카드. 장면의 '태블릿'이 모니터 모양으로 나왔지만 글자·로고·YouTube 재생 버튼 없어 그대로 씀. 생성 중 사본·캡처·그래픽·본문 작업을 함께 했고 빌드는 생성이 끝난 뒤에(이전 글들 47~54분보다 길었음)
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 72·WARN 3·FAIL 0** — lint·test·build, `<title>`·h1 1개·BlogPosting·FAQ 3개·og 이미지(대표 그림에서 생성, MAD 0.67). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고(백업과 diff 같음) `--build` 없이 **PASS 68·WARN 4·FAIL 0**(WARN: 예약 `createdAt`, 인용한 블로그 문구 'over the next few weeks'·'in the coming days'(날짜를 붙여 인용), 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. `extlink_check.py --slug`: 13개 정상(계정 2개는 로그인 이동). `link_audit.py` 문제 없음. `dup_check.py`: 2편 이상 반복 문장 0. 인용문 31개는 `quote_check.py`로 사본과 일치(문장 첫 글자 대소문자 차이는 같은 인용으로 보게 고침)
+
+**지표 (`daily_metrics.py` 회차 2026-12-23T17:05:55Z, 2026-11-25 ~ 2026-12-23, 이전 회차 2026-12-22T17:06:00Z 대비)**
+
+- 노출 1,987 → **1,946**, 클릭 7 → 7, CTR 0.4%, 평균 순위 36.7 → **37.4** (글별 노출 상위 6: `turn-off-ai-in-chrome` 244·43.6위·클릭 2 / `free-offline-ai-tools` 239·37.4위·클릭 3 / `image-to-text-offline-free` 38·28.7위 / `transcribe-audio-offline-free` 33·64.2위 / `check-if-image-is-ai-generated` 15·44.9위 / `gemini-gems-to-skills` 11·8.8위. 지운 URL `microsoft-end-of-support-dates` 540·21.8위·클릭 2 / `convert-publisher-file-to-pdf` 200·59.5위 / `iphone-duo-sold-out` 128·38.9위 / `jpg-to-pdf-free` 118·61.6위 / `merge-pdf-files-free` 118·59.6위 / `convert-heic-to-jpg-free` 50·15.1위 / `compress-image-to-100kb` 38·66.8위 / `iphone-handoff-verizon-cost` 12·23.0위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 · 12-21~27 1 (미확정, 노출 **54**)
+- sitemap 마지막 다운로드: `rss.xml` 12-22 16:13 → **12-23 12:56**, `sitemap.xml` 12-22 04:27 → **12-23 02:04** UTC
+- URL 검사: 색인 6/42 → **6/43**, Discovered 10 → **27** · URL is unknown 26 → **10**, 미색인 37편 중 Google이 본 링크가 있는 글 27 → 27. 가장 최근 크롤링(색인 페이지) 12-21 23:48 UTC (`/categories/software`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-24 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 74일/92일(2027-01-11) · 색인율 14%(6/43, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**해석**
+
+- 색인 6/43(Snapchat 글 공개로 분모 +1), Discovered 10 → 27 · URL is unknown 26 → 10: 크롤링 기록 없는 글끼리 상태만 옮겨 감(이번에는 반대 방향, 새 글 `turn-off-my-ai-snapchat`도 공개 하루 만에 Discovered). 이전 회차 뒤 새 크롤링 없음, 가장 최근 크롤링은 12-21 23:48 UTC 그대로. 미색인 37편 중 Google이 본 링크가 있는 글 27 → 27
+- 28일 노출 1,987 → 1,946·클릭 7, 평균 순위 37.4. 미확정 12-21~27 주 클릭 1·노출 54. 확정 주 클릭 4 → 3 → 1 → 0, 4주 연속 증가 조건 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 74/92일, 색인율 14%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **'AI가 나를 어떻게 판정하나'는 같은 회사 문서 4~5개가 신호·방법을 다르게 적음**: 신호는 블로그 2편과 계정 도움말이 서로 다르고(결제 수단은 계정 도움말에만), 셀카는 발표·YouTube 도움말에만 있고 실제 인증 단계 도움말에는 없음 → 목록을 문서별로 나란히, '어느 문서에만 있다'로 씀 → writing-guide '정확성'에 추가
+- **상위 결과의 '데이터 보관을 밝히지 않았다'는 2025년 기준** — 지금 Google 계정 도움말에는 방법별 보관 문장이 있음(신분증 삭제·카드 보관·생년월일 결제 프로필). 출시 뉴스가 상위를 차지한 주제는 지금 도움말의 '데이터' 절이 차별점
+- support.google.com을 Playwright로 연달아 열면 8쪽쯤에서 google.com/sorry → 기본 curl은 200이라 원문 HTML 추출로 대신함(`curl_help.py`). Wayback Machine은 이 컨테이너에서 응답 없음·429
+- 대시보드 batch 도구가 이번 세션에는 `ArtifactData`가 아니라 `mcp__claude-artifacts__db_write_files`였음: `writes.json`의 `collection`/`doc_id`/`if_version`을 `path`(collection/id)·`ifVersion`으로 바꿔 넘기고, 아티팩트가 공개(read public)라 `shared_live: "public"`을 줘야 함 → README 운영 대시보드 절차에 기록
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~131과 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `youtube-ai-age-verification`(12-24 19:37 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2(12-27 일요일 점검 전에 처리할 수 있으면): 허브 `turn-off-ai-features` 새 글 18편(Acrobat ~ YouTube 나이 인증) 반영(설명·첫 두 문단·그림 `ai-off-switch-by-product`·개수), Chrome 159 화면 재확인·Edge 159·Firefox 162·Brave 1.101
+3. 다음 일반 세션 후보: `snapchat my selfie`(Google·YouTube), `pinterest ai modified`(3곳), `whatsapp incognito chat meta ai`(3곳), `turn off ask youtube`(3곳), `google age verification selfie`(3곳, 셀카 처리 1차 출처가 있으면). YouTube 이틀 연속(`turn off ask youtube`)은 피함
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 Snapchat 글은 약 6시간 12분 늦음)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-23 · 세션 131 (정기 실행, 일반 세션): Snapchat My AI 끄기 — 끄는 스위치 없음, Clear from Chat Feed는 데이터를 안 지움, Clear My AI Data는 1:1만(그룹·Team Snapchat 제외·30일), 24시간만 답에 쓰고 광고 개인화, 그룹 My AI는 @ 없이 모두 읽음, Snapchat+ 조건이 도움말끼리 다름, Family Center Disable My AI
 
 수요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.

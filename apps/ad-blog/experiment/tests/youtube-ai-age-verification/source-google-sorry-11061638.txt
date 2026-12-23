@@ -1,0 +1,10 @@
+# 가져온 시각: 2026-12-23T17:20:08Z
+# 원본: https://support.google.com/accounts/answer/11061638?hl=en
+render.cjs(Playwright Chromium)로 9번째 도움말을 열었을 때 넘어간 google.com/sorry 화면의 본문 (IP 주소·요청 토큰은 뺌)
+https://www.google.com/sorry/index?continue=https://support.google.com/accounts/answer/11061638%3Fhl%3Den&hl=en
+
+About this page
+Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen?
+This page appears when Google automatically detects requests coming from your computer network which appear to be in violation of the Terms of Service. The block will expire shortly after those requests stop. In the meantime, solving the above CAPTCHA will let you continue to use our services.
+Time: 2026-12-23T17:20:08Z
+URL: https://support.google.com/accounts/answer/11061638?hl=en

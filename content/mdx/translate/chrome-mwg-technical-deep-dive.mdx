@@ -1,0 +1,242 @@
+---
+title: "코딩 에이전트를 위한 로컬 벡터 검색: 507MB에서 7줄 루프로"
+description: 코딩 에이전트가 효율적인 검색 및 결과 제공을 위해 로컬 벡터 검색 엔진을 최적화한 과정을 다룹니다.
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/mwg-technical-deep-dive?hl=en
+createdAt: 2026-11-12
+---
+
+> 원문: [Local vector search for coding agents: From 507 MB to a 7-line loop](https://developer.chrome.com/blog/mwg-technical-deep-dive?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+![Paul Irish](https://web.dev/images/authors/paulirish.jpg)
+
+# Agentic RAG 및 점진적 공개
+
+`AGENTS.md`에 200개 이상의 HTML/CSS/Web API 가이드가 포함된 1.7MB의 마크다운 텍스트를 그대로 넣는 것은 실용적이지 않습니다. 저희는 점진적 공개를 믿지만, 마크다운 인덱스가 규모가 커짐에 따라 토큰 효율성을 잃게 될 것이라는 것을 알고 있습니다.
+
+이를 해결하기 위해 검색 CLI를 기반으로 하는 에이전트 RAG를 사용합니다.
+
+1.  대기 중일 때 에이전트는 스킬 설명(~205 토큰)만 봅니다. 설명은 Anthropic의 스킬 트리거 가이드라인을 따르므로 에이전트가 관련 프런트엔드 작업에서 스킬을 호출합니다.
+2.  프런트엔드 작업 시 에이전트는 CLI를 사용하여 검색할 수 있습니다: `modern-web-guidance search "animate height auto"`, 관련 결과 10개를 얻습니다(~530 토큰).
+3.  에이전트는 `modern-web-guidance retrieve animate-to-intrinsic-sizes`를 실행하여 전체 가이드(약 800 토큰)를 가져옵니다. 이제 호환성, 대체, 기술에 대한 구현 모범 사례를 갖추게 됩니다.
+
+MCP 서버나 웹 검색 대신 CLI 스킬을 사용하는 이유는 무엇인가요?
+
+*   MCP 도구는 토큰을 낭비하거나 신뢰할 수 없는 트리거 메커니즘(동적 도구 검색 때문)을 가집니다. 저희 스킬 설명은 효과성을 위해 최소화되었으며 에이전트가 적절할 때만 가이드라인을 사용하도록 합니다.
+*   내장된 웹 검색은 최신, 큐레이션된 `DO` / `DO NOT` 구현 패턴 대신 2015년 Stack Overflow 답변 및 참조 문서를 표시합니다. 또한 네트워크를 통해 몇 초가 걸리고 오프라인 샌드박스에서는 실패하는 반면, 로컬 CLI는 밀리초 단위로 CPU에서 실행됩니다.
+
+# 1세대: 507MB C++ 프로토타입
+
+Modern Web Guidance의 첫 번째 버전은 로컬 RAG 스택을 사용했습니다: LanceDB, Apache Arrow 및 Transformers.js(`onnxruntime-native` 포함).
+
+개발자 머신에서는 잘 작동했지만 에이전트 스킬에는 부적합했습니다:
+
+*   프로젝트에 스킬을 추가하거나(또는 에이전트가 `npx`로 호출할 때) 아키텍처 종속적인 `.node` 바이너리를 다운로드하는 `npm install`을 기다리거나 클라우드 샌드박스에서 정기적으로 실패하는 `node-gyp` C++ 컴파일을 기다릴 것으로 예상하지 않습니다.
+*   추출된 `node_modules` 디렉터리의 무게는 507MB였습니다.
+
+# 2세대: TensorFlow.js를 23MB로 최적화
+
+어디에서든 Node가 실행되는 곳에서 네이티브 컴파일 없이 즉시 실행되기를 원했습니다. 그래서 4월에 네이티브 스택을 `@tensorflow/tfjs`에서 실행되는 순수 JavaScript CPU 엔진으로 교체했습니다:
+
+*   esbuild에서 `onnxruntime-node`를  이거로 바꾸고 Hugging Face 토크나이저를 작은 인트리 BERT WordPiece 토크나이저(0 토큰 ID 불일치)로 교체했습니다.
+*   소스 맵 탐색 후 `@tensorflow/tfjs-backend-cpu`의 400개 이상의 모듈을 MiniLM이 실제로 사용하는 26개의 커널로 줄여 JS 엔진을 6MB에서 830KB로 축소했습니다.
+*   빌드 시간 gzipped 벡터와 200개 정도의 모든 가이드에 대한 인메모리 <1ms 점곱 스캔을 위해 LanceDB를 제거했습니다.
+*   `retrieve` 및 `list`가 10밀리초 미만으로 완료되도록 `import()` 호출 뒤에 임베더를 배치했습니다.
+
+이렇게 해서 npm 패키지가 런타임 종속성 없이 23MB로 줄었습니다. 이를 출시했으며 에이전트는 이를 통해 약 750,000건의 검색을 실행했습니다.
+
+# 프로덕션에서 MiniLM이 실패한 경우
+
+몇 달 후, 에이전트에 스킬이 설치되었음에도 여전히 레거시 코드를 작성하는 궤적을 살펴보았습니다.
+
+한 Codex 실행에서 개발자는 삭제 확인 프롬프트를 요청했습니다. HTML `<dialog closedby="any">`를 사용하여 접근 가능한 확인 모달을 구축하는 전체 가이드가 있습니다.
+
+에이전트는 올바른 일을 하고 검색했습니다:
+
+```
+npx modern-web-guidance@latest search "confirm destructive action"
+```
+
+CLI는 `[]`을 반환했습니다. 그래서 에이전트는 어깨를 으쓱하고 `window.confirm()`을 작성했습니다.
+
+왜 아무것도 반환하지 않았을까요? 로그와 임베딩을 자세히 조사했을 때 두 가지 검색 누락이 눈에 띄었습니다:
+
+1.  `all-MiniLM-L6-v2`는 2018-2020년경에 훈련되었으므로 WordPiece 어휘는 2020년 이후 웹 API의 존재를 **말 그대로 알지 못합니다**. 에이전트가 `fetchpriority`, `popover` 또는 `startViewTransition`을 검색할 때 2018년 토크나이저는 `fetchpriority`를 의미 없는 네 개의 하위 단어(`fetch` · `##pr` · `##ior` · `##ity`)로 분해합니다.
+2.  범위에서 벗어난 쿼리가 무작위 가이드를 반환하는 것을 방지하기 위해 이전 PR에서 **엄격한 0.38 코사인 유사도 컷오프**를 추가했습니다. MiniLM이 3단어 구문 `"confirm destructive action"`과 `"dialog"`를 0.38 이상으로 연결할 수 없었기 때문에(점수 0.349, 반면 `"popover anchor"`는 0.362, `"autofill address form"`은 0.354), 게이트가 유효한 일치 항목을 버렸습니다. 더 나쁜 것은 `search`가 `[]`을 반환할 때마다 저희 스킬 지침은 에이전트에게 `modern-web-guidance list`로 대체하도록 지시하여 모든 ~200개 가이드 설명(~1,500개의 낭비된 토큰)을 컨텍스트에 넣었습니다.
+
+![두 가지 기술적 제한을 강조하는 교육용 다이어그램. 섹션 1은 2018년 토크나이저가 'fetchpriority'와 같은 2020년 이후 웹 API를 하위 단어로 분할하는 방법을 보여줍니다. 섹션 2는 엄격한 0.38 유사도 임계값이 'confirm destructive action', 'popover anchor', 'autofill address form'과 같은 유효한 쿼리 일치 항목을 차단하는 방법을 보여줍니다.](https://developer.chrome.com/static/blog/mwg-technical-deep-dive/image/fig-1.png)
+
+# 검색 수정: 실제 원격 측정, 하이브리드 검색 및 10개 결과 반환
+
+저희의 초기 벤치마크는 850개의 합성 쿼리였으며, 이는 가이드 구문과 너무 밀접하게 일치하여 이러한 실패를 포착하기 어려웠습니다. 그래서 저희는 **4,000건의 실제 검색**을 기반으로 한 새로운 평가 도구(`pnpm benchmark:rag`)를 구축했습니다. 이는 옵트아웃 CLI 원격 측정(에이전트의 2-5단어 `search` 인수만 기록하며 사용자 프롬프트나 저장소 코드는 기록하지 않으며 `DISABLE_TELEMETRY=1`을 존중합니다)과 야간 에이전트 평가에서 가져온 1,029건의 검색으로 구성되었습니다.
+
+해당 쿼리에 대해 git 기록을 다시 재생한 결과, 0.38 컷오프가 빈 `[]` 응답을 8배로 급증시켰습니다. 벤치마크가 마련된 상태에서 임베딩 모델을 건드리기 전에 두 가지 빠른 개선 사항을 적용했습니다:
+
+1.  **하이브리드 키워드 + 의미 검색:** 밀집 벡터는 정확한 API 이름(`:user-invalid`, `showModal`, `details-name`)을 흐리게 하고, 키워드 검색은 에이전트가 API 이름을 모를 때 의도 쿼리를 놓칩니다. 저희는 제로 종속성 BM25(아시는 분은 아실 겁니다) 키워드 인덱스와 복수형 어간을 추가하고, 각 가이드의 `web-feature-ids`를 인덱싱하고, BM25와 의미 순위를 결합했습니다. 이제 `search`는 의미 유사도가 <0.30이고 BM25에 키워드 일치가 없을 때만 `[]`을 반환합니다.
+2.  **5개의 상세 결과 대신 10개의 간결한 결과:** 스킬 지침은 이미 에이전트에게 `similarity` 및 `tokenCount`를 무시하도록 지시했습니다. 이러한 사용되지 않는 필드를 제거함으로써 5개의 상세 결과와 정확히 동일한 ~530 토큰 예산에 10개의 간결한 `{id, description}` 결과를 맞출 수 있었습니다:
+
+```
+// 이전: 5개의 상세 결과 (각각 ~105 토큰 = ~525 토큰)
+{
+  "id": "dialog",
+  "category": "html",
+  "description": "Build accessible modal and non-modal dialogs with native <dialog>, showModal(), and closedby.",
+  "featuresUsed": ["dialog", "dialog-closedby"],
+  "tokenCount": 780,
+  "similarity": 0.49
+}
+```
+```
+// 이후: 10개의 간결한 결과 (각각 ~53 토큰 = ~530 토큰)
+{"id":"dialog","description":"Build accessible modal and non-modal dialogs with native <dialog>, showModal(), and closedby."}
+```
+
+이 두 가지 변경 사항을 통해 보유된 원격 측정 쿼리에 대한 검색 적중률이 `Hit@K`(예상 가이드가 상위 K 결과에 나타나는지 여부) 기준으로 80.6%에서 94.7%로 향상되었습니다.
+
+# 3세대: 사전 제작된 임베딩 및 7줄 `for` 루프
+
+94.7%의 적중률에서도 저희 원격 측정은 명백한 불일치를 보여주었습니다: 실제 에이전트 검색의 86.7%는 단지 2~5단어였습니다(중앙값: 3단어). 에이전트가 3단어 구문을 검색할 때마다 Node는 TensorFlow.js를 부팅하고, 22.6MB 신경망을 파싱하고, 770ms의 콜드 스타트 지연 시간과 346MB의 피크 RAM을 소모했습니다.
+
+신경망 없이 3단어 쿼리를 임베딩하는 더 가벼운 방법이 있는지 묻자, 저희 Antigravity 에이전트는 익숙하지 않은 ML 증류 기법 스택을 제시했습니다: Model2Vec, Tokenlearn, Matryoshka 차원, Adagrad. (기술적인 세부 정보를 원하시면 검색 품질 페이지에서 더 많은 정보를 확인하실 수 있습니다.)
+
+표준 로컬 RAG는 문서와 쿼리 모두 동일한 작은 모델을 사용자의 CPU를 통해 통과시킵니다. 그러나 저희의 ~200개 가이드는 npm 릴리스를 출시한 후 변경되지 않으므로 작은 2018년 모델로 임베딩할 이유가 없습니다. 대신, `embed-guide-chunks.ts`는 릴리스 시점에 클라우드에서 `gemini-embedding-001`을 사용하여 모든 가이드 벡터를 사전 제작하고 이진 256차원 `Int8` 벡터(`guide-chunks.i8`, 335KB gzipped)로 제공합니다.
+
+오프라인, API 키 없는 CLI 프로젝트가 사용자의 라이브 쿼리를 해당 **정확히 동일한** Gemini 벡터 공간으로 투영하는 방법은 무엇인가요? 에이전트 쿼리는 거의 항상 2~5단어이기 때문에 런타임에 트랜스포머가 필요하지 않습니다. 알려진 단어(`table`)에 대한 조회 테이블과 그것들을 합산하는 현명한 방법만 필요합니다. 런타임 시 전체 23MB TensorFlow.js 파이프라인은 `static-embedder.ts`의 7줄 `for` 루프로 축소됩니다:
+
+```
+// 각 단어의 가중치와 Int8 스케일은 `scales[i]`에 사전 접혀 있습니다.
+for (const [i, f] of enc) {
+  const wt = scales[i] * f;
+  const offset = i * 256;
+  for (let k = 0; k < 256; k++) {
+    out[k] += wt * table[offset + k];
+  }
+}
+```
+
+해당 조회 테이블(`train-query-words.ts`)을 구축하기 위해 **29,165단어 어휘**(fetchpriority, light-dismiss, popover, scrollytelling과 같은 현대 웹 용어가 독립적인 전체 단어인)를 사용하고, `gemini-embedding-001`으로 임베딩하고, 33,000개의 실제 웹 쿼리에 대해 단어 벡터를 오프라인으로 조정하여 다중 단어 조합이 올바른 위치에 착륙하도록 했습니다(예: `"light"` + `"dismiss"`는 조명이나 색 구성표가 아닌 `<dialog closedby="any">`를 가리킵니다). `Int8`(`query-words.i8`)로 압축된 전체 조회 테이블은 5.3MB gzipped입니다.
+
+클라우드 빌드 단계를 건너뛰고 가이드도 임베딩하기 위해 해당 정적 조회 테이블을 사용하지 않은 이유는 무엇인가요? 먼저 그것을 시도했지만 전체 단락에서는 실패했습니다: 3단어 쿼리 합계는 날카롭게 유지되지만, 전체 가이드에 걸친 수백 단어를 평균하면 모든 가이드가 일반 영어 평균에 가까운 좁은 원뿔로 축소됩니다(심지어 `"best pizza in new york"`이 쿼리 `"dialog"` 자체보다 높은 0.899 코사인 유사도를 얻을 정도입니다!). 3단어 정적 쿼리 조회(`query-words.i8`)와 전체 모델 Gemini 가이드 임베딩(`guide-chunks.i8`)을 페어링하면 클라우드 등급의 정확도를 제공하지만 쿼리는 여전히 오프라인에서 30µs 동안 실행됩니다.
+
+![섹션 1의 튜닝된 단어 벡터 조향, 섹션 2a/2b의 256차원 구면에서 축소된 300단어 정적 평균 대비 비대칭 Gemini 가이드 임베딩.](https://developer.chrome.com/static/blog/mwg-technical-deep-dive/image/fig-2.png)
+
+# 세대 간 점수판
+
+릴리스 마일스톤 전반에 걸쳐 `Hit@K`는 전체 문서 임베딩을 사용한 78.2%에서 정적 `Int8` 임베더를 사용한 95.4%로 증가했습니다(클라우드 `gemini-embedding-001` API를 사용한 96.9%와 비교).
+
+![왼쪽의 마일스톤 전반에 걸친 Hit@K 라인 차트, 오른쪽의 콜드 검색 지연 시간 대 피크 RAM 및 패키지 크기 버블 차트.](https://developer.chrome.com/static/blog/mwg-technical-deep-dive/image/fig-3.png)
+
+정적 임베더를 적용한 후 세대별 비교입니다:
+
+지표
+
+1세대 (LanceDB + 네이티브 ONNX)
+
+2세대 (TF.js + MiniLM-L6-v2)
+
+3세대 (정적 Int8 × Gemini + BM25)
+
+순 증감 (2세대 → 3세대)
+
+**네이티브 C++ 빌드 단계**
+
+필수 (`node-gyp`)
+
+없음
+
+**없음**
+
+제로 설치 마찰
+
+**npm tarball / 디스크 크기**
+
+507MB (압축 해제)
+
+23.4MB (`.tgz`)
+
+**7.1MB (`.tgz`)**
+
+**-70% 패키지 크기**
+
+**`search.mjs` 번들 크기**
+
+~6.0MB
+
+423.6KB
+
+**5.7KB**
+
+**-98.6% JS 번들**
+
+**콜드 CLI `search` 지연 시간**
+
+~35ms (빌드 시)
+
+770ms
+
+**185ms**
+
+**4.2배 빠른 콜드 스타트**
+
+**웜 쿼리 임베드 시간**
+
+~34ms
+
+~227ms
+
+**30µs (0.03ms)**
+
+**~7,500배 빠름**
+
+**피크 RSS 메모리**
+
+~400MB 이상
+
+346MB
+
+**145MB**
+
+**-58% RAM**
+
+**원격 측정 검색 `Hit@K`**
+
+측정되지 않음
+
+80.6% (`v0.0.195`) → 94.7% (튜닝됨)
+
+**95.4%**
+
+**`v0.0.195` 대비 +14.8 pp**
+
+**야간 에이전트 평가 `Hit@10`**
+
+측정되지 않음
+
+94.1% (`v0.0.195`) → 99.2% (튜닝됨)
+
+**99.4%**
+
+**`v0.0.195` 대비 +5.3 pp**
+
+그리고 이전의 고장난 Codex 쿼리를 실행하면 다음과 같습니다:
+
+```
+npx modern-web-guidance@latest search "confirm destructive action"
+```
+
+`dialog` 가이드가 목록의 맨 위로 바로 돌아옵니다.
+
+(모든 마일스톤, 쿼리 길이, K 호라이즌에 걸친 대화형 차트는 검색 품질 대시보드에서 탐색할 수 있습니다.)
+
+# 코드는 저렴하고, 측정은 작업입니다
+
+에이전트는 BM25 랭커나 단어 벡터 증류 스크립트를 몇 분 안에 작성할 수 있습니다. 후보 구현을 생성하는 것이 더 이상 병목 현상이 아닙니다. 변경 사항이 실제로 도움이 되었는지(또는 이전 0.38 게이트처럼 프로덕션 검색의 9%를 조용히 망가뜨렸는지) 아는 것이 거의 전체 작업입니다.
+
+이 시스템에 접근한 방법은 다음과 같습니다.
+
+*   북극성을 목표로 정의하고 단일 구현보다 측정 도구에 투자하십시오. 저희는 `pnpm benchmark:rag` 구축, 5,000건의 실제 쿼리 큐레이션, 자동 채점과 인간 등급 조정에 아무런 리트리버 작성보다 훨씬 더 많은 시간을 보냈습니다.
+*   귀하와 귀하의 에이전트가 품질을 평가하는 루브릭을 구축하고 실제 데이터에 도달하면 진화할 것으로 예상하십시오. 사람들은 이를 "측정 우선"이라고 부르지만, 이는 절반만 맞습니다. 첫날 기본적인 알려진 답변 검사를 작성할 수 있지만, 실제 실패를 검토하기 전에 진공 상태에서 좋은 루브릭을 설계할 수는 없습니다. (Shankar et al.은 Who Validates the Validators?에서 기준 드리프트를 호출합니다.) 에이전트가 1,500 토큰 `list` 대체 기능을 트리거하는 것을 보는 것이 리콜과 함께 토큰 bloat를 처벌하도록 강요했습니다.
+*   신뢰할 수 있는 측정이 마련되면 다양한 구현을 공격적으로 실험하고 점수판이 아키텍처 논쟁을 해결하도록 하십시오. 벤치마크가 몇 초 만에 5,000개의 쿼리를 채점하면 7줄 `Int8` 루프가 23MB 트랜스포머를 이길 수 있는지에 대해 PR에서 논쟁할 필요가 없습니다. 오후에 다섯 가지 접근 방식을 시도하고 승자를 유지하십시오.
+
+임베더, 증류기, 벤치마크 도구를 포함한 모든 코드는 물론 오픈 소스입니다.

@@ -1,0 +1,384 @@
+---
+title: WebGPU 최신 정보 (Chrome 157-160)
+description: Chrome 157-160 버전의 WebGPU 주요 업데이트 내용을 소개합니다.
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en
+createdAt: 2026-12-15
+---
+
+> 원문: [What's new in WebGPU (Chrome 157-160)](https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+# 64비트 원자적 min 및 max 지원 (`atomic-vec2u-min-max`)
+
+[`atomic-vec2u-min-max`](https://gpuweb.github.io/gpuweb/#dom-gpufeaturename-atomic-vec2u-min-max) GPU 기능은 WGSL에서 `atomic<vec2u>` 값에 대해 64비트 부호 없는 정수 원자적 최소값 및 최대값 연산을 실행할 수 있게 합니다. 이를 통해 WGSL이 64비트 정수를 지원하지 않더라도 64비트 원자적 연산을 필요로 하는 알고리즘을 사용할 수 있습니다.
+
+주요 용도로는 소프트웨어 래스터화 시 가시성 버퍼(visibility buffer)가 있습니다. 각 호출(invocation)은 32비트 깊이(depth)를 최상위 비트에, 32비트 페이로드(payload), 예를 들어 삼각형 ID를 최하위 비트에 패킹합니다. 그런 다음 하나의 원자적 연산으로 가장 가까운 프래그먼트의 두 값을 모두 저장합니다. 일부 기기는 64비트 원자적 연산을 지원하지만 모든 64비트 원자적 연산을 지원하지는 않으므로, 이 기능은 최소값과 최대값 연산만 지원합니다. 이는 가능한 많은 기기에서 이 기능을 사용할 수 있도록 합니다.
+
+기능이 기기에서 활성화되면 WGSL 셰이더에 `enable atomic_vec2u_min_max;`를 추가하여 새로운 `atomicStoreMin()` 및 `atomicStoreMax()` 내장 함수를 사용할 수 있습니다. `atomic<vec2u>` 값은 64비트 부호 없는 정수를 저장합니다: 컴포넌트 `0`은 최하위 32비트를, 컴포넌트 `1`은 최상위 32비트를 저장합니다. 다음 규칙을 염두에 두십시오.
+
+*   `atomic<vec2u>` 변수는 `storage` 주소 공간에 `read_write` 접근 권한으로 존재해야 합니다. `workgroup` 주소 공간에는 허용되지 않습니다.
+*   `atomicStoreMin()` 및 `atomicStoreMax()`는 `atomic<vec2u>`에 사용할 수 있는 유일한 내장 함수입니다. `atomicLoad()`와 같은 함수는 작동하지 않으므로, 나중에 결과를 읽거나 버퍼를 다시 복사해야 합니다.
+*   두 함수 모두 값을 반환하지 않으므로, 호출을 동기화하는 데 사용할 수 없습니다.
+
+다음 예시와 [출시 의도](https://groups.google.com/a/chromium.org/d/msgid/blink-dev/6ab1a50b.89f37149.359470.01dc.GAE%40google.com)를 확인하십시오.
+
+```javascript
+const adapter = await navigator.gpu.requestAdapter();
+if (!adapter.features.has("atomic-vec2u-min-max")) {
+  throw new Error("64-bit atomic min and max support is not available");
+}
+// 64비트 원자적 min 및 max 지원을 명시적으로 요청합니다.
+const device = await adapter.requestDevice({
+  requiredFeatures: ["atomic-vec2u-min-max"],
+});
+
+const shaderModule = device.createShaderModule({ code: `
+  enable atomic_vec2u_min_max;
+
+  @group(0) @binding(0) var<storage, read_write> closest: atomic<vec2u>;
+  @group(0) @binding(1) var<storage, read> depths: array<u32>;
+
+  @compute @workgroup_size(64)
+  fn main(@builtin(global_invocation_id) id: vec3u) {
+    // 깊이는 최상위 32비트에, ID는 최하위 32비트에 저장됩니다.
+    // 가장 가까운 프래그먼트의 ID가 우선합니다.
+    atomicStoreMin(&closest, vec2u(id.x, depths[id.x]));
+  }`,
+});
+```
+
+# `chrome://gpu`에서의 안전하지 않은 기능
+
+Chrome이 `--enable-unsafe-webgpu` 플래그로 실행될 때, `chrome://gpu`의 "Adapter Supported Features" 목록에 안전하지 않은 WebGPU 기능이 포함됩니다. [issue chromium:507459351](https://issues.chromium.org/issues/507459351)을 참조하십시오.
+
+![chrome://gpu의 Adapter Supported Features 섹션.](https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/chrome-gpu.png)
+
+`chrome://gpu`의 Adapter Supported Features 섹션.
+
+# WebGPU 어댑터 플래그 강제 적용
+
+`chrome://flags/#force-webgpu-adapter`의 새로운 "Use WebGPU adapter" 플래그는 WebGPU가 OpenGL ES 백엔드를 사용하도록 합니다. 이를 통해 일반적으로 Vulkan 또는 D3D 어댑터를 사용하는 기기에서 [호환성 모드](https://developer.chrome.com/blog/new-in-webgpu-146#support_webgpu_compatibility_mode_on_opengl_es_31)에서의 앱 동작을 테스트할 수 있습니다. 이 플래그는 Android, Linux 및 Windows에서 사용할 수 있습니다. [issue chromium:571139800](https://issues.chromium.org/issues/571139800)을 참조하십시오.
+
+# Android WebView 앱에서 WebGPU 비활성화 가능
+
+WebView를 사용하는 Android 앱은 이제 새로운 `setWebGraphicsEnabled()` WebSettings 메서드를 사용하여 WebView 인스턴스에 대한 WebGPU를 비활성화할 수 있습니다. 이 메서드는 WebGL 1 및 WebGL 2도 비활성화합니다. `WEB_GRAPHICS_ENABLED` 기능이 지원될 때 AndroidX WebKit 라이브러리를 통해 사용할 수 있으며, 웹 그래픽은 기본적으로 활성화 상태로 유지됩니다. 비활성화 시 `navigator.gpu.requestAdapter()`는 `null`로 해결되고 콘솔 경고가 기록됩니다. [issue chromium:582296097](https://issues.chromium.org/issues/582296097)을 참조하십시오.
+
+# Dawn 업데이트
+
+Dawn은 이제 API의 안정적인 부분을 추적합니다. 새로운 `dawn_version.json` 파일이 각 안정적인 API를 표시하고, Dawn 헤더에는 안정적인 주요 및 부 버전 번호가 포함됩니다. 새로운 `dawn::native::GetStableProcAddress()` 함수는 Android WebView와 같이 안정적인 C ABI를 통해 Dawn을 노출하는 임베더를 위한 것입니다. 새로운 `allow_experimental_apis` 인스턴스 토글은 이 기능이 꺼져 있을 때 실험적인 기능과 체인 구조체(chained struct)를 거부합니다. 이 토글은 현재 기본적으로 꺼져 있지만 곧 기본적으로 켜질 예정입니다. [issue chromium:575526443](https://issues.chromium.org/issues/575526443) 및 [issue chromium:578760566](https://issues.chromium.org/issues/578760566)을 참조하십시오.
+
+Vulkan에서는 `AdapterInfo`에 `AdapterPropertiesVulkanUUIDs`를 체인하여 어댑터의 장치 및 드라이버 UUID를 얻을 수 있습니다. 일치하는 UUID를 가진 어댑터만 얻으려면, 요청 어댑터 옵션에 `RequestAdapterOptionsVulkanUUIDs`를 체인하십시오. [issue chromium:563358700](https://issues.chromium.org/issues/563358700)을 참조하십시오.
+
+이 내용은 주요 변경 사항 중 일부를 다룹니다. 전체 [커밋 목록](https://dawn.googlesource.com/dawn/+log/chromium/8078..main?n=1000)을 확인하십시오.
+
+[What's new in WebGPU](https://developer.chrome.com/docs/web-platform/webgpu/news) 시리즈에서 다룬 모든 내용 목록입니다.
+
+## Chrome 157-160
+
+*   [64비트 원자적 min 및 max 지원 (atomic-vec2u-min-max)](https://developer.chrome.com/blog/new-in-webgpu-157-160#64-bit-atomic)
+*   [`chrome://gpu`에서의 안전하지 않은 기능](https://developer.chrome.com/blog/new-in-webgpu-157-160#unsafe-features)
+*   [WebGPU 어댑터 플래그 강제 적용](https://developer.chrome.com/blog/new-in-webgpu-157-160#force-webgpu)
+*   [Android WebView 앱에서 WebGPU 비활성화 가능](https://developer.chrome.com/blog/new-in-webgpu-157-160#android-webview)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-157-160#dawn-updates)
+
+## Chrome 155-156
+
+*   [WGSL fragment\_depth 확장](https://developer.chrome.com/blog/new-in-webgpu-155-156#wgsl-fragment_depth)
+*   [텍스처 압축 정렬되지 않음](https://developer.chrome.com/blog/new-in-webgpu-155-156#texture-compression)
+*   [srgb-linear 및 display-p3-linear 색 공간](https://developer.chrome.com/blog/new-in-webgpu-155-156#srgb-linear-and)
+*   [추가 snorm10-10-10-2 정점 형식](https://developer.chrome.com/blog/new-in-webgpu-155-156#additional-snorm10-10-10-2)
+*   [NVIDIA Linux용 f16 지원](https://developer.chrome.com/blog/new-in-webgpu-155-156#f16-support)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-155-156#dawn-updates)
+
+## Chrome 153-154
+
+*   [WGSL buffer\_view 확장](https://developer.chrome.com/blog/new-in-webgpu-153-154#wgsl-buffer_view)
+*   [WGSL swizzle\_assignment 확장](https://developer.chrome.com/blog/new-in-webgpu-153-154#wgsl-swizzle_assignment)
+*   [WGSL 확장 업데이트](https://developer.chrome.com/blog/new-in-webgpu-153-154#wgsl-extension)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-153-154#dawn-updates)
+
+## Chrome 151-152
+
+*   [Subgroup 크기 제어](https://developer.chrome.com/blog/new-in-webgpu-151-152#subgroup-size)
+*   [setImmediates 유효성 검사 실패에 대한 OperationError](https://developer.chrome.com/blog/new-in-webgpu-151-152#operationerror-setimmediates)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-151-152#dawn-updates)
+
+## Chrome 149-150
+
+*   [Immediates](https://developer.chrome.com/blog/new-in-webgpu-149-150#immediates)
+*   [임시 첨부 파일에 대한 엄격한 유효성 검사](https://developer.chrome.com/blog/new-in-webgpu-149-150#stricter_validation_for_transient_attachments)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-149-150#dawn_updates)
+
+## Chrome 147-148
+
+*   [WGSL linear\_indexing 확장](https://developer.chrome.com/blog/new-in-webgpu-147-148#wgsl_linear_indexing_extension)
+*   [Linux NVIDIA에서의 WebGPU](https://developer.chrome.com/blog/new-in-webgpu-147-148#webgpu_on_linux_nvidia)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-147-148#dawn_updates)
+
+## Chrome 146
+
+*   [OpenGL ES 3.1에서 WebGPU 호환 모드 지원](https://developer.chrome.com/blog/new-in-webgpu-146#support_webgpu_compatibility_mode_on_opengl_es_31)
+*   [임시 첨부 파일](https://developer.chrome.com/blog/new-in-webgpu-146#transient_attachments)
+*   [WGSL texture\_and\_sampler\_let 확장](https://developer.chrome.com/blog/new-in-webgpu-146#wgsl_texture_and_sampler_let_extension)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-146#dawn_updates)
+
+## Chrome 145
+
+*   [WGSL subgroup\_uniformity 확장](https://developer.chrome.com/blog/new-in-webgpu-145#wgsl_subgroup_uniformity_extension)
+*   [작업자(worker)에서의 실험적인 동기식 버퍼 매핑](https://developer.chrome.com/blog/new-in-webgpu-145#experimental_synchronous_buffer_mapping_in_workers)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-145#dawn_updates)
+
+## Chrome 144
+
+*   [WGSL subgroup\_id 확장](https://developer.chrome.com/blog/new-in-webgpu-144#wgsl_subgroup_id_extension)
+*   [WGSL uniform\_buffer\_standard\_layout 확장](https://developer.chrome.com/blog/new-in-webgpu-144#wgsl_uniform_buffer_standard_layout_extension)
+*   [Linux에서의 WebGPU](https://developer.chrome.com/blog/new-in-webgpu-144#webgpu_on_linux)
+*   [writeBuffer 및 writeTexture 속도 향상](https://developer.chrome.com/blog/new-in-webgpu144#faster_writebuffer_and_writetexture)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-144#dawn_updates)
+
+## Chrome 143
+
+*   [텍스처 컴포넌트 스와이즐링](https://developer.chrome.com/blog/new-in-webgpu-143#texture_component_swizzle)
+*   [bgra8unorm 읽기 전용 스토리지 텍스처 사용 제거](https://developer.chrome.com/blog/new-in-webgpu-143#remove_bgra8unorm_read-only_storage_texture_usage)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-143#dawn_updates)
+
+## Chrome 142
+
+*   [텍스처 형식 지원 기능 확장](https://developer.chrome.com/blog/new-in-webgpu-142#texture_format_support_capabilities_extended)
+*   [WGSL의 기본 인덱스](https://developer.chrome.com/blog/new-in-webgpu-142#primitive_index_in_wgsl)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-142#dawn_updates)
+
+## Chrome 141
+
+*   [Tint IR 완료](https://developer.chrome.com/blog/new-in-webgpu-141#tint_ir_completed)
+*   [WGSL 컴파일러의 정수 범위 분석](https://developer.chrome.com/blog/new-in-webgpu-141#integer_range_analysis_in_wgsl_compiler)
+*   [Vulkan 백엔드용 SPIR-V 1.4 업데이트](https://developer.chrome.com/blog/new-in-webgpu-141#spir-v_14_update_for_vulkan_backend)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-141#dawn_updates)
+
+## Chrome 140
+
+*   [디바이스 요청은 어댑터를 소모합니다](https://developer.chrome.com/blog/new-in-webgpu-140#device_requests_consume_adapter)
+*   [텍스처 뷰를 사용하는 곳에 텍스처 사용을 위한 축약형](https://developer.chrome.com/blog/new-in-webgpu-140#shorthand_for_using_texture_where_texture_view_is_used)
+*   [WGSL textureSampleLevel에서 1D 텍스처 지원](https://developer.chrome.com/blog/new-in-webgpu-140#wgsl_texturesamplelevel_supports_1d_textures)
+*   [bgra8unorm 읽기 전용 스토리지 텍스처 사용 폐기](https://developer.chrome.com/blog/new-in-webgpu-140#deprecate_bgra8unorm_read-only_storage_texture_usage)
+*   [GPUAdapter isFallbackAdapter 속성 제거](https://developer.chrome.com/blog/new-in-webgpu-140#remove_gpuadapter_isfallbackadapter_attribute)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-140#dawn_updates)
+
+## Chrome 139
+
+*   [BC 및 ASTC 압축 형식에 대한 3D 텍스처 지원](https://developer.chrome.com/blog/new-in-webgpu-139#3d_texture_support_for_bc_and_astc_compressed_formats)
+*   [새로운 "core-features-and-limits" 기능](https://developer.chrome.com/blog/new-in-webgpu-139#new_core-features-and-limits_feature)
+*   [WebGPU 호환 모드에 대한 출처 시험(Origin Trial)](https://developer.chrome.com/blog/new-in-webgpu-139#origin_trial_for_webgpu_compatibility_mode)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-139#dawn_updates)
+
+## Chrome 138
+
+*   [버퍼를 바인딩 리소스로 사용하기 위한 축약형](https://developer.chrome.com/blog/new-in-webgpu-138#shorthand_for_using_buffer_as_a_binding_resource)
+*   [생성 시 매핑된 버퍼에 대한 크기 요구 사항 변경](https://developer.chrome.com/blog/new-in-webgpu-138#size_requirement_changes_for_buffers_mapped_at_creation)
+*   [최신 GPU 아키텍처 보고서](https://developer.chrome.com/blog/new-in-webgpu-138#architecture_report_for_recent_gpus)
+*   [GPUAdapter isFallbackAdapter 속성 폐기](https://developer.chrome.com/blog/new-in-webgpu-138#deprecate_gpuadapter_isfallbackadapter_attribute)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-138#dawn_updates)
+
+## Chrome 137
+
+*   [externalTexture 바인딩에 텍스처 뷰 사용](https://developer.chrome.com/blog/new-in-webgpu-137#use_texture_view_for_externaltexture_binding)
+*   [오프셋과 크기를 지정하지 않고 버퍼 복사](https://developer.chrome.com/blog/new-in-webgpu-137#buffers_copy_without_specifying_offsets_and_size)
+*   [WGSL workgroupUniformLoad에서 원자적 포인터 사용](https://developer.chrome.com/blog/new-in-webgpu-137#wgsl_workgroupuniformload_using_pointer_to_atomic)
+*   [GPUAdapterInfo powerPreference 속성](https://developer.chrome.com/blog/new-in-webgpu-137#gpuadapterinfo_powerpreference_attribute)
+*   [GPURequestAdapterOptions compatibilityMode 속성 제거](https://developer.chrome.com/blog/new-in-webgpu-137#remove_gpurequestadapteroptions_compatibilitymode_attribute)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-137#dawn_updates)
+
+## Chrome 136
+
+*   [GPUAdapterInfo isFallbackAdapter 속성](https://developer.chrome.com/blog/new-in-webgpu-136#gpuadapterinfo_isfallbackadapter_attribute)
+*   [D3D12에서 셰이더 컴파일 시간 개선](https://developer.chrome.com/blog/new-in-webgpu-136#shader_compilation_time_improvements_on_d3d12)
+*   [캔버스 이미지 저장 및 복사](https://developer.chrome.com/blog/new-in-webgpu-136#save_and_copy_canvas_images)
+*   [호환 모드 제한 완화](https://developer.chrome.com/blog/new-in-webgpu-136#lift_compatibility_mode_restrictions)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-136#dawn_updates)
+
+## Chrome 135
+
+*   [널 바인딩 그룹 레이아웃으로 파이프라인 레이아웃 생성 허용](https://developer.chrome.com/blog/new-in-webgpu-135#allow_creating_pipeline_layout_with_null_bind_group_layout)
+*   [뷰포트가 렌더 타겟 경계를 벗어나도록 허용](https://developer.chrome.com/blog/new-in-webgpu-135#allow_viewports_to_extend_past_the_render_targets_bounds)
+*   [Android에서 실험적 호환 모드에 더 쉽게 액세스](https://developer.chrome.com/blog/new-in-webgpu-135#easier_access_to_the_experimental_compatibility_mode_on_android)
+*   [maxInterStageShaderComponents 제한 제거](https://developer.chrome.com/blog/new-in-webgpu-135#remove_maxinterstageshadercomponents_limit)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-135#dawn_updates)
+
+## Chrome 134
+
+*   [서브그룹을 사용한 머신러닝 워크로드 개선](https://developer.chrome.com/blog/new-in-webgpu-134#improve_machine-learning_workloads_with_subgroups)
+*   [필터링 가능한 float 텍스처 타입을 블렌딩 가능으로 제거](https://developer.chrome.com/blog/new-in-webgpu-134#remove_float_filterable_texture_types_support_as_blendable)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-134#dawn_updates)
+
+## Chrome 133
+
+*   [추가 unorm8x4-bgra 및 1-컴포넌트 정점 형식](https://developer.chrome.com/blog/new-in-webgpu-133#additional_unorm8x4-bgra_and_1-component_vertex_formats)
+*   [정의되지 않은 값으로 알 수 없는 제한 요청 허용](https://developer.chrome.com/blog/new-in-webgpu-133#allow_unknown_limits_to_be_requested_with_undefined_value)
+*   [WGSL 정렬 규칙 변경](https://developer.chrome.com/blog/new-in-webgpu-133#wgsl_alignment_rules_changes)
+*   [discard를 사용한 WGSL 성능 향상](https://developer.chrome.com/blog/new-in-webgpu-133#wgsl_performance_gains_with_discard)
+*   [VideoFrame displaySize를 외부 텍스처에 사용](https://developer.chrome.com/blog/new-in-webgpu-133#use_videoframe_displaysize_for_external_textures)
+*   [copyExternalImageToTexture로 기본값이 아닌 방향을 가진 이미지 처리](https://developer.chrome.com/blog/new-in-webgpu-133#handle_images_with_non-default_orientations_using_copyexternalimagetotexture)
+*   [개발자 경험 개선](https://developer.chrome.com/blog/new-in-webgpu-133#improving_developer_experience)
+*   [featureLevel로 호환 모드 활성화](https://developer.chrome.com/blog/new-in-webgpu-133#enable_compatibility_mode_with_featurelevel)
+*   [실험적 서브그룹 기능 정리](https://developer.chrome.com/blog/new-in-webgpu-133#experimental_subgroup_features_cleanup)
+*   [maxInterStageShaderComponents 제한 폐기](https://developer.chrome.com/blog/new-in-webgpu-133#deprecate_maxinterstageshadercomponents_limit)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-133#dawn_updates)
+
+## Chrome 132
+
+*   [텍스처 뷰 사용](https://developer.chrome.com/blog/new-in-webgpu-132#texture_view_usage)
+*   [32비트 float 텍스처 블렌딩](https://developer.chrome.com/blog/new-in-webgpu-132#32-bit_float_textures_blending)
+*   [GPUDevice adapterInfo 속성](https://developer.chrome.com/blog/new-in-webgpu-132#gpudevice_adapterinfo_attribute)
+*   [잘못된 형식으로 캔버스 컨텍스트 구성 시 JavaScript 오류 발생](https://developer.chrome.com/blog/new-in-webgpu-132#configuring_canvas_context_with_invalid_format_throw_javascript_error)
+*   [텍스처의 필터링 샘플러 제약](https://developer.chrome.com/blog/new-in-webgpu-132#filtering_sampler_restrictions_on_textures)
+*   [확장된 서브그룹 실험](https://developer.chrome.com/blog/new-in-webgpu-132#extended_subgroups_experimentation)
+*   [개발자 경험 개선](https://developer.chrome.com/blog/new-in-webgpu-132#improving_developer_experience)
+*   [16비트 정규화 텍스처 형식에 대한 실험적 지원](https://developer.chrome.com/blog/new-in-webgpu-132#experimental_support_for_16-bit_normalized_texture_formats)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-132#dawn_updates)
+
+## Chrome 131
+
+*   [WGSL의 클립 거리](https://developer.chrome.com/blog/new-in-webgpu-131#clip_distances_in_wgsl)
+*   [GPUCanvasContext getConfiguration()](https://developer.chrome.com/blog/new-in-webgpu-131#gpucanvascontext_getconfiguration)
+*   [점 및 선 기본값은 깊이 바이어스를 가지면 안 됩니다](https://developer.chrome.com/blog/new-in-webgpu-131#point_and_line_primitives_must_not_have_depth_bias)
+*   [서브그룹을 위한 포함 스캔 내장 함수](https://developer.chrome.com/blog/new-in-webgpu-131#inclusive_scan_built-in_functions_for_subgroups)
+*   [다중 드로우 간접(multi-draw indirect)에 대한 실험적 지원](https://developer.chrome.com/blog/new-in-webgpu-131#experimental_support_for_multi-draw_indirect)
+*   [셰이더 모듈 컴파일 옵션 strict math](https://developer.chrome.com/blog/new-in-webgpu-131#shader_module_compilation_option_strict_math)
+*   [GPUAdapter requestAdapterInfo() 제거](https://developer.chrome.com/blog/new-in-webgpu-131#remove_gpuadapter_requestadapterinfo)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-131#dawn_updates)
+
+## Chrome 130
+
+*   [듀얼 소스 블렌딩](https://developer.chrome.com/blog/new-in-webgpu-130#dual_source_blending)
+*   [Metal에서의 셰이더 컴파일 시간 개선](https://developer.chrome.com/blog/new-in-webgpu-130#shader_compilation_time_improvements_on_metal)
+*   [GPUAdapter requestAdapterInfo()의 폐기](https://developer.chrome.com/blog/new-in-webgpu-130#deprecation_of_gpuadapter_requestadapterinfo)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-130#dawn_updates)
+
+## Chrome 129
+
+*   [캔버스 톤 매핑 모드에서의 HDR 지원](https://developer.chrome.com/blog/new-in-webgpu-129#hdr_support_with_canvas_tone_mapping_mode)
+*   [확장된 서브그룹 지원](https://developer.chrome.com/blog/new-in-webgpu-129#expanded_subgroups_support)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-129#dawn_updates)
+
+## Chrome 128
+
+*   [서브그룹 실험](https://developer.chrome.com/blog/new-in-webgpu-128#experimenting_with_subgroups)
+*   [선 및 점에 대한 깊이 바이어스 설정을 폐기](https://developer.chrome.com/blog/new-in-webgpu-128#deprecate_setting_depth_bias_for_lines_and_points)
+*   [preventDefault 시 캡처되지 않은 오류 DevTools 경고 숨기기](https://developer.chrome.com/blog/new-in-webgpu-128#hide_uncaptured_error_devtools_warning_if_preventdefault)
+*   [WGSL interpolate sampling first 및 either](https://developer.chrome.com/blog/new-in-webgpu-128#wgsl_interpolate_sampling_first_and_either)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-128#dawn_updates)
+
+## Chrome 127
+
+*   [Android에서의 OpenGL ES 실험적 지원](https://developer.chrome.com/blog/new-in-webgpu-127#experimental_support_for_opengl_es_on_android)
+*   [GPUAdapter info 속성](https://developer.chrome.com/blog/new-in-webgpu-127#gpuadapter_info_attribute)
+*   [WebAssembly 상호 운용 개선](https://developer.chrome.com/blog/new-in-webgpu-127#webassembly_interop_improvements)
+*   [향상된 명령 인코더 오류](https://developer.chrome.com/blog/new-in-webgpu-127#improved_command_encoder_errors)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-127#dawn_updates)
+
+## Chrome 126
+
+*   [maxTextureArrayLayers 제한 증가](https://developer.chrome.com/blog/new-in-webgpu-126#increase_maxtexturearraylayers_limit)
+*   [Vulkan 백엔드에 대한 버퍼 업로드 최적화](https://developer.chrome.com/blog/new-in-webgpu-126#buffer_upload_optimization_for_vulkan_backend)
+*   [셰이더 컴파일 시간 개선](https://developer.chrome.com/blog/new-in-webgpu-126#shader_compilation_time_improvements)
+*   [제출된 명령 버퍼는 고유해야 합니다](https://developer.chrome.com/blog/new-in-webgpu-126#submitted_command_buffers_must_be_unique)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-126#dawn_updates)
+
+## Chrome 125
+
+*   [서브그룹 (개발 중인 기능)](https://developer.chrome.com/blog/new-in-webgpu-125#subgroups_feature_in_development)
+*   [3D 텍스처의 슬라이스 렌더링](https://developer.chrome.com/blog/new-in-webgpu-125#render_to_slice_of_3d_texture)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-125#dawn_updates)
+
+## Chrome 124
+
+*   [읽기 전용 및 읽기/쓰기 스토리지 텍스처](https://developer.chrome.com/blog/new-in-webgpu-124#read-only_and_read-write_storage_textures)
+*   [서비스 워커 및 공유 워커 지원](https://developer.chrome.com/blog/new-in-webgpu-124#service_workers_and_shared_workers_support)
+*   [새로운 어댑터 정보 속성](https://developer.chrome.com/blog/new-in-webgpu-124#new_adapter_information_attributes)
+*   [버그 수정](https://developer.chrome.com/blog/new-in-webgpu-124#bug_fixes)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-124#dawn_updates)
+
+## Chrome 123
+
+*   [WGSL의 DP4a 내장 함수 지원](https://developer.chrome.com/blog/new-in-webgpu-123#dp4a_built-in_functions_support_in_wgsl)
+*   [WGSL의 무제한 포인터 매개변수](https://developer.chrome.com/blog/new-in-webgpu-123#unrestricted_pointer_parameters_in_wgsl)
+*   [WGSL에서 복합체의 역참조를 위한 구문 설탕(syntax sugar)](https://developer.chrome.com/blog/new-in-webgpu-123#syntax_sugar_for_dereferencing_composites_in_wgsl)
+*   [스테이실 및 깊이 측면에 대한 분리된 읽기 전용 상태](https://developer.chrome.com/blog/new-in-webgpu-123#separate_read-only_state_for_stencil_and_depth_aspects)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-123#dawn_updates)
+
+## Chrome 122
+
+*   [호환 모드로 도달 범위 확장 (개발 중인 기능)](https://developer.chrome.com/blog/new-in-webgpu-122#expand_reach_with_compatibility_mode_feature_in_development)
+*   [maxVertexAttributes 제한 증가](https://developer.chrome.com/blog/new-in-webgpu-122#increase_maxvertexattributes_limit)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-122#dawn_updates)
+
+## Chrome 121
+
+*   [Android에서 WebGPU 지원](https://developer.chrome.com/blog/new-in-webgpu-121#support-webgpu-on-android)
+*   [Windows에서 셰이더 컴파일에 FXC 대신 DXC 사용](https://developer.chrome.com/blog/new-in-webgpu-121#use_dxc_instead_of_fxc_for_shader_compilation_on_windows)
+*   [컴퓨트 및 렌더 패스에서의 타임스탬프 쿼리](https://developer.chrome.com/blog/new-in-webgpu-121#timestamp_queries_in_compute_and_render_passes)
+*   [셰이더 모듈에 대한 기본 진입점](https://developer.chrome.com/blog/new-in-webgpu-121#default_entry_points_to_shader_modules)
+*   [GPUExternalTexture 색 공간으로 display-p3 지원](https://developer.chrome.com/blog/new-in-webgpu-121#support_display-p3_as_gpuexternaltexture_color_space)
+*   [메모리 힙 정보](https://developer.chrome.com/blog/new-in-webgpu-121#memory_heaps_info)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-121#dawn_updates)
+
+## Chrome 120
+
+*   [WGSL의 16비트 부동 소수점 값 지원](https://developer.chrome.com/blog/new-in-webgpu-120#support_for_16-bit_floating-point_values_in_wgsl)
+*   [한계 돌파](https://developer.chrome.com/blog/new-in-webgpu-120#push_the_limits)
+*   [깊이-스테이실 상태 변경](https://developer.chrome.com/blog/new-in-webgpu-120#changes_to_depth-stencil_state)
+*   [어댑터 정보 업데이트](https://developer.chrome.com/blog/new-in-webgpu-120#adapter_information_updates)
+*   [타임스탬프 쿼리 양자화](https://developer.chrome.com/blog/new-in-webgpu-120#timestamp_queries_quantization)
+*   [기능 봄 청소](https://developer.chrome.com/blog/new-in-webgpu-120#spring-cleaning_features)
+
+## Chrome 119
+
+*   [필터링 가능한 32비트 float 텍스처](https://developer.chrome.com/blog/new-in-webgpu-119#filterable_32-bit_float_textures)
+*   [unorm10-10-10-2 정점 형식](https://developer.chrome.com/blog/new-in-webgpu-119#unorm10-10-10-2_vertex_format)
+*   [rgb10a2uint 텍스처 형식](https://developer.chrome.com/blog/new-in-webgpu-119#rgb10a2uint_texture_format)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-119#dawn_updates)
+
+## Chrome 118
+
+*   [`copyExternalImageToTexture()`에서의 HTMLImageElement 및 ImageData 지원](https://developer.chrome.com/blog/new-in-webgpu-118#htmlimageelement_and_imagedata_support_in_copyexternalimagetotexture)
+*   [읽기/쓰기 및 읽기 전용 스토리지 텍스처에 대한 실험적 지원](https://developer.chrome.com/blog/new-in-webgpu-118#experimental_support_for_read-write_and_read-only_storage_texture)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-118#dawn_updates)
+
+## Chrome 117
+
+*   [정점 버퍼 설정 해제](https://developer.chrome.com/blog/new-in-webgpu-117#unset_vertex_buffer)
+*   [바인딩 그룹 설정 해제](https://developer.chrome.com/blog/new-in-webgpu-117#unset_bind_group)
+*   [기기가 손실되었을 때 비동기 파이프라인 생성 오류 음소거](https://developer.chrome.com/blog/new-in-webgpu-117#silence_errors_from_async_pipeline_creation_when_device_is_lost)
+*   [SPIR-V 셰이더 모듈 생성 업데이트](https://developer.chrome.com/blog/new-in-webgpu-117#spir-v_shader_module_creation_updates)
+*   [개발자 경험 개선](https://developer.chrome.com/blog/new-in-webgpu-117#improving_developer_experience)
+*   [자동으로 생성된 레이아웃으로 파이프라인 캐싱](https://developer.chrome.com/blog/new-in-webgpu-117#caching_pipelines_with_automatically_generated_layout)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-117#dawn_updates)
+
+## Chrome 116
+
+*   [WebCodecs 통합](https://developer.chrome.com/blog/new-in-webgpu-116#webcodecs_integration)
+*   [GPUAdapter `requestDevice()`에서 반환된 손실된 장치](https://developer.chrome.com/blog/new-in-webgpu-116#lost_device_returned_by_gpuadapter_requestdevice)
+*   [`importExternalTexture()` 호출 시 동영상 재생 부드럽게 유지](https://developer.chrome.com/blog/new-in-webgpu-116#keep_video_playback_smooth_if_importexternaltexture_is_called)
+*   [사양 준수](https://developer.chrome.com/blog/new-in-webgpu-116#spec_conformance)
+*   [개발자 경험 개선](https://developer.chrome.com/blog/new-in-webgpu-116#improving_developer_experience)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-116#dawn_updates)
+
+## Chrome 115
+
+*   [지원되는 WGSL 언어 확장](https://developer.chrome.com/blog/new-in-webgpu-115#supported_wgsl_language_extensions)
+*   [Direct3D 11에 대한 실험적 지원](https://developer.chrome.com/blog/new-in-webgpu-115#experimental_support_for_direct3d_11)
+*   [AC 전원 시 기본적으로 외장 GPU 가져오기](https://developer.chrome.com/blog/new-in-webgpu-115#get_discrete_gpu_by_default_on_ac_power)
+*   [개발자 경험 개선](https://developer.chrome.com/blog/new-in-webgpu-115#improving_developer_experience)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-115#dawn_updates)
+
+## Chrome 114
+
+*   [JavaScript 최적화](https://developer.chrome.com/blog/new-in-webgpu-114#optimize_javascript)
+*   [구성되지 않은 캔버스에서 getCurrentTexture() 호출 시 InvalidStateError 발생](https://developer.chrome.com/blog/new-in-webgpu-114#getcurrenttexture_on_unconfigured_canvas_throws_invalidstateerror)
+*   [WGSL 업데이트](https://developer.chrome.com/blog/new-in-webgpu-114#wgsl_updates)
+*   [Dawn 업데이트](https://developer.chrome.com/blog/new-in-webgpu-114#dawn_updates)
+
+## Chrome 113
+
+*   [`importExternalTexture()`에서 WebCodecs VideoFrame 소스 사용](https://developer.chrome.com/blog/new-in-webgpu-113#use_webcodecs_videoframe_source_in_importexternaltexture)

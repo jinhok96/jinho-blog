@@ -1,0 +1,115 @@
+---
+title: DevTools 최신 소식 - 2026년 12월
+description: "2026년 12월 Chrome DevTools 업데이트에는 Logpoints, 가상 WebAuthn 인증자, 라이브 설정 다시 로드, 오프라인 힙 스냅샷 분석, AI 지원 Lighthouse 감사 등이 포함됩니다."
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/new-in-devtools-december-2026?hl=en
+createdAt: 2026-11-13
+---
+
+> 원문: [New in DevTools - December 2026](https://developer.chrome.com/blog/new-in-devtools-december-2026?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+# DevTools for agents
+
+Chrome DevTools MCP 서버의 v1.11.0부터 v1.13.0까지의 릴리스는 logpoint 디버깅, 가상 WebAuthn 인증자, 라이브 설정 다시 로드, 오프라인 힙 스냅샷 분석, 병렬 도구 실행을 도입합니다.
+
+*   **Logpoints (`set_logpoints`) 및 가상 WebAuthn 인증자 (`configure_webauthn`)**: 제공된 스크립트 URL 또는 소스 맵 파일 경로에 logpoint(`set_logpoints`)를 삽입하여 실행을 일시 중지하지 않고 원래 변수 이름을 사용하여 표현식을 `list_console_messages`에 직접 기록하고, 가상 `ctap2` 또는 `u2f` 인증자(`configure_webauthn`)를 구성하여 passkey 및 보안 키 흐름을 테스트합니다.
+*   **라이브 설정 다시 로드 및 자동 검색**: `--watchConfig`를 전달하여 서버를 다시 시작하지 않고도 `blockedUrlPattern` 및 `allowedUrlPattern` 규칙을 포함한 설정 파일 변경 사항을 감시하고 핫 리로드하거나, 서버가 표준 작업 공간 위치에서 설정 파일을 자동으로 검색하도록 합니다.
+*   **오프라인 및 페이지 처리된 힙 스냅샷 분석**: 활성 브라우저 연결 없이 `.heapsnapshot` 파일을 분석하고, `analyze_heapsnapshot_contexts`를 사용하여 V8 실행 컨텍스트가 보유한 메모리를 검사하며, 클래스 개체를 자체 크기별로 정렬하여 힙 스냅샷 쿼리 및 `compare_heapsnapshots` 차이를 기본적으로 페이지 처리합니다.
+*   **병렬 도구 실행 및 브라우저 기반 스크린캐스트**: 다른 페이지에 걸쳐 독립적인 도구 호출 및 페이지 범위 도구를 병렬로 실행하고, 외부 종속성 없이 기본적으로 장치 픽셀 해상도로 브라우저 기반 스크린캐스트를 기록합니다.
+*   **Lighthouse 실패 인라인, 캐시되지 않은 추적, 로컬 스크립트 평가**: `lighthouse_audit`에서 실패한 감사 및 영향을 받은 DOM 노드를 인라인으로 받고, `performance_start_trace`에 `ignoreCache`를 전달하며, 로컬 파일에서 직접 스크립트를 평가하고, `wait_for`에서 보이는 텍스트만 일치시키며, 타사 개발자 도구에 노출된 WebMCP 도구를 디버그합니다.
+
+[chrome-devtools-mcp 리포지토리](https://github.com/ChromeDevTools/chrome-devtools-mcp)에서 자세히 알아보십시오.
+
+![Sources 패널에서 소스 맵이 적용된 logpoint를 설정하고 WebAuthn 창에서 CTAP2 가상 passkey 인증자를 검사하는 모습](https://developer.chrome.com/static/blog/new-in-devtools-december-2026/images/mcp.webp)
+
+Sources 패널에서 소스 맵이 적용된 logpoint를 설정하고 WebAuthn 창에서 CTAP2 가상 passkey 인증자를 검사하는 모습.
+
+Chromium 이슈: [497855658](https://crbug.com/497855658)
+
+# AI innovations
+
+이제 **AI 지원**에 성능, 접근성, 모범 사례 및 SEO에 걸친 전체 다중 카테고리 (`all`) **Lighthouse** 보고서를 실행하고, 요청 시 `agentic-browsing` 감사를 실행하도록 요청할 수 있습니다. **AI 지원**은 보고서 컨텍스트 내에서 실패한 감사 제목 및 점수에 대한 구조화된 요약을 직접 받아 **Lighthouse** 결과를 더 정확하게 해석하고 설명할 수 있으며, 단일 카테고리 보고서는 이제 점수 게이지를 인라인으로 렌더링합니다.
+
+![AI 지원에서 인라인 점수 게이지 및 감사 내역이 포함된 다중 카테고리 Lighthouse 감사를 실행하는 모습](https://developer.chrome.com/static/blog/new-in-devtools-december-2026/images/ai.webp)
+
+AI 지원에서 인라인 점수 게이지 및 감사 내역이 포함된 다중 카테고리 Lighthouse 감사를 실행하는 모습.
+
+Chromium 이슈: [530875864](https://crbug.com/530875864)
+
+# Elements: :buffering 및 :stalled 강제 적용, position-try-fallbacks 스와치, CSS 캐스케이드 수정
+
+**Elements** 패널에 새롭게 강제 적용 가능한 미디어 의사 클래스, 대화형 CSS 앵커 포지셔닝 컨트롤, 캐스케이드 정확도 개선이 추가됩니다.
+
+*   **`:buffering` 및 `:stalled` 미디어 상태 강제 적용**: 이제 **:hov** (**요소 상태 토글**) 창에서 `<video>` 및 `<audio>` 요소에 `:buffering` 및 `:stalled` 의사 클래스를 강제로 적용하여 네트워크 조건을 스로틀링하지 않고 로딩 및 재생 대체 스타일을 테스트할 수 있습니다.
+*   **`position-try-fallbacks` 스와치, `position-area` 정렬, IMCB 오버레이**: `position-try-fallbacks`에 대한 선언은 이제 컨텍스트 메뉴를 열어 앵커된 요소에 개별 대체 옵션을 강제로 적용하는 대화형 스와치를 포함합니다. 또한, `position-area` 시각적 편집기는 이제 `justify-self` 및 `align-self` 정렬 값을 구성하며, 포지셔닝 속성 또는 DOM 노드를 호버하면 뷰포트 오버레이에서 inset 수정된 포함 블록(IMCB)이 강조 표시됩니다.
+*   **범용 사용자 정의 하이라이트 선택자 (`::highlight(*)`)**: **Styles** 탭은 이제 범용 사용자 정의 하이라이트 의사 요소 선택자 `::highlight(*)`와 일치하는 규칙을 인식하고 표시합니다.
+*   **`@layer` 및 `!important` 선언에 대한 원본 우선순위 정확도**: **Styles** 탭은 이제 CSS 캐스케이드 레이어 (`@layer`) 및 원본 순서를 존중하여 어떤 `!important` 선언이 우선하는지 결정합니다.
+
+![Elements에서 :buffering 및 :stalled 미디어 상태를 강제 적용하고, position-try-fallbacks 옵션을 미리 보고, 앵커 포지셔닝 IMCB 오버레이를 검사하는 모습](https://developer.chrome.com/static/blog/new-in-devtools-december-2026/images/elements.webp)
+
+Elements에서 :buffering 및 :stalled 미디어 상태를 강제 적용하고, position-try-fallbacks 옵션을 미리 보고, 앵커 포지셔닝 IMCB 오버레이를 검사하는 모습.
+
+Chromium 이슈: [40246121](https://crbug.com/40246121), [407678278](https://crbug.com/407678278), [553335561](https://crbug.com/553335561), [413061413](https://crbug.com/413061413), [573299994](https://crbug.com/573299994), [40225557](https://crbug.com/40225557)
+
+# Sources: 원본 스코프 보기, 스택 추적, ECMA-426 소스 맵 스코프를 사용한 표현식 평가
+
+DevTools는 이제 [ECMA-426 소스 맵](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md) [`scopes`](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md) [제안](https://github.com/tc39/ecma426/blob/main/proposals/scopes.md)을 지원하여, 작성한 파일의 원래 변수 및 함수 이름을 **Scope** 보기, 스택 추적 및 표현식 평가로 가져옵니다.
+
+*   **Scope 보기의 원본 스코프 트리**: 디버거에서 일시 중지되면 **Scope** 창이 작성한 소스 파일의 원래 lexical 스코프 트리를 재구성하고, 축소된 번들 식별자 대신 축소 없이 원래 변수 이름과 값을 표시합니다.
+*   **변환된 스택 추적 및 DevTools 간 논리적 단계**: DevTools 전체의 스택 추적이 원래 함수 이름을 확인하고, 외곽선이 있는 헬퍼 프레임을 논리적 호출자로 병합하며, 컴파일러 생성 헬퍼 프레임을 필터링합니다. 또한, **Step**, **Step over**, **Step out**은 소스 맵 스코프를 사용하여 인라인 및 외곽선이 있는 함수를 논리적으로 건너뛰거나 빠져나옵니다.
+*   **원본 변수 이름을 사용한 표현식 평가 및 자동 완성**: **Console**, **Watch Expressions**, 조건부 중단점 또는 logpoint에서 작성한 원래 변수 이름을 사용하여 표현식을 평가할 수 있으며, 코드 및 중단점 편집기에서 소스 맵 스코프 완성을 지원합니다.
+
+![Scope 패널에서 원본 TypeScript lexical 스코프를 검사하고 Console 서랍에서 원본 변수 이름을 사용하여 표현식을 평가하는 모습](https://developer.chrome.com/static/blog/new-in-devtools-december-2026/images/sources.webp)
+
+Scope 패널에서 원본 TypeScript lexical 스코프를 검사하고 Console 서랍에서 원본 변수 이름을 사용하여 표현식을 평가하는 모습.
+
+Chromium 이슈: [40277685](https://crbug.com/40277685)
+
+# Application: Sub apps 검사, 사용자 지정 맞춤법 검사 사전, 스토리지 업데이트
+
+**Application** 및 **Issues** 패널에 다중 앱 웹 설치, 사용자 지정 맞춤법 검사 사전 및 사이트 스토리지에 대한 전용 보기가 추가됩니다.
+
+*   **Sub apps 검사 및 Isolated Web App ID**: **Application** 섹션 아래의 새 **Sub apps** 노드는 구조화된 데이터 그리드에 **Sub apps** 및 **Sibling sub apps**를 표시하며, **Manifest > Identity**는 **Bundle ID**(Isolated Web Apps의 경우) 및 **Parent app name**을 표시합니다.
+*   **맞춤법 검사 사용자 지정 사전 검사**: **Frames** 트리의 프레임을 선택하면 해당 문서에 대한 사용자 지정 맞춤법 검사 항목이 등록된 경우 **Spell check custom dictionary** 섹션이 표시됩니다.
+*   **파일 시스템 사이트 데이터 지우기, 안정적인 스토리지 키, 지리적 위치 문제**: **Storage** 보기에서 **Clear site data**를 클릭하면 다른 스토리지 버킷과 함께 **File System** 스토리지도 지워집니다. **Local Storage** 및 **Session Storage**는 프레임 로드가 완료되면 스토리지 키를 안정적으로 다시 가져오고, **Issues** 패널은 사용자 제스처 없이 수행된 `geolocation` 권한 요청을 플래그 지정하며, **Ads** 패널은 기본 표시 광고 대 광고 관련 DOM 하이라이트를 명확히 합니다.
+
+![Application > Sub apps 패널에서 등록된 하위 애플리케이션 및 해당 매니페스트 ID를 검사하는 모습](https://developer.chrome.com/static/blog/new-in-devtools-december-2026/images/application.webp)
+
+Application > Sub apps 패널에서 등록된 하위 애플리케이션 및 해당 매니페스트 ID를 검사하는 모습.
+
+Chromium 이슈: [428005649](https://crbug.com/428005649), [40227285](https://crbug.com/40227285), [570961818](https://crbug.com/570961818), [569300366](https://crbug.com/569300366), [514957134](https://crbug.com/514957134)
+
+# Performance and Memory: 더 빠른 추적 구문 분석, Lantern HTTP/3 시뮬레이션, 생성기 컨텍스트 분석
+
+**Performance** 및 **Memory** 패널은 추적 구문 분석 오버헤드를 줄이고, Lantern 네트워크 시뮬레이션 정확도를 개선하며, 힙 스냅샷 보존 분석을 개선합니다.
+
+*   **더 빠른 추적 구문 분석 및 메모리 사용량 감소**: 일련의 추적 엔진 최적화를 통해 대규모 추적에서 추적 구문 분석 속도가 약 26% 향상되고 최대 메모리 사용량이 감소하며, 플레임 차트 캔버스 다시 그리기 최적화 및 **Treemap**의 중복 스크립트 크기가 개선됩니다.
+*   **Lantern HTTP/2, HTTP/3, ES 모듈 시뮬레이션**: Lantern 시뮬레이션 엔진은 이제 순차 요청 전반에 걸쳐 HTTP/2 오버플로 바이트를 재설정하고, `ConnectionPool`에서 HTTP/3 연결을 다중화된 것으로 취급하며, ES 모듈 컴파일 및 평가 추적 이벤트를 고려합니다.
+*   **생성기, 비동기 함수, ES 모듈에 대한 힙 스냅샷 컨텍스트 분석**: **Memory** 패널의 데드 컨텍스트 필드 분석은 이제 일시 중지된 생성기 및 비동기 함수를 라이브 클로저로 인식하고, 완료된 ES 모듈의 최상위 함수를 무시하며, 컴파일되지 않은 함수의 `ScopeInfos`를 해당 부모 스크립트에 할당하고, 라이브 힙 타임라인 통계를 활성 녹화 보기에 엄격하게 범위 지정합니다.
+
+![Memory 패널에서 컨텍스트에 의해 보유된 개체를 기준으로 힙 스냅샷을 필터링하고 V8 생성기 및 스코프 컨텍스트 보유자를 검사하는 모습](https://developer.chrome.com/static/blog/new-in-devtools-december-2026/images/performance-and-memory.webp)
+
+Memory 패널에서 컨텍스트에 의해 보유된 개체를 기준으로 힙 스냅샷을 필터링하고 V8 생성기 및 스코프 컨텍스트 보유자를 검사하는 모습.
+
+Chromium 이슈: [553831653](https://crbug.com/553831653), [570004155](https://crbug.com/570004155), [568836981](https://crbug.com/568836981), [497855658](https://crbug.com/497855658)
+
+# 기타 주요 내용
+
+Chrome 157 및 Chrome 158의 DevTools 전반에 걸쳐 다음과 같은 추가 개선 사항이 적용되었습니다.
+
+*   **Network**: WebSocket 연결의 **Messages** 탭은 이제 비 ASCII 텍스트 프레임에 대한 정확한 UTF-8 바이트 길이를 계산하고, 네트워크 검색은 백엔드에 쿼리하기 전에 캐시된 응답 본문을 로컬에서 확인하며, 요청 페이로드 매개변수의 **Copy value**는 표시된 값과 일치하고, **Show more**는 페이로드 텍스트가 잘린 경우에만 표시됩니다.
+*   **Console**: 콘솔 메시지에서 텍스트를 선택하고 복사하면 이제 확장 가능한 개체 미리 보기을 유지하면서 보이는 텍스트만 복사되며(축소된 스택 추적 제외), 긴 오류와 유사한 문자열이 더 이상 `[object Object]`로 렌더링되지 않습니다.
+*   **Device Mode and Screenshots**: 장치 스크린샷 캡처는 이제 파일을 다운로드하는 것 외에 확인 알림과 함께 이미지를 클립보드에 직접 복사하고, **Fit to window** 줌은 최대 맞춤 백분율을 선택하며, 명시적인 장치 축척 조정은 페이지 새로 고침 전반에 걸쳐 유지됩니다.
+
+Chromium 이슈: [573812521](https://crbug.com/573812521), [555055603](https://crbug.com/555055603), [567556613](https://crbug.com/567556613), [566160225](https://crbug.com/566160225), [553616262](https://crbug.com/553616262), [566267314](https://crbug.com/566267314), [40065190](https://crbug.com/40065190), [515328619](https://crbug.com/515328619)
+
+# 접근성 개선 사항
+
+Chrome 157 및 Chrome 158에는 DevTools 전반에 걸쳐 다음과 같은 접근성 개선 사항이 포함됩니다.
+
+*   **접근성 라이브 알림**: **Accessibility** 라이브 알림 테이블에서 `ariaNotify` 알림을 클릭하면 **Sources** 패널의 JavaScript 호출 사이트로 직접 이동합니다. 또한, 알림 행을 마우스 오른쪽 버튼으로 클릭하여 **Elements** 패널 또는 **Accessibility** 트리에서 관련 노드를 표시할 수 있으며, 드래그 가능한 분할기로 라이브 알림 창 크기를 조절할 수 있습니다.
+*   **키보드 포커스 표시기**: **Quick Open** 결과, 데이터 그리드 헤더, 도구 모음 드롭다운 메뉴 전반에 걸쳐 향상된 키보드 포커스 윤곽선 대비.
+*   **Settings, Application, Recorder의 스크린 리더 의미론**: VoiceOver의 텍스트 프롬프트에 `combobox` 자동 완성 의미론이 추가되었고, **Settings** 대화 상자에 대한 접근 가능한 이름이 제공되었으며, **Service Workers** 업데이트 타이밍 행에 확장 가능한 버튼 의미론이 노출되었고, **Recorder** 패널에서 단계 선택 포커스 및 코드 보기 랜드마크가 개선되었습니다.
+
+Chromium 이슈: [527462118](https://crbug.com/527462118), [568010579](https://crbug.com/568010579), [570465256](https://crbug.com/570465256), [565632631](https://crbug.com/565632631), [557063498](https://crbug.com/557063498), [556764892](https://crbug.com/556764892)

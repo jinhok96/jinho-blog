@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-25 · 세션 133 (정기 실행, 일반 세션): Messenger의 Meta AI 끄기 — 앱 전체 스위치는 없고 채팅마다 Allow message sharing(1:1 둘 다·그룹 관리자만), 끄면 요약·남의 사진 편집·사진 자동 저장이 막히고 전달·신고·Meta AI로 전달은 남음, 최근 50개·그룹 30일, 암호화 예외, 맞춤 AI 2027-01-18 종료
+
+금요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-24T17:06:14Z, 별도 커밋). batch는 `mcp__claude-artifacts__db_write_files`(파일 28개 한 번에, `shared_live: "public"`) → 결과 버전이 `versions-after.json`과 같음
+
+**예약 공개 확인** (세션 132 다음 할 일 1): `youtube-ai-age-verification`(`createdAt` 12-24 10:37 UTC)는 200, sitemap `<loc>` 52개 안에 있음. 공개는 `scheduled-publish` 12-24 11:32 UTC 실행에서 — **약 55분 뒤(1시간 안)**(그 앞 실행 03:19 UTC, 12-23~24 실행 6회 간격 4~8시간) → user-todos '외부 크론' 행 그대로
+
+**발행**: `turn-off-meta-ai-messenger` — `Turn Off Meta AI in Messenger, One Chat at a Time` (`ai-settings` 상시 글, 사이트 첫 Messenger 글, `createdAt` 2026-12-25T12:31Z = 21:31 KST 예약 공개)
+
+- 주제 선정: 세션 132 후보 중 YouTube 이틀 연속(`turn off ask youtube`)·Google 나이 인증(어제 글과 겹침)은 피함. `demand_check.py suggest`: `turn off meta ai messenger`·`whatsapp incognito chat meta ai`·`pinterest ai modified` 모두 3곳. `trends_compare.py`: 긴 문구는 0.0~0.7, **상위어 `meta ai messenger` 평균 7.9·최근 34.3**(같은 요청 `turn off meta ai facebook` 7.5·47.7) → 수요가 가장 큼. Facebook 글 FAQ('Can I turn off Meta AI in Facebook Messenger?')는 Facebook Help Center 기준 한 문단뿐이라, Messenger Help Center에만 있는 채팅별 스위치를 주제로 잡음. `keyword_trends.py` 0.0(기준 평균 76.8)
+- 상위 결과: Avast·Yahoo Tech 3편·AOL 2편·Built In·Proton·Android Authority·Cloudwards·ContentStudio·ExpressVPN·Fortune(2024) — 대형 매체·보안·VPN 회사 블로그, 공통 '끌 수 없음, 음소거만'. 빈틈: 채팅별 Allow message sharing, 끄면 막히는 것·남는 것, 공유 양, 암호화 예외, 맞춤 AI 종료
+- 1차 출처 사본(`tests/turn-off-meta-ai-messenger/`): **Messenger Help Center 22개 문서**(기기 탭 iPhone·Android·컴퓨터 따로, `batch.sh`) + Meta Privacy Center 2쪽(AI 채팅 정보 삭제·생성형 AI). Messenger Help Center 검색(`msgsearch.cjs`)으로 Meta AI 문서를 모음. Facebook 글의 `render.cjs`는 `aria-expanded` 요소를 눌러 Messenger Kids 문서로 이동해 버려 펼치기 클릭을 뺌. 학습 이의 제기 링크(`help/contact/6359191084165019`)는 로그인하지 않으면 '활성 Facebook 프로필만' 안내로 넘어감 → 본문에 밝힘
+- 차별점: ① **Allow message sharing**(Information > Privacy & support > Message permissions, iPhone·Android 같음·컴퓨터는 click만) — 1:1 둘 다·그룹은 관리자만, 언제든 다시 켤 수 있음 ② 끄면 요약·남의 사진 편집 등 메시지를 Meta AI와 나누는 AI 기능을 아무도 못 씀 + 사진 자동 저장 꺼짐, **그래도 전달·신고·'forwarding to Meta AI'는 됨**, @Meta AI 질문 자체가 막히는지는 문서에 없음 ③ 공유 양: 한 번에 최근 50개, 그룹 @Meta AI는 30일('not available in all countries', 없으면 그 메시지만), 요약은 나만 봄·개인 채팅만 ④ 암호화 채팅에서 @Meta AI 언급·답은 암호화 안 됨, 공유한 메시지는 Meta가 접근 ⑤ 개인 메시지 내용은 광고 개인화에 안 쓰지만 **Meta AI 채팅은 'Messages with Meta'라 개인 메시지가 아님** + 지역에 따라 AI 상호작용으로 광고 개인화 ⑥ Imagine yourself 끄기(설정 사진 삭제) ⑦ 맞춤 AI 2027-01-18 종료·데이터 삭제·내보내기 경로·만든 AI 삭제 ⑧ 비즈니스 AI는 채팅에서 멈추기 요청 → 담당자 연결
+- 검증 유형 **조사형**: Messenger 설정은 로그인한 앱에서만 보여 직접 실행하지 못함 → 첫머리·How we checked에 밝힘. 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 3: 설정 지도·스위치 끄면 바뀌는 것·공유 양 / 캡처 2: Message permissions 단계·맞춤 AI 종료 공지, 강조 상자 accent). alt는 블로그 강의 규칙 `Turn off Meta AI Messenger image N: …`
+- 행동 링크: message permissions·sharing with Meta AI 도움말·Privacy Center AI 채팅 정보 삭제. 본문 외부 링크 고유 16개(모두 facebook.com — `extlink_check.py`는 curl 400 '확인 불가', 15개는 Chromium으로 사본 저장, 이의 양식은 로그인 안내)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`** 'Chat apps on your phone add AI too' 문단 끝 1문장(링크 3 → 4개), `turn-off-meta-ai-facebook` FAQ 'Can I turn off Meta AI in Facebook Messenger?' 끝 1문장, 허브 `turn-off-ai-features` 요약 표 Facebook 아래 Messenger 행. 새 글 → 허브·`turn-off-meta-ai-facebook`·`turn-off-meta-ai-instagram`·`turn-off-meta-ai-whatsapp`·`opt-out-of-ai-training`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 49자·주 검색어 맨 앞('Turn Off Meta AI in Messenger')·h1 = 제목, **설명 첫 문장에 주 검색어 문구가 없어 'You can't turn off Meta AI in Messenger with one switch'로 고침**(158자), 첫 100단어에 주 검색어, h2 11개·FAQ h3 3개, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, 같은 질문의 글 없음(Facebook 글 FAQ와 범위가 다름), em dash·AI 상투어 0)
+- 대표 이미지: 62.6분, 시드 633736212 — 소프트 피치 배경, 가운데 선 코발트 블루 휴대폰(빈 흰 화면), 왼쪽 파란 말풍선과 흰 반짝이 별, 오른쪽 민트 말풍선 2개, 앞쪽 파란 토글. 장면의 말풍선 2개가 3개로 나왔고 토글의 켜짐·꺼짐이 분명하지 않지만 글자·로고·Messenger 번개 말풍선 없어 그대로 씀. 생성 중 사본·캡처·그래픽·본문 작업을 함께 했고 빌드는 생성이 끝난 뒤에
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` **PASS 71·WARN 3·FAIL 0** — lint·test·build, `<title>`·h1 1개·BlogPosting·og 이미지(대표 그림에서 생성). 첫 빌드 SecurityFatalError는 재시도 통과. 원래 값으로 되돌리고(백업과 diff 같음) `--build` 없이 **PASS 67·WARN 4·FAIL 0**(WARN: 예약 `createdAt`, 제목 시작 'Turn off Meta' 3편(Facebook·Instagram·WhatsApp — 주 검색어라 앞부분이 같고 끝맺음은 모두 다름), 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. 첫 점검의 '다른 글과 같은 문장' 1개(Instagram 글과 같은 Imagine yourself 단계 문장)는 고쳐 0. `link_audit.py` 문제 없음. `dup_check.py`: 최대 겹침 2.1%(`turn-off-meta-ai-facebook`). 인용문 17개는 `quote_check.py`로 사본과 일치(짧은 따옴표 때문에 짝이 밀리던 정규식을 고침, 'only visible to you'는 원문 'will only be visible to you'로)
+
+**지표 (`daily_metrics.py` 회차 2026-12-24T17:06:14Z, 2026-11-26 ~ 2026-12-24, 이전 회차 2026-12-23T17:05:55Z 대비)**
+
+- 노출 1,946 → **1,814**, 클릭 7 → **8**, CTR 0.4%, 평균 순위 37.4 → **37.1** (글별 노출 상위 6: `free-offline-ai-tools` 240·37.6위·클릭 4 / `turn-off-ai-in-chrome` 230·46.1위·클릭 2 / `image-to-text-offline-free` 38·29.9위 / `transcribe-audio-offline-free` 33·64.2위 / `check-if-image-is-ai-generated` 15·44.9위 / `gemini-gems-to-skills` 10·9.0위. 지운 URL `microsoft-end-of-support-dates` 512·21.0위·클릭 2 / `convert-publisher-file-to-pdf` 196·61.3위 / `iphone-duo-sold-out` 128·38.9위 / `merge-pdf-files-free` 94·60.2위 / `jpg-to-pdf-free` 68·58.9위 / `convert-heic-to-jpg-free` 50·15.1위 / `compress-image-to-100kb` 41·67.0위 / `iphone-handoff-verizon-cost` 12·23.0위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 · 12-21~27 **2** (미확정, 노출 **74**)
+- sitemap 마지막 다운로드: `rss.xml` 12-23 12:56 → **12-24 16:11**, `sitemap.xml` 12-23 02:04 → **12-24 05:12** UTC
+- URL 검사: 색인 6/43 → **6/44**, Discovered 27 → **26** · URL is unknown 10 → **12**, 미색인 38편 중 Google이 본 링크가 있는 글 27 → 27. 가장 최근 크롤링(색인 페이지) 12-21 23:48 UTC (`/categories/software`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown → **Discovered**(sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-25 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 75일/92일(2027-01-11) · 색인율 14%(6/44, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**해석**
+
+- 색인 6/44(YouTube 나이 인증 글 공개로 분모 +1), Discovered 27 → 26 · URL is unknown 10 → 12: 크롤링 기록 없는 글끼리 상태만 옮겨 감(새 글 `youtube-ai-age-verification`은 공개 첫날 Discovered). 이전 회차 뒤 새 크롤링 없음, 가장 최근 크롤링은 12-21 23:48 UTC 그대로(3일째). 허브 `turn-off-ai-features`가 URL is unknown → Discovered로
+- 28일 노출 1,946 → 1,814·클릭 7 → 8, 평균 순위 37.1. 미확정 12-21~27 주 클릭 2·노출 74(이미 12-14~20 확정 주 클릭 0보다 많음). 확정 주 클릭 4 → 3 → 1 → 0, 4주 연속 증가 조건 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 75/92일, 색인율 14%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **Meta는 앱마다 Help Center가 따로라 '끌 수 없음'의 답이 앱마다 다름**: Facebook Help Center에는 Messenger의 Meta AI를 막는 방법이 없었지만 Messenger Help Center에는 채팅별 Allow message sharing이 있었음 → writing-guide '정확성'에 추가. 같은 스위치 문서의 '그래도 되는 것'(전달·신고·Meta AI로 전달)이 상위 결과에 없는 차별점
+- Messenger 도움말의 이름은 Facebook 도움말과 다를 수 있음: AI 이미지 끄기가 Messenger 도움말은 **AI info > Imagine yourself > Create AI images of yourself with Meta AI**, Facebook Help Center(12-18 사본 `tests/turn-off-meta-ai-facebook/source-fb-setup-photos-iphone.txt`)는 **AI info > Create image of me** — 두 문서가 같은 메뉴를 다르게 적어 새 글에 두 이름을 함께 씀(Facebook 글 표는 Facebook 도움말 기준이라 그대로)
+- Messenger Help Center는 `aria-expanded` 요소를 누르면 왼쪽 메뉴가 눌려 다른 문서로 이동 → 펼치기 클릭 없는 `render.cjs`로 저장(README 인프라 상태에 기록). 주제 페이지의 문서 목록은 접힌 절이라 검색 결과로 모음. 공유 문서의 'Write or rephrase messages' 링크는 요약 문서로 걸려 있음(Meta 링크 오류)
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~132와 같음) → `pip install matplotlib pillow`. `node_modules`도 없어 `pnpm install --frozen-lockfile`, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `turn-off-meta-ai-messenger`(12-25 21:31 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2(12-27 일요일 점검): 허브 `turn-off-ai-features` 새 글 19편(Acrobat ~ Messenger) 반영(설명·첫 두 문단·그림 `ai-off-switch-by-product`·개수), Chrome 159 화면 재확인·Edge 159·Firefox 162·Brave 1.101.
+3. 다음 일반 세션 후보: `whatsapp incognito chat meta ai`(3곳), `pinterest ai modified`(3곳, Trends 최근 8.6), `snapchat my selfie`(Google·YouTube), `alexa plus privacy`, `turn off ask youtube`(3곳). Meta 이틀 연속(WhatsApp Incognito)은 피함
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 YouTube 글은 약 55분으로 1시간 안이었지만 실행 간격은 여전히 4~8시간)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-24 · 세션 132 (정기 실행, 일반 세션): YouTube AI 나이 인증 — 생년월일과 무관한 18세 이상/미만 추정, 신호 목록이 문서마다 다름(결제 수단은 계정 도움말에만), 11개국 + EEA·캐나다 2026-09-14, 18세 미만 판정 시 바뀌는 15가지, 방법별 보관(신분증 확인 뒤 삭제·카드는 법적 필요만큼), 셀카는 계정 인증 도움말에 단계 없음
 
 목요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-23T17:05:55Z, 별도 커밋). 이번 세션부터 대시보드 batch는 `mcp__claude-artifacts__db_write_files`(파일 28개 한 번에, `shared_live: "public"` 필요 — 처음 호출은 'unstated_audience' 422로 아무것도 안 씀) → 결과 버전이 `versions-after.json`과 같음

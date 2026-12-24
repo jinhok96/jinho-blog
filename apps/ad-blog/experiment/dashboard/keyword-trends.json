@@ -761,6 +761,16 @@
    "refAvg": 34.44,
    "refMax": 100
   },
+  "turn off meta ai messenger": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2026-12-24",
+   "points": 92,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 76.8,
+   "refMax": 100
+  },
   "turn off meta ai whatsapp": {
    "avg": 0.0,
    "max": 0.0,

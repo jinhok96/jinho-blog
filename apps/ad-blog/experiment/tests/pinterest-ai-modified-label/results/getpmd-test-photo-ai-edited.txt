@@ -1,0 +1,29 @@
+# 가져온 시각: 2026-12-25T17:25:19.125Z
+# 원본: https://getpmd.iptc.org/ (Option B 업로드: test-photo-ai-edited.jpg)
+# 결과 주소: https://getpmd.iptc.org/upload
+
+Get IPTC Photo Metadata
+... as retrieved from the image file: Uploaded file test-photo-ai-edited.jpg
+Uploaded local files are not displayed
+original size:1200x800, colorspace:, compression:
+The tables below show the IPTC Field Names in alphabetical order in the left column, they are linked to the specification in the IPTC Photo Metadata Standard. The terms XMP, IIM and Exif in {}-brackets show which metadata format was used for embedding values. The [..sync..] terms indicate if values are synchronizes across formats, they are linked to more information.
+Fields with multiple occurrences show an index in []-brackets as prefix of the value.
+Some free text fields may show {@..} with a language identifier (e.g. {@en} for English): this field provides values in (a) specific language(s) following its identifier.
+→ Read this page with more information about what the Get PMD site does and shows.
+→ Go to the IPTC Photo Metadata User Guide for information about how the fields should be used.
+Back to Request Form Field list, sorted Grouped by topics Grouped by tech formats Search engine fields
+Metadata fields defined by the IPTC Photo Metadata Standard
+
+Only IPTC fields WITH a value are shown, those without a value are not shown.
+
+Field Name {used Format(s)}	Field Value
+Digital Source Type {XMP}	http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia
+Any other data
+Field Name	Field Value
+ExifTool version used by this system	13.68
+XMP Toolkit version used for writing XMP	Image::ExifTool 12.76
+Back to Request Form Field list, sorted Grouped by topics Grouped by tech formats Search engine fields
+Feel free to  contact IPTC.
+Or join the  public IPTC Photo Metadata email list
+Retrieval of embedded metadata by Phil Harvey's ExifTool
+The service was developed by NewsIT-M.W.Steidl

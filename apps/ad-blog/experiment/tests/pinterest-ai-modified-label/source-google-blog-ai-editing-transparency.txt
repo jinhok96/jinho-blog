@@ -1,0 +1,46 @@
+# 가져온 시각: 2026-12-25T17:20:53.198Z
+# 원본: https://blog.google/products/photos/ai-editing-transparency/
+New in Google Photos: More transparency for AI edits
+https://blog.google/products-and-platforms/products/photos/ai-editing-transparency/
+
+{ "reading_time": "[[read\u002Dtime]] min read" }
+Breadcrumb
+Home
+Products & Platforms
+Products
+Google Photos
+More transparency for AI edits in Google Photos
+
+Oct 24, 2024
+
+|
+
+2 min read
+
+John Fisher
+
+Engineering Director, Google Photos and Google One
+
+Share
+x.com
+Facebook
+LinkedIn
+Mail
+Copy link
+class ProgressiveImage { EVENTS = { TRANSITION_END: 'transitionend', }; CSS_CLASSES = { BLUR: 'uni-progressive-image--blur', NO_BLUR: 'uni-progressive-image--no-blur', }; init(el) { this.el = el; this._events(); this._upgradeImage(); } _upgradeImage() { // For gif format images we don't include data-srcset and data-sizes // We can safely remove the blur filter. if (!this.el.dataset.srcset || !this.el.dataset.sizes) { this.el.classList.add(this.CSS_CLASSES.NO_BLUR); return; } this.el.setAttribute('srcset', this.el.dataset.srcset); this.el.setAttribute('sizes', this.el.dataset.sizes); requestAnimationFrame(() => { this.el.classList.add(this.CSS_CLASSES.NO_BLUR); }); } _events() { // Once the transition completes is safe to clean some attributes this.el.addEventListener(this.EVENTS.TRANSITION_END, () => { this.el.classList.remove(this.CSS_CLASSES.BLUR, this.CSS_CLASSES.NO_BLUR); this.el.removeAttribute('data-srcset'); this.el.removeAttribute('data-sizes'); }); } } document.addEventListener('DOMContentLoaded', () => { const images = document.querySelectorAll('[data-component="uni-progressive-image"]'); images.forEach((el) => { el.setAttribute('data-component-initialized', true); new ProgressiveImage().init(el); }); });
+
+We often make edits to our photos to make them pop. Sometimes, that means making a simple change to a photo, like cropping it. Other times, it might involve more complex changes like removing unwanted distractions or objects, perfecting the lighting or even creating a new composition. These used to be time-consuming complex tasks, but AI has changed that — powering editing tools like Magic Editor and Magic Eraser in Google Photos.
+
+As we bring these tools to more people, we recognize the importance of doing so responsibly with our AI Principles as guidance. To further improve transparency, we’re making it easier to see when AI edits have been used in Google Photos. Starting next week, Google Photos will note when a photo has been edited with Google AI right in the Photos app.
+
+Photos edited with tools like Magic Editor, Magic Eraser and Zoom Enhance already include metadata based on technical standards from The International Press Telecommunications Council (IPTC) to indicate that they’ve been edited using generative AI. Now we’re taking it a step further, making this information visible alongside information like the file name, location and backup status in the Photos app.
+
+{ "play_video": "Play video", "pause_video": "Pause video" }
+{ "play_video": "Play video", "pause_video": "Pause video", "mute": "Click to mute audio", "unmute": "Click to unmute audio", "enable_cc": "Enable Closed captions", "disable_cc": "Disable Closed captions", "disable_ad": "Disable audio description", "enable_ad": "Enable audio description", "video_progress": "Video progress", "aria_value_text": "elapsed time: [[elapsedTime]], total time: [[totalTime]]" }
+
+In addition to indicating when an image has been edited using generative AI, we will also use IPTC metadata to indicate when an image is composed of elements from different photos using non-generative features. For example, Best Take on Pixel 8 and Pixel 9, and Add Me on Pixel 9 use images captured close together in time to create a blended image to help you capture great group photos.
+
+This work is not done, and we’ll continue gathering feedback and evaluating additional solutions to add more transparency around AI edits.
+
+Posted in:
+Photos

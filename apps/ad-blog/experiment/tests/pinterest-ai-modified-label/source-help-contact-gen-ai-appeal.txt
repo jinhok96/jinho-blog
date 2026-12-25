@@ -1,0 +1,71 @@
+# 가져온 시각: 2026-12-25T17:23:59.285Z
+# 원본: https://help.pinterest.com/en/contact?appeals=gen_ai_appeal
+Contact Pinterest support | Pinterest Help
+https://help.pinterest.com/en/contact/?form_category=appeals&form_type=gen_ai_appeal
+
+Help Center
+General
+Business
+Log in or Sign up
+Pinterest home
+Almost there
+Topic
+Appeal a Gen AI label
+Start over
+About you
+First name *
+Last name *
+Username *
+If you don't have a Pinterest account, please enter "Non-user"
+Email address *
+Please enter the email address associated with your account. If you don't have an account, please enter your preferred email address
+Do you have access to this email? *
+Yes
+No
+Next section
+Describe the issue
+Additional information
+English (US)
+Our policies
+Copyright & trademark
+Personalized ads
+Terms of service
+Privacy & cookies
+About
+What's Pinterest
+Our Pinterest page
+Engineering blog
+Brand guidelines
+Careers
+Help Center
+Pinterest Labs
+More from Pinterest
+Business
+Creators
+Developers
+© 2026 Pinterest
+Terms of service
+Copyright & Trademark
+Privacy policy
+Cookies policy
+Personalized Ads
+Follow at Pinterest
+
+[보이는 입력 요소]
+button[button]: Search Help Center
+button[button]: Log in or Sign up
+label: First name *
+input[text]: 
+label: Last name *
+input[text]: 
+label: Username *
+input[text]: 
+label: Email address *
+input[email]: your.email@example.com
+legend: Do you have access to this email? *
+input[radio]: Yes
+label: Yes
+input[radio]: No
+label: No
+button[button]: Next section
+button[button]: English (US)

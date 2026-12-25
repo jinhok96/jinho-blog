@@ -1,0 +1,26 @@
+# 가져온 시각: 2026-12-25T17:22:55.881Z
+# 원본: https://support.apple.com/en-us/149520
+About watermarks and metadata in images generated or edited with Apple Intelligence - Apple Support
+https://support.apple.com/en-us/149520
+
+About watermarks and metadata in images generated or edited with Apple Intelligence
+
+Images you create or edit using Apple Intelligence tools can include a hidden watermark and metadata. These watermarks can help identify that the content was created or modified using AI.
+
+About image watermarks and digitally signed metadata
+
+Some Apple Intelligence features can include a hidden SynthID watermark and digitally signed metadata in images that you create or edit with AI:
+
+Clean Up, Extend, and Spatial Reframing in Photos
+
+Image Playground and Image Wand
+
+Check for a SynthID watermark
+
+Starting with iOS 27.2, iPadOS 27.2, macOS 27.2, and visionOS 27.2, you can check your generated and edited images for hidden SynthID watermarks. The watermark is imperceptible to people, and doesn't change how the image looks, but can be read by a SynthID detector. To check for a watermark, go to synthid.com in a web browser and upload an image. Follow the onscreen steps to see the result.
+
+Check for digitally signed metadata
+
+Starting with iOS 27.3, iPad 27.3, macOS 27.3, or visionOS 27.3, content you create or edit will contain digitally signed metadata. This includes the date and time the content was created or updated, and an indication that the content was created or edited using AI. This metadata is in addition to IPTC metadata. You can check for digitally signed metadata at https://machinelearning.apple.com/apple-intelligence-signed-image-metadata.
+
+Published Date: December 14, 2026

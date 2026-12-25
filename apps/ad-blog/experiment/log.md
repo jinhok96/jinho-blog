@@ -2,6 +2,61 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-26 · 세션 134 (정기 실행, 일반 세션): Pinterest 'AI modified' 라벨 뜻 — 생성·편집 구분 없는 라벨 하나, IPTC Digital Source Type 20개 중 생성형 AI 3개, 앱별 AI 표시(Google IPTC·Apple SynthID+서명 메타데이터·Samsung 워터마크), IPTC 무료 도구·Apple 확인 페이지 직접 시험, 이의 제기 양식
+
+토요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-25T17:06:02Z, 별도 커밋). batch는 `mcp__claude-artifacts__db_write_files`(파일 28개 한 번에, `shared_live: "public"`) → 결과 버전이 `versions-after.json`과 같음
+
+**예약 공개 확인** (세션 133 다음 할 일 1): `turn-off-meta-ai-messenger`(`createdAt` 12-25 12:31 UTC)는 200, sitemap `<loc>` 53개 안에 있음. 공개는 `scheduled-publish` 12-25 13:53 UTC 실행에서 — **약 1시간 22분 뒤**(그 앞 실행 06:07 UTC, 12-24~25 실행 간격 4~8시간) → user-todos '외부 크론' 행 그대로
+
+**발행**: `pinterest-ai-modified-label` — `Pinterest AI Modified Meaning and How to Appeal a Label` (`ai-settings` 상시 글, 사이트 두 번째 Pinterest 글, `createdAt` 2026-12-26T01:53Z = 10:53 KST 예약 공개)
+
+- 주제 선정: 세션 133 후보 중 WhatsApp Incognito는 Meta 이틀 연속이라 피함. `demand_check.py suggest`: `pinterest ai modified`·`turn off ask youtube` 3곳, `alexa plus privacy` Google·Bing, `snapchat my selfie` Google·YouTube. `trends_compare.py`: 4개 모두 0.0(기준 `remove background` 77.0), 짧은 검색어 재비교는 429. `turn off ask youtube`는 `turn-off-ai-in-youtube`의 Ask YouTube 절(45일·3년·TV 음성 검색)과 거의 같은 답이라 뺌. `pinterest ai modified`는 하위 검색어가 가장 많고(`meaning`·`tag`·`appeal`·`wrong`·`remove`·`turn off` 등 15개) '라벨이 어떤 데이터로 붙나'가 AdSense 승인 전 '전문 정보' 기준에 맞음. 앞 글 `pinterest-turn-off-ai`의 라벨 절은 한 문단이라 '라벨 자체'만 다룸. `keyword_trends.py` 0.0(기준 평균 77.03)
+- 상위 결과: Pinterest 자체 문서(Help Center 'Gen AI labels'·'AI at Pinterest', 창작자 FAQ, 뉴스룸 2025-04-30)가 상위, 그다음 TechCrunch·Engadget(2025-04 출시)·404 Media·Tom's Guide·metricool, Pinterest Business Community 오탐 글타래 — 공통 '메타데이터 + 분류기, 왼쪽 아래, 이의 제기'. 빈틈: IPTC 값이 실제로 무엇인지, 어떤 앱 편집이 표시를 남기나, 올리기 전 확인 도구와 결과, 이의 양식 내용
+- 1차 출처 사본(`tests/pinterest-ai-modified-label/`): Pinterest 도움말 4쪽(미국판 + 영국판 Gen AI labels)·창작자 FAQ·뉴스룸 2편·이의 양식 첫 절·Business Community 글타래 2개(Discourse 공개 JSON) + IPTC 어휘(JSON) + Google 블로그·Google Photos 도움말 2쪽 + Apple 149520·확인 페이지·Mac Photos 설명서·보안 릴리스 표 + Samsung 캐나다 도움말·미국 뉴스룸. Pinterest 사본은 12-21 사본과 모두 같음
+- 차별점: ① 라벨은 **생성·편집 구분 없이 하나** — IPTC는 'Created using Generative AI'(trainedAlgorithmicMedia)·'Edited using Generative AI'(compositeWithTrainedAlgorithmicMedia)·'Composite including generative AI elements'(compositeSynthetic)로 나누지만 Pinterest는 어느 값으로 붙이는지 밝히지 않음(20개 용어, 2024-10-23) ② 앱별 AI 표시: Google Photos Magic Editor·Magic Eraser·Zoom Enhance → IPTC(2024-10-24) + AI 편집 저장 시 Content Credentials, Pixel Best Take·Add Me도 IPTC(비생성형), **Apple 149520(2026-12-14)**: Clean Up·Extend·Spatial Reframing·Image Playground·Image Wand, iOS 27.2 SynthID·27.3 서명 메타데이터 'in addition to IPTC metadata', Samsung 생성형 편집 왼쪽 아래 보이는 워터마크 + S25 Content Credentials. Pinterest가 SynthID·C2PA를 읽는지는 문서에 없음 ③ **직접 시험**: 같은 그림에 Digital Source Type만 다른 3장 → IPTC Get Photo Metadata(2025.1)는 값 있는 2장만 'Digital Source Type {XMP}' 줄(URI 그대로), Apple 확인 페이지는 IPTC 태그 파일도 'No metadata detected' ④ 진짜 사진에 붙는 이유 3가지(잊은 AI 편집·분류기 오탐·올린 사람 표시), 포럼 오탐 보고는 '사용자 보고'로만 ⑤ 숨기는 설정 없음, 이의 승인 뒤 '몇 분 안에'(창작자 FAQ) ⑥ 이의 양식: 로그인 없이 열림, About you(Username 'Non-user' 안내)·Describe the issue·Additional information, 운영자가 말한 티켓 정보 ⑦ 영국판 도움말 광고 문단은 옛 문구
+- 검증 유형 **일부**: 핵심은 문서 대조, 직접 실행은 IPTC 무료 도구·Apple 확인 페이지에 시험 그림을 올린 것(Pinterest는 로그인 필요라 올리지 않음 → 첫머리·How we checked에 밝힘). 이미지: AI 대표 이미지(아래) + 본문 5장(그래픽 2: IPTC 값·분류기·올린 사람 → 하나의 라벨 / 앱별 AI 표시 표, 캡처 3: IPTC 결과·Apple 'No metadata detected'·이의 양식 첫 절 — IPTC·Apple·Pinterest 로고 머리글은 잘라 냄, 강조 상자 accent). alt는 블로그 강의 규칙 `Pinterest AI modified image N: …`
+- 행동 링크: Gen AI labels 도움말·이의 양식·IPTC Get IPTC Photo Metadata. 본문 외부 링크 고유 9개 모두 200(blog.google은 새 주소로 바꿈, getpmd 루트는 짧은 주소 그대로)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `check-if-image-is-ai-generated`** FAQ 'Do social media sites keep Content Credentials?' 아래 1문장(그 문단이 이미 링크 3개라 새 문단), `pinterest-turn-off-ai` 'How Pinterest decides a Pin is AI' 절 끝 1문장, 허브 `turn-off-ai-features` 요약 표 Pinterest 아래 새 행. 새 글 → 허브·`pinterest-turn-off-ai`·`check-if-image-is-ai-generated`·`turn-off-gemini-in-google-photos`·`turn-off-apple-intelligence-iphone`
+- 쓴 스킬: `seo-audit`(Skill 도구로 불러 On-Page 항목 적용 — 제목 55자·주 검색어 맨 앞('Pinterest AI Modified')·h1 = 제목(첫 안 56자 → 줄임), 설명 155자·첫 문장에 주 검색어, 첫 100단어에 주 검색어, h2 10개·FAQ h3 3개, 이미지 파일 이름·alt·WebP, 설명형 내부 링크 5개, `pinterest-turn-off-ai`와 의도가 다름(끄기 vs 라벨), em dash 0)
+- 대표 이미지: 62.1분, 시드 1324169680 — 연한 라벤더 배경, 가운데 둥근 코르크판에 주황·분홍 압정으로 꽂힌 빈 흰 카드, 뒤에 틸·회색 판, 왼쪽 아래 빈 꼬리표와 반짝이 별, 앞쪽 돋보기. 압정 색(머스터드 대신 주황·분홍)·시점(정면에 가까움)이 장면과 다르지만 글자·로고 없어 그대로 씀. **이 그림의 원본 PNG(sd-cli)에는 IPTC·XMP·Exif가 없고 PNG 글자 칸 `Parameters`(프롬프트)뿐** → 'AI 도구가 모두 태그를 쓰지는 않음'의 근거로 본문에 씀. 생성 중 사본·시험·그래픽·본문 작업을 함께 했고 빌드는 생성이 끝난 뒤에
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` — 첫 빌드는 본문의 `{XMP}`(IPTC 도구 화면 문구)를 MDX가 식으로 읽어 'ReferenceError: XMP is not defined' → 'marked XMP'로 고친 뒤 **PASS 71·WARN 3·FAIL 0**(lint·test·build, `<title>`·h1 1개·BlogPosting·BreadcrumbList·og 이미지(대표 그림에서 생성, MAD 0.55)). 원래 값으로 되돌리고(백업과 diff 같음) `--build` 없이 **PASS 66·WARN 5·FAIL 0**(WARN: 예약 `createdAt`, slug의 `label`(하위 검색어 `pinterest ai modified label`), 날짜를 붙인 인용 'over the coming weeks', 대표 alt 블로그 강의 형식, 빌드 뒤 MDX 변경) + 저장소 `pnpm lint`·`pnpm type-check` 통과. `extlink_check.py --slug`: 9개 정상(blog.google은 새 주소로). `link_audit.py` 문제 없음. `dup_check.py`: 새 글은 겹침 상위 15쌍에 없음. 인용문 29개는 `quote_check.py`(사본 + `results/*.txt`)로 일치, 따옴표로 쓴 우리 표현 2개는 따옴표를 뺌. 첫 점검의 FAIL(인라인 코드 URI·허브 링크 누락)·WARN(제목 56자·도입 276단어·`pinterest-turn-off-ai`와 같은 문장 1개·내부 링크 2편)은 고침
+
+**지표 (`daily_metrics.py` 회차 2026-12-25T17:06:02Z, 2026-11-27 ~ 2026-12-25, 이전 회차 2026-12-24T17:06:14Z 대비)**
+
+- 노출 1,814 → **1,795**, 클릭 8 → 8, CTR 0.4%, 평균 순위 37.1 → **38.6** (글별 노출 상위 6: `turn-off-ai-in-chrome` 236·45.6위·클릭 2 / `free-offline-ai-tools` 231·36.5위·클릭 4 / `image-to-text-offline-free` 37·30.1위 / `transcribe-audio-offline-free` 31·65.0위 / `check-if-image-is-ai-generated` 14·47.5위 / `gemini-gems-to-skills` 10·9.0위. 지운 URL `microsoft-end-of-support-dates` 480·21.9위·클릭 2 / `convert-publisher-file-to-pdf` 242·63.8위 / `iphone-duo-sold-out` 129·38.6위 / `merge-pdf-files-free` 94·59.9위 / `jpg-to-pdf-free` 65·57.8위 / `convert-heic-to-jpg-free` 46·14.6위 / `compress-image-to-100kb` 40·66.4위 / `iphone-handoff-verizon-cost` 12·23.0위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 · 12-21~27 2 (미확정, 노출 **141**)
+- sitemap 마지막 다운로드: `rss.xml` 12-24 16:11, `sitemap.xml` 12-24 05:12 → **12-25 03:38** UTC
+- URL 검사: 색인 6/44 → **6/45**, Discovered 26 → **32** · URL is unknown 12 → **7**, 미색인 39편 중 Google이 본 링크가 있는 글 27 → 27. 가장 최근 크롤링(색인 페이지) 12-21 23:48 UTC (`/categories/software`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered(sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-26 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 76일/92일(2027-01-11) · 색인율 13%(6/45, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**해석**
+
+- 색인 6/45(Messenger 글 공개로 분모 +1), Discovered 26 → 32 · URL is unknown 12 → 7: 크롤링 기록 없는 글끼리 상태만 옮겨 감(새 글 `turn-off-meta-ai-messenger`는 공개 첫날 URL is unknown). 이전 회차 뒤 새 크롤링 없음, 가장 최근 크롤링은 12-21 23:48 UTC 그대로(4일째). `sitemap.xml` 다운로드는 12-25 03:38 UTC로 이어짐
+- 28일 노출 1,814 → 1,795·클릭 8, 평균 순위 37.1 → 38.6. 미확정 12-21~27 주 클릭 2·노출 141(확정 12-14~20 주 클릭 0·노출 237). 확정 주 클릭 4 → 3 → 1 → 0, 4주 연속 증가 조건 0주
+- AdSense 재신청 조건 3개 모두 미충족(운영 76/92일, 색인율 13%, 클릭 증가 0주). 성과 검증: 판단 시점이 지난 행 없음, V11 12-31
+- 이번 회차 batch 28개(stats 14 + history 14), 결과 버전이 `versions-after.json`과 같음
+
+**알게 된 것**
+
+- **AI 라벨은 표준 필드의 어휘로 풀어야 '무슨 뜻인가'에 답이 됨**: Pinterest 문서는 'IPTC 표준을 따라 메타데이터를 분석'까지만 적고, IPTC 어휘(20개)는 생성·편집·합성을 따로 두지만 Pinterest 라벨은 하나 → writing-guide '정확성'에 추가
+- **확인 도구는 시험 파일로 직접 돌려야 범위가 보임**: Apple의 새 확인 페이지는 IPTC 태그가 있는 파일도 'No metadata detected'(Apple 서명 메타데이터만), IPTC 도구는 값을 URI로만 보여 줌 → 본문에 'Apple 확인 페이지는 대신이 안 됨'과 URI 마지막 단어로 읽는 법
+- Apple 149520은 12-14 게시 때 제목이 'About watermarks and metadata…'로, iOS 27.3부터 서명 메타데이터를 더함(12-21 iOS 27.3.1). `turn-off-apple-intelligence-iphone`(10-27 SynthID 기록)의 다음 재확인 거리
+- support.apple.com 지원 문서는 `article`이 없어 기존 `render.cjs`가 CSS까지 저장 → `main`·`#sections` 선택판(`render-main.cjs`). Pinterest Business Community는 Discourse 공개 JSON으로 운영자·사용자 역할을 구분해 저장(README 인프라 상태에 기록)
+- 새 컨테이너 시스템 파이썬에 matplotlib가 없음(세션 116~133과 같음) → `pip install matplotlib`. `node_modules`도 없어 `pnpm install --frozen-lockfile`, 설치가 바꾼 `packages/nextjs-routes/dist/cli.js`는 `git checkout`으로 되돌림. 시험 그림 태그는 apt `libimage-exiftool-perl`(12.76)
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `pinterest-ai-modified-label`(12-26 10:53 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 주간 점검 우선순위 1·2(12-27 일요일 점검): 허브 `turn-off-ai-features` 새 글 20편(Acrobat ~ Pinterest 라벨) 반영(설명·첫 두 문단·그림 `ai-off-switch-by-product`·개수), Chrome 159 화면 재확인·Edge 159·Firefox 162·Brave 1.101. `turn-off-apple-intelligence-iphone`의 SynthID 문장에 149520(서명 메타데이터 iOS 27.3) 반영 여부
+3. 다음 일반 세션 후보: `whatsapp incognito chat meta ai`(3곳), `snapchat my selfie`(Google·YouTube), `alexa plus privacy`(Google·Bing), `pinterest assistant privacy`(수요 확인 전). Pinterest 이틀 연속은 피함
+4. **사용자(선택):** 예약 공개를 `createdAt` 1시간 안으로 맞추려면 외부 크론으로 `Scheduled publish` 워크플로를 매시 실행 (user-todos. 이번 Messenger 글은 약 1시간 22분)
+5. V11 사이트 전체 판정 12-31
+
 ## 2026-12-25 · 세션 133 (정기 실행, 일반 세션): Messenger의 Meta AI 끄기 — 앱 전체 스위치는 없고 채팅마다 Allow message sharing(1:1 둘 다·그룹 관리자만), 끄면 요약·남의 사진 편집·사진 자동 저장이 막히고 전달·신고·Meta AI로 전달은 남음, 최근 50개·그룹 30일, 암호화 예외, 맞춤 AI 2027-01-18 종료
 
 금요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-24T17:06:14Z, 별도 커밋). batch는 `mcp__claude-artifacts__db_write_files`(파일 28개 한 번에, `shared_live: "public"`) → 결과 버전이 `versions-after.json`과 같음

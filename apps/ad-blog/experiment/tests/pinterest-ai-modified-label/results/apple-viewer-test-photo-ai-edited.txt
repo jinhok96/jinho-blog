@@ -1,0 +1,16 @@
+# 가져온 시각: 2026-12-25T17:26:00.071Z
+# 원본: https://machinelearning.apple.com/apple-intelligence-signed-image-metadata (파일 선택: test-photo-ai-edited.jpg)
+
+View metadata for images created or edited with Apple Intelligence
+
+Images created or modified in Image Playground, and photos edited with intelligent editing features like Clean Up, Extend, and Spatial Reframing in Photos, include metadata. These images may also carry a SynthID watermark, which you can check with the SynthID Detector.
+
+No metadata detected
+
+Uploaded image: test-photo-ai-edited.jpg (36 kB)
+No metadata detected
+
+No Apple metadata was detected in this image. There’s still a possibility it was generated or edited with AI, since many images don’t have metadata, and it is removed when an image is converted.
+
+Download report (JSON)
+Check another image

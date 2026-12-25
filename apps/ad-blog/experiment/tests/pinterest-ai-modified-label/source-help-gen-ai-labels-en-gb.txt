@@ -1,0 +1,19 @@
+# 가져온 시각: 2026-12-25T17:19:06.000Z
+# 원본: https://help.pinterest.com/en-gb/article/gen-ai-labels
+Gen AI labels | Pinterest help
+
+When our system detects via the metadata on a Pin that it's been generated or modified using AI, we add a Gen AI label to it.
+Learn more about AI at Pinterest.
+AI labels on Pins
+If our system detects that AI was used to generate or modify a Pin that isn't in a promoted state, you'll see an AI modified label in close-up at the bottom left after you click on the Pin.
+To do this, we not only analyse a Pin’s metadata following the IPTC Metadata Standard, but have also developed classifiers that automatically detect Gen AI content, even if the content doesn’t have obvious markers.
+In addition, some Pins may also have the AI-modified label if the content owner indicated that the Pin was generated or modified using AI.
+AI labels on ads
+For ads, the Gen AI label won't appear when you click on the Pin. Instead, you can see the label along with other details about the ad by clicking or tapping the
+the ellipsis icon
+next to the Pin.
+The disclosure will say the Pin was modified with AI or if it contains an AI-generated person based on what the content owner has indicated, or that the Pin may be modified with AI if Pinterest’s systems flagged the content. You can click or tap on the disclosure to learn more.
+Appeal your label
+If you find an AI label on one of your Pins and want to appeal it, contact our support team.
+Still need help?
+Contact us

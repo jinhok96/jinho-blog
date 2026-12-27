@@ -8,12 +8,12 @@
 
 **예약 공개 확인** (세션 134 다음 할 일 1): `pinterest-ai-modified-label` 200, sitemap `<loc>` 54개 안에 있음.
 
-**자동 권한 검사에 막힌 단계 2개** (우회하지 않음)
+**자동 권한 검사에 막혔던 단계 2개** (우회하지 않고 사용자에게 알림 → 사용자 답 "항상 허용" 뒤 다시 실행해 둘 다 끝냄)
 
-1. `backlog.md` '클러스터 공백 후보' 절 읽기 → 후보는 세션 134 '다음 할 일' 3번에서만 고름. `backlog.md`는 이번에 고치지 않음
-2. 후보끼리 Google Trends를 비교하는 명령(`trends_compare.py`) → 같은 Trends를 조회하는 `keyword_trends.py`도 돌리지 않음 → **`prepublish_check.py` 'Trends 값' FAIL 1개가 남음**. 'FAIL 0' 조건을 못 채워 글 PR은 만들기만 하고 머지하지 않음
+1. `backlog.md` '클러스터 공백 후보' 절 읽기 → 후보는 세션 134 '다음 할 일' 3번에서만 고름. 허용 뒤 `backlog.md` 2행 갱신
+2. 후보끼리 Google Trends를 비교하는 명령(`trends_compare.py`) → 같은 Trends를 조회하는 `keyword_trends.py`도 돌리지 않아 `prepublish_check.py` 'Trends 값' FAIL 1개가 남았고, 'FAIL 0' 조건 때문에 PR #430을 머지하지 않고 둠. 허용 뒤 `keyword_trends.py` 실행: `snapchat my selfie` **0.0**(기준 평균 75.63)
 
-**글**: `snapchat-my-selfie` — `What Snapchat My Selfie Does and How to Delete It` (`ai-settings` 상시 글, 두 번째 Snapchat 글, `createdAt` 2026-12-28T01:04Z = 10:04 KST. **머지 전이라 아직 공개되지 않음**)
+**글**: `snapchat-my-selfie` — `What Snapchat My Selfie Does and How to Delete It` (`ai-settings` 상시 글, 두 번째 Snapchat 글, `createdAt` 2026-12-28T01:04Z = 10:04 KST 예약 공개)
 
 - 주제 선정: `demand_check.py suggest`로 후보 4개 확인. `whatsapp incognito chat meta ai`는 3곳에 나오지만 `whatsapp-private-processing`이 이미 다루고 하위 검색어가 인도 쪽(`in hindi`·`kaise hataye`)이라 뺌. `alexa plus privacy`는 하위 검색어가 적고 `pinterest assistant`는 구인 검색어가 섞임. `snapchat my selfie`는 Google·YouTube 같은 문구 + Bing `my selfie snapchat`·`what is my selfie on snapchat`이고 질문형(`what does … do`·`delete`·`update … meaning`·`not working`)이 많음
 - 상위 결과는 거의 모두 2024-09 '얼굴이 광고에' 소식. 빈틈: 친구 생성 설정, 약관, 지운 뒤 남는 것, 2026년 메뉴
@@ -22,7 +22,7 @@
 - 역링크 3곳(`updatedAt` 그대로): **색인된 `check-if-image-is-ai-generated`**, `turn-off-my-ai-snapchat` My Selfie 항목, 허브 표 새 행
 - 쓴 스킬: `seo-audit`(On-Page: 제목 49자·h1 = 제목, 설명 152자, 첫 문장에 주 검색어, 앞 Snapchat 글과 의도가 다름)
 - 대표 이미지: 58.2분, 시드 609115872 — 모래·연분홍 배경, 얼굴 없는 초록 실루엣 초상 카드 + 모자 쓴 작은 카드 2장(장면은 3장), 반짝이 별·분홍 토글·휴지통. 글자·로고 없어 그대로 씀
-- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → **PASS 71·WARN 2·FAIL 1**(FAIL은 위 'Trends 값' 하나. WARN: 첫 빌드 `SecurityFatalError` 뒤 재시도 통과, 대표 alt 블로그 강의 형식) 뒤 원래 값으로 되돌림. 저장소 `pnpm lint`·`pnpm type-check`·`pnpm build` 통과, 인용문 12개 사본과 일치, `extlink_check.py` 13개 정상, `link_audit.py` 문제 없음, `dup_check.py` 앞 Snapchat 글과 1.4% 겹침(메뉴 경로)
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → PASS 71·WARN 2·FAIL 1('Trends 값'), 값을 채운 뒤 다시 돌려 **PASS 72·WARN 2·FAIL 0**(WARN: 첫 빌드 `SecurityFatalError` 뒤 재시도 통과, 대표 alt 블로그 강의 형식) 뒤 원래 값으로 되돌림. 저장소 `pnpm lint`·`pnpm type-check`·`pnpm build` 통과, 인용문 12개 사본과 일치, `extlink_check.py` 13개 정상, `link_audit.py` 문제 없음, `dup_check.py` 앞 Snapchat 글과 1.4% 겹침(메뉴 경로)
 
 **지표 (`daily_metrics.py` 회차 2026-12-27T17:05:38Z, 2026-11-29 ~ 2026-12-27, 이전 회차 2026-12-27T04:58:03Z 대비)**
 
@@ -50,8 +50,8 @@
 
 **다음 할 일**
 
-1. **글 PR 마무리**: `keyword_trends.py`로 `snapchat my selfie` 값을 더하고 `prepublish_check.py --slug snapchat-my-selfie --build` FAIL 0을 확인한 뒤 머지. `createdAt`이 지났으면 그대로 두거나 그날 값으로 바꿈
-2. `backlog.md`에 반영: `snapchat my selfie` 사용함, `whatsapp incognito chat meta ai`는 기존 글과 겹쳐 보류
+1. 다음 세션 시작 때 `snapchat-my-selfie`(12-28 10:04 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `alexa plus privacy`(Google·Bing), `pinterest assistant privacy`(수요 확인 전). 백로그 '클러스터 공백 후보'를 함께 봄
 3. 주간 점검 우선순위 1·2 (Chrome 159·Edge 159·Brave 1.101 재확인, source_diff 오탐 줄이기)
 4. V11 사이트 전체 판정 12-31
 5. `hero_image.py` `setup()`의 다운로드에 429 재시도 넣기

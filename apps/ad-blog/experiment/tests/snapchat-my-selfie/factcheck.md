@@ -8,7 +8,7 @@
 | 항목 | 내용 |
 | --- | --- |
 | 클러스터·역할 | `ai-settings` 상시 글 (허브 `turn-off-ai-features`). 사이트 두 번째 Snapchat 글(앞 글 12-23 My AI) |
-| 주 검색어 | `snapchat my selfie` — 2026-12-27 `demand_check.py suggest`: Google·YouTube에 같은 문구, Bing은 `my selfie snapchat`·`what is my selfie on snapchat`. 3곳 같은 문구는 아니지만 3곳 모두 같은 질문이 나옴. **Trends 상대량은 재지 못함**: 후보 비교 명령(`trends_compare.py`)이 세션의 자동 권한 검사에 막혀 `keyword_trends.py`도 돌리지 않음 → `keyword-trends.json`에 이 검색어 값이 없음 |
+| 주 검색어 | `snapchat my selfie` — 2026-12-27 `demand_check.py suggest`: Google·YouTube에 같은 문구, Bing은 `my selfie snapchat`·`what is my selfie on snapchat`. 3곳 같은 문구는 아니지만 3곳 모두 같은 질문이 나옴. Trends 상대량 0.0(`keyword_trends.py`, 기준 `remove background` 평균 75.63). 후보끼리의 Trends 비교는 하지 않음(처음에 자동 권한 검사에 막힘) |
 | 하위 검색어 | `what does snapchat my selfie do`(Google, 제목), `snapchat delete my selfie`(Google, 제목), `what is my selfie on snapchat`(Bing), `snapchat update my selfie`(Google·YouTube)·`… meaning`(YouTube, FAQ), `snapchat my selfie not working`(Google, FAQ), `snapchat create my selfie`(Google·YouTube) |
 | 키워드 6종 | 메인. 서브·관련 질문은 같은 의도라 이 글의 절·FAQ로. 오타·사이트 주소형은 AdSense 승인 뒤 |
 | 검색 의도 | 정보형(설명 + How-to): My Selfie가 무엇이고 누가 내 얼굴을 쓰나, 막는 설정, 지우는 법과 지운 뒤 남는 것. AdSense 승인 전 '전문 정보' 기준에 맞음 |

@@ -82,3 +82,13 @@
 
 - 바꾼 곳: Connected Apps 절 둘째 문단(Gemini Apps Activity·Keep Activity → Gemini History, 끄는 경로·2개월·남는 앱, 새 문단으로 97개 목록), Android 절 끝 문장, 'What turning off AI doesn't do'의 Gemini 줄, How we checked 11-28 줄. `updatedAt` 2026-11-28T18:00Z
 - 그대로 둔 것: 요약 표·그래픽 2장(Customize > Connectors > Disconnect 경로는 그대로 맞음), Gems → skills 문장(V8 12-03 판정 대상 글 링크만)
+
+## 2026-12-27 허브 갱신 (개선 세션, 주간 점검 12-20 우선순위 2)
+
+Acrobat ~ Pinterest 라벨까지 새 글이 요약 표 행으로만 들어가 있던 것을 설명·첫 두 문단·그림·절까지 맞춤. 새 사실은 더하지 않고 **각 상시 글(1차 출처는 글별 tests/{slug}/factcheck.md)의 문장을 요약**했고, 요약 전에 각 글 첫 문단을 이번 세션에서 다시 읽어 대조.
+
+- 그림: `charts.py`의 제품별 범위 그림을 2장으로 (`ai-off-switch-by-product` 브라우저·검색·컴퓨터 12행, `ai-off-switch-phones-social` 휴대폰·스피커·소셜 12행). 판정 기준: 그 제품의 AI를 설정만으로 모두 끄면 Fully off, 일부 기능만이면 Partly, AI를 끄는 설정이 없으면 No switch (Pinterest·Snapchat·AI Overviews)
+- 표: Instagram·Samsung Galaxy AI 행 추가 (두 글은 표에 없었음)
+- 새 절 2개: 소셜·영상 앱, Acrobat·Zoom·Google Photos·Echo. 상황별 추천 1줄, How we checked 1문장
+- Firefox 162: `../turn-off-ai-in-firefox/factcheck.md` 2026-12-27
+- 다시 열지 않은 것: 각 앱의 도움말·설정 화면 (본문 How we checked에 밝힘)

@@ -31,38 +31,63 @@ def canvas(title, subtitle):
     return fig, ax
 
 
-# (제품·기능, 판정, 설명) 판정: full / part / none
-PRODUCTS = [
-    ('Chrome: AI history search, on-device AI model', 'full', 'Settings > AI innovations (or AI in Chrome)'),
-    ('Chrome: Gemini in Chrome, AI Mode in address bar', 'part', 'Hide only; full off needs a Windows policy'),
-    ('Firefox: all AI features', 'full', 'One switch: Block AI enhancements in AI controls'),
-    ('Gmail and Google Docs: Gemini', 'full', 'One switch: Smart features in Google Workspace'),
-    ('Gemini app: Connected Apps', 'part', 'Disconnect each app; past chats stay'),
-    ('Word, Excel and other Microsoft 365 apps', 'full', 'Enable Copilot checkbox in each app (Windows, Mac)'),
-    ('Windows 11: Copilot app', 'full', 'Uninstall in Settings > Apps > Installed apps'),
-    ('iPhone with iOS 27: Apple Intelligence', 'part', 'One switch per feature, no main switch'),
+# (제품·기능, 판정, 설명) 판정: full / part / none. 근거는 제품별 상시 글 (factcheck.md "2026-12-27 허브 갱신")
+COMPUTER = [
+    ('Chrome', 'part', 'On-device AI turns off; Gemini button only hides'),
+    ('Firefox', 'full', 'One switch: Block AI enhancements'),
+    ('Microsoft Edge', 'part', 'Hide Copilot; some items stay'),
+    ('Brave: Leo AI', 'full', 'One setting on the flags page'),
+    ('DuckDuckGo', 'full', 'Search from noai.duckduckgo.com'),
     ('Google Search: AI Overviews', 'none', 'Can\'t be turned off; use the Web filter'),
+    ('Gmail and Google Docs', 'full', 'One switch: Smart features in Google Workspace'),
+    ('Gemini app: Connected Apps', 'part', 'Disconnect each app; past chats stay'),
+    ('Word and other Microsoft 365 apps', 'full', 'Enable Copilot checkbox in each app (Windows, Mac)'),
+    ('Windows 11: Copilot app', 'full', 'Uninstall under Installed apps'),
+    ('Adobe Acrobat and Reader', 'full', 'One checkbox in each app and extension'),
+    ('Zoom', 'part', 'Feature by feature; participants ask the host'),
+]
+PHONE_SOCIAL = [
+    ('iPhone: Apple Intelligence', 'part', 'One switch per feature, no main switch'),
+    ('Android: Gemini assistant', 'part', 'Set the digital assistant to None'),
+    ('Samsung Galaxy AI', 'part', 'Feature by feature; no single switch'),
+    ('Google Photos: Gemini', 'part', 'One switch; tools like Magic Eraser stay'),
+    ('Echo speakers: Alexa+', 'part', 'Off on Echo; free chat in the app stays'),
+    ('Facebook: Meta AI', 'part', 'Some features have switches; search button stays'),
+    ('Instagram: Meta AI', 'part', 'Reset chats, switch off a few features'),
+    ('Messenger: Meta AI', 'part', 'Per chat: turn off Allow message sharing'),
+    ('WhatsApp: Meta AI', 'part', 'Summaries, writing help, Restricted chat'),
+    ('YouTube', 'part', 'Dubbing and quality settings; AI summaries stay'),
+    ('Pinterest: AI images', 'none', 'No off switch; you can ask to see fewer'),
+    ('Snapchat: My AI', 'none', 'Clear chat and data; parents can disable it'),
 ]
 LABEL = {'full': 'Fully off', 'part': 'Partly', 'none': 'No switch'}
 
 
-def switch_by_product():
-    fig, ax = canvas('How far you can turn off AI in each product',
-                     'Some switches remove the AI feature, some only hide a button, and one can\'t be turned off at all.')
-    rh = 0.106
-    for i, (name, verdict, note) in enumerate(PRODUCTS):
-        y = 0.93 - i * rh
-        ax.text(0.0, y, name, fontsize=13.5, fontweight='bold', va='center', zorder=2)
+def switch_table(rows, title, subtitle, name):
+    fig, ax = canvas(title, subtitle)
+    rh = 0.083
+    for i, (product, verdict, note) in enumerate(rows):
+        y = 0.962 - i * rh
+        ax.text(0.0, y, product, fontsize=13, fontweight='bold', va='center', zorder=2)
         fill = {'full': cs.ACCENT, 'part': cs.SURFACE, 'none': cs.BACKGROUND}[verdict]
-        box(ax, 0.445, y - 0.04, 0.13, 0.08, fill, edge=cs.BORDER if verdict != 'full' else None, lw=1)
-        ax.text(0.51, y, LABEL[verdict], fontsize=12.5, ha='center', va='center', zorder=2, fontweight='bold',
+        box(ax, 0.375, y - 0.033, 0.12, 0.066, fill, edge=cs.BORDER if verdict != 'full' else None, lw=1)
+        ax.text(0.435, y, LABEL[verdict], fontsize=11.5, ha='center', va='center', zorder=2, fontweight='bold',
                 color=cs.BACKGROUND if verdict == 'full' else (cs.FOREGROUND if verdict == 'part' else cs.MUTED))
-        ax.text(0.6, y, note, fontsize=12.5, va='center', zorder=2, color=cs.MUTED if verdict == 'none' else cs.FOREGROUND)
-        if i < len(PRODUCTS) - 1:
+        ax.text(0.525, y, note, fontsize=12.5, va='center', zorder=2, color=cs.MUTED if verdict == 'none' else cs.FOREGROUND)
+        if i < len(rows) - 1:
             ax.plot([0, 1], [y - rh / 2, y - rh / 2], color=cs.BORDER, lw=1)
-    cs.footer(fig, 'Personal accounts. Chrome 156, Firefox 159, iOS 27, Microsoft 365 version 2610. Work and school accounts are set by the IT admin.',
-              'Sources: Google Search Help, Apple iPhone User Guide (iOS 27), Microsoft Support and Learn, ToolProof guides, checked October 23 to 29, 2026')
-    cs.save(fig, f'{OUT}/ai-off-switch-by-product.webp')
+    cs.footer(fig, 'Personal accounts. Work and school accounts may be set by an admin. Menus and features can differ by country.',
+              'Summarized from the ToolProof guide to each product, checked October to December 2026')
+    cs.save(fig, f'{OUT}/{name}.webp')
+
+
+def switch_by_product():
+    switch_table(COMPUTER, 'How far you can turn off AI: browsers, search and computer apps',
+                 'Some switches remove the AI feature, some only hide a button, and one can\'t be turned off at all.',
+                 'ai-off-switch-by-product')
+    switch_table(PHONE_SOCIAL, 'How far you can turn off AI: phones, speakers and social apps',
+                 'None of these has one switch for all its AI. Most let you turn off single features.',
+                 'ai-off-switch-phones-social')
 
 
 def path_rows(ax, rows, x0, bw, gap, rh, top, fs=11.5):

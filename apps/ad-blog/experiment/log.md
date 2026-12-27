@@ -2,6 +2,92 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-27 · 주간 SEO 점검
+
+점검 시각: 2026-12-27 14:05 KST (일요일). 02:05 KST 정기 실행(일반 세션)은 README를 읽던 중 API 오류(안전장치 차단)로 멈췄고, 13:57 KST에 다시 시작된 실행은 정기 시각 밖이라 `session_start.py`가 **개선 세션**으로 판정 → **12-27 새 글 없음**. 기준 `origin/main` c41ad8a9. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(12-20 ~ 12-26) 새 글 7편. 데이터: `weekly_checks.py`(6개 도구 종료 코드 0, source_diff 1,323초) + `session_report.py` 지표 블록 + 라이브 점검(curl) + GitHub Actions `scheduled-publish` 실행 이력. searchfit-seo 스킬 없음 → README 항목을 직접 확인, 허브는 저장소 `seo-audit` 스킬.
+
+**문제 (심각도별)**
+
+- 높음
+  - **색인 정체 계속**: 색인 6/46(13%), 미색인 40편. 이전 회차 뒤 새 크롤링은 색인 글 `image-to-text-offline-free` 1건(12-25). Google이 본 링크가 있는 미색인 글 27 → 29. 허브 `turn-off-ai-features`는 Discovered·크롤링 기록 없음. 주제 통합 효과는 V11(12-31)에 판정
+  - **주간 검색 클릭**: 확정 주 12-14~20 클릭 0. 12-21~27(미확정)은 클릭 3·노출 202
+- 보통
+  - **반복 일정 4주째**(app_versions): Chrome 159(4편 158)·Edge 159(3편 158)·Firefox 162.0.2(3편 160·161)·Brave 1.101.68(2편 1.100.62)·NAPS2 8.6.1(1편) → 이번 세션은 Firefox 162 릴리스 노트 확인까지
+  - **허브 갱신 밀림**(12-20 우선순위 2) → **이번 세션 처리**
+  - **색인된 글에서 링크를 한 번도 못 받은 글 3편**(`opt-out-of-ai-training`·`siri-history-on-iphone`·`turn-off-copilot-in-word`) → **이번 세션 처리**
+  - **source_diff**: 출처 1,000개 중 '바뀜' 722·확인 불가 93 — 렌더러 차이·지운 글 사본이 섞여 실제 개정을 가려내지 못함 (12-20과 같음, 이번에도 검토 안 함)
+  - **Next.js 16.4.2 보안 경고**: 로컬 빌드가 가끔 `SecurityFatalError`로 실패하고 재시도는 통과("known security vulnerability"). 배포 사이트는 최신 글까지 반영돼 있음. 업그레이드는 이 세션 범위 밖이라 하지 않음
+  - **예약 공개 지연**: `scheduled-publish` 실행 간격 4~8시간 그대로 (user-todos '외부 크론'(선택))
+- 낮음
+  - stale_check 15문장: 지금 고칠 것 없음 (`ios-27-2-siri-ai-memory` 'by the end of the year'는 12-31 뒤)
+  - dup_check 2편 이상 반복 5문장(메뉴 경로·소제목), extlink 고유 503개 중 깨짐 0·이동 14(로그인·짧은 주소 리디렉트)·확인 불가 106(기존 도메인)
+
+**통과한 항목**
+
+- robots.txt 200, sitemap `<loc>` **54 = 글 46 + 8**, `lastmod` 최신 12-26T01:53Z. `vercel.json` 리디렉트 3개 모두 308 한 번에 대상 글, `http://`·`www` → 308 → 루트
+- 지난 7일 새 글 7편 라이브 HTML: 200, h1 1개, 자기 참조 canonical, `index, follow`, 설명 149~160자, BlogPosting·BreadcrumbList·FAQPage, og:image
+- `link_audit.py` 문제 없음
+- 검색엔진별 유입(GA4 28일 11-29 ~ 12-27): Google 8세션 · Bing 0 → 다음 글 주 검색어는 기본(자동완성 3곳) 그대로. AI 답변 46세션
+
+**목표 지표 현재값** (2026-11-29 ~ 12-27)
+
+| 지표 | 현재 (12-27) | 12-20 점검 | 비고 |
+| --- | --- | --- | --- |
+| 색인율 | 6/46 (13%) | 6/39 (15%) | 새 글 7편이 분모에 더해짐, 새 색인 0 |
+| 28일 노출 | 1,694 (클릭 7, CTR 0.4%, 평균 40.2위) | 2,006 (클릭 8) | 지운 URL 노출 포함 |
+| 허브가 있는 클러스터 | 2/2 | 2/2 | |
+| 받는 링크 2개 미만 글 | 0편 | 0편 | |
+
+**다음 세션 할 일 (우선순위)**
+
+1. **반복 일정**: Chrome 159·Edge 159·Brave 1.101 설정 화면 재확인, Firefox 162 차단 시험, NAPS2 8.6.1
+2. **source_diff 오탐 줄이기**(사본 저장 때와 같은 본문 영역만 비교하거나 기준 사본 `--save`) 뒤 실제 개정 확인
+3. **V11 판정(12-31)**, 그 뒤 `ios-27-2-siri-ai-memory`의 'by the end of the year' 확인
+
+**사용자가 할 일**
+
+- 새로 생긴 것 없음 (AdSense 재신청 조건 미충족: 운영 77일·색인율 13%·주간 클릭 증가 0주)
+
+## 2026-12-27 · 세션 135 (개선 세션): 주간 SEO 점검 + 허브 `turn-off-ai-features`를 새 글까지 맞춤(그림 2장) + 색인된 글 → 미색인 글 링크 3곳 + Firefox 162 릴리스 노트 확인
+
+일요일 13:57 KST 시작 → `session_start.py` 개선 세션(정기 시각 밖. 위 점검의 설명). 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음.
+
+**개선 작업**
+
+| 글 | 바꾼 내용 | `updatedAt` | 검증 기록 |
+| --- | --- | --- | --- |
+| 허브 `turn-off-ai-features` (Discovered) | 설명·첫 두 문단을 소셜·영상 앱까지, 제품별 그림 1장 → 2장(컴퓨터 12행 / 휴대폰·스피커·소셜 12행), 표에 Instagram·Samsung Galaxy AI 행, 새 절 2개(소셜·영상 앱 / Acrobat·Zoom·Google Photos·Echo), 추천 1줄, How we checked, Firefox 162 1문장. 내용은 각 상시 글 요약 | 12-27T05:40Z | 없음(정확성 갱신, 노출 없음) |
+| `turn-off-ai-in-firefox` | '161 left AI controls alone' → '161 and 162': 162.0·162.0.1·162.0.2 노트에 AI 항목 없음, 162 차단 시험은 다시 하지 않았다고 명시 | 12-27T05:40Z | 없음(정확성 갱신) |
+| 색인된 `turn-off-ai-in-chrome` | → `turn-off-copilot-in-word` 1문장 | 그대로 | 대상 아님(역링크) |
+| 색인된 `transcribe-audio-offline-free` | → `siri-history-on-iphone` 2문장(개인정보 FAQ 뒤) | 그대로 | 대상 아님(역링크) |
+| 색인된 `free-offline-ai-tools` | → `opt-out-of-ai-training` 2문장 | 그대로 | 대상 아님(역링크) |
+
+- 쓴 스킬: `seo-audit`(허브 On-Page: 새 절의 링크 글자 4곳을 대상이 드러나게 고침)
+- 검증: lint·test(332)·build 통과(첫 빌드 1회는 Next.js 보안 경고 `SecurityFatalError`, 재시도 통과), `prepublish_check.py` 허브 PASS 66·WARN 11·FAIL 0 / Firefox PASS 69·WARN 15·FAIL 0 (WARN: 옛 출처 사본 머리말 없음 등), `link_audit.py` 문제 없음
+- backlog·clusters: 바뀐 것 없음(새 글·새 후보 없음)
+
+**지표 (`daily_metrics.py` 회차 2026-12-27T04:58:03Z, 2026-11-29 ~ 2026-12-27, 이전 회차 2026-12-25T17:06:02Z 대비)**
+
+- 노출 1,795 → **1,694**, 클릭 8 → **7**, CTR 0.4%, 평균 순위 38.6 → **40.2** (글별 노출 상위 6: `turn-off-ai-in-chrome` 241·46.1위·클릭 2 / `free-offline-ai-tools` 209·35.4위·클릭 4 / `image-to-text-offline-free` 30·27.8위 / `transcribe-audio-offline-free` 26·65.5위 / `check-if-image-is-ai-generated` 13·50.9위 / `gemini-gems-to-skills` 9·9.2위. 지운 URL `microsoft-end-of-support-dates` 428·22.6위·클릭 1 / `convert-publisher-file-to-pdf` 263·64.3위 / `iphone-duo-sold-out` 128·38.9위 / `merge-pdf-files-free` 98·58.7위 / `jpg-to-pdf-free` 60·56.1위 / `convert-heic-to-jpg-free` 39·14.8위 / `compress-image-to-100kb` 38·65.9위 / `iphone-handoff-verizon-cost` 11·15.9위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 · 12-21~27 **3** (미확정, 노출 **202**)
+- sitemap 마지막 다운로드: `rss.xml` 12-24 16:11 → **12-26 17:41**, `sitemap.xml` 12-25 03:38 → **12-27 01:05** UTC
+- URL 검사: 색인 6/45 → **6/46**, Discovered 32 → **33** · URL is unknown 7 → 7, 미색인 40편 중 Google이 본 링크가 있는 글 27 → **29**. 가장 최근 크롤링(색인 페이지) 12-25 20:35 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: `image-to-text-offline-free` 12-25 20:35
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered(sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-27 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 77일/92일(2027-01-11) · 색인율 13%(6/46, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**알게 된 것**
+
+- 02시 실행이 도중에 API 오류로 멈추면, 다시 시작된 실행은 정기 시각 밖이라 개선 세션이 되고 그날 새 글이 빠짐
+
+**다음 할 일**
+
+1. 다음 02시 일반 세션: 새 글 1편(`session_start.py` 출력대로)
+2. 주간 점검 우선순위 1~3
+
 ## 2026-12-26 · 세션 134 (정기 실행, 일반 세션): Pinterest 'AI modified' 라벨 뜻 — 생성·편집 구분 없는 라벨 하나, IPTC Digital Source Type 20개 중 생성형 AI 3개, 앱별 AI 표시(Google IPTC·Apple SynthID+서명 메타데이터·Samsung 워터마크), IPTC 무료 도구·Apple 확인 페이지 직접 시험, 이의 제기 양식
 
 토요일 02:05 KST 시작 → `session_start.py` 일반 세션(2026-12-04 결정: 매일 02시 일반 세션·하루 1편). 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 `daily_metrics.py` 3단계로 갱신(회차 2026-12-25T17:06:02Z, 별도 커밋). batch는 `mcp__claude-artifacts__db_write_files`(파일 28개 한 번에, `shared_live: "public"`) → 결과 버전이 `versions-after.json`과 같음

@@ -91,3 +91,12 @@
 
 - 본문 반영: 설명(159 → 160, 'voice input on websites'), 첫 문단 버전·출시일, 둘째 문단 160 재확인 1문장, 요약 표 머리말·Speech recognition 행, 'What disappears' 끝 160 재확인 문단, 새 절 'What changed for AI in Firefox 160?'(그림 `firefox-160-speech-recognition-websites.webp`), FAQ 'Will a Firefox update turn AI back on?'를 직접 시험 결과로, 'Which setting' 받아쓰기 항목, How we tested 160 문단·Not tested. 기존 159 캡처 그림 5장은 화면이 같아 그대로(alt의 'Firefox 159' 유지). 제목 그대로, `updatedAt` 2026-11-11T18:20Z
 - 쓰지 않은 것: 음성 인식 모델 내려받기·받아쓰기 품질(Continue를 누르지 않음), Picture-in-Picture 재생 속도 등 AI와 무관한 160 기능, `SpeechRecognition.available()`이 차단 전에도 'unavailable'인 점(모델 미설치 상태라 차단 효과를 보여 주지 못함 → 본문은 `start()` 결과만)
+
+## 2026-12-27 Firefox 162 릴리스 노트 확인 (개선 세션, 반복 일정)
+
+| 주장 | 출처 | 확인 방법 |
+| --- | --- | --- |
+| Firefox 162.0은 2026-12-08, 162.0.1은 12-15, 162.0.2는 12-21 출시 | firefox.com 릴리스 노트 3쪽 | `source-firefox-162.0*-releasenotes-2026-12-27.txt` (curl) |
+| 세 노트에 AI 기능·AI controls·Smart Window 언급 없음 | 같은 3쪽 | 본문 영역을 `AI`·`Smart Window`·`chatbot`·`summar`·`translat`로 검색, 162.0 New·Fixed·Changed 읽음 |
+
+- 본문 반영: '161 left AI controls alone' 절 → 161·162, How we checked 1문장, 허브 Firefox 절. 162에서 차단 시험은 다시 하지 않았다고 본문에 밝힘

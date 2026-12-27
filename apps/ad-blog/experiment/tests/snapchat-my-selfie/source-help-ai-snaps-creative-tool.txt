@@ -1,0 +1,50 @@
+# 가져온 시각: 2026-12-27T17:16:15Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/21153430785812-How-does-the-AI-Snaps-creative-tool-work-with-Snapchat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/21153430785812.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-10-26T21:51:43Z · edited_at: 2026-10-23T19:03:47Z
+
+How does the AI Snaps creative tool work with Snapchat+?
+
+You can transform Snaps or create entirely new ones with AI Snaps!
+
+Here’s how to use AI Snaps to transform a Snap:
+
+- Take a Snap
+
+- Tap the AI button in the toolbar
+
+- If Create with AI opens, choose a visual prompt or tap Tap to create your own... to enter a custom prompt (you can @mention friends), then continue
+
+- Wait for up to 20 seconds for the image to generate
+
+- Tap 'Done' to use it as a Snap
+
+Here’s how to use AI Snaps to create a Snap:
+
+- On the Camera screen, tap the AI button in the toolbar
+
+- If Create with AI opens, browse prompt cards or enter a custom prompt, then tap the arrow to continue
+
+- Follow the on-screen steps to capture or add a photo and generate your Snap, or continue in the Imagine Lens if shown
+
+- Wait for up to 20 seconds for the image to generate
+
+- Tap 'Next' to use it as a Snap
+
+Here’s how to use the Duet tab to create a Snap with a friend:
+
+- On the Camera screen, tap the AI button in the toolbar
+
+- When Create with AI opens, tap the Duet tab
+
+- Choose a prompt card
+
+- Snapchat suggests a friend who has My Selfie set up. Swipe the friend carousel at the bottom of the screen to pick someone else
+
+- Follow the on-screen steps to generate your Snap
+
+- Wait for up to 20 seconds for the image to generate
+
+- Tap Next to use it as a Snap. Your friend is tagged with an @ mention sticker, the same as when you @mention a friend on a Snap
+
+Please Note: If none of your friends have My Selfie set up, Duet still works using you in both roles in the prompt (for example, you giving yourself a tattoo). If you see an option to invite friends to set up My Selfie, you can use it so you can create Duet Snaps with friends later.

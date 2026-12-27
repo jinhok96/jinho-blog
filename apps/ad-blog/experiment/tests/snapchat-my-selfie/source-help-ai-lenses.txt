@@ -1,0 +1,24 @@
+# 가져온 시각: 2026-12-27T17:16:18Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/13965361050388-How-do-I-use-AI-Lenses-on-Snapchat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/13965361050388.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-11-16T23:13:03Z · edited_at: 2026-11-13T01:02:31Z
+
+How do I use AI Lenses on Snapchat?
+
+As a Snapchatter, you can use AI to transform Snaps in creative ways. These Lenses are unlockable by scanning a Snapcode, unlocking via a deep link, or by searching for them in Lens Explorer.
+
+Check out this AI Lens to get started.
+
+Can I use AI Lenses for free? 
+
+In eligible regions, Snapchat may include some free generations for select GenAI experiences (for example, the Imagine Lens, certain generative AI Lenses, AI Remix, and Photoshoot where available). The app is the source of truth for what is available in your account.
+
+When you are close to or at your free limit, you may see how many days remain until your allowance refreshes.
+
+Why do I see a message that I hit my free limit?
+
+If you use your weekly free allowance, Snapchat may show that you hit your free limit and offer Get Lens+ for More or ask you to wait until the next refresh. Different AI Lenses or tools can use different amounts of your allowance. Follow the prompts in the app.
+
+How is this different from Lens+ or Platinum?
+
+Lens+ and Snapchat+ Platinum include a monthly generation allowance on your subscription billing cycle, with higher limits than the free weekly allowance. If you subscribe, plan-limit messages and upgrade options are described in the Imagine Lens and plan articles linked above.

@@ -1,0 +1,27 @@
+# 가져온 시각: 2026-12-27T17:16:15Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/18494402767252-What-are-AI-Snaps-in-Memories-and-how-do-they-work
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/18494402767252.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2025-11-03T18:55:12Z · edited_at: 2025-10-20T18:17:31Z
+
+What are AI Snaps in Memories and how do they work?
+
+AI Snaps in Memories are a generative AI feature that provides personalized images based on selfies you submit.
+
+To create a AI Snap for the first time…
+
+- Swipe up on the Camera screen to open Memories
+
+- Scroll to the AI Snaps tab
+
+- Go through the My Selfie onboarding flow by taking and uploading your selfies, tap 'Done' to proceed
+
+- Tap 'Agree & Continue' to accept the terms
+
+- Tap 'Yes' to agree to the Terms of Use
+
+- Tap '+ New AI Snap'
+
+- Select a pack to generate your AI Snap
+Please Note: It may take 20-30 minutes for your first pack to generate.
+
+- Once your AI Snaps are ready, tap the prompt to view them. AI Snaps will be saved automatically to your AI Snaps tab in Memories.

@@ -1,0 +1,22 @@
+# 가져온 시각: 2026-12-27T17:16:17Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/7012301674516-How-to-Use-the-Photoshoot-Lens-on-Snapchat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/7012301674516.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2025-11-10T13:57:56Z · edited_at: 2025-10-21T00:29:05Z
+
+How to Use the Photoshoot Lens on Snapchat
+
+The Photoshoot Lens is a guided photo capture experience to keep full body photos in your Profile for use with apparel virtual try on. You’ll find this when you use a Lens with AR Images. 
+
+To use the Photoshoot Lens…
+
+- Open a Lens with a Try On-eligible item
+
+- Tap 'Try On'
+
+- Read the Photoshoot tips and the information about how your photo will be processed and stored
+
+- Tap 'Start Photoshoot' and set your phone someplace safe and stable
+
+This Lens helps you take photos of yourself that are then uploaded to our servers where they are processed to power 2D Try On. The photos provide information about body pose, shape, proportions, and more.
+
+Your Photoshoot Photos will be retained in your account to power future Try Ons. You can access or delete these photos at any time in Settings under 'Manage Photoshoot Snaps.'

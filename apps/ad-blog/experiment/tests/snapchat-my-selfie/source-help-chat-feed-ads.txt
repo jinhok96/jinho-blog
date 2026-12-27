@@ -1,0 +1,82 @@
+# 가져온 시각: 2026-12-27T17:17:05Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/31709629111060-What-are-the-ads-I-m-seeing-in-my-Chat-feed
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/31709629111060.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-10-26T21:51:35Z · edited_at: 2026-10-23T19:37:25Z
+
+What are the ads I'm seeing in my Chat feed?
+
+Sponsored Snaps are a type of ad that appears in your Chat feed. These ads are marked with an ‘Ad’ badge to make it clear that it’s an ad. You can interact with them, but if you do not interact with it, it will disappear from your feed.
+
+There are two types of Sponsored Snaps in your Chat feed:
+
+- 
+Sponsored Snaps open to a full-screen ad when tapped.
+
+- 
+AI Sponsored Snaps open to a 1:1 chat with the advertiser’s AI chatbot when tapped. Learn more in What is an AI Sponsored Snap?
+
+Please Note: Sponsored Snaps appear in your Chat feed, but are treated differently than Chats with Friends. Your Chats with Friends will not be used for advertising purposes. To learn more about how we use your interactions with Sponsored Snaps for advertising, please refer to our Snaps & Ads page.
+
+How do Sponsored Snaps work in Europe? 
+
+In Europe, Sponsored Snaps use a consent-by-design format.
+
+If you’re 18 or older, you can choose between:
+
+- Smaller in-feed ads (the native Sponsored Snaps experience in your Chat feed)
+
+- A separate banner ad shown outside of the Chat feed
+
+Please note: You can update this choice at any time in your ad preferences settings.
+
+If you’re under 18, you automatically receive banner ads (not the in-feed Sponsored Snaps experience).
+
+Sponsored Snaps are visually distinct from other Snaps in the feed, and they are not delivered with a push notification. If left unopened for a time, they will disappear from the Chat feed.
+
+Sponsored Snaps, and the alternative banner ad experience, can be age-targeted by advertisers like other Snap-served ad formats on Snapchat.
+
+How do I interact with a Sponsored Snap?
+
+You can tap on a Sponsored Snap to open and view the full-screen ad. You can also watch Stories that the advertiser posts by tapping on the Profile icon.
+
+Tapping on a Sponsored Snap’s Profile icon if there’s no active Story (or if Story has already been viewed) will open the advertiser’s Public Profile.
+
+How do I clear or remove a Sponsored Snap from my Chat feed?
+
+- Press and hold on the Sponsored Snap
+
+- Tap ‘Clear from Chat Feed’
+
+If you do not interact with the Sponsored Snap, it will disappear from your feed after you leave the Chat screen.
+
+You can enjoy Snapchat+ with no Story or Lens ads by subscribing to the Snapchat+ Platinum Monthly Plan. Learn how to subscribe or switch to that plan here.
+
+Why am I seeing Sponsored Snaps from Creators in my Chat feed?
+
+Select creators are eligible to work with brands to create ads that appear in the Chat feed under the creator’s display name.
+
+These creator ads behave the same as other Sponsored Snaps, so if you do not interact with the ad, it will disappear from your feed after you leave the Chat screen, and it can also be cleared or removed like other Sponsored Snaps.
+
+Tapping the Profile icon will take you to the creator’s profile.
+
+Can I reply to a Sponsored Snap from a Creator and chat with them one-on-one?
+
+No, Creators do not receive messages from Snapchatters and Snapchatters cannot receive messages from Creators in Sponsored Snaps.
+
+How do I report a Sponsored Snap?
+
+You can report a Sponsored Snap as you would any other ad:
+
+- Press and hold on the Chat feed cell with the Sponsored Snap
+
+- Tap ‘Report Ad’
+
+- Tell us why you’re reporting the ad
+
+You can also report the Sponsored Snap while viewing:
+
+- While viewing the Sponsored Snap, tap the three dot button at the top
+
+- Tap ‘Report Ad’
+
+- Tell us why you’re reporting the ad

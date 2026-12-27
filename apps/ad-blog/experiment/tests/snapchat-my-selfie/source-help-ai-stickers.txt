@@ -1,0 +1,18 @@
+# 가져온 시각: 2026-12-27T17:17:06Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/29159170454164-How-do-I-send-generative-AI-stickers-in-Chat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/29159170454164.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-08-10T19:06:46Z · edited_at: 2024-09-05T01:36:06Z
+
+How do I send generative AI stickers in Chat?
+
+If you’re a Snapchat+ subscriber, you can create AI stickers to send to friends in Chat!
+
+Here’s how to create one:
+
+- Open a Chat with a friend and type a message
+
+- Tap the sticker button next to the message to open the sticker drawer. Tap 'Okay' to confirm consent to using your chat to search for and create a one-of-a-kind sticker for you to send to friends! 
+
+- Tap the AI sticker button to generate an AI sticker based on what you typed
+
+- Tap on a sticker to send it in Chat!

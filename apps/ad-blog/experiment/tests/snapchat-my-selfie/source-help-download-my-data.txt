@@ -1,0 +1,148 @@
+# 가져온 시각: 2026-12-27T17:17:04Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/7012305371156-How-do-I-download-my-data-from-Snapchat
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/7012305371156.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-08-11T17:53:41Z · edited_at: 2026-08-07T17:19:51Z
+
+How do I download my data from Snapchat?
+
+When you sign up for Snapchat and use our services, we collect certain information from you, like your phone number and email address. We also collect information about you and how you’ve used our services, like which Snaps you’ve submitted to Spotlight and Snap Map.
+
+Click to jump to a section:
+
+- How do I access my Snapchat data?
+
+- What types of information are available in the Snapchat app?
+
+- What types of information are available for download in ‘My Data?’
+
+- How do I download my Memories?
+
+- How long does it take to export or download ‘My Data?’
+
+- What should I do if I get a notification that someone requested a download of my data?
+
+- What should I do if I accidentally enter the wrong email?
+
+‍How do I access my Snapchat data?
+
+There are two main ways to access most of your data:
+
+1. You can access and update important account information like your name, email address, phone number, and Bitmoji in the Snapchat app. Just tap the gear icon ⚙️ at the top of your Profile to open Settings.
+
+2. To access other data, like the date your account was created and which devices have logged into your account, you can visit accounts.snapchat.com or scroll to ‘Account Actions’ in Settings, and then follow the steps below.
+
+- Make sure you’re logged into your Snapchat account on accounts.snapchat.com . You can also get to this page from the Snapchat app by going to Settings and selecting ‘My Data.’
+
+- Click ‘My Data.’
+
+- Select the data you would like to include in your data download.
+
+- Choose the date range of data you’d like to receive or toggle this off if you want to receive all data. Note that longer time ranges and larger downloads take longer to process.
+
+- Confirm the email address you’d like to be notified at.
+
+- Click ‘Submit’ at the bottom of the page.
+
+- We’ll send you an email with a link once your data is ready to download. Or, you can view your recent exports here.
+
+- Select ‘See exports,’ then ‘Download’ to export and download your data.
+
+[image: Tip light bulb]
+
+Your ‘My Data’ download will arrive in the form of a zip file. To open a zip file and view the contents you must have compatible software on your device.
+
+[image: warning icon]
+
+Your selections and how much data we have about you may impact the amount of time it takes to prepare your data for download.
+
+What types of information are available in the Snapchat app?
+
+Your key account information is available in the Snapchat app. This includes your name, username, birthday, mobile number, email, Snapscore, Snapchatters you’ve blocked, Memories, Bitmoji, Snapcode, your orders (like custom Filters and Lenses), and information about Spectacles.
+
+In the app, you can also update your privacy settings, ad preferences, lifestyle categories, permissions, Our Story management, and Snap Map settings.
+
+What types of information are available for download in ‘My Data?’
+
+For the most complete and current list of the kinds of information that are available in ‘My Data,’ please visit accounts.snapchat.com. Here are some of the categories of data you'll be able to find in your ‘Download My Data’ file.
+
+- Login History and Account Information
+
+- User & Public Profiles
+
+- Snap History
+
+- Saved Chat History
+
+- Memories
+
+- Purchase & Shop History
+
+- Snapchat Support History
+
+- Friends
+
+- Location
+
+- Search History
+
+- Bitmoji
+
+You can also check out our Privacy Policy if you have questions about the information that we collect and retain.
+
+It’s important to remember that we store different types of information for different periods of time. That means that you may not be able to access all the information that was collected since you first became a Snapchatter. Also, the types of information that we collect, store, and retain may change over time. We will keep our Privacy Policy updated with any changes. For example, if you and another Snapchatter are no longer friends, any saved messages from that Chat may no longer be stored and accordingly, may no longer be available for download.
+
+How do I download my Memories?
+
+To request a Memories-only Snapchat export, follow these steps.
+
+- Log in to your account on accounts.snapchat.com. (You can also get to this page from the Snapchat app by going to Settings and selecting ‘My Data.’
+
+- Click ‘My Data.’
+
+- Under ‘Select data to include,’ toggle ‘Export your Memories’ to on.
+
+- Click ‘Request Only Memories.’
+
+- Select the date range of data you’d like to receive. Note that longer time ranges and larger downloads take more time to process.
+
+- Confirm the email address you’d like to be notified at when your export is ready.
+
+- Click ‘Submit’ at the bottom of the page.
+
+- We’ll send you an email with a link once your data is ready to download. Or, you can view your recent exports here.
+
+- Select ‘See exports,’ then ‘Download’ to export your data.
+
+- Once you download the data to your device, double click on the zip file to extract a folder
+
+- Double click on index.html, which should open in your browser
+
+- Click ‘Memories’ in navigation bar on the left
+
+- On this page, you’ll be able to download your individual Memories, or all of them at once
+
+[image: Tip light bulb]
+
+Try downloading your data from a computer rather than a mobile device. If you're still running into issues, try using a different browser.
+
+How long does it take to export or download ‘My Data?’
+
+If you choose to download your data from accounts.snapchat.com, it can take varying amounts of time to process your request, depending on the size of your download. We strive to deliver data within 7 days, but large downloads can take longer. Please bear with us while your request finishes processing.
+
+What should I do if I get a notification that someone requested a download of my data?
+
+If you did not recently use our Download My Data tool and suspect your account has been compromised, you should immediately take these steps to secure your account:
+
+- Change your password
+
+- Turn on Login Verification for added security
+
+- Safely store your Recovery Code
+
+[image: warning icon]
+
+Data download requests cannot be canceled. Taking steps to secure your account can help protect your account even if someone learns your password.
+
+What should I do if I accidentally enter the wrong email?
+
+If you entered the wrong email for a data request, you can still access your request by logging into your Snapchat account on accounts.snapchat.com and going to ‘My Data.’ You can also get to this page from the Snapchat app by going to Settings and selecting ‘My Data.’ This is where you can download your data when it’s ready.

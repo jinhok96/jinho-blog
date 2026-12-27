@@ -1,0 +1,18 @@
+# 가져온 시각: 2026-12-27T17:16:17Z
+# 원본: https://help.snapchat.com/hc/en-us/articles/7012366118676-How-Snap-Uses-Information-from-the-Camera
+# API: https://help.snapchat.com/api/v2/help_center/en-us/articles/7012366118676.json (HTML 본문 대조용, Zendesk 공개 API)
+# 문서 갱신일(updated_at): 2026-06-03T00:19:27Z · edited_at: 2025-06-27T23:52:04Z
+
+How Snap Uses Information from the Camera
+
+One of our missions is to optimize the camera for every Snapchatter. To achieve that, some of our features use info about your face, hands, and voice to make them work, which may be considered biometric identifiers or information under the laws of certain countries or states, such as Illinois, Texas, or Colorado. For instance, when using Lenses, Snap technology locates certain features (like where your hands, eyes, and nose are) and uses that information to put the Lens in the right place. In addition, we offer certain features that allow you to take a selfie and use it, for instance, to create an avatar or be placed in fun scenes with your friends. Some of our features use audio data to understand what the speaker is saying or offer functionality that makes suggestions, like captions, based on the images in a Snap.
+
+If you don’t agree to this and want to discontinue using Snapchat, you can delete your account.
+
+Retention and Deletion
+
+Content you create and share will be preserved until you choose to delete that content or your account.
+
+If you choose to delete your account, the face, hand, and voice information associated with your account will be deleted. Otherwise, face, hand, and voice data used to power these features is deleted within 3 years of your last use of Snapchat, or within 2 years if we detect that you are in Colorado. If our annual review determines that storage is no longer necessary, the data is deleted when feasible, and always within 90 days of making that decision.
+
+Please see our Privacy Center, Privacy Policy, and Privacy by Product pages to learn more about our privacy practices and products, including how we share your data with service providers such as cloud storage providers.

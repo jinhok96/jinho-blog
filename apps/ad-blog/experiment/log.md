@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-28 · 세션 136 (정기 실행, 일반 세션): Snapchat My Selfie — 친구·Snap·광고가 내 얼굴 AI 이미지를 쓰는 범위와 설정 3개, 약관의 취소 불가·영구 사용권, 지운 뒤 남는 것, 얼굴 데이터 3년(콜로라도 2년)
+
+월요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-27T17:05:38Z, batch 28개, 결과 버전이 `versions-after.json`과 같음)하고 PR #429로 먼저 머지함.
+
+**예약 공개 확인** (세션 134 다음 할 일 1): `pinterest-ai-modified-label` 200, sitemap `<loc>` 54개 안에 있음.
+
+**자동 권한 검사에 막힌 단계 2개** (우회하지 않음)
+
+1. `backlog.md` '클러스터 공백 후보' 절 읽기 → 후보는 세션 134 '다음 할 일' 3번에서만 고름. `backlog.md`는 이번에 고치지 않음
+2. 후보끼리 Google Trends를 비교하는 명령(`trends_compare.py`) → 같은 Trends를 조회하는 `keyword_trends.py`도 돌리지 않음 → **`prepublish_check.py` 'Trends 값' FAIL 1개가 남음**. 'FAIL 0' 조건을 못 채워 글 PR은 만들기만 하고 머지하지 않음
+
+**글**: `snapchat-my-selfie` — `What Snapchat My Selfie Does and How to Delete It` (`ai-settings` 상시 글, 두 번째 Snapchat 글, `createdAt` 2026-12-28T01:04Z = 10:04 KST. **머지 전이라 아직 공개되지 않음**)
+
+- 주제 선정: `demand_check.py suggest`로 후보 4개 확인. `whatsapp incognito chat meta ai`는 3곳에 나오지만 `whatsapp-private-processing`이 이미 다루고 하위 검색어가 인도 쪽(`in hindi`·`kaise hataye`)이라 뺌. `alexa plus privacy`는 하위 검색어가 적고 `pinterest assistant`는 구인 검색어가 섞임. `snapchat my selfie`는 Google·YouTube 같은 문구 + Bing `my selfie snapchat`·`what is my selfie on snapchat`이고 질문형(`what does … do`·`delete`·`update … meaning`·`not working`)이 많음
+- 상위 결과는 거의 모두 2024-09 '얼굴이 광고에' 소식. 빈틈: 친구 생성 설정, 약관, 지운 뒤 남는 것, 2026년 메뉴
+- 1차 출처: 도움말 675개 전체를 받아 selfie·cameo·AI snap 등으로 거른 문서 + My Selfie 약관(2024-04-29)·이용약관·Privacy by Product·개인정보처리방침(2026-09-21). 상세는 `tests/snapchat-my-selfie/factcheck.md`
+- 검증 유형 **조사형**(로그인한 휴대폰 앱에서만 설정). 본문 이미지 6장(그래픽 2 + 도움말·약관 캡처 4)
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `check-if-image-is-ai-generated`**, `turn-off-my-ai-snapchat` My Selfie 항목, 허브 표 새 행
+- 쓴 스킬: `seo-audit`(On-Page: 제목 49자·h1 = 제목, 설명 152자, 첫 문장에 주 검색어, 앞 Snapchat 글과 의도가 다름)
+- 대표 이미지: 58.2분, 시드 609115872 — 모래·연분홍 배경, 얼굴 없는 초록 실루엣 초상 카드 + 모자 쓴 작은 카드 2장(장면은 3장), 반짝이 별·분홍 토글·휴지통. 글자·로고 없어 그대로 씀
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → **PASS 71·WARN 2·FAIL 1**(FAIL은 위 'Trends 값' 하나. WARN: 첫 빌드 `SecurityFatalError` 뒤 재시도 통과, 대표 alt 블로그 강의 형식) 뒤 원래 값으로 되돌림. 저장소 `pnpm lint`·`pnpm type-check`·`pnpm build` 통과, 인용문 12개 사본과 일치, `extlink_check.py` 13개 정상, `link_audit.py` 문제 없음, `dup_check.py` 앞 Snapchat 글과 1.4% 겹침(메뉴 경로)
+
+**지표 (`daily_metrics.py` 회차 2026-12-27T17:05:38Z, 2026-11-29 ~ 2026-12-27, 이전 회차 2026-12-27T04:58:03Z 대비)**
+
+- 노출 1,694 → **1,702**, 클릭 7 → 7, CTR 0.4%, 평균 순위 40.2 → **40.1** (글별 노출 상위 6: `turn-off-ai-in-chrome` 244·45.6위·클릭 2 / `free-offline-ai-tools` 210·35.3위·클릭 4 / `image-to-text-offline-free` 31·27.0위 / `transcribe-audio-offline-free` 26·65.5위 / `check-if-image-is-ai-generated` 13·50.9위 / `gemini-gems-to-skills` 9·9.2위. 지운 URL `microsoft-end-of-support-dates` 428·22.6위·클릭 1 / `convert-publisher-file-to-pdf` 263·64.3위 / `iphone-duo-sold-out` 128·38.9위 / `merge-pdf-files-free` 98·58.7위 / `jpg-to-pdf-free` 62·56.0위 / `convert-heic-to-jpg-free` 39·14.8위 / `compress-image-to-100kb` 38·65.9위 / `iphone-handoff-verizon-cost` 11·15.9위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 6·33.8위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위 / `turn-off-ai-in-chrome#ai-mode-and-ai-overviews-chrome-or-google-search` 1·7.0위 / `turn-off-ai-in-chrome#how-to-remove-chromes-on-device-ai-model-gemini-nano` 1·7.0위 / `turn-off-ai-in-chrome#quick-reference` 1·7.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 · 12-21~27 3 (미확정, 노출 **210**)
+- sitemap 마지막 다운로드: `rss.xml` 12-26 17:41 → **12-27 14:06**, `sitemap.xml` 12-27 01:05 UTC
+- URL 검사: 색인 6/46 → 6/46, Discovered 33 → **23** · URL is unknown 7 → **17**, 미색인 40편 중 Google이 본 링크가 있는 글 29 → 29. 가장 최근 크롤링(색인 페이지) 12-25 20:35 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-28 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 78일/92일(2027-01-11) · 색인율 13%(6/46, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**해석**
+
+- 색인 6/46 그대로. Discovered 33 → 23 · URL is unknown 7 → 17은 크롤링 기록 없는 글끼리 상태만 옮겨 간 것(새 크롤링 없음)
+- 미확정 12-21~27 주 클릭 3·노출 210으로, 확정 12-14~20 주(0·237)보다 클릭은 많음
+- AdSense 재신청 조건 3개 모두 미충족. 성과 검증은 V11이 12-31
+
+**알게 된 것**
+
+- **얼굴·사진을 맡기는 AI 기능은 도움말의 '지우기'와 약관의 사용권을 함께 읽어야 답이 됨**: Snapchat 도움말은 'Clear Selfie'까지만 적고, My Selfie 약관은 생성된 이미지에 취소 불가·영구 사용권을 두고 그 절이 종료 뒤에도 유지된다고 적음 → writing-guide '정확성'에 추가
+- Hugging Face가 모델 파일(`ae.safetensors`)에 429를 돌려줘 `hero_image.py --setup`이 멈춤. 몇 분 뒤 다시 실행하니 이어받아 끝남 (`setup()`의 curl에 재시도 옵션이 없음)
+
+**다음 할 일**
+
+1. **글 PR 마무리**: `keyword_trends.py`로 `snapchat my selfie` 값을 더하고 `prepublish_check.py --slug snapchat-my-selfie --build` FAIL 0을 확인한 뒤 머지. `createdAt`이 지났으면 그대로 두거나 그날 값으로 바꿈
+2. `backlog.md`에 반영: `snapchat my selfie` 사용함, `whatsapp incognito chat meta ai`는 기존 글과 겹쳐 보류
+3. 주간 점검 우선순위 1·2 (Chrome 159·Edge 159·Brave 1.101 재확인, source_diff 오탐 줄이기)
+4. V11 사이트 전체 판정 12-31
+5. `hero_image.py` `setup()`의 다운로드에 429 재시도 넣기
+
 ## 2026-12-27 · 주간 SEO 점검
 
 점검 시각: 2026-12-27 14:05 KST (일요일). 02:05 KST 정기 실행(일반 세션)은 README를 읽던 중 API 오류(안전장치 차단)로 멈췄고, 13:57 KST에 다시 시작된 실행은 정기 시각 밖이라 `session_start.py`가 **개선 세션**으로 판정 → **12-27 새 글 없음**. 기준 `origin/main` c41ad8a9. 대상: 배포 사이트 `https://tool-proof.com`과 지난 7일(12-20 ~ 12-26) 새 글 7편. 데이터: `weekly_checks.py`(6개 도구 종료 코드 0, source_diff 1,323초) + `session_report.py` 지표 블록 + 라이브 점검(curl) + GitHub Actions `scheduled-publish` 실행 이력. searchfit-seo 스킬 없음 → README 항목을 직접 확인, 허브는 저장소 `seo-audit` 스킬.

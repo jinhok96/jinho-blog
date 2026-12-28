@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:05:38Z",
+ "updatedAt": "2026-12-28T17:05:50Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -154,6 +154,13 @@
    "discoveredAt": "2026-11-04T21:54:53Z",
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
+  },
+  "snapchat-my-selfie": {
+   "discoveredAt": "2026-12-28T17:05:50Z",
+   "feedSeenAt": "2026-12-28T17:05:50Z",
+   "discoveredVia": [
+    "/rss.xml"
+   ]
   },
   "transcribe-audio-offline-free": {
    "indexedAt": "2026-10-12",

@@ -1,0 +1,82 @@
+# 가져온 시각: 2026-12-28T17:17:54.145Z
+# 원본: https://muse.ai/privacy
+Muse Privacy Policy
+https://muse.ai/privacy
+
+Muse Privacy Policy
+
+Effective December 22, 2026
+
+If you live in the European Region, see the Muse Privacy Policy (EU).
+
+We updated our policy on December 22, 2026. The update explains how Muse can create and share a summary of your interests, through the Interests Connector, to inform personalization of content, suggestions and ads in other profiles in your Meta Account. If you signed up for Muse before December 22, 2026, you do not have this summary but you can connect the Interests Connector any time. Even if the Interests Connector is connected, the summary shared will not be used to personalize ads before March 31, 2027, to allow time for you to review your Interests.md file, edit it, or disable the connector if desired.
+
+What is this Privacy Policy and what does it cover?
+
+The Meta Privacy Policy applies to all Meta Products, including Muse. This Muse Privacy Policy adds details specific to Muse and explains when data use is more limited than the Meta Privacy Policy describes. If the two policies conflict, this Policy takes precedence.
+
+Your data in Muse
+
+Muse runs on an environment in the cloud called a virtual machine. This is the core environment where Muse keeps information you share and things you create together. Every Muse user's virtual machine is isolated so no one else's agent can access it.
+
+You can add Muse to the same account as your Facebook, Instagram, Threads, or WhatsApp. If you add Muse to a different account, Muse won't share your Muse interactions or data on your virtual machine with those Products. In the future, Muse users will also have the choice to use a Muse Confidential virtual machine: an environment we're designing to keep people's information private, even from Meta.
+
+Muse and ads in other Meta Company Products
+
+Other than the Interests Connector described below, Muse doesn't share your conversations or the data in your virtual machine with Meta ad systems. This applies even if your Meta Account includes profiles for other Meta Company Products.
+
+There are other scenarios where your use of Muse can influence the ads you see, even though Muse isn't sharing the information with Meta ad systems. For example, when Muse browses the internet, it will appear as your activity, so if you ask Muse to buy a shirt from a clothing designer's website, that designer might use your visit to show you an ad on Instagram. Similarly, if Muse helps you shop for a product on Instagram, this activity on Instagram may also influence the ads you see.
+
+Improving our AI models
+
+You decide whether we can use your interactions with Muse to train and improve our AI models. This setting is on when you first use Muse. You can change it at any time using the toggle in your Settings under "Data controls." When the setting is off, your interactions with Muse will not be used for future development and improvement of AI at Meta. Changes to this setting also apply to previous interactions.
+
+Allowing us to use your interactions in training helps us make smarter, more capable models. If you do allow this, we still remove certain categories of personally identifiable information like names, email addresses, phone numbers and Social Security Numbers before training. We also disassociate the interactions from your account.
+
+Interactions with Muse can include information from services Muse uses to perform tasks for you, including Connectors or Devices (explained below). They can also include communications that Muse has with other people on your behalf. The same toggle in your Settings controls whether that information can be used to improve AI at Meta.
+
+Connecting Muse to apps and services
+
+You can choose to connect Muse to apps and services provided by Meta or third-parties. We call these Connectors. When you set up a Connector, Muse gets new abilities, like the ability to see your calendar or write an email.
+
+By default, Muse will not take many important actions, like sending an email, without your approval. Many Connectors can also be set up so that Muse is only able to retrieve data, but not take actions (like sending a calendar invite). You can change when Muse asks for your approval in your Settings.
+
+When you connect Connectors, you are requesting that Muse exchange information with them to perform actions for you. Connectors may have their own terms and privacy policies that govern how they use the information they receive.
+
+We designed Muse to exchange with Connectors only the data that's needed for them to work for you. Some Connectors can also share information proactively with Muse. For example, calendar Connectors can update Muse automatically when there are changes in your schedule. Similarly, connecting your email may allow Muse to proactively review your email to let you know of anything important, but it won't download your whole inbox (unless you tell it to). We identify Connectors that do this before you connect them.
+
+You can disconnect a Connector at any time. This stops Muse from exchanging data with the Connector. Data that Muse previously used to perform tasks with that Connector may remain in Muse's memories and your conversation history. You can ask Muse to "forget" those interactions, as described below.
+
+Interests Connector
+
+Muse compiles a summary of your interests, preferences and purchases in a separate markdown (MD) file, which is a system file that Muse can read and update. Like other MD files, you can view this file and ask your Muse to change it at any time. Depending on your Connector settings, this file is shared with other profiles in your Meta Account to inform the personalization of content and ads you see in those Products.
+
+For example, if you chat with Muse about shopping for hiking gear for an upcoming trip or if you or Muse search for hiking gear in your Muse browser, your Muse might note that down in this file. And based on the file, you may see Reels about your destination or ads for hiking gear on Facebook or Instagram.
+
+You can disconnect this Connector and stop sharing this file with other profiles in your Meta Account at any time in the Connector settings. Information from your Muse other than this file can still be shared with other profiles in your Meta Account as described in the "Meta Account" section below.
+
+Connecting Muse to devices
+
+You can choose to connect Muse to a Device, such as your laptop (when you install Muse for Mac) or your AI Glasses. When you connect to Devices, you are requesting that Muse exchange information with them to perform actions for you. Devices may have their own terms and privacy policies that govern how they use the information they receive. We have designed Muse to exchange with Devices only the data that's needed for them to work. You can disconnect Devices at any time (except for certain Meta devices that need Muse to work, like Charm), and ask Muse to "forget" data previously used to perform tasks with that Device.
+
+Meta Wearable Products and Muse Charm (if available in your location) are Devices that you can use to access and use Muse. Your use of Muse Charm is subject to this Privacy Policy. If you access or use Muse through Meta Wearable Products, like AI Glasses, the Supplemental MPT Privacy Policy also applies. In the event of any conflict, the Muse Privacy Policy takes precedence.
+
+Deleting Muse data
+
+You can delete any message you send to Muse, Side Chats with Muse, and files in your virtual machine. If you want to start from scratch, you can reset Muse, which deletes all your Muse data.
+
+After you delete something, Muse may still "remember" information it learned from what you deleted. You can also use the Forget skill to have Muse forget information about specific topics or people; Muse will forget the information to the best of its ability. You can find out what Muse remembers about you at any time by asking directly, or by viewing files like your MEMORY.md.
+
+Information we collect through Muse
+
+The information we collect depends on how you use Muse and what you choose to share or connect. In addition to the information described in the Meta Privacy Policy, we collect:
+
+Interactions with Muse. Your messages and instructions, Muse's responses, and information from services – including Connectors and Devices – used to perform tasks for you. Also, communications Muse has with other people on your behalf. Interactions can include text, voice, photos, things you create together and information about you or others.
+Files and stored information. Files you upload, ask Muse to store, or create with Muse, including Artifacts and system files such as MEMORY.md. This also includes saved preferences, goals, memories, and scheduled tasks.
+Information from Connectors and Devices. Information Muse retrieves or receives from the apps, services and devices you connect, such as emails and calendar events. Information used for a task forms part of your interactions with Muse.
+Activity and metadata. Information about how you use Muse, including features used, websites visited, actions and transactions, timing and frequency, and associated metadata.
+Meta Account
+
+Except in circumstances where this Privacy Policy says data will not be used, if you add Muse to the same Meta Account as other profiles for Meta Company Products, we may combine and use your information across profiles and devices. Learn more about how we use your information across profiles.
+
+Meta 2026 · Privacy · AI Terms

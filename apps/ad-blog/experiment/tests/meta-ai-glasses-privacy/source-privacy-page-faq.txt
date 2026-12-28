@@ -1,0 +1,42 @@
+# 가져온 시각: 2026-12-28T17:15:11.935Z
+# 원본: https://www.meta.com/ai-glasses/privacy/
+
+## 펼친 문답: Who can see the photos
+Who can see the photos and videos I take on my glasses?
+You, and only you — unless you choose to share them. Photos and videos you capture for your gallery are stored privately on your glasses until you choose to import them or turn on auto-import. Once imported to your phone, they’re saved to your phone’s gallery, just like any other photo or video you may take.
+Can’t people just cover up or disable the LED light?
+Are Meta’s AI Glasses always listening and recording?
+Can I turn my AI glasses off?
+What happens when I query Meta AI?
+
+## 펼친 문답: Can’t people just cover
+Who can see the photos and videos I take on my glasses?
+Can’t people just cover up or disable the LED light?
+If the glasses detect that the Capture LED light has been blocked or physically tampered with, the camera is automatically disabled. No photos or videos can be taken for your gallery until the glasses detect that the light is unblocked.
+Are Meta’s AI Glasses always listening and recording?
+Can I turn my AI glasses off?
+What happens when I query Meta AI?
+
+## 펼친 문답: Are Meta’s AI Glasses always
+Who can see the photos and videos I take on my glasses?
+Can’t people just cover up or disable the LED light?
+Are Meta’s AI Glasses always listening and recording?
+No, the glasses are active on your command only. Recording only happens when the wearer deliberately activates it — by voice command or button tap.
+Can I turn my AI glasses off?
+What happens when I query Meta AI?
+
+## 펼친 문답: Can I turn my AI glasses off
+Who can see the photos and videos I take on my glasses?
+Can’t people just cover up or disable the LED light?
+Are Meta’s AI Glasses always listening and recording?
+Can I turn my AI glasses off?
+Yes, just like any other electronic device, they have a power switch. Slide the power switch to turn them into regular eyewear.
+What happens when I query Meta AI?
+
+## 펼친 문답: What happens when I query
+Who can see the photos and videos I take on my glasses?
+Can’t people just cover up or disable the LED light?
+Are Meta’s AI Glasses always listening and recording?
+Can I turn my AI glasses off?
+What happens when I query Meta AI?
+When you ask Meta AI about something you’re seeing—like a menu, a plant, or a landmark—you briefly activate the camera to help in the moment. Meta AI uses what you’re looking at to provide your answer. Privacy is built into the design for you and those around you: faces and license plates are automatically blurred if they appear in the frame, and images used to generate your answer aren’t saved to your gallery.

@@ -1,0 +1,77 @@
+# 가져온 시각: 2026-12-28T17:15:49.775Z
+# 원본: https://www.meta.com/help/ai-glasses/355715316882924/
+How to fix microphone issues on AI glasses | AI Glasses Help | Meta
+https://www.meta.com/help/ai-glasses/355715316882924/?sid=47e3c047-4e43-47d4-8a1c-c113bbaf4adc
+
+Skip to main content
+AI glasses
+Meta Quest
+Muse Charm
+Meta VR Glasses
+Explore Meta
+Support
+Browse
+Help center
+AI Glasses
+Fix a problem
+How to fix microphone issues on AI glasses
+How to fix microphone issues on AI glasses
+Troubleshoot voice controls
+Fix call microphone issues
+Adjust the microphone
+Try advanced troubleshooting
+
+If your AI glasses don’t pick up your voice reliably, the problem is usually a voice control setting that’s turned off, or the microphones your glasses are currently using. Work through the following checks in order.
+
+Signs your AI glasses have a microphone problem
+
+Your glasses could be having microphone issues if you’re experiencing any of these scenarios:
+
+When you give voice commands using “Hey Meta,” the responses are inconsistent or wrong because your glasses didn’t pick up what you said.
+People can’t hear you clearly on calls.
+Your videos have poor audio quality.
+How to check voice control settings for your AI glasses
+
+To check your voice control settings in the Meta AI app:
+
+From the Meta AI app, tap Glasses in the top right.
+Tap Device settings. If you have multiple devices paired with the Meta AI app, swipe left or right to select the device you want to adjust settings for before tapping Device settings.
+Tap Meta AI.
+Tap “Hey Meta” preferences.
+Check that the toggles next to “Hey Meta” and Wake sound are turned on.
+Try a voice command, for example “Hey Meta, how much battery is left?”. If your glasses recognize the voice command, the notification LED blinks white, and you also hear a sound when voice controls activate if Wake sound is turned on.
+If voice controls still aren’t responding, turn off “Hey Meta” and Wake sound, turn them back on, then try another voice command.
+How to switch your AI glasses to a different set of microphones
+
+If your voice control settings are correct and voice commands still don’t work, you can switch your glasses to a different set of microphones.
+
+To turn on microphone troubleshooting:
+
+From the Meta AI app, go to Device settings for your glasses, scroll down, and tap Help and Support.
+Tap the toggle next to Microphone troubleshooting. Your glasses switch to a different set of microphones.
+Try another voice command.
+If the microphone on your AI glasses still isn’t working
+
+If voice commands still aren’t working after you’ve switched microphones, try these in order:
+
+Unpair your glasses, then pair them again. See How to pair and unpair AI glasses with the Meta AI app.
+Reset your glasses to factory settings, which erases your content and settings. See How to factory reset AI glasses and charging case.
+Contact Meta Store Support.
+Learn more
+Care and cleaning tips for AI glasses
+Share
+Was this article helpful?
+Yes
+No
+Get support
+Get step-by-step help, fast
+Resolve issues, make changes and get support in real time.
+Ask Meta AI
+Contact Meta Store support
+Get personalized help from a member of our customer support team.
+Contact support
+
+
+
+
+Ask Meta support assistant a question

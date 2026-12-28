@@ -1,0 +1,133 @@
+# 가져온 시각: 2026-12-28T17:16:51.575Z
+# 원본: https://9to5google.com/2026/10/15/meta-ray-ban-recording-bug/
+Meta fixes Ray-Ban smart glasses bug that would record on its own
+https://9to5google.com/2026/10/15/meta-ray-ban-recording-bug/
+
+Skip to main content
+Go to the 9to5Google home page
+Switch site
+Toggle social menu
+Toggle dark mode
+Toggle search form
+Forums
+Exclusives
+Gemini
+Pixel
+Nest
+Android
+Chrome
+TV
+Workspace
+YouTube
+Reviews
+Newsletters
+Videos
+META META RAY-BAN
+Meta says it has fixed an issue that let its Ray-Ban smart glasses record on their own
+Ben Schoon
+ | Oct 15 2026 - 7:10 am PT
+0 Comments
+
+As privacy complaints continue to dominate the conversation around Meta’s Ray-Ban smart glasses, the company is now fixing an issue that was letting the glasses record on their own without the user prompting the recording.
+
+A number of Ray-Ban Meta users on Reddit note that, recently, their glasses have been invoking Meta AI and, in turn, voice recording, without prompts. The “Hey Meta” wake word was not used and, for some, not even enabled. One user says this happened across three separate pairs of glasses.
+
+The glasses still alert users to the recordings by lighting up the LED on the inner frame of the glasses, but it’s obviously a bit concerning to randomly have the glasses start recording on their own, even if it is audio only.
+
+Speaking to Android Authority, Meta confirmed that the issue has been “resolved.”
+
+Advertisement - scroll for more content
+2026 Best Bedroom Pill Awards (See Winners and Losers)
+Men over 40
+
+This issue has been resolved. People can manage, review and delete voice logs of their interactions with Meta AI via settings at any time.
+
+The cause isn’t mentioned, but it comes at a time where Meta’s smart glasses are under continual scrutiny for privacy. Meta, in trying to correct its course, has made adjustments to its glasses including rolling out a mandatory update that disables the camera on its glasses if someone tampers with the LED privacy light.
+
+More on Smart Glasses:
+Meta rolling out audio upgrades, turn-by-turn navigation for Ray-Ban smart glasses
+Samsung’s first Android XR glasses leak in 25 styles alongside 9-hour battery, specs [Gallery]
+Meta Ray-Ban update will block the most obvious loophole for disabling the privacy LED
+
+Follow Ben: Twitter/X, Threads, Bluesky, and Instagram
+
+FTC: We use income earning auto affiliate links. More.
+
+You’re reading 9to5Google — experts who break news about Google and its surrounding ecosystem, day after day. Be sure to check out our homepage for all the latest news, and follow 9to5Google on Twitter, Facebook, and LinkedIn to stay in the loop. Don’t know where to start? Check out our exclusive stories, reviews, how-tos, and subscribe to our YouTube channel
+Featured
+from
+9to5Google
+slide 1 to 2 of 4
+You should 100% change these Android settings right now [Video]
+Damien Wilde
+Dec 26 2026
+Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]
+Abner Li
+Dec 26 2026
+Android Auto workaround brings the YouTube app to more cars [Gallery]
+Ben Schoon
+Dec 25 2026
+The last-minute gift guide for a tech nerd who already has everything
+9to5Google Team
+Dec 23 2026
+Discover more
+Google Pixel Phones
+Android Apps
+Google Services
+Podcasts
+Pixelated
+•
+55min
+An Exhaustive Look at Google's Pixel Tag
+Play Episode
+The Sideload: A 9to5Google Podcast
+•
+68min
+The Open-Source Future of Reading
+Pixelated
+•
+0min
+Gemini, Now For Your Face
+The Sideload: A 9to5Google Podcast
+•
+60min
+The Return of the Small Phone (with Enough Phone)
+The Sideload: A 9to5Google Podcast
+•
+60min
+The Return of the Small Phone (with Enough Phone)
+The Sideload: A 9to5Google Podcast
+•
+60min
+The Return of the Small Phone (with Enough Phone)
+Powered by
+Videos
+9to5Google on YouTube
+
+LineageOS 24 Review | Break Free From Google.
+
+yeah, there's some tweaks here.
+
+The expanded dark theme has also jumped over from QPR 1, so
+
+the apps that might not ordinarily or necessarily have a dedicated dark mode will be themed here by default, but darker tones are also used in applications when you have this enabled that do support
+
+Powered by
+
+Check out 9to5Google on YouTube for more news:
+
+Comments
+EXPAND
+COMMENTS
+Guides
+Meta
+Meta Ray-Ban
+Author
+Ben Schoon  nexusben
+
+Ben is a Senior Editor for 9to5Google.
+
+Find him on Twitter @NexusBen. Send tips to schoon@9to5g.com or encrypted to benschoon@protonmail.com.
+
+You've blocked notifications
+ 

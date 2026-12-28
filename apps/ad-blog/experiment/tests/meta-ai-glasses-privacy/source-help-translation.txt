@@ -1,0 +1,104 @@
+# 가져온 시각: 2026-12-28T17:10:22.048Z
+# 원본: https://www.meta.com/help/ai-glasses/955732293123641/
+How to use live translation on AI glasses | AI Glasses Help | Meta
+https://www.meta.com/help/ai-glasses/955732293123641/?sid=80ec91ec-af48-41cd-a355-4e8a473d765f
+
+Skip to main content
+AI glasses
+Meta Quest
+Muse Charm
+Meta VR Glasses
+Explore Meta
+Support
+Browse
+Help center
+AI Glasses
+How to use Meta AI and other features
+How to use live translation on AI glasses
+How to use live translation on AI glasses
+Summarize the setup steps
+Compare online and offline languages
+Troubleshoot live translation
+Explain how to stop translation
+
+You can use live translation on AI glasses to translate between supported languages in real time. Live translation works on Ray-Ban Meta, Ray-Ban Meta Audio, Oakley Meta, Meta Glasses and Meta Ray-Ban Display.
+
+You can translate between any two languages supported on your glasses. Translation quality is best when one of the languages is English.
+
+Supported languages for live translation on AI glasses
+
+Available with a Wi-Fi or mobile data connection:
+
+Arabic, Chinese (Mandarin), Danish, Dutch, English, Farsi, Finnish, French, German, Greek, Gujarati, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Marathi, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, Tamil, Telugu, Thai, Turkish, Urdu and Vietnamese.
+
+Available offline, after you download a language pack, except on Ray-Ban Meta Audio:
+
+English, French, German, Italian, Portuguese and Spanish.
+
+Note: If you lose your connection while translating a language that requires an internet connection, live translation may stop until you reconnect. If you expect poor connectivity, download a language pack for a supported offline language ahead of time.
+
+What you need before you use live translation on AI glasses
+Your AI glasses are connected to the Meta AI app.
+You have the latest firmware installed on your glasses.
+You've updated the Meta AI app to the most recent version.
+You're connected to Wi-Fi or mobile data (for languages that require internet connection).
+How to start and stop live translation on AI glasses
+
+You can start live translation from the Meta AI app or with a voice command. You can stop live translation with a voice command, the touchpad or the Meta AI app. On Meta Ray-Ban Display, you can also start live translation from the display.
+
+Ray-Ban Meta, Oakley Meta and Meta Glasses
+Meta Ray-Ban Display
+
+On Ray-Ban Meta, Oakley Meta and Meta Glasses, you can start live translation from the Meta AI app or with a voice command.
+
+How to start live translation from the Meta AI app
+
+To start live translation on Ray-Ban Meta, Oakley Meta or Meta Glasses from the Meta AI app:
+
+Open the Meta AI app.
+Tap  Glasses.
+Tap  Translate.
+Select You speak and They speak options to choose your languages.
+Tap Start.
+
+Note: If you have multiple devices paired with the Meta AI app, swipe left or right to select the device you want to use for live translation.
+
+How to start live translation with a voice command
+
+To start live translation on Ray-Ban Meta, Oakley Meta or Meta Glasses with a voice command:
+
+Say "Hey Meta, start live translation" to begin.
+Select your language and then select Start in the Meta AI app.
+Adjust language settings in the Meta AI app as needed.
+
+You'll hear an announcement through your glasses when live translation begins.
+
+How to stop live translation on Ray-Ban Meta, Oakley Meta and Meta Glasses
+
+To stop live translation on Ray-Ban Meta, Oakley Meta or Meta Glasses, use one of these methods:
+
+Voice command: Say "Hey Meta, stop live translation".
+Touchpad: Tap and hold the touchpad on your glasses.
+Meta AI app: Tap  Glasses then Stop in the Meta AI app.
+How live translation works on AI glasses
+
+Ray-Ban Meta, Oakley Meta and Meta Glasses: The translation appears as text in the Meta AI app for the other person to read. The other person can also listen to the translation by tapping  the speaker icon in the app.
+
+Meta Ray-Ban Display: The translation appears as captions in the in-lens display.
+
+Share
+Was this article helpful?
+Yes
+No
+Get support
+Get step-by-step help, fast
+Resolve issues, make changes and get support in real time.
+Ask Meta AI
+Contact Meta Store support
+Get personalized help from a member of our customer support team.
+Contact support
+
+
+
+
+Ask Meta support assistant a question

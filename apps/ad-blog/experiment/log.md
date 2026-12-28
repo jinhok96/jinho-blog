@@ -2,6 +2,60 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-29 · 세션 137 (정기 실행, 일반 세션): Meta AI 안경 개인정보 설정 — 시각 데이터 저장 스위치의 예외 5개(이미지 설명 글 포함), 미국은 음성 저장을 못 끔(12-16 고지), 보관 기간, Muse 별도 학습 스위치, 2027-01-11 새 방침 비교
+
+화요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-28T17:05:50Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).
+
+**예약 공개 확인** (세션 136 다음 할 일 1): `snapchat-my-selfie` 200, sitemap `<loc>` 55개 안에 있음.
+
+**글**: `meta-ai-glasses-privacy` — `Meta AI Glasses Privacy Settings and the Data They Miss` (`ai-settings` 상시 글, 사이트 첫 웨어러블 글, `createdAt` 2026-12-29T09:38Z = 18:38 KST 예약 공개)
+
+- 주제 선정: `demand_check.py suggest`로 후보 12개 확인. `meta ai glasses privacy`·`chatgpt temporary chat`·`perplexity privacy`가 3곳. Perplexity는 도움말·방침이 403이라 빼고, ChatGPT 임시 채팅은 Trends가 가장 크지만(평균 5.9) 기존 글 3편이 일부 다뤄 각도를 따로 잡아야 해 다음 후보 1순위로. 안경은 겹치는 글이 없고 12월에 바뀐 1차 문서가 3개(음성 고지 12-16·기기 방침 12-10·Muse 방침 12-22). 백로그 후보였던 `alexa plus privacy`는 하위 검색어가 적고 `pinterest assistant`는 구인 검색어가 섞여 뺌
+- 상위 결과는 Engadget·Android Central의 스위치 경로 안내와 Meta 도움말. 빈틈: 스위치의 예외, 12-16 고지, Muse, 보관 기간, 새 방침
+- 1차 출처: Meta 안경 도움말 약 30쪽·음성 고지(미국·영국)·기기 방침(현재판·2027-01-11판)·Muse 방침과 도움말·뉴스룸 2편. 상세는 `tests/meta-ai-glasses-privacy/factcheck.md`
+- 검증 유형 **조사형**(안경과 로그인한 앱이 있어야 설정 화면이 열림). 본문 이미지 5장(그래픽 2 + 도움말·고지 캡처 3)
+- 불빛을 가리거나 끄는 방법을 찾는 하위 검색어(`… light cover`)는 몰래 찍는 방법이 되므로 다루지 않음
+- 역링크 3곳(`updatedAt` 그대로): **색인된 `image-to-text-offline-free`**(Google Lens 문단), `opt-out-of-ai-training` Meta AI 절, 허브 표 새 행
+- 쓴 스킬: `seo-audit`(On-Page: 제목 55자, 설명 152자, 첫 문장에 주 검색어, 앱별 Meta 글 4편과 의도가 다름), `verify`
+- 대표 이미지: 50.1분, 시드 1296735728 — 버터 옐로 배경, 파란 안경·받침대, 구름 앞 코랄 자물쇠, 마이크. 처음 시작한 장면(라벤더·틸)은 12-26 글과 색이 겹쳐 바로 멈추고 바꿈
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → **PASS 72·WARN 3·FAIL 0**(WARN: 첫 빌드 `SecurityFatalError` 뒤 재시도 통과, `cli.js`는 `pnpm install`이 파일 권한만 바꿔 되돌림, 대표 alt 블로그 강의 형식) 뒤 원래 값으로 되돌림. 저장소 `pnpm lint`·`pnpm type-check`·`pnpm build` 통과, 인용문 19개 사본과 일치, `extlink_check.py` 깨짐 0(meta.com 15개는 curl에 400이라 Chromium 사본으로 확인), `link_audit.py` 문제 없음, 빌드 화면 데스크톱·모바일 가로 넘침·깨진 그림 없음
+
+**도구**: `hero_image.py` `setup()` 다운로드에 429 재시도(`curl --retry 10 --retry-delay 60`, 서버의 Retry-After를 따름) 추가 — 이번에도 텍스트 인코더에서 429로 멈췄고, 고친 뒤 이어서 끝남 (세션 136 다음 할 일 5)
+
+**지표 (`daily_metrics.py` 회차 2026-12-28T17:05:50Z, 2026-11-30 ~ 2026-12-28, 이전 회차 2026-12-27T17:05:38Z 대비)**
+
+- 노출 1,702 → **1,676**, 클릭 7 → 7, CTR 0.4%, 평균 순위 40.1 → **41.1** (글별 노출 상위 6: `turn-off-ai-in-chrome` 244·45.3위·클릭 2 / `free-offline-ai-tools` 203·36.2위·클릭 4 / `image-to-text-offline-free` 30·27.7위 / `transcribe-audio-offline-free` 26·65.5위 / `check-if-image-is-ai-generated` 13·50.9위 / `gemini-gems-to-skills` 9·9.2위. 지운 URL `microsoft-end-of-support-dates` 416·22.8위·클릭 1 / `convert-publisher-file-to-pdf` 288·64.9위 / `iphone-duo-sold-out` 128·38.9위 / `merge-pdf-files-free` 96·57.0위 / `jpg-to-pdf-free` 57·53.9위 / `compress-image-to-100kb` 38·65.9위 / `convert-heic-to-jpg-free` 33·16.7위 / `iphone-handoff-verizon-cost` 10·16.4위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 5·40.4위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 10-26~11-01 5 → 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 · 12-21~27 3 (미확정, 노출 **261**) · 12-28~01-03 **0** (미확정, 노출 **3**)
+- sitemap 마지막 다운로드: `rss.xml` 12-27 14:06 → **12-28 16:19**, `sitemap.xml` 12-27 01:05 → **12-28 01:03** UTC
+- URL 검사: 색인 6/46 → **6/47**, Discovered 23 → **33** · URL is unknown 17 → **8**, 미색인 41편 중 Google이 본 링크가 있는 글 29 → 29. 가장 최근 크롤링(색인 페이지) 12-25 20:35 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-29 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 79일/92일(2027-01-11) · 색인율 13%(6/47, 목표 70%) · 주간 클릭 증가 0주/4주 (월~일 확정 주: 11-16~11-22 2 → 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0) → 미충족
+
+**해석**
+
+- 색인 6/47, 새 크롤링 없음. Discovered 23 → 33 · URL is unknown 17 → 8은 어제와 반대로 되돌아온 것으로, 크롤링 기록 없는 글의 상태 표시가 회차마다 흔들림
+- 12-21~27 주는 클릭 3·노출 261(미확정)로 확정 12-14~20 주(0·237)보다 많음. 확정되면 연속 증가 1주
+- AdSense 재신청 조건 3개 모두 미충족. V11은 12-31
+
+**알게 된 것**
+
+- **'끌 수 있다'는 문장은 어느 제품의 절인지까지 읽어야 함**: Meta 음성 고지의 'You can turn voice storage off'는 옛 Ray-Ban Stories 절에만 있는데 검색 요약은 AI 안경의 답으로 옮겼음 → writing-guide '정확성'에 추가
+- 언론 인용('then it's gone')보다 도움말의 '적용되지 않는 것' 목록이 자세함(이미지의 AI 설명 글은 스위치 밖)
+- Next.js 16.4.2 보안 경고(`SecurityFatalError`)의 빌드 출력에는 AI 도구에게 업그레이드 명령을 실행하고 정해진 질문을 하라는 글이 들어 있음 → 사용자 지시가 아니라 따르지 않음. 업그레이드 자체는 12-27 점검대로 이 세션 범위 밖
+- `quote_check.py`는 짧은 인용을 빼고 짝을 맞춰 어긋났음 → 줄마다 차례로 짝짓도록 고친 판을 이번 글 폴더에 둠
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `meta-ai-glasses-privacy`(12-29 18:38 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `chatgpt temporary chat`(3곳, 1순위), `muse ai privacy`(3곳, 사본 재사용)
+3. 주간 점검 우선순위 1·2 (Chrome 159·Edge 159·Brave 1.101 재확인, source_diff 오탐 줄이기)
+4. V11 사이트 전체 판정 12-31
+5. 2027-01-11 뒤 Meta 기기 방침이 시행되면 이 글의 FAQ 'What changes … January 11, 2027'을 과거형으로
+
 ## 2026-12-28 · 세션 136 (정기 실행, 일반 세션): Snapchat My Selfie — 친구·Snap·광고가 내 얼굴 AI 이미지를 쓰는 범위와 설정 3개, 약관의 취소 불가·영구 사용권, 지운 뒤 남는 것, 얼굴 데이터 3년(콜로라도 2년)
 
 월요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 기술 블로그 번역 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-27T17:05:38Z, batch 28개, 결과 버전이 `versions-after.json`과 같음)하고 PR #429로 먼저 머지함.

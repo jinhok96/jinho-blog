@@ -1,0 +1,60 @@
+# 가져온 시각: 2026-12-28T17:09:38.912Z
+# 원본: https://www.meta.com/help/ai-glasses/1427588664906909/
+How media storage works with AI glasses and the Meta AI mobile app | AI Glasses Help | Meta
+https://www.meta.com/help/ai-glasses/1427588664906909/?sid=e4c9b5c8-0e5d-41bd-9320-7e7cd03acc1d
+
+Skip to main content
+AI glasses
+Meta Quest
+Muse Charm
+Meta VR Glasses
+Explore Meta
+Support
+Browse
+Help center
+AI Glasses
+Get started with AI glasses
+How media storage works with AI glasses and the Meta AI mobile app
+How media storage works with AI glasses and the Meta AI mobile app
+Clear the app cache
+Media storage before import
+Media storage after import
+Missing Gallery media
+Deleting and editing media
+Before importing media
+
+When you capture photos and videos with your AI glasses, your media is stored on your glasses until you import them into the Meta AI mobile app. During import, while your media is transferred from your glasses to your phone, media is temporarily stored as a part of the Meta AI mobile app in a cache. The cache will automatically clear itself shortly after importing, and you can manually clear the cache in Device settings.
+
+To clear your Meta AI mobile app cache:
+
+From the Meta AI mobile app, tap Glasses in the top right.
+Tap Device settings.
+If you have multiple devices paired with the Meta AI mobile app, swipe left or right to select the device you want to adjust settings for, then tap Device settings.
+Below Glasses, tap your glasses.
+Tap Media.
+Tap Clear cache.
+Tap Clear cache again to confirm.
+After importing media
+
+Media is removed from your glasses and saved to your phone’s photos app after importing. Media in the Meta AI mobile app Photos is displayed by accessing your phone’s photo app with your permission.
+
+Edits made to media in the Meta AI mobile app are also made to the media stored on your phone’s photo app. Deleting media from the Meta AI mobile app deletes the media from your phone’s photo app. If you delete media from your phone’s photo app, or revoke permission for Meta AI to access your phone’s photo app, media won't appear in Photos.
+
+Learn more about sharing media from the Meta AI mobile app.
+
+Share
+Was this article helpful?
+Yes
+No
+Get support
+Get step-by-step help, fast
+Resolve issues, make changes and get support in real time.
+Ask Meta AI
+Contact Meta Store support
+Get personalized help from a member of our customer support team.
+Contact support
+
+
+
+
+Ask Meta support assistant a question

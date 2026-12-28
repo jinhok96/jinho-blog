@@ -109,8 +109,9 @@ def setup() -> None:
         if target.exists():
             continue
         partial = target.with_suffix(target.suffix + ".part")
-        # -C -: 끊긴 다운로드 이어받기
-        run(["curl", "-fsSL", "-C", "-", "-o", str(partial), url])
+        # -C -: 끊긴 다운로드 이어받기. --retry: Hugging Face가 429(요청 제한)를 주면 기다렸다 다시 받음
+        # (Retry-After가 있으면 그 시간을 따름, 2026-12-28·29 세션 136·137에 429로 준비가 멈춤)
+        run(["curl", "-fsSL", "--retry", "10", "--retry-delay", "60", "-C", "-", "-o", str(partial), url])
         partial.rename(target)
     print(f"준비 완료: {WORK_DIR}")
 

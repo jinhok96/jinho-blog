@@ -1,0 +1,46 @@
+# 가져온 시각: 2026-12-29T17:16:35Z
+# 원본: https://community.openai.com/t/save-temporary-chat-option-is-missing-from-chatgpt-web/1402524
+# 방법: Discourse 공개 JSON
+
+Save Temporary Chat” option is missing from ChatGPT Web
+posts 4 · created 2026-10-01T11:51:06.280Z · last 2026-11-03T17:36:46.733Z · closed True
+
+[1] user · 2026-10-01T11:51:06.350Z · -
+Environment
+Surface: Web / Windows
+Browser or app version: Google Chrome 154.0.0.0
+Affected feature and model, if relevant: Temporary Chat — “Save Temporary Chat” option
+Bug
+The option to save a Temporary Chat to regular chat history has disappeared.
+Previously, while using Temporary Chat on the web, there was an option to save the temporary conversation if I decided I wanted to keep it. That option is no longer available.
+I am definitely in Temporary Chat — the URL contains ?temporary-chat=true. However, when I open the three-dot menu in the upper-right corner, the only option displayed is “Plugins.”
+I expected to see the option to save/keep the Temporary Chat and convert it into a regular chat in my history.
+OpenAI’s current documentation still states that Temporary Chats can be saved to chat history, so I am unsure whether this is a UI regression or an undocumented change.
+Reproduction
+Open ChatGPT Web.
+Start a Temporary Chat.
+Have a conversation.
+Open the three-dot menu in the upper-right corner.
+Look for the option to save the Temporary Chat.
+The Save option is missing; only “Plugins” appears.
+Diagnostics
+Exact error or screenshot:
+There is no error message. Screenshot attached showing the missing Save option.
+When it happened (with timezone) and how often:
+October 1, 2026, around 7:30 AM EDT (UTC-4). The Save option is currently consistently missing.
+image1517×315 17 KB
+
+[2] user · 2026-10-02T18:12:08.990Z · -
+This is driving me crazy. I checked a friend’s (free) account and it has the save button. It’s missing from my (plus) account.
+
+[3] user · 2026-10-06T07:09:21.822Z · -
+Update: It looks like this has been fixed. The “Save Temporary Chat” option is showing up again for me on ChatGPT Web.
+
+[4] staff · 2026-10-09T07:09:33.584Z · -
+This topic was automatically closed 3 days after the last reply. New replies are no longer allowed.
+
+[5] staff · 2026-11-03T17:26:11.715Z · -
+
+
+[6] staff · 2026-11-03T17:36:46.733Z · -
+Thanks for confirming the option has returned, @ccmsd18.@bxzd, are you still missing the option to save a Temporary Chat? If so, please open ChatGPT in a private or incognito window with extensions disabled and sign in to the same account. Start a new Temporary Chat, send a short test message, and check whether the Save option appears.If it is still missing, please share your device, browser name and version, and a screenshot showing where you’re looking for the option. Please hide any private information and keep conversation links out of your reply.~ Ziad

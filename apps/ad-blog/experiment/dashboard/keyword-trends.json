@@ -41,6 +41,16 @@
    "refAvg": 31.14,
    "refMax": 100
   },
+  "chatgpt temporary chat": {
+   "avg": 0.17,
+   "max": 3.0,
+   "measuredAt": "2026-12-29",
+   "points": 92,
+   "raw": 0.17,
+   "recent7": 0.43,
+   "refAvg": 75.46,
+   "refMax": 100
+  },
   "chrome autofill settings": {
    "avg": 0.01,
    "max": 1.0,

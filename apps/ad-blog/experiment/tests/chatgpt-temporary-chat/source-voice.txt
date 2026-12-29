@@ -1,0 +1,404 @@
+# 가져온 시각: 2026-12-29T17:15:41Z
+# 원본: https://help.openai.com/en/articles/8400625-voice-mode-faq
+# 방법: curl + HTML 글자 추출
+
+ChatGPT Voice | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Voice
+
+ChatGPT Voice
+
+ChatGPT Voice
+
+Talk with ChatGPT in real time, and share your camera or screen in eligible mobile Voice conversations.
+
+Updated: 23 hours ago
+
+Live video and screen sharing are rolling out on iOS and Android. If your plan includes these features, you may get Live 1.2 audio before the sharing controls appear.
+
+Chat and Work availability
+
+Chat and Work are now together on ChatGPT Pro and in eligible self-serve ChatGPT Business workspaces.
+
+On ChatGPT Plus, you can now use Chat and Work together on web, mobile, and desktop.
+
+Owners of eligible Enterprise workspaces can opt in to the beta and choose which roles have access.
+
+Learn how to use Chat and Work in one conversation.
+
+Overview
+
+About ChatGPT Voice
+
+ChatGPT Voice lets you speak with ChatGPT and hear a spoken response. Voice works within a chat, so you can listen while following the response in text, type when you cannot speak, and review earlier messages without starting over.
+
+On eligible plans, you can share your camera or screen while using Chat or Work in the ChatGPT app for iOS or Android. ChatGPT can respond to what you show it as you talk.
+
+If you want to turn a single recording into editable text instead, use ChatGPT Dictation.
+
+The Live option can listen and speak at the same time, making turn-taking and interruptions feel more natural. Live can also use web search and memory, show visual results through supported widgets, and work with text and images when those features are available for your account.
+
+ChatGPT can make mistakes. Check important information, especially for date-sensitive, time-sensitive, or location-sensitive questions. Voice uses your device or browser time zone to understand terms such as “today” or “tomorrow.” If an answer seems off, check your time zone or include the exact date, time zone, or location in your question. Learn more about ChatGPT and accuracy.
+
+Voice options
+
+ChatGPT Voice uses Live by default.
+
+On Free and Go, ChatGPT uses Live 1.2 Quip for audio-only conversations on the web, on desktop, and in the iOS and Android apps.
+
+On Plus and all Pro plans, Live 1.2 powers audio in ChatGPT and Work.
+
+Live is designed for natural back-and-forth conversation and can use web search, memory, supported widgets, text, images, plugins, and connected apps where those features are available.
+
+The options available to you may depend on your plan, workspace settings, region, app version, and parental controls. For a linked teen account, a parent or guardian can manage access to Voice through Parental controls.
+
+Advanced and Standard Voice were retired from Settings > Voice on December 11, 2026. If you had either one selected, ChatGPT moved you to Live. Learn about the retirement.
+
+Use plugins in Live
+
+During a Live conversation, ask ChatGPT to use a plugin available to your account. You may need to connect the app and sign in before it can be used. Your existing app permissions and workspace restrictions still apply.
+
+On web and mobile, if an action needs your approval, Voice will prompt you to review it on screen. Use the on-screen controls to approve or decline; spoken approval is not supported.
+
+Availability for Business, Enterprise, Edu, and Healthcare workspaces
+
+Live 1.2 is rolling out for audio in ChatGPT and Work in eligible Business workspaces.
+
+You can use Voice in the following experiences, subject to your plan and workspace settings:
+
+Voice in Chat: Have natural, real-time conversations to ask questions, brainstorm, and explore ideas. You can use Voice in Chat on the web, on desktop, and in the iOS and Android apps. Live can also use the plugins and connected apps available to your account.
+
+Voice in Work on web and mobile: Use Live to work with connected apps, create documents, presentations, and spreadsheets, or use a browser. If a task is still running when you end the call, it can continue in text. Both Voice and Work access are required.
+
+Voice in Desktop: Use voice to start tasks, check progress, ask questions about your agents, and coordinate multiple agents through one conversation. The ChatGPT desktop app supports Voice in Work and Codex on macOS and Windows, with paired remote access.
+
+In eligible Enterprise workspaces, the Share screen and video in Voice setting controls whether members see the camera and screen-sharing controls. If your admin turns this setting off, you can still use Voice for audio.
+
+Enterprise workspaces with UAE inference residency will continue to use Live 1.1 for audio only. Live 1.2, video, and screen sharing aren’t available in these workspaces at launch. Learn about inference residency.
+
+Using Voice does not change your access to plugins or connected apps. Existing data permissions and action restrictions continue to apply.
+
+Usage limits
+
+Voice limits by plan
+
+On plans with shared usage, Voice on web and mobile counts toward your shared allowance. Open Settings > Usage to check your remaining allowance and reset times. The percentage left doesn’t tell you how many minutes you can talk. Video and screen sharing can have separate limits.
+
+The table covers Voice on web and mobile unless otherwise noted. If you reach a separate Voice limit, check the notice in ChatGPT for your reset time. Limits listed in hours use a rolling 24-hour period. On Enterprise plans billed in U.S. dollars, the per-minute rate covers connected time. Model tokens are billed separately under the Enterprise rate card. The Live model available to you can depend on your workspace and inference residency.
+
+Plan
+
+Usage
+
+Free
+
+Limited access to Live 1.2 Quip. Limits may change.
+
+Go
+
+3 hours with Live 1.2 Quip
+
+Plus
+
+Expanded access to Live 1.2. Shared usage is rolling out to Plus. Once you have it, Voice counts toward your five-hour and weekly limits. If you see a separate Voice limit, check the notice for your reset time.
+
+Pro
+
+Expanded access to Live 1.2. Voice on web, mobile, and desktop counts toward your shared weekly ChatGPT and Codex allowance. There’s no five-hour limit on this allowance. Tasks you start by voice can also count, just as they would if you typed them.
+
+Business Standard
+
+In eligible self-serve workspaces, Voice counts toward your shared five-hour and weekly limits. Where Voice is billed separately, additional usage costs 1.25 credits per minute.
+
+Business Premium
+
+In eligible self-serve workspaces, Voice counts toward your shared weekly limit only. Where Voice is billed separately, additional usage costs 1.25 credits per minute.
+
+K-12 Teachers
+
+3 hours with Live 1.2
+
+Enterprise, Edu, and Clinicians on credit-based pricing
+
+1.25 credits per minute
+
+Enterprise on usage-based USD pricing
+
+$0.05 per connected minute, plus model token charges
+
+Legacy Enterprise and Edu plans
+
+3 hours with your available Live model
+
+Voice access is subject to safeguards against abuse.
+
+Live video pricing for Enterprise
+
+On eligible ChatGPT Enterprise workspaces billed in U.S. dollars, live video costs $0.02 per minute while video is on, in addition to the $0.05 per connected minute for Voice. Model token charges also apply. See the Enterprise USD rate card.
+
+On eligible ChatGPT Enterprise workspaces billed in credits, live video uses additional credits while video is on. See the Enterprise and Edu credit rate card for applicable rates.
+
+Using Voice for tasks
+
+On web and mobile, your plan’s Voice limits and billing apply to the call. A task you start by speaking can also use your allowance or credits, just as it would if you typed it. On plans with shared usage, desktop Voice counts toward your ChatGPT and Codex allowance. When you pay with credits, connected time costs 1.25 credits per minute.
+
+If a task stops during a call, open the chat and check the message on the task. For example, if you asked ChatGPT to create a spreadsheet, check whether the file is ready before asking again.
+
+Voice in the desktop app
+
+For details about how Voice and tasks are priced in the desktop app, see How much does Voice cost?
+
+Start a Voice conversation
+
+Open a chat. In a combined chat, you can talk through an idea and ask ChatGPT to turn it into slides in the same conversation. If you see separate Chat and Work tabs, select Work before starting Voice to create a file or use the cloud browser.
+
+On iOS and Android
+
+Select the Voice icon in the message bar.
+
+If prompted, allow the ChatGPT app to access your microphone.
+
+If this is your first Voice conversation, choose a preferred voice.
+
+After Voice opens, begin speaking to start the conversation.
+
+During the conversation, select the microphone control to mute or unmute yourself. Select the exit control to end the Voice conversation.
+
+On web
+
+Go to ChatGPT.com.
+
+Select Start Voice in the message box. To dictate a message, select Dictate instead.
+
+If prompted, allow your browser to access your microphone.
+
+After Voice opens, begin speaking to start the conversation.
+
+During the conversation, select the microphone control to mute or unmute yourself. Select the exit control to end the Voice conversation.
+
+Use text and images with Live
+
+Live can accept text and images in the same chat as your Voice conversation. While Voice is active, use the add button in the message bar to attach an available image, or type a message instead of speaking. ChatGPT can respond in Voice without starting a separate chat.
+
+Available image types and limits depend on your plan and account.
+
+Live cannot currently find or add files from your ChatGPT Library. You may still be able to attach a supported file to the chat manually, depending on your account.
+
+Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users.
+
+Share video or your screen
+
+Live video and screen sharing are available on Plus and all Pro plans. Free and Go support audio only. In ChatGPT Business and other eligible workspaces, your workspace permissions determine whether you can share.
+
+Use the latest ChatGPT app for iOS or Android. Both features require version 1.2026.314 or later. In Work on Android, both require version 1.2026.335 or later. You can share in both Chat and Work, whether they’re combined or appear as separate tabs. You can’t share video or your screen in Voice on the web, on desktop, in Codex, or in calls with your dots.
+
+Share live video
+
+Start a Voice conversation.
+
+Select the camera control. Depending on your app version, the camera control appears in Voice or under + > Live video.
+
+If prompted, allow the ChatGPT app to access your camera. To stop sharing, select the camera control again.
+
+Share your screen
+
+Close anything you don’t want to share before you start. During a Voice conversation, select + > Share screen.
+
+Follow your device’s prompts to start sharing.
+
+To stop sharing, return to ChatGPT and select the screen-sharing control. You can also stop sharing from your device’s screen-sharing controls.
+
+If you don’t see the camera or screen-sharing controls, check your plan, app version, and workspace settings. Older versions of the app may support audio only. If you reach a video or screen-sharing limit, you may still be able to continue in audio.
+
+For some users, ChatGPT still uses Advanced Voice automatically when they share video or their screen. Audio continues in Live when sharing ends.
+
+Change your preferred voice
+
+Open Settings > Voice, then select Voice to choose from these options:
+
+Arbor — Easygoing and versatile
+
+Breeze — Animated and earnest
+
+Cove — Composed and direct
+
+Ember — Confident and optimistic
+
+Juniper — Open and upbeat
+
+Maple — Cheerful and candid
+
+Sol — Savvy and relaxed
+
+Spruce — Calm and affirming
+
+Vale — Bright and inquisitive
+
+Additional voices for Live include:
+
+Language
+
+Voices
+
+Brazil
+
+Viola and Rio
+
+French
+
+Aube and Rivage
+
+German
+
+Sonna and Miko
+
+Hindi
+
+Leher and Neer
+
+Japanese
+
+Himari (ひまり) and Rindō (りんどう)
+
+Korean
+
+Haetsal (햇살) and Hanul (한울)
+
+Mexican Spanish
+
+Tinta and Arrullo
+
+English
+
+Bubbie
+
+We’re adding 15 more voices for Turkish, Mandarin Chinese, Spanish (Spain), Arabic (Egypt), and English (Australia, India, Ireland, and the UK). These voices are rolling out across eligible plans, including Free and Go. The voices shown may vary by region and account.
+
+Changing the selected voice during a Voice conversation starts a new voice call in the same chat.
+
+Read Aloud plays written ChatGPT responses. If a response sounds different, learn what changed in Read Aloud.
+
+Change your preferred language
+
+If Voice detects the wrong language, choose the language you speak most often to help ChatGPT understand your speech more accurately.
+
+Open Settings.
+
+Select Voice, then Language.
+
+Choose your preferred language.
+
+You can also ask ChatGPT during a Voice conversation to speak a different language.
+
+Change the response style
+
+Preset ChatGPT personalities do not currently apply to Live.
+
+You can still ask ChatGPT to change its tone, pace, or response style during an individual Voice conversation.
+
+You can ask ChatGPT to speak faster or slower, but precise playback-speed controls are not currently available.
+
+Use Voice in CarPlay
+
+ChatGPT is available in Apple CarPlay on supported iPhones. You can start a Voice conversation, continue a recent or pinned chat, or start a conversation in a project from your CarPlay screen. Learn more about using ChatGPT in CarPlay.
+
+Only use your mobile device when allowed by law and when conditions permit safe use. Set up the app before driving and avoid interacting with your device while the vehicle is in motion.
+
+Keep a conversation going in the background
+
+To keep talking while you use other apps or your phone is locked, turn on Background conversations in Settings > Voice.
+
+A background conversation ends when you end it, force close the app, reach a usage limit, or reach the maximum session length. If you want to keep talking without sharing, stop screen sharing before locking your screen.
+
+Start ChatGPT with Voice
+
+On supported mobile app versions, turn on Start with Voice under Settings > Voice. When this setting is on, opening ChatGPT to a new or empty conversation starts Voice automatically.
+
+To start Voice automatically in CarPlay, turn on Start automatically in CarPlay under Settings > Voice. This setting appears after you have used ChatGPT in CarPlay.
+
+Data controls
+
+Audio and video retention
+
+Audio clips from Live and Advanced Voice conversations, and video clips from past Advanced Voice conversations, are stored with the transcript that appears in your chat history. Clips are retained for 30 days.
+
+When you delete a chat, we also delete its associated audio and video clips within 30 days, unless we need to keep them for security, safety, or legal reasons as described in our Privacy Policy, or unless you previously chose to share the clips to help train our models and they were already disassociated from your account.
+
+Deleting a chat, including associated audio or video data, cannot be undone. Archiving only removes the chat from your sidebar; it does not delete the chat or its associated audio or video clips.
+
+In Standard Voice, ChatGPT transcribed audio before responding. We deleted the audio after transcription, even if transcription failed, unless you chose to share it to help train our models.
+
+Model training and audio or video clips
+
+We only use audio or video clips for training if you choose to share them, including by turning on the “Include your audio recordings” or “Include your video recordings” toggles in your OpenAI account settings. You can learn more about your data controls here.
+
+If Improve the model for everyone is turned on, we may use transcripts and other files from your Voice conversations to train our models, depending on your plan and settings. We do not use the associated audio or video clips for training unless you choose to share them for model improvement as described above.
+
+Free, Plus, and Pro users in personal workspaces can choose to share clips by opening Settings > Data controls, turning on Improve the model for everyone, and then turning on Include your audio recordings or Include your video recordings.
+
+If you choose to share audio or video clips, our teams may review shared clips to help improve model behavior, such as understanding where ChatGPT misheard or misinterpreted something. Before using shared clips for training, we take steps to reduce the amount of personal information in the clip.
+
+If you stop sharing, new clips will no longer be used to train our models. Clips that were previously disassociated from your account may continue to be used. Your choice is tied to your account and applies to every device where you are logged in.
+
+Learn more about Data controls and how your data is used to improve model performance.
+
+Frequently asked questions
+
+Can I speak while ChatGPT is talking?
+
+Yes. Live can listen and speak at the same time, so you can interrupt or continue speaking while ChatGPT is responding. ChatGPT should follow the latest part of the conversation, but overlapping speech, background noise, network conditions, and microphone settings can affect what it hears.
+
+Can several people speak to ChatGPT at once?
+
+Live is designed primarily for one-on-one conversation. It can handle background noise, but it is not yet optimized for conversations with multiple speakers. It may respond when people are speaking to one another instead of to ChatGPT.
+
+Why does ChatGPT interrupt me or stop speaking?
+
+Interruptions can still happen, especially with background noise, long pauses, or audio from another speaker. Try using headphones, moving to a quieter environment, or increasing your device volume. On iPhone, you can also open Control Center during a Voice conversation, select Mic Mode, and turn on Voice Isolation.
+
+Can I ask Voice to wait while I think out loud?
+
+At the start of the conversation, you can ask Live to wait until you are ready for a response—for example, “Wait until I ask you to respond.” Long pauses, background speech, or other sounds may still cause Live to respond.
+
+When should I use Voice instead of Dictation?
+
+Use Voice for a live, back-and-forth conversation or to talk through ideas. Use ChatGPT Dictation when you want to record a prompt, review and edit its transcription, and then send it as text. Voice transcripts are not verbatim records and may not exactly match what was said.
+
+Why does the transcript not exactly match the conversation?
+
+A transcript is added to the chat after a Voice conversation. It may not exactly match what you or ChatGPT said, especially when speech overlaps, there is background noise, or the conversation moves quickly.
+
+With Live, ChatGPT’s responses also appear as text in the chat while they are spoken. After you end the Voice conversation, you can review the conversation in your chat history.
+
+Do Voice conversations include captions?
+
+With Live, ChatGPT’s responses appear as text in the chat while they are spoken. On iOS and Android with Advanced, select the cc button during a Voice conversation to show captions for ChatGPT’s responses.
+
+After you end a Voice conversation, its transcript is added to the chat so you can review it in your chat history.
+
+Why did my Voice conversation end?
+
+A call may end when you reach a usage limit, the maximum session length or the chat’s context limit. Check the notice before starting another call. If you reach your shared limit on Plus, Pro, or a Business Standard or Premium seat, you can still start a new text chat on Instant. If you asked ChatGPT to do a task, check its progress in the original chat.
+
+What should I do if I see “Voice couldn’t connect”?
+
+Check your internet connection. If you’re using the ChatGPT app, close and reopen it. If you’re using ChatGPT in a browser, refresh the page. Then try starting Voice again. If ChatGPT shows a limit or says Voice is temporarily unavailable, follow the instructions in that notice.
+
+How many Voice conversations can I have at once?
+
+You can have one Voice conversation at a time.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

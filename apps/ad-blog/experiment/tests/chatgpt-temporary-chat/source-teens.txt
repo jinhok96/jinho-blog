@@ -1,0 +1,130 @@
+# 가져온 시각: 2026-12-29T17:15:41Z
+# 원본: https://help.openai.com/en/articles/20001421-chatgpt-for-teens
+# 방법: curl + HTML 글자 추출
+
+ChatGPT for Teens | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+ChatGPT for Teens
+
+ChatGPT for Teens
+
+Learn how ChatGPT for Teens supports learning, creativity, and everyday life with age-appropriate protections and optional parental controls.
+
+Updated: 28 days ago
+
+Overview
+
+ChatGPT for Teens is the same capable ChatGPT, designed to help teens learn, work through problems, and explore new ideas. It includes age-appropriate protections, tools that support balanced use, and optional parental controls.
+
+If your account is eligible and account-provided age information, verified age, or age prediction indicates you are under 18, ChatGPT automatically enables ChatGPT for Teens.
+
+Age predictions can change over time. An updated prediction may move your account into ChatGPT for Teens even if you previously used the experience for adults.
+
+If this happens and you’re 18 or older, you can verify your age at any time. OpenAI uses Persona, a third-party service, to verify your age. If Persona confirms that you’re 18 or older, ChatGPT removes teen protections; this may take a short time to fully apply. For details, see: Age prediction in ChatGPT.
+
+Learn more about ChatGPT for Teens in our blog announcement.
+
+Availability
+
+ChatGPT for Teens is available to eligible teen accounts on Free and paid personal ChatGPT plans.
+
+Features in ChatGPT for Teens
+
+ChatGPT for Teens includes features such as:
+
+Teen-specific onboarding that introduces tools and settings for learning, creativity, and everyday life
+
+Learning-focused starter prompts that help start studying, practice skills, or explore ideas
+
+Study mode and other learning-focused flows that can offer hints, step-by-step guidance, follow-up questions, and knowledge checks.
+
+Homework reminders that may suggest study mode and help you work through assignments step by step.
+
+Learning tools, including quizzes when available, that help you practice and check your understanding.
+
+Study hours that let you or a linked parent or guardian choose when eligible new chats start in study mode.
+
+Reminders that may encourage breaks and make clear that ChatGPT is an AI tool.
+
+A reminder may appear before some image uploads, encouraging teens to check for sensitive information before sharing.
+
+Built-in, age-appropriate safeguards to help reduce exposure to sensitive or potentially harmful content.
+
+Get started
+
+You do not need to turn on ChatGPT for Teens. If your account is eligible, ChatGPT will enable it automatically.
+
+If an updated age prediction moves your account into ChatGPT for Teens, you receive an email and a prompt in ChatGPT to verify your age instead of teen-specific onboarding. Your account stays active.
+
+Sign in to ChatGPT.
+
+If teen-specific onboarding appears, follow the prompts.
+
+Start a new chat and describe what you want help with. When uploads are available, you can also upload notes, worksheets, or slides.
+
+Review the age category for your account
+
+If your personal account is eligible for age prediction, you can review whether ChatGPT treats your account as belonging to someone under 18 or someone 18 or older. The Age setting shows an age category. It does not let you edit your date of birth.
+
+To review your age category:
+
+Open Settings.
+
+Select Account.
+
+Review Age.
+
+If an updated age prediction moved your account into ChatGPT for Teens and you’re 18 or older, you can verify your age at any time. Sign in and open the age verification page. If Persona confirms that you’re 18 or older, ChatGPT removes teen protections; this may take a short time to fully apply.
+
+After you verify your age with Persona, OpenAI will not run age prediction on your account.
+
+The Verify age option isn’t shown in Age for accounts already identified as 18 or older or accounts with an already verified age.
+
+In other situations, check whether Verify age is available in your account settings.
+
+For more information about age prediction and verification, see: Age prediction in ChatGPT.
+
+Parental controls and privacy
+
+Parents and guardians can optionally link accounts through Parental controls to manage selected settings. You or a linked parent or guardian can use Study hours to choose when eligible new chats start in study mode, without blocking access to ChatGPT. Quiet hours can limit access to ChatGPT during scheduled times.
+
+Parental controls do not let a parent or guardian read or monitor the teen’s conversations. If OpenAI sends a safety notification, it shares only the information needed to help support the teen’s safety.
+
+When an account holder turns 18
+
+When ChatGPT identifies an account holder as 18 or older, the account may move out of ChatGPT for Teens, which can remove teen protections and end a linked parental-controls connection. Certain protections, like parental controls or reducing sensitive content, can be reinstated at any time.
+
+FAQ
+
+Is ChatGPT for Teens only for schoolwork?
+
+No. Teens can use ChatGPT to learn, build, create, and get help with everyday questions. ChatGPT for Teens adds learning-focused tools, reminders that encourage balanced use, and age-appropriate protections.
+
+How is ChatGPT for Teens different from a standard ChatGPT experience?
+
+ChatGPT for Teens is the same capable ChatGPT, with extra tools and settings that support learning, creativity, and everyday life, along with age-appropriate protections.
+
+Why am I seeing ChatGPT for Teens?
+
+ChatGPT automatically enables ChatGPT for Teens for eligible accounts identified as belonging to someone under 18. Age predictions can change over time, so an updated prediction may move your account into ChatGPT for Teens even if you previously used the experience for adults.
+
+If this happened to your account and you’re 18 or older, you can verify your age at any time. If Persona confirms that you’re 18 or older, ChatGPT removes teen protections; this may take a short time to fully apply. In other situations, review your age category and follow the verification guidance in: Age prediction in ChatGPT.
+
+Can a parent or guardian read my conversations?
+
+No. Parental controls do not let a parent or guardian read or monitor a teen’s conversations. In limited safety-notification situations, OpenAI shares only the information needed to help support the teen’s safety.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

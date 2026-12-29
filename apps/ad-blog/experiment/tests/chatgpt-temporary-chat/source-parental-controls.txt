@@ -1,0 +1,380 @@
+# 가져온 시각: 2026-12-29T17:15:41Z
+# 원본: https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt
+# 방법: curl + HTML 글자 추출
+
+Managing parental controls in ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Managing parental controls in ChatGPT
+
+Managing parental controls in ChatGPT
+
+Learn how to link a teen account, manage parental controls, and understand safety notifications and privacy protections.
+
+Updated: 13 days ago
+
+Overview
+
+Parental controls let a parent or guardian link their ChatGPT account to a teen’s account, manage selected settings, set schedules, and receive safety notifications in limited situations.
+
+Linking accounts does not give a parent or guardian access to a teen’s conversations, chat history, or real-time activity. Either person can unlink the accounts at any time.
+
+One parent or guardian can link accounts with multiple teens. Each teen can link to only one parent or guardian at a time.
+
+Link your accounts
+
+Either the parent or guardian or the teen can start the invitation.
+
+Invite a teen
+
+On the web, you can invite your teen with their phone number or email address:
+
+Open Settings from your profile menu.
+
+Select Parental controls.
+
+Select Add family member.
+
+Under Invite family member, select Use phone or Use email.
+
+Enter your teen’s phone number or email address.
+
+Select Send.
+
+Your teen receives a text or email with a link to connect their ChatGPT account. They may also receive a notification in ChatGPT.
+
+After your teen accepts, select their name under Family members to review or change settings.
+
+Invite a parent or guardian
+
+If you’re a teen, you can invite a parent or guardian to link accounts:
+
+Go to Settings > Parental controls.
+
+Select Invite a parent.
+
+Select Use phone or Use email.
+
+Enter your parent or guardian’s phone number or email address.
+
+Select Send.
+
+After your parent or guardian accepts, their name appears under Family members. You can review which settings are on or off, but you can’t change settings managed by your parent or guardian.
+
+If your parent or guardian already invited you, go to Settings > Parental controls and select Accept invite.
+
+Resolve invitation issues
+
+If an invitation link opens ChatGPT without showing an option to accept:
+
+Sign in on the web to the personal ChatGPT account associated with the email address or phone number that received the invitation.
+
+Go to Settings > Parental controls.
+
+Open the pending invitation and select Accept.
+
+If you sent the invitation, open Settings and select Parental controls. Under Family members, select the person marked Invitation sent, then select Resend invitation.
+
+If the invitation went to the wrong email address or phone number, the sender can select Cancel invitation and send a new invitation to the correct account. If the invitation has expired or was canceled, send a new one.
+
+Manage parental controls
+
+After your teen accepts your invitation, go to Settings > Parental controls and select your teen under Family members.
+
+Setting
+
+What it does
+
+Default
+
+Reduce sensitive content
+
+Adds safeguards that help reduce sensitive or age-inappropriate content.
+
+On
+
+Improve the model for everyone
+
+Allows your teen’s conversations to be used to help improve ChatGPT models.
+
+On
+
+Reference saved memories
+
+Lets ChatGPT use saved memories to personalize responses.
+
+On where available. May be off in some regions.
+
+Health
+
+Lets your teen use Health in ChatGPT and connect supported health data sources.
+
+On where available
+
+Codex network access
+
+Lets code run by ChatGPT Work connect to online services, including public websites and APIs.
+
+On
+
+Cloud browser
+
+Lets ChatGPT Work visit public websites using its built-in cloud browser.
+
+On
+
+Voice Mode
+
+Lets your teen use Voice Mode.
+
+On
+
+Image generation
+
+Lets your teen create and edit images in ChatGPT, including in ChatGPT Work.
+
+On
+
+Study mode
+
+Starts new chats in study mode, except chats in GPTs or projects.
+
+Off
+
+Study hours
+
+Starts eligible new chats in study mode during scheduled hours. Your teen can still use ChatGPT.
+
+Off. No hours scheduled.
+
+Quiet hours
+
+Blocks access to ChatGPT, including ChatGPT Work, during scheduled hours.
+
+Off. No hours scheduled.
+
+Turning off most settings hides or blocks the related feature for your teen. Turning on a setting makes the feature available while ChatGPT’s other safety protections continue to apply. Your teen cannot change settings managed by a parent or guardian while your accounts are linked.
+
+The Study mode setting works differently: It controls how eligible new conversations start, but it doesn’t block access to study mode. Study hours is a separate setting.
+
+Some changes may not take effect immediately. A setting may apply only to new conversations, while existing conversations continue with their previous settings.
+
+The ChatGPT Work controls also operate separately. Turning off Codex network access blocks code run by ChatGPT Work from connecting to online services. It does not control search, plugins, apps, or Cloud browser. Turning off Cloud browser stops ChatGPT Work from using its built-in cloud browser.
+
+Update settings in a conversation
+
+Parents and guardians can ask ChatGPT to review or update supported parental controls for a linked teen:
+
+Ask ChatGPT to change a setting for your linked teen.
+
+Review the requested change.
+
+Select Allow to apply the change or Deny to keep the current setting.
+
+Teens can ask ChatGPT about the controls that apply to their account, but they can’t change settings managed by a parent or guardian.
+
+Some settings can’t be updated in a conversation. To manage those settings, invitations, or linked accounts, go to Settings > Parental controls.
+
+Manage sensitive-content safeguards
+
+Linking a teen account adds safeguards that help reduce graphic content, viral challenges, sexual or romantic roleplay, violent roleplay, and extreme beauty ideals.
+
+A parent or guardian may be able to turn off Reduce sensitive content. This changes only that specific safeguard. It does not make a teen account an adult account or remove other teen protections, feature limits, or safety systems.
+
+For more information, see: Reduce sensitive content in ChatGPT.
+
+Manage Health
+
+Health is on by default for eligible teens. To turn it on or off for your linked teen:
+
+Go to Settings > Parental controls.
+
+Select your teen under Family members.
+
+Turn Health on or off.
+
+Your teen can see the setting, but only you can change it while your accounts are linked. Turning Health on makes it available; your teen still chooses which supported data sources to connect and completes the sign-in and permission steps. Some data sources may not support teen access, or may require parental permission to set up a teen account.
+
+Turning Health off removes it from your teen’s sidebar and plugin directory, disconnects the Health connection, and deletes synced health data. Existing chats remain. If you turn Health back on, your teen must reconnect Health and their data sources. Previous connections and synced data are not restored automatically.
+
+This setting controls access to Health and any connected health data. It does not prevent your teen from asking general health questions in ChatGPT. Parental controls do not give you access to your teen’s Health conversations or any connected health data.
+
+Set study hours
+
+Study hours is optional and turned off by default. When it’s on, eligible new conversations in the main ChatGPT experience start in study mode during the scheduled times.
+
+Study hours don’t restrict access to ChatGPT and don’t apply to GPT or Project conversations. They are separate from Quiet hours and must be managed in Settings > Parental controls. They can’t be changed in a conversation.
+
+For more information, see: Using study mode in ChatGPT.
+
+Set quiet hours
+
+Quiet hours lets you schedule times when your teen cannot use ChatGPT, including ChatGPT Work:
+
+Go to Settings > Parental controls.
+
+Select your teen under Family members.
+
+Turn on Quiet hours.
+
+Select a start time and an end time.
+
+You can add more than one time block. Quiet hours must be managed in Settings > Parental controls and can’t be changed in a conversation.
+
+Safety notifications
+
+When your accounts are linked, ChatGPT may notify you in limited situations involving a serious concern about your teen’s safety.
+
+Notifications may be sent when:
+
+Specially trained reviewers identify a serious self-harm concern.
+
+Specially trained reviewers identify behaviors that may be associated with disordered eating and could signal a health concern. Notifications about disordered eating apply only to conversations in Chat and are not available in Work or Codex.
+
+Your teen’s account is permanently closed for conversations relating to acts of violence under OpenAI’s Usage Policies. You may also be notified if ChatGPT ends your teen’s conversation or suspends their account for 24 hours over serious concerns about violence or harm to others.
+
+Safety notifications are not real-time monitoring. They may not identify every concern and do not replace professional care or emergency services.
+
+If someone may be in immediate danger, contact local emergency services.
+
+Notifications about ended conversations and temporary suspensions
+
+When your accounts are linked, you may receive a notification if:
+
+ChatGPT ends a conversation involving a serious concern about violence or harm to others.
+
+ChatGPT temporarily suspends your teen’s account because of a serious concern about violence or harm to others.
+
+These actions can be triggered only by conversations in Chat mode, not Work mode, Codex, or voice mode.
+
+For more information about ended conversations and temporary account suspensions, see: Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence.
+
+These safety notifications are gradually rolling out and may not be available for your teen’s account yet.
+
+Notification review
+
+Specially trained reviewers evaluate serious concerns related to self-harm and disordered eating before a safety notification is sent.
+
+Safety notifications related to violence may follow a different review process from notifications about serious self-harm or disordered eating.
+
+Review processes for account deactivations may differ.
+
+Information included in a notification
+
+A safety notification may include:
+
+A brief description of the type of safety concern.
+
+Information about a permanent account closure, when relevant.
+
+Whether a conversation ended or your teen’s account was temporarily suspended, when relevant.
+
+Relevant support resources or information about contacting OpenAI Support, when available.
+
+A notification does not include your teen’s conversation, chat transcript, or chat history. Parental controls do not let parents or guardians read or monitor a teen’s conversations.
+
+Manage notification preferences
+
+Safety notifications are enabled by default when a parent or guardian and a teen link accounts. After you link accounts, it may take up to a few hours before safety notifications can be sent.
+
+To review available contact options, select Manage notifications under Safety notifications. Depending on your available contact information and notification settings, notifications may arrive by email, SMS, or push notification.
+
+Changing notification preferences does not give you access to your teen’s conversations. If your accounts are unlinked, teen safety notifications stop for that account.
+
+Respond to a safety notification
+
+Check in with your teen. Ask about their immediate safety, listen without judgment, and help them contact someone they trust, a qualified professional, or a crisis helpline.
+
+If you believe your teen may harm themselves or someone else, or if anyone is in immediate danger, contact local emergency services.
+
+To find crisis support in many countries and regions, see: Find a Helpline.
+
+If you have questions about a safety notification, follow the contact instructions in the message. If the message doesn’t include instructions, contact OpenAI Support about the notification. OpenAI Support is unable to provide access to your teen’s chat transcript.
+
+Unlink your accounts
+
+Either the teen or the linked parent or guardian can select Unlink accounts at any time.
+
+If a teen unlinks their account, the parent or guardian is notified. After the accounts are unlinked, the parent or guardian can no longer manage the teen’s settings or receive safety notifications for that account.
+
+If Health was turned off through parental controls, unlinking removes that restriction. Your teen can use Health if otherwise eligible, but must reconnect Health and their data sources. Previously disconnected data is not restored automatically.
+
+When a teen turns 18
+
+When ChatGPT identifies a linked teen account as belonging to someone 18 or older, the account moves out of the ChatGPT for Teens experience.
+
+When that happens:
+
+ChatGPT notifies the account holder and the linked parent or guardian.
+
+Parental controls are removed, and the parental-controls connection ends.
+
+The parent or guardian can no longer manage the account’s settings.
+
+Teen safety notifications stop for the account.
+
+Teen protections are turned off, and the account holder gets full control over their ChatGPT settings.
+
+Other account settings do not change automatically.
+
+ChatGPT may show in Settings that parental controls were removed.
+
+For more information, see: What changes when a ChatGPT user turns 18.
+
+FAQ
+
+Can parents or guardians read a teen’s conversations?
+
+No. Parental controls do not provide access to a teen’s conversations, chat history, or real-time activity.
+
+Safety notifications include limited information about the concern and any related account action. They do not include conversation transcripts.
+
+Can a teen unlink parental controls?
+
+Yes. Either the teen or the linked parent or guardian can unlink the accounts. The parent or guardian is notified if the teen unlinks their account.
+
+What happens to parental controls when a teen turns 18?
+
+When a teen account moves out of the ChatGPT for Teens experience, parental controls are removed, the linked-account connection ends, and teen safety notifications stop.
+
+The account holder gains full control over their ChatGPT settings. Teen protections are turned off, and other settings do not change automatically.
+
+For more information, see: What changes when a ChatGPT user turns 18.
+
+What if I’m 18 or older but still have teen protections?
+
+If you’re 18 or older and were placed in the teen experience by mistake, check whether age verification is available on your account.
+
+Sign in to ChatGPT in a web browser and open the age-verification page. If you’re prompted to verify your age, follow the instructions on the screen. You can also go to Settings > Account on the web and select Verify age if it’s available.
+
+Once you’ve verified that you’re 18 or older, allow up to 1 hour for your account to update, then refresh ChatGPT.
+
+For more information, see: Age prediction in ChatGPT.
+
+Can parental controls be linked again after the teen experience ends?
+
+A parent or guardian may be able to send another invitation, but the account holder must accept it before the accounts can be linked again.
+
+If an account moved out of the ChatGPT for Teens experience too soon, the account holder can use age verification in ChatGPT. For more information, see: What changes when a ChatGPT user turns 18.
+
+Eligible adults can also use Trusted Contact, a separate safety feature.
+
+How do parental controls differ from Trusted Contact?
+
+Parental controls are for teens and their linked parent or guardian. They let a parent or guardian manage selected ChatGPT settings and receive safety notifications in limited situations.
+
+Trusted Contact is a separate, optional feature for adults 18 or older, or 19 or older in Korea. It lets an eligible adult choose one person who can be notified if ChatGPT identifies a serious safety concern involving suicide.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

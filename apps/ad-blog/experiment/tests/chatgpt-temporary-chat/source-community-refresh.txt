@@ -1,0 +1,18 @@
+# 가져온 시각: 2026-12-29T17:16:36Z
+# 원본: https://community.openai.com/t/temporary-chat-feature-is-not-working-when-page-is-refreshed/756795
+# 방법: Discourse 공개 JSON
+
+Temporary Chat feature is not working when page is refreshed
+posts 2 · created 2024-05-16T11:44:04.217Z · last 2024-05-16T20:35:12.974Z · closed False
+
+[1] user · 2024-05-16T11:44:04.267Z · -
+Open ChatGPT
+Enable Temporary Chat feature (‘temporary-chat=true’ in url)
+Reload the page
+New chat is not temporary anymore (but ‘temporary-chat=true’ is still in url)
+This is annoying because if user wants to create bookmark for new temporary chat, to keep chat history clean from random questions, they can’t.
+P.S. Bug reports are awful, like really, to find this page I needed like 5 minutes. That would be better if there was at least Bug Report button on ChatGPT page that opens this forum.
+Thanks.
+
+[2] user · 2024-05-16T20:35:12.974Z · -
+up, is there a way to keep the history always on even if I refresh the page?

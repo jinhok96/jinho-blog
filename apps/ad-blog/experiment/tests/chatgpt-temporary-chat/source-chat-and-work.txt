@@ -1,0 +1,228 @@
+# 가져온 시각: 2026-12-29T17:15:41Z
+# 원본: https://help.openai.com/en/articles/20001733
+# 방법: curl + HTML 글자 추출
+
+Bringing Chat and Work together in ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Bringing Chat and Work together in ChatGPT
+
+Bringing Chat and Work together in ChatGPT
+
+You can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation.
+
+Updated: 23 hours ago
+
+Overview
+
+We’re bringing Work’s agentic capabilities into the main ChatGPT experience. You can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation. As part of this change, we’re removing the separate Chat and Work tabs.
+
+This experience is available on ChatGPT Pro, ChatGPT Business, as a beta in Enterprise workspaces and is being rolled out to ChatGPT Plus. Owners of eligible Enterprise workspaces can opt in to the beta and choose which roles have access. Codex remains a separate experience in the ChatGPT desktop app.
+
+How does the new unified experience work?
+
+You don’t need to choose a reasoning level before you start. You can start with Instant, ChatGPT’s default model for everyday conversation. It can help with everything from quick questions to more involved tasks, like comparing options online and narrowing them down by price or location.
+
+For more complex tasks, ChatGPT can use higher reasoning automatically or suggest it and let you decide.
+
+Automatically: If you say “Cancel my streaming subscription,” ChatGPT can use higher reasoning and open its built-in browser to get started.
+
+Suggested: If you ask “How do I cancel my streaming subscription?” ChatGPT can explain the steps and offer to cancel it for you. If you accept, ChatGPT uses higher reasoning to get started.
+
+You’ll see the model and reasoning level ChatGPT is using in the chat. Over time, ChatGPT will get better at recognizing which requests benefit from higher reasoning.
+
+If you prefer to not have ChatGPT use higher reasoning automatically, go to Settings → General and turn off Higher Intelligence. ChatGPT can still suggest actions, but you decide whether to start them.
+
+How do I use Work’s tools in a chat?
+
+Select the model name in the message box to open the slider. You can choose medium reasoning or higher at any point in the conversation.
+
+The tools you can use depend on your plan, workspace permissions, and project settings. With medium reasoning or higher, you can make slides, build sites, create or edit files in the cloud, and use ChatGPT’s built-in browser to take action on the web.
+
+Does turning off automatic switching bring back the Work tab?
+
+No. Turning off Higher Intelligence changes when ChatGPT uses higher reasoning. Chat and Work stay together.
+
+Models and reasoning
+
+What’s on the slider when I select Default?
+
+With Default selected, the slider brings together GPT‑6.2 Sol and GPT‑6.3 Astra. It starts with Instant on the left. As you move the slider to the right, you’ll see the model and reasoning level for each option.
+
+You can stay on Instant and let ChatGPT use higher reasoning automatically for more complex tasks, or choose a level yourself. You can return to Instant at any point in the same chat.
+
+Plus plans (Default)
+
+Model
+
+Reasoning level
+
+GPT-6.2 Sol
+
+Instant
+
+GPT-6.2 Sol
+
+Medium
+
+GPT-6.2 Sol
+
+High
+
+GPT-6.3 Astra
+
+Light
+
+GPT-6.3 Astra
+
+Medium
+
+Pro plans (Default)
+
+Model
+
+Reasoning level
+
+GPT-6.2 Sol
+
+Instant
+
+GPT-6.2 Sol
+
+Medium
+
+GPT-6.2 Sol
+
+High
+
+GPT-6.3 Astra
+
+Light
+
+GPT-6.3 Astra
+
+Medium
+
+GPT-6.3 Astra
+
+Pro
+
+On ChatGPT Pro, the highest reasoning level on the slider is called Pro. In Codex, this level is called Ultra. Options on Business plans can vary.
+
+Can I still choose a specific model and reasoning level?
+
+Yes. You still have access to the same models on your plan. Select the model name above the slider and choose the model you want. Move the slider to choose a reasoning level. The slider will then show only the reasoning levels available for that model.
+
+Do I need to switch models to use Work’s tools?
+
+No. GPT‑6.2 Sol supports both Instant and higher reasoning. Choosing higher reasoning gives you access to Work’s tools without changing models.
+
+What’s the difference between GPT‑6.2 Sol and GPT‑6.2 Sol Work?
+
+GPT‑6.2 Sol is the default version of Sol in ChatGPT. GPT‑6.2 Sol Work is the version previously available in Work. To use it on web or desktop, select the model name above the slider, open Older Models, and choose GPT‑6.2 Sol Work if available.
+
+How does Fast and Ultrafast mode work in the unified experience?
+
+Fast and Ultrafast are available on supported models, depending on your plan and workspace settings.
+
+The default GPT‑6.2 Sol in ChatGPT doesn’t currently support either speed. To use Fast or Ultrafast with Sol on web or desktop, select the model name above the slider, open Older models, and choose GPT‑6.2 Sol Work if available. On mobile, choose from the models and speeds shown in the picker.
+
+GPT‑6.3 Astra supports Fast. GPT‑6.2 Astra supports both Fast and Ultrafast on eligible plans.
+
+Use the lightning bolt in the model picker to change speeds. On web and desktop, it switches between Standard and Fast or opens a speed menu when Ultrafast is available. On mobile, tap it to cycle through available speeds.
+
+Faster speeds may use more of your allowance or credits. Learn more.
+
+If you’re using ChatGPT Enterprise, your workspace admin controls which models and speeds are available to you. If you don’t see a speed you expect, check with your admin.
+
+Usage and limits
+
+How does my usage allowance work?
+
+ChatGPT and Codex share one included allowance on Pro, on Standard and Premium seats in eligible self-serve Business workspaces, and on Plus accounts with shared usage. For text that counts toward your allowance, usage is measured in tokens, the units of information a model reads and generates. More advanced models and more complex tasks generally use more of your allowance.
+
+Are chats on Instant still unlimited?
+
+Yes. Text chats on Instant are unlimited, subject to abuse safeguards, and don’t count toward your allowance, even when you search the web, ask questions about uploaded files, or use Python. Existing file upload and storage limits still apply.
+
+What counts toward my usage allowance?
+
+Activity in ChatGPT and Codex counts toward your usage allowance. This includes using higher reasoning or advanced models, using Voice, and generating images. Text chats on Instant are unlimited and don’t draw on your allowance. You can keep chatting on Instant even after you reach your limit.
+
+Will I hit my limit sooner?
+
+We expect the vast majority of people won’t need to wait for a reset more often than before.
+
+How do I check my usage?
+
+Go to Settings → Usage to see how much of your allowance is left and when it resets. Learn how shared usage limits work.
+
+What happens if I reach my limit?
+
+You can still start a new chat on Instant. To use higher reasoning, advanced models, or Codex again, you can wait for your allowance to reset. On Plus or Pro, you can also upgrade or buy personal credits for eligible features where available. On Business, ask a workspace owner to check your spending limit and the workspace credit balance.
+
+Does using my dot count toward my allowance?
+
+Work your dot takes on doesn’t currently draw down from your shared ChatGPT and Codex allowance. If your dot starts a task in ChatGPT or Codex, for example to work with your local files, that task counts toward your shared allowance for those tools.
+
+Why did a chat I started on Instant use some of my shared allowance?
+
+If ChatGPT switches to higher reasoning or generates an image, that step uses your shared allowance. For example, getting a logo idea in a text reply on Instant doesn’t count. Generating the logo does.
+
+How many images or deep research reports can I make with my remaining allowance?
+
+The percentage in Settings → Usage doesn’t translate to a fixed number of images, reports, messages, or minutes of Voice. A complex report can use more than a short one. If you see a separate task counter, use the count and reset time shown there.
+
+Why have I reached a limit if I still have weekly usage left?
+
+On Plus or with a Business Standard seat, you may have reached your five-hour limit. To use your included allowance, you need usage left in both periods. Check both reset times in Settings → Usage. A five-hour reset doesn’t refill your weekly allowance.
+
+On Pro or with a Business Premium seat, only the weekly limit applies to your shared allowance. If a notice names a separate model or feature limit, check the reset time in that notice.
+
+Does a drop in my remaining allowance mean I paid extra?
+
+No. Using your included allowance doesn’t cost extra. To check whether you used purchased credits on Plus or Pro, open Codex in the desktop app. Go to Settings → Usage & billing → Analytics and check Credits history.
+
+Why can’t I keep working if my Business workspace has credits?
+
+Workspace credits cover only eligible requests, and spending limits still apply. On the web, select Request usage if you see it, or ask a workspace owner to check your spending limit and the workspace credit balance.
+
+Chats, projects, and tools
+
+Where can I find my previous Work chats and files?
+
+Sign in to the same account and workspace. On desktop, look in Recents or open the original project. On web or mobile, search for the chat or project. For a task that ran only on your computer, reopen the desktop app on that computer and check the folder where you saved the file.
+
+Why do I see fewer options in a project?
+
+Shared projects and projects with project-only memory can limit which tools and reasoning levels you can use. If you see a message that Work is unavailable, open the model picker in the project and choose an available option, such as Instant.
+
+Why can’t ChatGPT edit a file on my computer?
+
+Uploading a file lets ChatGPT read a copy. To edit the original, open the desktop app on the computer that holds the file. Check that the folder is available and ChatGPT has permission to save changes there. Workspace settings can restrict access to local files.
+
+How do I start a deep research report?
+
+Select + → Deep research in the message box. If it’s missing, choose Instant and reopen +. Keep Deep research selected when you send your question. A deep research report can use your shared allowance even on Instant.
+
+Can I still use temporary chat?
+
+Yes. Open a new chat and select Temporary or Temporary chat. On mobile, select the message box if you don’t see the option. Check for the temporary chat label before typing. Saving a temporary chat makes it a regular chat.
+
+What should I do if ChatGPT pauses during a task?
+
+Reopen the chat to see if ChatGPT needs an answer, a sign-in, or your approval. If the cloud browser asks you to sign in, take over and enter your credentials on the website. You can decline an action or select Stop if the task is running. Stopping may not undo a completed action. Check whether the file was saved or the message was sent before trying again.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

@@ -1,0 +1,152 @@
+# 가져온 시각: 2026-12-29T17:14:46Z
+# 원본: https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt
+# 방법: curl + HTML 글자 추출
+
+Deleting and archiving chats in ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Deleting and archiving chats in ChatGPT
+
+Deleting and archiving chats in ChatGPT
+
+Learn how to delete, archive, and unarchive conversations in ChatGPT.
+
+Updated: 24 days ago
+
+Overview
+
+Delete a chat when you no longer need it. Archive a chat when you want to remove it from your regular sidebar without deleting it.
+
+Deleting is permanent. Archiving keeps the conversation in your account under the same retention rules as other saved chats.
+
+Delete a chat
+
+On the web, find the chat in the sidebar.
+
+Open the more options menu (•••) for the chat, then select Delete.
+
+To keep your files, clear Also delete files uploaded or created in this chat if you see it.
+
+Select Delete chat to confirm.
+
+Delete a chat in the mobile app
+
+On iOS and Android, you can delete a chat from the sidebar.
+
+Open the ChatGPT app. If you see a Home tab, select it.
+
+Open the sidebar.
+
+Press and hold the title of the chat you want to delete.
+
+Select Delete, then confirm.
+
+When you delete a chat:
+
+ChatGPT removes it from your account view immediately.
+
+OpenAI schedules it for permanent deletion from its systems within 30 days, unless it was already de-identified and disassociated from your account or OpenAI must retain it longer for security or legal obligations.
+
+You cannot restore a deleted chat in ChatGPT or through OpenAI Support. Authorized compliance tools may still access eligible workspace data under your organization’s retention policy.
+
+Archive a chat
+
+On the web, find the chat in the sidebar.
+
+Open the more options menu (•••) for the chat.
+
+Select Archive.
+
+On iOS and Android, open the sidebar, press and hold the chat title, then select Archive. On Android, select Archive again to confirm.
+
+Archiving removes the chat from the regular sidebar but does not delete it. Archived chats remain searchable.
+
+Archiving a chat used for scheduled-task results can cause the task to pause on a later run. See Scheduled tasks in ChatGPT for details.
+
+Manage archived chats
+
+Open Settings.
+
+On the web, select Archived chats. In the mobile app, select Data controls, then select Archived chats on iOS or View archived chats on Android.
+
+Find the chat. In the mobile app, select its title to see your options.
+
+Select Unarchive to return the chat to your history. On iOS, select it again to confirm. To delete the chat instead, select Delete. To keep your files, clear the file deletion checkbox if it appears. Then confirm the deletion.
+
+Archive or delete all chats
+
+Archiving keeps your chats in your account. Deleting all your chats is permanent.
+
+Open Settings.
+
+Select Data controls.
+
+On the web, select Archive all or Delete all. On iOS, select Archive all chats or Delete all chats. On Android, select Archive chat history or Clear chat history.
+
+Review the confirmation message and confirm your choice.
+
+These actions can affect chats in your current account or workspace, including chats in projects.
+
+Chat retention
+
+Regular and archived chats remain saved to your account until you delete them or an applicable workspace retention policy removes them.
+
+Archiving a chat does not change its retention period.
+
+Deleted chats are removed from your account view immediately and scheduled for permanent deletion within 30 days, subject to the exceptions described above.
+
+For more information about chat retention, see: Chat and file retention in ChatGPT.
+
+When you delete a single chat on the web, you can also move files you uploaded or created in that chat to Trash. This doesn’t affect files you added from Library or Space that came from another chat. To remove any files that remain, delete them in Library or Space.
+
+Connected app data
+
+If a conversation used data from a connected app, archiving the chat keeps the conversation and any connected-app data retained within it.
+
+Deleting the chat removes the conversation and connected-app data retained within that conversation from your account, subject to standard retention and legal obligations.
+
+Deleting a chat does not delete the original data from the connected app. Disconnecting an app prevents future access but does not delete past conversations that already used app data.
+
+Troubleshooting missing chats
+
+If a conversation is missing:
+
+Confirm that you are signed in to the correct OpenAI account and workspace, including the correct email address or single sign-on (SSO) method.
+
+If you locked the conversation, open Projects from Explore (on mobile) or from the sidebar. Then select Locked chats and enter your account PIN or use supported device authentication.
+
+Use Search to look for the conversation.
+
+Check your archived chats. On the web, select Settings > Archived chats. In the mobile app, open Settings > Data controls, then select Archived chats on iOS or View archived chats on Android.
+
+Refresh ChatGPT, or sign out and sign in again.
+
+Check OpenAI Status for an active incident.
+
+Request a data export if you need to review data currently associated with an eligible account. For instructions on requesting an export and reviewing the data it includes, see: Exporting your ChatGPT history and data.
+
+For more information about opening locked chats, see: Using locked chats in ChatGPT.
+
+Conversations ended for safety reasons
+
+If ChatGPT ends a conversation because of a serious concern about violence or harm to others, the conversation is no longer available in your visible chat history.
+
+A conversation ended for safety reasons is different from a conversation you delete or archive yourself. The deletion and archiving guidance in this article applies to actions you take in your account.
+
+For more information, see: Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence.
+
+You can’t restore deleted chats, including if you deleted all your chats at once.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

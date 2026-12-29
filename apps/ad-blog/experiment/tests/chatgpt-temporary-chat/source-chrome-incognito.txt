@@ -1,0 +1,203 @@
+# 가져온 시각: 2026-12-29T17:18:57Z
+# 원본: https://support.google.com/chrome/answer/9845881?hl=en
+# 방법: curl + HTML 글자 추출
+
+Browse in Incognito mode - Computer - Google Chrome Help Skip to main content 
+
+Google Chrome Help
+
+Sign in
+
+Google Help
+
+Help Center
+
+Community
+
+Google Chrome
+
+Privacy Policy
+
+Terms of Service
+
+Submit feedback
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+Help Center
+
+Community
+
+Google Chrome
+
+Browse in Incognito mode
+
+You can browse the web more privately in Incognito mode.
+
+Incognito limits what’s saved to your device
+
+When you’re browsing in Incognito, Chrome limits the information that’s saved to your device. This can be useful, for example, when you're using a shared computer or shopping for a gift.
+
+When you open an Incognito window, Chrome starts a separate browsing session. Your Incognito session ends when you close all Incognito windows.
+
+When you browse in Incognito:
+
+Chrome doesn’t automatically sign you into your Google Account or other websites: This won’t change how data is collected by the websites you visit and the services they use, including Google. Sites may still be able to gather information about you even when you’re not signed in.
+
+After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited: During your Incognito session, Chrome temporarily keeps some information, like cookies and site data, to help websites work and support navigation. This information is removed when the Incognito session ends.
+
+Chrome retains bookmarks that you save and files that you download when you exit Incognito: Bookmarks you add and reading list items you save will be available in your regular browsing sessions. Files that you download will remain on your device until you delete them.
+
+While Incognito can help keep your browsing private on your device, it doesn’t make you invisible. Websites you visit, including Google sites, and organizations that manage your network, like your school, employer, or internet service provider, may be able to observe your activity in Incognito. Websites you visit that use Google services also share information about your activity on their sites with Google, including for advertising purposes, as described in the Privacy Policy.
+
+Open Incognito mode
+
+To start an Incognito session:
+
+On your computer, open Chrome.
+
+At the top right, select More Incognito.
+
+A new window opens.
+
+On the right of the address bar, you’ll find the Incognito icon .
+
+To open an Incognito window, you can use a keyboard shortcut:
+
+Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.
+
+Mac: Press ⌘ + Shift + n.
+
+In Incognito mode, third-party cookies are blocked by default. If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site. Learn how to temporarily allow third-party cookies for a specific site.
+
+Close Incognito mode
+
+If you’re browsing in an Incognito window and you open another one, your Incognito session continues in the new window. To end your Incognito session, you must close all Incognito windows.
+
+If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open. To close an Incognito window:
+
+On your computer, open the Incognito window.
+
+Close the window:
+
+Windows, Chromebook, or Googlebook: At the top right, select Close .
+
+Mac: At the top left, select Close .
+
+Related resources
+
+Browse Chrome as a guest
+
+Delete browsing data in Chrome
+
+Was this helpful?
+
+How can we improve it?
+
+YesNo
+
+Submit
+
+ Computer Android phone & tabletiPhone & iPad 
+ More 
+
+Need more help?
+
+Try these next steps:
+
+ Post to the help community Get answers from community members 
+
+true
+
+Help
+
+1 of 11
+Understand privacy in Chrome
+
+2 of 11
+Browse in Incognito mode
+
+3 of 11
+How Chrome protects your passwords
+
+4 of 11
+How Chrome keeps your URL & search data private
+
+5 of 11
+How Chrome Safe Browsing keeps your browsing data private
+
+6 of 11
+How sign-in with your Google Account works in Chrome
+
+7 of 11
+How Chrome protects your autofill and password data
+
+8 of 11
+How your data stays safe when you install and update Chrome
+
+9 of 11
+How Chrome keeps your usage statistics and crash reports private
+
+10 of 11
+How Ask Google Help uses and protects your data
+
+11 of 11
+Send an opt-out request regarding use of your data
+
+ ©2026 Google 
+ Privacy Policy 
+
+ Terms of Service 
+
+ Language Afrikaans‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎Filipino‎français‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیमराठी‎हिन्दी‎తెలుగు‎ไทย‎አማርኛ‎中文（简体）‎中文（繁體）‎日本語‎한국어‎ English‎ 
+
+Enable Dark Mode
+
+Send feedback on...
+ This help content & information General Help Center experience 
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+1142812925641734479
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+237
+
+false
+
+false
+
+false
+
+false
+
+false

@@ -1,0 +1,166 @@
+# 가져온 시각: 2026-12-29T17:21:22Z
+# 원본: https://help.openai.com/en/articles/8554407-gpts-in-chatgpt
+# 방법: curl + HTML 글자 추출
+
+GPTs in ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+GPTs
+
+GPTs in ChatGPT
+
+GPTs in ChatGPT
+
+Learn what GPTs are in ChatGPT, what they can include, who can use and build them, and how they interact with privacy, workspaces, and the GPT Store.
+
+Updated: 13 days ago
+
+Custom GPTs are retiring across all ChatGPT plans. Creators can move their workflows to plugins. Standard retirement is December 11, 2026 at 10 AM Pacific (18:00 UTC). Once your account or workspace's retirement date takes effect, its custom GPTs are unavailable; existing chat history remains accessible.
+
+FedRAMP workspaces and Enterprise workspaces with a qualifying, approved deferral retire on February 28, 2027. After December 11, migration in the ChatGPT interface is available only to deferred customers. Enterprise admins can migrate through the ChatGPT Admin plugin until February 28, 2027, regardless of retirement date; this does not extend GPT use.
+
+New GPT creation ended on October 26, 2026 for affected Enterprise workspaces, except FedRAMP. A retirement deferral alone does not extend creation eligibility. Voice with custom GPTs ended on December 11, 2026, even for workspaces with a later retirement date. Follow your account or workspace notice. See: Custom GPT retirement and migration FAQ.
+
+Overview
+
+GPTs (also called custom GPTs) are versions of ChatGPT configured for a specific purpose. A GPT can combine specific instructions, knowledge, and selected capabilities to create a more tailored experience in ChatGPT.
+
+Availability
+
+Before a GPT’s applicable retirement date, users can interact with GPTs that remain available to them, including public GPTs, GPTs shared with them directly, or GPTs available through workspace settings. Users must be signed in to start a conversation. Public GPT pages may be visible without signing in, but users are prompted to sign in before chatting.
+
+New GPT creation and publishing are not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro.
+
+Existing GPTs are available to use only before their applicable retirement date and subject to access permissions. Editing also requires an eligible plan, edit permissions, and an unmigrated GPT; migrated source GPTs are read-only before retirement.
+
+In Business, Enterprise, and Edu workspaces, GPT creation, editing, and publishing depend on product availability, workspace settings, and permissions.
+
+New GPT creation ended on October 26, 2026 for affected Enterprise workspaces, with the exception of FedRAMP workspaces. Custom GPT retirement applies to all ChatGPT plans. Standard retirement is scheduled for December 11, 2026 at 10 AM Pacific; FedRAMP workspaces and workspaces with a qualifying, approved deferral have a retirement date of February 28, 2027. At the applicable retirement date, original GPTs become unavailable. Existing conversations remain accessible. For complete current dates and migration guidance, see: Custom GPT retirement and migration FAQ.
+
+What a GPT can include
+
+A GPT can include several configuration elements that shape how it behaves and what it can do.
+
+Instructions: Define the GPT’s behavior, tone, goals, and boundaries.
+
+Conversation starters: Provide example prompts to help users get started.
+
+Knowledge: Uploaded files the GPT can use as reference when answering questions.
+
+Capabilities: Selected tools or features, such as web search or image generation.
+
+Apps: Ways a GPT can connect to outside services through user-connected tools.
+
+Actions: Ways a GPT can connect to external APIs you define.
+
+A GPT can use either apps or actions, but not both at the same time.
+
+Getting started
+
+Using a GPT
+
+Before the applicable retirement date, users can access a GPT that remains available to them in several ways.
+
+Open Explore GPTs in ChatGPT to browse available GPTs.
+
+Use a direct link to a GPT.
+
+Open a GPT that has been shared with them in their workspace.
+
+After opening a GPT, users can review its description or conversation starters to understand what it is designed to do, then send a message to begin chatting. The GPT will respond based on its configured instructions, knowledge, and enabled capabilities.
+
+After the source account or workspace’s retirement date, unmigrated GPT links are expected to show Not Found. Migrated GPT links open the replacement plugin’s details only if the recipient has access to that plugin. Check the source account or workspace’s retirement date before troubleshooting a link.
+
+Creating a GPT in a managed workspace
+
+If new GPT creation is available in your workspace and you have the required permissions, you can create a GPT:
+
+Open the GPTs area in ChatGPT.
+
+Select Create.
+
+GPTs can be built conversationally or configured directly in the editor.
+
+After configuring a GPT, test it in preview and save changes.
+
+New GPT creation is not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro.
+
+For step-by-step instructions on building, editing, testing, and updating a GPT, see: Creating and editing GPTs.
+
+For new reusable workflows after the creation cutoff, use Plugin Creator. For setup, see: Plugins in ChatGPT.
+
+Sharing and publishing
+
+The sharing and publishing guidance below applies only to GPTs still available in an eligible account or workspace before their applicable retirement date; changes require an unmigrated GPT and the required permissions. GPT sharing options depend on your account, plan, and workspace settings. Personal ChatGPT accounts, including Free, Go, Plus, and Pro, cannot publish new GPTs.
+
+In Business, Enterprise, and Edu workspaces, GPT sharing and publishing options continue to depend on workspace settings and permissions. Available options may include sharing with specific people, sharing within a workspace, sharing by link, or publishing to the GPT Store when permitted.
+
+For step-by-step guidance on sharing options, public publishing requirements, Builder Profiles, and GPT Store publishing, see: Sharing and publishing GPTs.
+
+Workspace controls (Enterprise and Edu)
+
+GPT access and sharing may be limited by workspace settings and permissions. Admins or owners may control which GPTs users can access, what options appear in the GPT editor, and which sharing methods are available. For detailed information, see: Managing GPT access in Enterprise and Edu workspaces.
+
+Troubleshooting and reporting issues
+
+For information on common issues, how to troubleshoot them, and how to report content or other issues, see: Troubleshooting GPTs.
+
+Privacy and data use
+
+Model training
+
+Whether conversations with a GPT may be used to improve OpenAI’s models depends on the plan you are using.
+
+For Business, Enterprise, and Edu plans, data is not used for training by default.
+
+For consumer plans, including Free, Plus, Go, and Pro, data may be used for training depending on whether you have opted out. To opt out or learn more, see: Data Controls FAQ.
+
+Conversation access
+
+GPT builders cannot view individual conversations that users have with their GPTs.
+
+External APIs and apps
+
+GPTs can be integrated with apps and external APIs. When you interact with a GPT that uses apps or external APIs, relevant parts of your input may be sent to the third-party service. Depending on the GPT's setup and the type of action, ChatGPT may ask you to approve the request before information is sent or the action runs. OpenAI does not audit or control how those services use or store your data. Only use GPTs with APIs or apps that you trust.
+
+FAQ
+
+Can I embed my GPT on my website?
+
+GPTs are designed to work in ChatGPT. They are not a way to embed ChatGPT in an external website or application. To build an assistant into a product, use the API.
+
+What’s the difference between GPTs and assistants built with the API?
+
+GPTs are no-code assistants built and used inside ChatGPT. Assistants built with the API are developer-built integrations that use OpenAI models inside a website or service outside of ChatGPT.
+
+Can I use a GPT from a regular ChatGPT conversation?
+
+Before its applicable retirement date, if the GPT remains available to you, yes. On ChatGPT web, you can type @ in a conversation to bring in a GPT without starting a new chat. Your next message will go to that GPT, and the conversation keeps its current context. This @-mention flow isn’t available in the iOS or Android apps. On mobile, open the GPT from the GPTs menu or sidebar instead.
+
+Do GPTs use memory or custom instructions?
+
+GPTs do not use saved memory, custom instructions, or previous conversations. Each conversation starts fresh.
+
+What happens to my existing GPTs if I change or cancel my subscription?
+
+You can continue using GPTs you previously created only before their applicable retirement date and subject to access permissions. Editing an existing unmigrated GPT still depends on your subscription and permissions, so changing to a plan that does not support editing may prevent you from making changes. Migrated source GPTs are read-only before retirement. A paid upgrade does not restore a retired GPT.
+
+New GPT creation is unavailable on personal ChatGPT accounts, regardless of subscription.
+
+Why don’t I see the same model options as before?
+
+Models can be updated or retired over time. If a model is no longer available, GPTs are automatically switched to a similar current model.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

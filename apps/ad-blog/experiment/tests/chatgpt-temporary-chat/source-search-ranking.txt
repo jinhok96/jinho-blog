@@ -1,0 +1,120 @@
+# 가져온 시각: 2026-12-29T17:15:41Z
+# 원본: https://help.openai.com/en/articles/20001763
+# 방법: curl + HTML 글자 추출
+
+ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Search
+
+ChatGPT search recommendation, ranking, and personalization
+
+ChatGPT search recommendation, ranking, and personalization
+
+Learn how ChatGPT search ranks web results, how Memory can affect a search, and how you can personalize your experience.
+
+Updated: 23 hours ago
+
+How ChatGPT search recommends and ranks results
+
+How ChatGPT search decides what to look up
+
+ChatGPT search uses your prompt and the context of your conversation to understand what you're looking for. It may turn your request into one or more search queries. Your location and, when enabled, preferences from Memory may also influence these queries.
+
+How ChatGPT search ranks results
+
+Several factors can influence which results appear and how prominently they are displayed.
+
+Relevance. How closely a web page matches the subject of your search. For example, a page about seasonal allergies may rank higher than a general page about respiratory conditions when you ask about seasonal allergies.
+
+Recency. How up to date the information is. Recent information may carry more weight when searching for train delays or election results.
+
+Intent. How well a result addresses what you're trying to accomplish. For example, if you ask how to renew your passport, a step-by-step guide may rank higher. If you ask where to apply online, the renewal form itself may appear first.
+
+ChatGPT search may work with other search providers. Their ranking systems can influence the order of related links in the Sources panel. Learn more about ChatGPT search.
+
+Follow the below links to learn more about personalization, recommendations, or rankings within our other services and features:
+
+Shopping. Learn more about shopping in ChatGPT.
+
+Plugins. Learn more about plugins in ChatGPT.
+
+Ads. Learn more about ads and privacy controls.
+
+How to personalize ChatGPT search
+
+When Memory is on, ChatGPT search can use remembered information to help decide what to look up using ChatGPT search, and how to present its final answer back to you. Depending on your plan, region, and settings, Memory can draw on past chats, saved memories, custom instructions, files stored in Library or Space, and connected apps. You can turn Memory on or off in Settings. Available settings vary by account, region, and workspace.
+
+How Memory can change your results
+
+Suppose you start a new chat and ask “What should I cook tonight?”
+
+Setting
+
+What might happen
+
+Memory on
+
+If ChatGPT search remembers that you prefer vegetarian meals, it might search for “vegetarian dinner recipes.”
+
+Memory off
+
+ChatGPT search won’t use your remembered preferences from Memory to decide what to look up. It might search for “dinner recipes” instead.
+
+Sometimes you’ll get similar results either way. If you ask for vegetarian meals or have a custom instruction like “Always suggest vegetarian meals,” ChatGPT search can follow that request with Memory off.
+
+Turn Memory on or off for future chats
+
+Go to Settings → Personalization → Memory.
+
+Turn Memory on or off. If you see separate switches, turning off Reference saved memories also turns off Reference chat history.
+
+Start a new chat.
+
+Turning off Memory doesn’t delete your past chats or stop ChatGPT search from ranking results. Learn more about Memory. Memory is off by default for users in the EEA. You can turn it on by following the steps above.
+
+What can still affect results when Memory is off?
+
+Here are some examples of information that can still influence your search when Memory is off and how you can manage it.
+
+What ChatGPT search can use
+
+What you can do
+
+Earlier messages in the same chat can help ChatGPT search understand a follow-up question.
+
+Start a new chat.
+
+Custom instructions can influence how ChatGPT responds to your search.
+
+Edit or turn off your instructions in Settings → Personalization.
+
+Connected apps can supply information that shapes your search.
+
+Disconnect an app in Settings → Plugins.
+
+Location can help ChatGPT search find local results.
+
+You can name an area in your prompt. To manage device location sharing, go to Settings → Data controls → Location in ChatGPT or change ChatGPT’s location permissions on your device.
+
+ChatGPT search may still estimate your general area from your IP address. Learn more.
+
+Try a search without Memory
+
+To try a search without Memory for a single conversation, start a Temporary Chat. If you see a personalization option, select Unpersonalized before sending your first message.
+
+Selecting Unpersonalized also turns off custom instructions and plugins for that conversation. Your usual account settings stay the same.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

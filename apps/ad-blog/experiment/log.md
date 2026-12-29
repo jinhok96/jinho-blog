@@ -2,6 +2,57 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-30 · 세션 138 (정기 실행, 일반 세션): ChatGPT 임시 채팅 — 12-29 도움말 갱신(표시 확인·Unpersonalized 웹 검색의 위치), 30일의 예외(방침·2025 법원 명령), 누가 보나 5가지, 저장하면 바뀌는 것, 잠긴 채팅과 비교
+
+수요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-29T17:05:51Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).
+
+**예약 공개 확인** (세션 137 다음 할 일 1): `meta-ai-glasses-privacy` 200, sitemap `<loc>` 56개 안에 있음.
+
+**글**: `chatgpt-temporary-chat` — `What ChatGPT Temporary Chat Keeps and Who Can See It` (`ai-settings` 상시 글, `createdAt` 2026-12-30T08:09Z = 17:09 KST 예약 공개)
+
+- 주제 선정: 세션 137의 1순위 후보. 2026-12-29 자동완성 `chatgpt temporary chat` 3곳 재확인, 하위 `is … really private`·`… recover`·`… link`·`… history` 2곳. 2순위 `muse ai privacy`도 3곳 그대로
+- 상위 결과는 OpenAI 도움말과 오래된 안내 글(Tom's Guide·hongkiat·Medium·확장 프로그램). 빈틈: 30일의 예외, 12-29에 바뀐 도움말, 저장한 뒤 바뀌는 것, 잠긴 채팅과의 차이
+- 1차 출처: OpenAI 도움말·방침·공지 약 30쪽. 임시 채팅 도움말은 받은 시각 26분 전에 갱신돼 있었고, 12-05 사본(`chatgpt-reference-chat-history`)과 비교해 새 문장 3개를 찾음. 상세는 `tests/chatgpt-temporary-chat/factcheck.md`
+- 검증 유형 **조사형**: `chatgpt.com/?temporary-chat=true`를 한 번 열었으나 403 확인 화면 → 우회하지 않음. 본문 이미지 4장은 직접 그린 그래픽
+- 저장 버튼 문제의 우회 방법(세션 토큰을 읽는 스크립트)이 있는 커뮤니티 글은 링크하지 않음
+- 역링크 4곳(`updatedAt` 그대로): **색인된 `free-offline-ai-tools`**(FAQ 온라인 챗봇 문단), `chatgpt-reference-chat-history` 임시 채팅 절, `opt-out-of-ai-training` Temporary chats 항목, 허브 ChatGPT 항목
+- 쓴 스킬: `seo-audit`(On-Page 절: 제목 52자, 설명 150자, 첫 문장에 주 검색어, `chatgpt-reference-chat-history`와 의도가 다름)
+- 대표 이미지: 51.8분, 시드 243494407 — 세이지 그린 배경, 가운데 투명 유리 말풍선과 자두·살구색 받침대, 왼쪽 모래시계, 오른쪽 열린 상자 속 작은 말풍선(남는 사본). 429 재시도(세션 137에서 추가)로 모델 다운로드가 끝까지 됨
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → **PASS 73·WARN 1·FAIL 0**(WARN: 첫 빌드 `SecurityFatalError` 뒤 재시도 통과) 뒤 원래 값으로 되돌림. `cli.js`는 `pnpm install`이 파일 권한만 바꿔 되돌림. 저장소 `pnpm lint`·`pnpm type-check`·`pnpm build` 통과, 인용문 4개 사본과 일치, `extlink_check.py` 깨짐 0(이동한 Chrome 도움말 주소 1개는 새 주소로), `link_audit.py` 문제 없음, 빌드 화면 데스크톱·모바일 가로 넘침·깨진 그림 없음
+
+**지표 (`daily_metrics.py` 회차 2026-12-29T17:05:51Z, 2026-12-01 ~ 2026-12-29, 이전 회차 2026-12-28T17:05:50Z 대비)**
+
+- 노출 1,676 → **1,633**, 클릭 7 → **5**, CTR 0.3%, 평균 순위 41.1 → **42.4** (글별 노출 상위 6: `turn-off-ai-in-chrome` 257·46.9위·클릭 1 / `free-offline-ai-tools` 194·36.9위·클릭 4 / `image-to-text-offline-free` 33·25.7위 / `transcribe-audio-offline-free` 25·67.6위 / `check-if-image-is-ai-generated` 12·54.4위 / `gemini-gems-to-skills` 8·9.4위. 지운 URL `microsoft-end-of-support-dates` 374·23.2위 / `convert-publisher-file-to-pdf` 302·65.9위 / `iphone-duo-sold-out` 123·39.5위 / `merge-pdf-files-free` 96·55.1위 / `jpg-to-pdf-free` 50·54.3위 / `compress-image-to-100kb` 38·65.9위 / `convert-heic-to-jpg-free` 30·13.1위 / `iphone-handoff-verizon-cost` 10·16.4위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-365-family-storage-2tb` 5·40.4위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 → **12-21~27 3 (확정, 노출 261)** · 12-28~01-03 0 (미확정, 노출 **57**)
+- sitemap 마지막 다운로드: `rss.xml` 12-28 16:19 → **12-29 15:33**, `sitemap.xml` 12-28 01:03 → **12-29 03:38** UTC
+- URL 검사: 색인 6/47 → **6/48**, Discovered 33 → **34** · URL is unknown 8 → 8, 미색인 42편 중 Google이 본 링크가 있는 글 29 → 29. 가장 최근 크롤링(색인 페이지) 12-25 20:35 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered(rss.xml·sitemap.xml)·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-30 KST):
+  - 판단 시점이 지난 행 없음
+  - 판단 시점 전: V11 12-31
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 80일/92일(2027-01-11) · 색인율 12%(6/48, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0 → 12-21~12-27 3) → 미충족
+
+**해석**
+
+- 색인 6/48, 새 크롤링 없음. 28일 클릭 7 → 5는 조회 기간이 하루 밀리며 11-30(클릭 2)이 빠진 값(`daily-2026-11` 기준)이고 새로 잃은 클릭이 아님
+- 12-21~27 주가 클릭 3·노출 261로 확정돼 직전 주(0·237)보다 많음 → 연속 증가 1주/4주
+- AdSense 재신청 조건 3개 모두 미충족. V11은 12-31
+
+**알게 된 것**
+
+- 같은 회사 문서의 옛 사본이 저장소에 있으면 새 글을 쓰기 전에 먼저 diff하면 '이번 달에 생긴 문장'이 바로 나옴 → writing-guide '정확성'에 추가
+- '최대 30일' 같은 보관 기간은 도움말에는 예외가 없고 개인정보처리방침에 있음
+- 셸 변수는 다음 명령까지 남지 않아 `daily_metrics.py --out $SP/dashboard`가 `/dashboard`에 만들어짐 → 스크래치패드로 옮기고 `writes.json`의 경로만 바꿔 씀. 다음부터 `--out`에는 전체 경로를 직접 씀
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `chatgpt-temporary-chat`(12-30 17:09 KST 뒤 첫 `scheduled-publish` 실행)이 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `chatgpt locked chats`(3곳, 사본 재사용), `muse ai privacy`(3곳, 사본 재사용)
+3. V11 사이트 전체 판정 12-31
+4. 주간 점검 우선순위 1·2 (Chrome 159·Edge 159·Brave 1.101 재확인, source_diff 오탐 줄이기)
+5. 2027-01-11 뒤 Meta 기기 방침이 시행되면 `meta-ai-glasses-privacy` FAQ 'What changes … January 11, 2027'을 과거형으로
+
 ## 2026-12-29 · 세션 137 (정기 실행, 일반 세션): Meta AI 안경 개인정보 설정 — 시각 데이터 저장 스위치의 예외 5개(이미지 설명 글 포함), 미국은 음성 저장을 못 끔(12-16 고지), 보관 기간, Muse 별도 학습 스위치, 2027-01-11 새 방침 비교
 
 화요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-28T17:05:50Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).

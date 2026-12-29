@@ -1,0 +1,24 @@
+# 가져온 시각: 2026-12-29T17:16:36Z
+# 원본: https://community.openai.com/t/temporary-chats-as-default/1404051
+# 방법: Discourse 공개 JSON
+
+Temporary Chats as Default
+posts 1 · created 2026-10-07T13:49:09.729Z · last 2026-10-07T13:49:09.825Z · closed True
+
+[1] user · 2026-10-07T13:49:09.825Z · -
+Feature request: Allow Temporary Chat to be the default for new conversations.
+The purpose is not privacy or hiding conversations. The goal is to keep ChatGPT history relevant and curated.
+Today, every normal conversation is automatically retained unless the user manually deletes it. This causes history to accumulate many one-time questions, obsolete troubleshooting sessions, tests, and other conversations that are no longer useful.
+Please provide an account setting such as:
+Default new chats to Temporary
+Users could then explicitly choose “Save chat” or “Keep in history” for conversations that are worth retaining.
+This would make ChatGPT history function as a collection of useful, intentionally retained conversations rather than a complete chronological log of everything the user has asked.
+An additional useful option would be:
+New chats:
+Save automatically
+Temporary by default
+Ask whether to save when closing
+This would substantially improve long-term usability for users who use ChatGPT frequently for many short or disposable tasks.
+
+[2] staff · 2026-10-08T13:49:56.546Z · -
+This topic was automatically closed after 24 hours. New replies are no longer allowed.

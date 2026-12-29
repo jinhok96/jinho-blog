@@ -1,0 +1,189 @@
+# 가져온 시각: 2026-12-29T17:16:35Z
+# 원본: https://community.openai.com/t/bug-report-workaround-chatgpt-temporary-chat-save-chat-button-disabled-on-web/1410452
+# 방법: Discourse 공개 JSON
+
+[Bug Report + Workaround] ChatGPT Temporary Chat "Save chat" Button Disabled on Web
+posts 5 · created 2026-10-28T13:02:11.530Z · last 2026-11-13T17:43:57.265Z · closed True
+
+[1] user · 2026-10-28T13:02:11.643Z · -
+Confirmed on October 28, 2026: I was unable to save a Temporary Chat through the ChatGPT Web interface because the Save chat button was disabled. An independently documented workaround using ChatGPT’s internal save request worked for my conversation. I am reporting the UI bug, the verified result, and the original community sources so OpenAI can investigate and other affected users can find the information.
+Environment
+Surface: ChatGPT Web (desktop).
+Operating system: Windows.
+Browser or app version: Google Chrome 156.
+Affected feature: Temporary Chat, specifically the Save chat action. No particular model is implicated.
+Date/time: October 28, 2026, approximately 12:13 to 12:29 UTC.
+Bug
+What happened: The page contained a button[aria-label="Save chat"] in the toolbar, but the button was disabled (disabled=""). I could not activate it normally, and the interface gave no explanation or error message.
+Expected behavior: The Save chat control should allow an eligible Temporary Chat to be saved as a regular conversation, or clearly explain why saving is unavailable. The UI behavior prevented me from doing this even though a direct authenticated save request later succeeded.
+Other community reports describe a missing Save button. My case was specifically a present but disabled Save button. These symptoms might have different causes.
+Reproduction
+Steps observed in my affected conversation (not yet confirmed as a deterministic reproduction):
+On ChatGPT Web in Chrome, open an existing Temporary Chat while signed in.
+In the chat toolbar, locate the Save chat button.
+Attempt to save the conversation.
+The button is disabled and cannot be used through the normal UI.
+I verified this in one affected conversation. I have not established that all Temporary Chats, accounts, or browsers are affected, nor do I have a minimal prompt that reliably triggers the issue.
+Diagnostics
+Exact UI evidence: The button’s HTML included aria-label="Save chat" and disabled="".
+Visible error: None. The button was simply unavailable.
+When and how often: One personally confirmed incident on October 28, 2026, approximately 12:13 to 12:29 UTC. Other users have reported similar symptoms on different dates, as linked below.
+Backup: I printed the conversation to PDF and separately copied its text before attempting a workaround.
+Cross-device attempt: Opening that Temporary Chat URL on my phone did not work. I cannot confirm whether that was related to the Save button issue.
+DOM-only attempt: Temporarily removing the disabled HTML attribute made the button clickable, but clicking it did nothing. I restored the attribute.
+Successful result: An authenticated request to the internal save endpoint returned a new conversation ID. I opened the new regular conversation and verified that its content was preserved before closing the original Temporary Chat tab.
+No private conversation IDs, account identifiers, access tokens, or conversation contents are included in this public report. I can provide additional details privately to OpenAI Support if needed.
+Confirmed workaround and limitations
+With ChatGPT’s assistance, I adapted the request-based method previously shared by Reddit users (credited below). The method:
+Reads the Temporary Chat’s currently selected message node (current_node, or a fallback leaf node).
+Sends an authenticated POST to /backend-api/conversation/{conversation_id}/save with selected_leaf_id.
+Reads the new conversation_id returned by the save response and uses it to open the saved conversation.
+Important: This is an undocumented internal endpoint, not an official OpenAI API or supported solution. It may change without notice. A successful backend request does not establish the root cause of the disabled UI button.
+The script I actually ran successfully contained my original Temporary Chat ID explicitly. The generalized script below reads the ID from the current browser URL instead. That generalized variation has not been independently live-tested, so it should not be represented as a second confirmed success.
+Security warning: This script reads an authenticated ChatGPT session, including an access token, to make same-origin requests. Do not run code you have not reviewed and do not share session tokens. It is intended only for the original Temporary Chat tab at https://chatgpt.com. Back up your conversation first, and verify the saved conversation before closing the original tab.
+Show full JavaScript workaround
+/*
+ * Community workaround for ChatGPT Temporary Chat's disabled/missing Save button.
+ * Adapted from the approach credited below; this version detects the chat ID from the URL.
+ * The user's original successful Oct 28, 2026 run used a hard-coded conversation ID.
+ * This URL-detecting variant has NOT been independently live-tested.
+ *
+ * Sources:
+ * https://www.reddit.com/r/ChatGPT/comments/1wpp717/psa_save_temporary_chat_is_broken_in_new_ui/
+ * https://www.reddit.com/r/ChatGPT/comments/1xbef4t/saving_temporary_chats_when_the_save_button/
+ *
+ * WARNING: Uses an undocumented first-party ChatGPT endpoint. Review before running.
+ * Never share your session token or paste untrusted scripts into DevTools.
+ */
+(async () => {
+  try {
+    const match = location.pathname.match(/^\/c\/([0-9a-f-]{36})\/?$/i);
+    const conversationId = match?.[1];
+    if (
+      location.origin !== 'https://chatgpt.com' ||
+      !conversationId ||
+      new URLSearchParams(location.search).get('temporary-chat') !== 'true'
+    ) {
+      throw new Error('Open the original temporary chat URL on chatgpt.com first.');
+    }
+    const sessionRes = await fetch('/api/auth/session', {
+      credentials: 'include',
+      cache: 'no-store'
+    });
+    if (!sessionRes.ok) {
+      throw new Error(`Session HTTP ${sessionRes.status}`);
+    }
+    const session = await sessionRes.json();
+    const token = session.accessToken;
+    if (!token) throw new Error('Session access token unavailable.');
+    let accountId =
+      session.account?.id ??
+      session.accountId ??
+      session.user?.account_id ??
+      session.user?.accountId;
+    if (!accountId) {
+      const payload = JSON.parse(
+        atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))
+      );
+      accountId =
+        payload['https://api.openai.com/auth']?.chatgpt_account_id ??
+        payload.chatgpt_account_id;
+    }
+    if (!accountId) throw new Error('Account ID unavailable.');
+    const makeHeaders = (path, route) => ({
+      Accept: 'application/json',
+      Authorization: `Bearer ${token}`,
+      'ChatGPT-Account-ID': accountId,
+      'X-OpenAI-Target-Path': path,
+      'X-OpenAI-Target-Route': route
+    });
+    const conversationPath = `/backend-api/conversation/${conversationId}`;
+    const readRes = await fetch(conversationPath, {
+      credentials: 'include',
+      cache: 'no-store',
+      headers: makeHeaders(
+        conversationPath,
+        '/backend-api/conversation/{conversation_id}'
+      )
+    });
+    if (!readRes.ok) {
+      throw new Error(`Read conversation HTTP ${readRes.status}`);
+    }
+    const conversation = await readRes.json();
+    let leafId = conversation.current_node;
+    if (!leafId && conversation.mapping) {
+      const leaves = Object.entries(conversation.mapping)
+        .filter(([, node]) =>
+          node?.message && (!node.children || node.children.length === 0)
+        )
+        .sort(([, a], [, b]) =>
+          (b.message?.create_time ?? 0) - (a.message?.create_time ?? 0)
+        );
+      leafId = leaves[0]?.[0];
+    }
+    if (!leafId) throw new Error('Could not determine selected leaf ID.');
+    if (!confirm('Save this temporary conversation as a regular chat?')) {
+      return;
+    }
+    const savePath = `${conversationPath}/save`;
+    const saveRes = await fetch(savePath, {
+      method: 'POST',
+      credentials: 'include',
+      headers: {
+        ...makeHeaders(
+          savePath,
+          '/backend-api/conversation/{conversation_id}/save'
+        ),
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ selected_leaf_id: leafId })
+    });
+    if (!saveRes.ok) throw new Error(`Save request HTTP ${saveRes.status}`);
+    const result = await saveRes.json();
+    const savedId = result.conversation_id;
+    if (!savedId) {
+      throw new Error('Save returned success but no new conversation ID.');
+    }
+    const permanentUrl = `https://chatgpt.com/c/${savedId}`;
+    console.log('Saved chat URL:', permanentUrl);
+    prompt('Copy your saved conversation URL:', permanentUrl);
+  } catch (error) {
+    console.error('Temporary chat save:', error);
+    alert(`Save failed: ${error.message}`);
+  }
+})();
+Original discoveries and credit
+I did not discover the internal save endpoint. The approach and earlier public solutions came from:
+u/Allegorist: Original Reddit explanation, describing a DevTools Network request-based approach (September 27, 2026).
+u/NCpoorStudent: Original Pastebin script, a JavaScript Console adaptation (September 27, 2026).
+u/Allegorist: Subsequent Reddit walkthrough, publishing a standalone workaround (October 21, 2026).
+Previous OpenAI Community report: Save Temporary Chat option is missing from ChatGPT Web. That report concerns a missing button; mine concerns a disabled button.
+Request to OpenAI
+Please investigate why the Save chat button can be missing or disabled when the underlying authenticated save operation can still succeed for an affected conversation. Specifically:
+Restore reliable saving of eligible Temporary Chats through the regular ChatGPT Web interface.
+If saving is unavailable, show a clear reason or actionable error instead of silently disabling the button.
+Investigate whether missing-button and disabled-button reports have a shared cause, without assuming they are the same defect.
+Add regression coverage for this feature across browsers and relevant account or conversation states.
+The workaround allowed me to preserve my conversation, but users should not need DevTools or unpublished backend endpoints for a supported feature.
+
+[2] user · 2026-11-03T09:04:36.811Z · -
+I can confirm that I am experiencing the exact same issue.
+I am using ChatGPT on Windows with Google Chrome 156.
+The “Save chat” button is visible in Temporary Chat mode, but it is greyed out and completely unresponsive when clicked.
+This has happened to me multiple times, not just once. It is particularly frustrating when a temporary conversation contains important information that I want to preserve.
+I also tried saving the conversation as a PDF, but the exported document was not formatted correctly.
+It would be helpful if OpenAI could investigate this recurring issue and provide a reliable fix, especially since the Save Chat feature is supposed to allow users to preserve temporary conversations.
+Thank you for reporting this issue.
+
+[3] user · 2026-11-06T22:30:49.506Z · -
+For me when I send another short message like `.` or `say ok` the save chat button usually becomes available again. But this is a very annoying issue and happens to almost all my chats.
+
+[4] user · 2026-11-11T10:44:36.049Z · -
+This worked. I sent . and got a 1 line short response. then the “Save chat” button started working.
+Thanks.
+
+[5] staff · 2026-11-13T17:43:57.265Z · -
+Hey everyone, I tested saving a new Temporary Chat on the web, and it worked on my end.I see that sending another short message has helped some of you get the Save chat button working again. If you're still having trouble, could you try the same thing in the affected chat, wait for the response to finish, and check whether the button becomes available?If it stays greyed out, please open ChatGPT in an Incognito window with extensions disabled, sign in to the same account, and try saving a new Temporary Chat after the response finishes.Let me know if the Save chat button works in the new chat or if it's still disabled.~ Ziad
+
+[6] staff · 2026-11-17T15:40:40.524Z · -
+

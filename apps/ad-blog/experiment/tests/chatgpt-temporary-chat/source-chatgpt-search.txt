@@ -1,0 +1,318 @@
+# 가져온 시각: 2026-12-29T17:15:41Z
+# 원본: https://help.openai.com/en/articles/9237897-chatgpt-search
+# 방법: curl + HTML 글자 추출
+
+Searching the web with ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Search
+
+Searching the web with ChatGPT
+
+Searching the web with ChatGPT
+
+Learn how ChatGPT searches the web, cites sources, uses location information, and helps you find restaurant reservations, live events, movie showtimes, and healthcare appointments.
+
+Updated: 26 minutes ago
+
+Overview
+
+ChatGPT can search the web to answer questions with current information and links to relevant sources. It can also use location information to find local results, including restaurants, healthcare providers, news, and weather.
+
+Web search is different from sidebar search, which helps you find existing chats, projects, and files in your ChatGPT account. To search your saved content, see: Finding your chats, projects, and files in ChatGPT.
+
+Availability
+
+Web search is available on ChatGPT Free, Go, Plus, Pro, Business, Enterprise, and Edu. People who are not signed in can also use web search.
+
+You can search the web on chatgpt.com and in the ChatGPT desktop and mobile apps. Searches are subject to your plan’s usage limits. Some features, such as restaurant reservations, event search, movie search, and healthcare appointments, have additional eligibility requirements.
+
+Search the web
+
+ChatGPT may search the web automatically when your question would benefit from current information.
+
+On chatgpt.com, you can also select Web search before you send a message.
+
+Open a new or existing chat.
+
+Select + in the message box.
+
+Select Web search.
+
+Enter your question and send it.
+
+As a shortcut, type @ in the message box and select Web search. If ChatGPT already answered without searching, ask it to search the web in a follow-up message.
+
+Troubleshoot web search
+
+If you don’t see Web search or ChatGPT says it can’t search the web, try these steps.
+
+Start a new chat. On the web, select + and look for Web search.
+
+Update the ChatGPT app or try chatgpt.com in your browser.
+
+Check that you are using the intended account or workspace and have not reached your plan’s usage limit.
+
+In a managed workspace, ask your administrator whether web search is enabled for your role.
+
+Review sources and results
+
+Responses that use web search may include citations. Select a citation to open its source. On desktop web, you can also point to a citation to preview it.
+
+On the web, open the more options menu (•••) for a response and select View sources to see the cited sources and other relevant links. If the response has a Sources button, you can select it instead.
+
+If a response includes images, select an image to view its source. On iOS and Android, relevant results may also include a map.
+
+ChatGPT considers how closely a page matches your question, how recent the information is, and what you’re trying to do. Learn how ChatGPT ranks web results and how Memory can affect a search.
+
+Search results and citations can be incomplete, outdated, or incorrect. Open a cited source to check that it supports the answer, review when it was published or updated, and use an authoritative source when accuracy matters. If a result looks wrong, ask ChatGPT to search again using a specific source, date, or location.
+
+Information shared with search providers
+
+To provide relevant responses to your questions, ChatGPT search sometimes partners with other search providers. When it does, ChatGPT search typically rewrites your query into one or more targeted queries that it sends those providers. For instance, if a biotech researcher asked ChatGPT, “what’s the latest on the development of drugs that target CCR8 for cancer?” ChatGPT might initially query a search partner using “CCR8 immunotherapy drug development 2025.” After reviewing the initial results, ChatGPT search may send additional, more specific queries to other search providers, like “CHS-114 conference 2025.” ChatGPT also collects general location information based on your IP address and may share that general location with third-party search providers to improve the accuracy of your results. For example, if you type into ChatGPT “What are some good restaurants near me?” and ChatGPT determines from your IP address that you are in the San Francisco area, ChatGPT may rewrite your prompt into the search query “top restaurants San Francisco.” ChatGPT does not share the IP address itself, or any of your ChatGPT account information, with third-party search providers in order to run the search.
+
+For more information about how search providers may process queries, review their privacy policies:
+
+Microsoft privacy statement.
+
+Shopify privacy policy.
+
+If Memory is on, ChatGPT may use relevant details it remembers about you when rewriting a search query. For example, if you have shared that you are vegan and live in San Francisco, ChatGPT may search for “good vegan restaurants San Francisco” when you ask for nearby restaurants you might like.
+
+Turning off Memory in Settings doesn’t turn off web search or other personalization features. Your current conversation, custom instructions, connected apps, and location can still influence a search.
+
+For more information about managing saved memories, see: Memory in ChatGPT.
+
+Location
+
+ChatGPT may use an approximate location based on your IP address to provide relevant local results. Device location sharing is optional and off by default.
+
+If you choose to share your device location, ChatGPT can use more specific information to answer questions about nearby businesses, local news, and weather. On iOS and Android, you may be able to turn off precise location separately while continuing to share an approximate device location.
+
+Manage location sharing
+
+To manage location sharing in ChatGPT:
+
+Open Settings.
+
+Select Data controls.
+
+Select Location.
+
+Review or update the available location permissions.
+
+When you enable location sharing, your browser or device may ask you to allow access once, allow access while using ChatGPT, or deny access. You can also manage ChatGPT’s location permission in your device settings.
+
+If your browser previously denied access, open its site settings for chatgpt.com, set Location to Allow, and refresh the page.
+
+Parents who have set up parental controls can turn off location sharing for their teen. For more information, see: Parental controls on ChatGPT.
+
+Improve local search results
+
+If local results show the wrong area:
+
+Include your city, neighborhood, or postal code in your question.
+
+If you choose to share your device location, check your location permissions in ChatGPT and your browser or device settings.
+
+Ask your question again after updating a location permission.
+
+A VPN or network location may affect the approximate location inferred from your IP address. If memory is enabled, saved location information may also influence search results.
+
+Information used and stored
+
+ChatGPT does not separately save or store your precise location outside of what information is included in your ChatGPT conversation and context. Information included in ChatGPT’s response, such as nearby places, will remain in your chat history until you delete it.
+
+Maps shown in a response remain in your conversation history, but your precise location is removed from the map.
+
+To generate more tailored results, ChatGPT may share your location with trusted third-party providers that help provide more local information, such as nearby business listings or weather reports. Location information is shared only to provide you with more relevant responses, and we take steps to minimize the amount of information shared for that purpose.
+
+Find and reserve a restaurant
+
+ChatGPT can help you find restaurants and available reservation times based on your location, date, time, party size, and preferences. Depending on the restaurant, it may show availability from OpenTable, Resy, or Yelp.
+
+You can check available times without connecting an OpenTable, Resy, or Yelp account to ChatGPT. If you decide to book, the provider may ask you to sign in. Reservation search is available on eligible consumer plans on web, mobile, and desktop when using a supported model. It is not available in ChatGPT Work or on Business, Enterprise, or Edu plans.
+
+OpenTable reservations are available globally, Resy reservations are available in the United States, and Yelp reservations are available in the United States and Canada. Availability varies by restaurant and location.
+
+Check availability and book a reservation
+
+Ask ChatGPT for a restaurant, date, time, and party size.
+
+Review the available restaurants and reservation times.
+
+Select a restaurant or Reserve, when available.
+
+Confirm your reservation details and complete the booking flow.
+
+You can also include preferences such as cuisine, budget, dietary needs, or atmosphere, or ask about a specific restaurant. Reservation availability can change, so review the details before you book.
+
+Depending on the provider, you may complete a reservation in ChatGPT or continue with the reservation provider. If an OpenTable or Yelp reservation requires a credit card, you will be directed to OpenTable to complete the reservation.
+
+Review information shared with reservation partners
+
+When booking a reservation, ChatGPT may ask for permission to share your name and email address with the reservation provider. If you allow it, ChatGPT can fill visible, empty name and email fields in the reservation flow.
+
+You can allow this once, allow it for future bookings, or decline and enter the information yourself. Resy uses its own account sign-in, so ChatGPT does not fill these fields for Resy.
+
+To review permissions you have granted:
+
+Open Settings.
+
+Select Data controls.
+
+Select Information shared with apps.
+
+Review or update the available app permissions.
+
+Manage an existing reservation
+
+After you complete a booking, the reservation provider sends a confirmation email. ChatGPT does not save, modify, cancel, or display existing reservations.
+
+To change or cancel a reservation, use your confirmation email or contact the reservation provider directly.
+
+Find a healthcare appointment
+
+When you ask for help finding healthcare in the United States, ChatGPT may show available appointment slots in search results. When a provider has live booking availability through Zocdoc or Labcorp, ChatGPT can show available appointment times. Select an appointment slot to complete your booking on the partner’s website.
+
+Find care and book an appointment
+
+Ask ChatGPT to find a healthcare appointment in your preferred location. You can include the service you need, your insurance, and other preferences.
+
+Review the results and any appointment times shown.
+
+Select an available appointment time to open the provider’s website and complete your booking.
+
+Review the appointment details and complete the booking with the partner.
+
+Finding an appointment in ChatGPT does not book it, you need to complete the booking on the partner’s website. Confirm availability, accepted insurance, and any costs with the provider before you book.
+
+Manage an appointment
+
+To confirm, change, or cancel an appointment, use the partner’s website or contact the provider directly. OpenAI Support is unable to book, change, or cancel appointments for you.
+
+ChatGPT is not for diagnosis or treatment. Ask a doctor for medical advice. If someone is experiencing a life-threatening emergency right now, call 911 (or your local emergency number) immediately.
+
+Find live events
+
+ChatGPT can help eligible users in the United States find live events, including concerts, sports, comedy, and theater. Event search is rolling out gradually. Users outside the rollout keep their existing concert search. ChatGPT may combine this information with web search results. You don’t need to connect a ticket provider account to search for public live event information.
+
+Search for a live event and review tickets
+
+Ask ChatGPT for a live event, and include the city and date or date range.
+
+Review the results and select a live event citation to open its details.
+
+Follow a ticket-provider link to review ticket options and complete your purchase on the provider’s website.
+
+Examples include:
+
+“Find comedy shows in New York City this Friday.”
+
+“When is the next Valkyries game at Chase Center?”
+
+“Find concerts in Chicago this weekend.”
+
+You can also name an artist, team, venue, or event. An event result or ticket link does not reserve a ticket or confirm a purchase.
+
+Improve live event results
+
+Ask explicitly for concerts, sports, comedy, theater, or another kind of live event. A broad request such as “What should I do this weekend?” may not show event results.
+
+If an event is missing, try its name, venue, city, or a different date range. Results depend on the provider’s coverage and may be incomplete. A missing result does not mean an event is sold out or canceled.
+
+Ticketmaster event search in ChatGPT excludes fairs and festivals. Concert results from JamBase do not support music-genre filters. Try an artist, venue, location, or date instead.
+
+Check the event date, local time, venue, ticket availability, and final price on the provider’s website before buying. Search results can be outdated or incorrect.
+
+Get help with live event search or tickets
+
+For a purchase, payment, confirmation, ticket delivery, change, cancellation, or refund, contact the provider you bought from.
+
+Some browser content blockers can prevent Ticketmaster ticket links from opening.
+
+Find movies and showtimes
+
+ChatGPT can help you find movies playing nearby, compare theaters and showtimes, and view movie details using information from the provider. You don’t need to connect a ticket-provider account to search. Some movie details, such as runtime and ratings, may be unavailable if the provider does not offer them.
+
+Movie search is available in the United States on ChatGPT Free, Go, and Plus, and when you’re not signed in.
+
+Search for a movie or theater
+
+Tell ChatGPT where and when you want to see a movie. You can include a movie title, a theater name, or a preferred time. For theater listings, ask for showtimes.
+
+Examples include:
+
+“What movies are playing in San Francisco tonight?”
+
+“Find showtimes for this movie near me on Saturday.”
+
+“Show me evening screenings at this theater.”
+
+If the results use the wrong area, include your city or the theater’s full name and address. Showtimes use the theater’s local date and time.
+
+Open a ticket link
+
+Select an available ticket link to continue on the provider’s website. Check the movie, theater, date, and time before buying tickets.
+
+ChatGPT does not check seat availability, buy tickets, reserve seats, or manage ticket orders. Selecting a showtime in ChatGPT does not complete a purchase.
+
+Check missing or incorrect showtimes
+
+A nearby search may show only selected theaters, and results may not include every screening. A missing showtime or ticket link does not necessarily mean a screening is sold out. ChatGPT may also use web search to find additional movies and showtimes, including when the provider returns limited or no results. When ChatGPT doesn’t have showtimes for an area, it may show regular web search results, including a map of nearby theaters.
+
+Try specifying the movie, theater, and date, or ask for current showtimes again. Check the provider for the latest availability and ticket details. For help with a purchase or existing ticket order, use the providers support options.
+
+Set ChatGPT as your browser’s default search engine
+
+You can set ChatGPT as the default search engine in Google Chrome by installing the ChatGPT search extension.
+
+After you install the extension, enter a search in Chrome’s address bar to start a ChatGPT conversation. To send a search to Google instead, enter !g followed by your search terms.
+
+Make your website available in search results
+
+ChatGPT ranks search results using multiple factors intended to help users find relevant, reliable information. Placement is not guaranteed.
+
+To make a website eligible for inclusion, allow OAI-Searchbot to crawl the site and confirm that the website host or content delivery network allows traffic from OpenAI’s published searchbot IP addresses.
+
+FAQ
+
+Is precise location required for web search?
+
+No. You can search the web without sharing your device’s precise location, but local results may be less specific.
+
+Does ChatGPT use my IP address to estimate my location?
+
+ChatGPT may use your IP address to estimate your general location, such as your country, state, or city. This approximate location can improve results for nearby restaurants, local news, and weather.
+
+ChatGPT does not share your IP address itself, or your ChatGPT account information, with third-party search providers to run a search.
+
+Can I turn off location sharing later?
+
+Yes. You can review or update location sharing in ChatGPT settings or in your browser’s or device’s location permissions.
+
+Why don’t I see a reservation time or Reserve button?
+
+Reservation times and Reserve appear only when a supported provider has information for that restaurant. Try a different date, time, party size, or location.
+
+When is a restaurant reservation confirmed?
+
+A reservation is confirmed after you complete the booking flow and receive a confirmation from OpenTable, Resy, or Yelp. ChatGPT does not save the reservation after you place it.
+
+Where can I get help with a reservation?
+
+For confirmation emails, changes, cancellations, or provider account issues, contact the reservation provider.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

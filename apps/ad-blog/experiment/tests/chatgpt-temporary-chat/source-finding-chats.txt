@@ -1,0 +1,142 @@
+# 가져온 시각: 2026-12-29T17:15:42Z
+# 원본: https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt
+# 방법: curl + HTML 글자 추출
+
+Finding your chats, projects, and files in ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT
+
+Finding your chats, projects, and files in ChatGPT
+
+Finding your chats, projects, and files in ChatGPT
+
+Learn how to find your chats, projects, images, files, and other available content in ChatGPT.
+
+Updated: 23 days ago
+
+Overview
+
+Use sidebar search to find content in your ChatGPT account or current workspace, including chats, projects, images, and files. When available, results can also include folders and files from a connected Google Drive account.
+
+Sidebar search finds your existing content. It does not search the web. For current information and online sources, see: Searching the web with ChatGPT.
+
+Availability
+
+Sidebar search is available to signed-in users on all ChatGPT plans on web, iOS, and Android. Available result types, connected sources, and filters may vary by account, workspace, and device.
+
+Search your chats, projects, and files
+
+On iOS or Android, if you see a Home tab, open it first to reach the sidebar.
+
+Open Search from the ChatGPT sidebar.
+
+Enter words or phrases related to the item you want to find.
+
+Select a content filter, if available.
+
+Select a result to open the chat, project, image, document, or folder.
+
+On the web, you can also press Ctrl+K on Windows or Cmd+K on macOS to open Search.
+
+Filter search results
+
+Available filters can include:
+
+All shows results across available content types.
+
+Chats shows matching conversations.
+
+Images shows matching image files.
+
+Documents shows matching document files.
+
+Projects shows matching projects.
+
+If you cannot find an item, select All to search across available content types.
+
+Find chats and archived conversations
+
+Search can match words in a chat’s title or messages. Regular and archived chats can appear in search results, but deleted chats do not.
+
+Locked chats do not appear in regular conversation search. On mobile, if you see Explore, go to Explore > Projects. Otherwise, open Projects from the sidebar. Then select Locked chats and enter your account PIN or use supported device authentication. Opening a locked chat does not return it to regular history or regular search.
+
+An older chat that is no longer visible in the sidebar has not necessarily been deleted. If the conversation remains available to your account, search for a word or phrase from it to find and reopen it.
+
+Archived chats remain searchable even though they do not appear in your regular chat history. You can also find them in Settings under Data controls.
+
+Find missing replies after you edit a message
+
+After you edit a message you sent, you may no longer see the replies that followed it. If you can still open the chat, check whether those replies appear in an earlier version.
+
+Open the chat in a desktop browser using the same account and workspace.
+
+Hover over the message you edited.
+
+If the clock icon appears, select See versions to open the preview.
+
+Use the arrows next to the version number to browse earlier versions. Scroll through the preview to find the missing replies. Select and copy any text you want to keep.
+
+When you close the preview, the chat still shows the edited version. If Branch to a new chat is available in the preview, select it to continue from the version you’re viewing in a separate chat.
+
+If you see arrows next to a count such as 2/2 on the edited message, use them to switch versions directly in the chat.
+
+If you don’t see either control, refresh the page and check again.
+
+Conversations ended for safety reasons
+
+If ChatGPT ends a conversation because of a serious concern about violence or harm to others, that conversation no longer appears in your chat history or search results, even if you did not delete it.
+
+For more information, see: Why ChatGPT ended your conversation or temporarily suspended your account over concerns about violence.
+
+Find projects, files, and folders
+
+Search results can include projects, images, documents, and other eligible saved files available through Library or Space. If an eligible Google Drive account is connected, files and folders you can access may also appear.
+
+The content available in search depends on your account, workspace, connected sources, and permissions.
+
+While a chat is locked, files uploaded or created in it can be opened only in that chat. They are not available in other chats, including other locked chats, or in Library or Space. Files added from elsewhere in Library or Space, or from a connected service, keep their existing access rules.
+
+Sidebar search helps you find files, but you manage, reuse, download, and delete them from Library or Space, depending on what appears in your account. For more information, see: Using Library to manage files in ChatGPT. For help finding saved files in Space, see: Getting started with Space in ChatGPT.
+
+Understand deleted chats in search
+
+Deleting a chat removes it from your account view and sidebar search. If an outdated search result remains briefly, opening it does not restore the deleted chat.
+
+Deleted chats cannot be recovered through search.
+
+Troubleshoot missing search results
+
+If you found an image in Library or Space but ChatGPT can’t open it in a chat, try attaching the saved image to that chat.
+
+If an expected result does not appear:
+
+Confirm that you are signed in to the correct account and workspace.
+
+Check Projects > Locked chats if the conversation was locked.
+
+Try different words from the chat, project name, or filename.
+
+Select All or change your search filter.
+
+Check Archived chats if you are looking for a conversation.
+
+If you are looking for a file, check Library or Space, depending on what appears in your account, and confirm that any connected source is still available.
+
+Allow time for recently created or deleted items to update in search.
+
+Check OpenAI Status for an active incident.
+
+To browse all your projects on mobile, open your project list. If the list disappears or a project won’t open in the app, follow the mobile troubleshooting steps for projects.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

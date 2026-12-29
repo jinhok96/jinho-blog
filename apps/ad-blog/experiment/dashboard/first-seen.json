@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T17:05:50Z",
+ "updatedAt": "2026-12-29T17:05:51Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -102,6 +102,13 @@
    "feedSeenAt": "2026-11-04T21:54:53Z",
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
+  "meta-ai-glasses-privacy": {
+   "discoveredAt": "2026-12-29T17:05:51Z",
+   "feedSeenAt": "2026-12-29T17:05:51Z",
+   "discoveredVia": [
+    "/rss.xml"
+   ]
+  },
   "microsoft-copilot-memory": {
    "firstSeenLinkAt": "2026-12-11T08:19:25Z",
    "discoveredAt": "2026-12-12T17:15:57Z",
@@ -158,6 +165,7 @@
   "snapchat-my-selfie": {
    "discoveredAt": "2026-12-28T17:05:50Z",
    "feedSeenAt": "2026-12-28T17:05:50Z",
+   "sitemapSeenAt": "2026-12-29T17:05:51Z",
    "discoveredVia": [
     "/rss.xml"
    ]

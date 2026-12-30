@@ -137,3 +137,14 @@ slug: `google-gmail-photos-ads`
 | 그림 2장 다시: 메뉴 경로(2행 'Search Services Personalization off')·스위치 4개(2행 이름) | 위 출처 | `charts.py` `menu_paths`·`switch_table` |
 
 - 쓰지 않은 것: 'Allow review of saved media'(미디어 사람 검토 옵트인 — 이 글의 연결 앱 주제와 거리가 멀어 뺌), Privacy Hub의 법적 근거 문구 변경(독자 행동 없음)
+
+## 2026-12-31 재확인 (세션 139, `source_diff.cjs`)
+
+받은 시각 2026-12-30 17:3x UTC → 글에는 December 30으로 씀. 사본 `source-*-2026-12-31.txt`.
+
+| 바뀐 내용 | 출처 | 글에 반영 |
+| --- | --- | --- |
+| Search Personal Intelligence: Gemini Apps 연결의 "(coming soon)"이 모두 빠짐, 광고 답에 "or your Gemini chats" 추가 | websearch/answer/16859283 | 비교 표·연결 끊기 2단계·광고 절 인용문 |
+| Privacy Hub: Last updated December 2 → December 14, 2026. Gemini chats 연결은 "(Coming soon)" 그대로 → 두 문서가 다름 | gemini/answer/13594961 | 광고 절에 두 문서가 다르다고 씀 (로그인 확인 못 함) |
+| My Ad Center: 비개인화 광고가 쓰는 정보에 "the content of your current Search thread" 추가 | My-Ad-Center-Help/answer/12155656 | 광고 개인화 끄기 문단 |
+| 개인정보처리방침: Effective November 30 → December 10, 2026. Drive·Gmail·Photos 광고 문장과 "Search may process some of the data…" 문장은 그대로 | policies.google.com/privacy | How we checked |

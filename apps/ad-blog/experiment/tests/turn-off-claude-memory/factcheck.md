@@ -95,3 +95,17 @@ support.claude.com·privacy.claude.com·claude.com은 Playwright Chromium으로 
 - Claude 계정이 없어 설정 화면·Pause/Reset 대화 상자·+ 메뉴를 직접 보지 못함 → 본문 첫머리와 How we checked에 밝힘
 - claude.ai 설정 주소는 curl 403(Cloudflare 확인 화면) → 도움말 원문의 링크 주소를 그대로 씀
 - claude.com/changelog의 Memory 필터는 자동으로 누르지 못함(`changelog.cjs` '못 누름') → 항목 주소 2개를 HTML에서 찾아 따로 렌더링
+
+## 2026-12-31 재확인 (세션 139, `source_diff.cjs`)
+
+받은 시각 2026-12-30 17:3x UTC → 글에는 December 30으로 씀. 사본 `source-*-2026-12-31.txt`.
+
+| 바뀐 내용 | 출처 | 글에 반영 |
+| --- | --- | --- |
+| 메모리 보기 버튼: "Manage" next to Your memory → "Open" next to Claude's memory (옛 화면은 "Open" or "Manage") | 11817273 (`source-memory-help`), 12123587 (`source-memory-import-export`) | 요약 표·내보내기·삭제 단계·추천 |
+| 스위치 이름: 가져오기 문서도 "Memory from chats" → "Generate memory from chats". 가져오기 버튼 "Start import" → "Import" | 12123587 | 이름 문단·FAQ |
+| 옛 메모리 사용자: "Team and Enterprise organizations" → "Free, Pro, Max, Ultra, Team, and Enterprise users" 일부 | 11817273 | 이름 문단 |
+| 2026-10-31 전에 만든 조직: "On January 19, 2027, it turns on for members who haven't chosen a setting", 소유자가 그 전에 끌 수 있음, custom data retention은 예외일 수 있음 (12-07 사본에 없던 문장) | 11817273 | Team·Enterprise 문단·추천 |
+| 소유자: "can't view or edit" → "can't edit …, but organization data exports include them" | 11817273 | 같은 문단 |
+| 민감 주제를 끌 때: 저장된 항목 삭제 → "Reset sensitive topics"(삭제) / "Pause sensitive topics"(유지·새 저장 중단) 중 선택 | 11817273 | 민감 주제 항목 |
+| Claude Duet "a research preview for Pro, Max, and Ultra plans" 문구 삭제 | 11817273 | 'a research preview' 뺌 |

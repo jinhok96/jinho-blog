@@ -64,12 +64,12 @@ def three_switches():
     cs.save(fig, f'{OUT}/gmail-smart-feature-switches.webp')
 
 
-# (기능, 무료 개인 계정, Google AI 요금제·Workspace)
+# (기능, 무료 개인 계정, Google AI 요금제·Workspace) — 2026-12-31 재확인: 16831098 (Help me write 개인 계정 Global)
 FEATURES = [
     ('AI Overview email summaries', 'Yes, worldwide', 'Yes'),
-    ('Help me write', 'Yes, US only', 'Yes'),
-    ('Suggested Replies', 'Yes, US and English only', 'Yes'),
-    ('AI Overview in Gmail search', 'No', 'Yes, English only'),
+    ('Help me write', 'Yes, worldwide', 'Yes'),
+    ('Suggested Replies', 'Yes, US only', 'Yes'),
+    ('AI Overview in Gmail search', 'No', 'Yes, not in every region'),
     ('AI Inbox', 'No', 'Yes, US and English only'),
     ('Proofread', 'No', 'Yes, on the web'),
     ('Gemini side panel (Ask Gemini)', 'No', 'Yes'),
@@ -94,7 +94,8 @@ def features_by_account():
         ax.text(0.84, y, paid, fontsize=13.5, ha='center', va='center', zorder=2)
         if i < len(FEATURES) - 1 and not on_free and not FEATURES[i + 1][1].startswith('Yes'):
             ax.plot([0, 1], [y - rh / 2, y - rh / 2], color=cs.BORDER, lw=1)
-    cs.footer(fig, 'Google AI plans: Google AI Plus, Pro, or Ultra. Availability as of October 22, 2026.', SOURCE)
+    cs.footer(fig, 'Google AI plans: Google AI Plus, Pro, or Ultra.',
+              'Source: Google Gmail Help, "Learn about Gemini features in Gmail", checked December 30, 2026')
     cs.save(fig, f'{OUT}/gmail-gemini-features-by-account.webp')
 
 

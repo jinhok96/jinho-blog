@@ -83,3 +83,11 @@ support.google.com/youtube 문서는 Playwright Chromium `render.cjs`(turn-off-g
 | 시청 페이지 'unusual traffic' 확인 화면 | `source-youtube-watch-sorry.txt` | 2026-12-19 직접 열어 봄(우회 안 함) |
 | 'Ask for videos any way you like' 도움말 삭제 | `source-yt-16370674-removed.txt` | 2026-12-19 렌더링 제목 |
 | 도움말 18개 | `source-yt-*.txt`·`source-ytmusic-*.txt` 원본 주소에서 탭 매개변수를 뺀 고유 주소 수 | 삭제된 16370674 사본을 빼고 원본 주소의 탭 매개변수를 지운 고유 주소 수 = 18 |
+
+## 2026-12-31 재확인 (세션 139, `source_diff.cjs`)
+
+받은 시각 2026-12-30 17:3x UTC → 글에는 December 30으로 씀. 사본 `source-*-2026-12-31.txt`.
+
+| 바뀐 내용 | 출처 | 글에 반영 |
+| --- | --- | --- |
+| Ask YouTube while you watch 대상: videos and live streams → videos, Shorts, and live streams | youtube/answer/14110396 | AI가 나오는 곳 목록·Ask YouTube 문단 (`updatedAt` 그대로: 단어 하나) |

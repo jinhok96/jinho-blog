@@ -54,3 +54,15 @@
 
 - Gmail 계정 화면(로그인 필요, 컨테이너에 Google 계정 없음) → 메뉴 이름은 모두 Google 도움말 기준으로 쓰고 본문에 밝힘
 - 스위치를 끈 뒤 Gemini 아이콘이 남는지 (일부 매체 보도만, 공식 문서에 없음) → 쓰지 않음
+
+## 2026-12-31 재확인 (세션 139, `source_diff.cjs`)
+
+Google 도움말 10쪽을 12-04 사본과 비교 (`source-*-2026-12-31.txt`, 받은 시각 2026-12-30 17:23 UTC → 글에는 December 30으로 씀).
+
+| 바뀐 내용 | 출처 | 글에 반영 |
+| --- | --- | --- |
+| Help me write 개인 Gmail 계정: "US only" → "Global". 도움말의 "A personal Google Account: … restricted to the US only" 문장도 없어짐 | answer/16831098, answer/13955415 | 'Which Gemini features' 문단·표 행·그림(`charts.py` `features_by_account`)·대체 글자 |
+| Suggested Replies 개인 계정은 "US only" 그대로 (8개 언어) | answer/16831098 | 그림의 10월 문구 'US and English only' → 'US only' |
+| AI Inbox: "Support for additional regions and languages is coming in 2027" 추가, 미국·영어 그대로 | answer/16845247 | AI Inbox 항목 1문장 |
+| Proofread: 지원 언어 문장에서 "on the web"이 빠짐. 기능 목록의 Platforms는 Web 그대로 | answer/16887555, 16831098 | 바꾸지 않음 |
+| 스마트 기능 설정 단계(15604322)·Connected Apps 끊기 단계(13695044) | 같음 | 단계 변화 없음 |

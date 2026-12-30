@@ -1,0 +1,137 @@
+# 가져온 시각: 2026-12-30T17:23:57.680Z
+# 원본: https://support.google.com/mail/answer/16845247
+Organize & manage emails with AI Inbox - Computer - Gmail Help
+https://support.google.com/mail/answer/16845247#zippy=%2Cstart-follow-progress-on-a-task%2Cwhat-to-expect-with-gemini-tasks
+
+Organize & manage emails with AI Inbox
+
+Important: AI Inbox is currently in beta and may change over time. Your use of AI Inbox is covered by the Google Cloud Terms of Service, and the specific terms for pre-release features do not apply.
+
+To help manage a busy inbox, AI Inbox highlights priority emails and topics. If your Google Account is eligible, you can also ask Gemini to help with suggested to-dos, such as drafting replies or preparing next steps for a project.
+
+Learn how AI Inbox works
+
+AI Inbox surfaces important to-dos and topics in one place:
+
+Suggested to-dos: Shows high-priority items from incoming emails that need your attention, like a due date for a utility or credit-card bill. For eligible work accounts, buttons like Start with Gemini or Suggest reply can appear to help you hand off tasks to Gemini.
+Topics to catch up on: Summarizes key updates across email threads, such as upcoming travel, restaurant reservations, or purchase confirmations.
+Bundled for you: This section groups your remaining emails from the past 7 days into easy-to-manage bundles. This makes it easy to get through your inbox and declutter it by archiving entire bundles.
+
+To show the most relevant items, AI Inbox:
+
+Only surfaces information from messages in your “Primary” tab and not other tabs, such as “Social” or “Promotions.”
+Filters out messages like spam or that you archive, delete, mute, or snooze.
+Does not support attachments, delegated inboxes, or encrypted emails.
+What you need
+For personal Google Accounts: You need an eligible Google AI plan:
+Google AI Plus
+Google AI Pro
+Google AI Ultra
+For work or school accounts: You need an eligible Google Workspace plan. Learn more about Gemini features and plans.
+Location and language: AI Inbox is only available in the US and in English. Support for additional regions and languages is coming in 2027.
+Settings: In Gmail, turn on Smart features in Google Workspace and Smart features in other Google products. Learn more about smart features.
+
+Tip: After you turn on smart features, it can take a few hours. It may take up to 7 days for your first set of to-dos and topics to appear.
+
+Computer Android phone & tabletiPhone & iPad
+More
+More
+More
+Show or hide AI Inbox
+On your computer, open Gmail.
+At the top right, click Settings   See all settings.
+At the top, click Inbox.
+Next to “Show AI Inbox,” check or uncheck the box.
+Open AI Inbox
+
+Important: Your AI Inbox may appear empty if you have not sent or received emails recently.
+
+On your computer, open Gmail.
+On the left panel, click AI Inbox.
+To get the latest updates, at the top, click Refresh .
+
+Tip: If the information in AI Inbox is outdated, check your internet connection and confirm that you're in the right Google Account.
+
+Manage suggested to-dos
+On your computer, open Gmail.
+On the left panel, click AI Inbox.
+Next to a suggested to-do:
+Take action: Select an action button, like Open or View.
+Open related information: Click the link  to open the related email, chat, or another source.
+Complete a to-do: Click Mark done .
+Remove a to-do: Click More options   Remove to-do.
+Hand off a suggested to-do to Gemini
+
+Suggested to-dos in AI Inbox can include action buttons like Get started or Suggest reply. When you select a button, Gemini works on the to-do in the background and updates you on its status. Before Gemini sends an email, shares a file, or makes changes, it pauses so you can review and approve the action.
+
+Feature availability
+
+Rolling out to Gemini Beta for existing Workspace customers on Enterprise Plus, Enterprise Standard, Business Plus, and Business Standard. New Workspace customers on Business Standard and Business Plus licenses will also receive access to these features as part of their Workspace offering. Your administrator controls access to Gemini Beta for your organization.
+
+Start & follow progress on a task
+On your computer, open Gmail.
+On the left panel, click AI Inbox.
+Next to a suggested to-do, click Get started or Suggest reply.
+To check the status of your task, select a button on the to-do card:
+View progress: Shows while the agent works on the task. You can also chat with Gemini in Gmail to add instructions or redirect it.
+Give input: Shows when the agent needs more information or an approval from you before it sends an email, shares a file, or makes changes. To approve or reject an action, click Allow or Deny on the approval card in the side panel.
+Review: Shows when the task is done. Click Review to review the results in the side panel.
+Cancel or manage your Gemini tasks
+Cancel from AI Inbox:
+Select Mark done  or More options   Remove to-do.
+After you cancel a task, it can’t be resumed.
+Find or cancel tasks in Workspace Studio:
+Every task from AI Inbox is listed on the “Tasks” page in Workspace Studio.
+To see activity from the last 7 days, go to Workspace Studio  Agents  Gemini  Manage  Activity.
+You can also access your tasks from the Gemini in Gmail side panel.
+At the top left, click More options   Agent activity.
+Actions that don't stop a task: The task won't stop if you complete or delete it from tasks.google.com, archive the email, or select Report abuse.
+What to expect with Gemini tasks
+Replies become drafts:
+For reply to-dos, Gemini creates an email draft in your Drafts folder and never sends an email without your approval.
+An email conversation that's already open won't refresh automatically to show the new draft until you reopen or refresh it.
+Review output and links: Verify generated content and links before you approve or send an email.
+An updated Gemini in Gmail side panel experience: With Gemini Beta, you get a single consistent side panel experience whether you open it from a to-do in AI Inbox or select Ask Gemini  at the top right of Gmail.
+This updated experience is powered by the Gemini agent, which is indicated by the banner “New: You’re now using the Gemini agent, a more capable version for complex tasks.” It differs from the standard side panel for those who don’t have Gemini Beta.
+Unsupported to-dos: Gemini can't handle to-dos that involve:
+Acceptance of terms
+Account sign-ups
+Approvals
+Payments or financial transactions
+Review topics to catch up on
+On your computer, open Gmail.
+On the left panel, click AI Inbox.
+Optional: To get more information on a topic, click the link  and open the related email, chat, or another source.
+When you finish with a single thread in a topic, click Mark email read .
+To catch up on all emails associated with a topic, click Mark emails read .
+This also changes all affected emails to read in your Gmail inbox.
+Manage other emails in your inbox
+
+Important: The “Bundled for you” section shows up to 20 bundles at a time.
+
+You can quickly clean up your emails and archive entire groups or individual messages.
+
+Review your emails:
+Click a group to display the senders, subjects, and dates.
+To open the email, click it.
+Take action on an email: On the right of the email, click Archive .
+Take action on a group of emails: On the left, above the group of emails, click Archive .
+Send feedback about AI Inbox suggestions
+On your computer, open Gmail.
+On the left panel, click AI Inbox.
+Next to any item, click More options :
+Remove to-do: Remove a to-do from your list.
+If Gemini is working on the to-do, removing the to-do also cancels the agent's task.
+Positive feedback or Negative feedback: Rate the quality of a suggestion.
+Report abuse: Report unsafe suggestions to Google.
+Learn how to find all AI Inbox data
+
+Data in AI Inbox is generated based on content and activity from your usage of Workspace apps. Sometimes to-dos or topic updates may be generated and used to optimize your experience, but not shown.
+
+To find all suggested to-dos and topics not visible in AI Inbox, select View all at the bottom of AI Inbox in a web browser.
+
+Related resources
+Learn about Gemini features in Gmail
+Get an AI Overview in Gmail search
+Report abuse in Gemini in Workspace apps
+Give feedback about this article

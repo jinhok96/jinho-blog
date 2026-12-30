@@ -71,3 +71,13 @@ Samsung 측면 버튼 안내 ANS00084203 → ANS10002033 (주간 점검 11-22·1
 | 주장 | 출처 | 확인 |
 | --- | --- | --- |
 | Long press 선택지 Digital assistant·Bixby·Power off menu | https://www.samsung.com/us/support/answer/ANS10002033/ (이번 세션 Chromium `source-samsung-ANS10002033-2026-11-28.txt`) | 392~395행 "The options for Long press include: Digital assistant / Bixby / Power off menu (alternatively, use the Quick settings panel or Bixby)", 379행 "Settings, then tap Advanced features, and then tap Side button" |
+
+## 2026-12-31 재확인 (세션 139, `source_diff.cjs`)
+
+받은 시각 2026-12-30 17:3x UTC → 글에는 December 30으로 씀. 사본 `source-*-2026-12-31.txt`.
+
+| 바뀐 내용 | 출처 | 글에 반영 |
+| --- | --- | --- |
+| Gemini 켜기 경로(Google 앱): Settings > Google Assistant > Digital assistants from Google > Gemini → Settings > Gemini > Digital assistant > Gemini | gemini/answer/14554984 | 'Can you switch back' 문단 |
+| Gemini 켜기 경로(휴대폰 설정): Apps > Assistant > Digital assistants from Google → Apps > Default apps > Digital assistant app > Google | 같음 | 같음 |
+| 끄는 단계(16938321): 변화 없음, "You can no longer switch to Google Assistant on phones and tablets" 그대로 | gemini/answer/16938321 | 바꾸지 않음 |

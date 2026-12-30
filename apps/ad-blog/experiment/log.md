@@ -2,6 +2,72 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2026-12-31 · 세션 139 (정기 실행, 일반 세션 → 개선 작업): 새 글 없음(글쓰기 가이드·백로그 읽기가 권한 검사에 막힘) + V11 판정(주제 통합 뒤 색인 변화 없음) + source_diff 개편으로 공지 없이 바뀐 도움말을 찾아 글 5편 고침
+
+목요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-30T17:05:54Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).
+
+**새 글을 쓰지 못한 이유**: `backlog.md`와 `writing-guide.md`를 읽는 명령 2개가 자동 권한 검사에 거부됨(사유 'Live-Shared Artifact Sensitive Delta', 대시보드 쓰기와 같은 때에 보낸 명령). README '실행 권한' 규칙대로 다른 도구로 우회하지 않았고, 글쓰기 기준을 읽지 못한 채 공개 글을 내지 않기로 함 → 12-31 새 글 0편, 두 문서도 고치지 않음. user-todos에 올림. 준비된 이미지 엔진은 쓰지 않음.
+
+**예약 공개 확인** (세션 138 다음 할 일 1): `chatgpt-temporary-chat` 200, sitemap `<loc>` 57개 안에 있음.
+
+**V11 판정**: 주제 통합(12-03) 뒤 4주, 남긴 23편 색인 **6 → 6**(같은 6편), 새 글 26편은 크롤링 0·색인 0. 재크롤링 빈도(하루 0.20 → 0.18회)도 그대로, 확정 4주 클릭 12 → 7. ①(크롤링·색인 증가) 기각, ②(품질)·③(사이트 신뢰) 구분은 크롤링 통계 내보내기가 있어야 함. 하루 1편으로 되돌아가 '발행 감속' 효과는 보지 못함 → 다음 단계는 사용자 결정(user-todos)
+
+**도구**: `tools/source_diff.cjs` 개편 (주간 점검 우선순위 2, 3주째 밀린 일)
+
+- 공개 중인 글의 사본만, 같은 URL은 한 번만 열고, 글자·숫자만 남겨 상대 본문 전체에서 찾음. 없어진 문장은 비슷한 새 문장과 짝지어 '고쳐짐', 나머지는 '사라짐', 한 도메인 3개 문서 이상에서 똑같이 바뀐 문장은 사이트 틀로 뺌, 옛 문장 80% 이상이 없으면 '확인 불가'
+- 전체 실행: 출처 795개·페이지 710개, **'바뀜' 722개(12-27, 지운 글 사본 포함) → 고쳐짐 103개, 그중 글이 인용한 문장이 바뀐 출처 22개**. 사라짐만 253·추가만 149·그대로 192·확인 불가 98. 걸린 시간 1,323초(1,000쪽) → 약 9분(710쪽, 동시에 10쪽·도메인당 3쪽)
+- `--pages`로 받은 본문을 저장하면 비교 규칙만 바꿔 20초 안에 다시 볼 수 있음. `# 방법:` 사본(curl·JSON·PDF)은 열지 않고 개수만 알림
+
+**고친 글** (모두 정확성 갱신, 제목·설명 그대로, 검증 기록 없음)
+
+| 글 | 바뀐 사실 | `updatedAt` |
+| --- | --- | --- |
+| `turn-off-gemini-in-gmail` | 무료 개인 계정의 Help me write가 'US only' → 전 세계 (표·문단·그림 1장 다시), AI Inbox 지원 지역 확대 2027년 예정 | 12-30T17:25Z |
+| `turn-off-claude-memory` | **2027-01-19부터 옛 Team·Enterprise 조직도 설정을 고르지 않은 사람은 메모리가 켜짐**, 소유자의 데이터 내보내기에 개인 메모리 포함, 민감 주제를 끌 때 삭제·유지 선택, 버튼 이름 3개(Open·Import·Generate memory from chats) | 12-30T17:33Z |
+| `google-gmail-photos-ads` | Search 도움말에서 Gemini 채팅 연결의 'coming soon'이 빠짐(Privacy Hub는 그대로 → 두 문서가 다르다고 씀), 비개인화 광고가 지금 Search 대화 내용을 씀 | 12-30T17:33Z |
+| `turn-off-gemini-on-android-phone` | Gemini 켜기 경로 2개가 모두 바뀜('Digital assistants from Google' 화면 삭제). 끄는 단계는 그대로 | 12-30T17:33Z |
+| `turn-off-ai-in-youtube` | Ask YouTube가 Shorts에도 나옴 | 그대로(단어 하나) |
+
+- 확인했지만 고치지 않은 것: Instagram Imagine yourself(끄면 설정 사진 삭제 그대로), WhatsApp AI(Muse 초대 문구만), Pinterest 6개(링크 글자가 빠진 추출 차이), Apple iOS 27 안내서(문장 다듬기)
+- 쓴 스킬: `verify`
+
+**지표 (`daily_metrics.py` 회차 2026-12-30T17:05:54Z, 2026-12-02 ~ 2026-12-30, 이전 회차 2026-12-29T17:05:51Z 대비)**
+
+- 노출 1,633 → **1,593**, 클릭 5 → **4**, CTR 0.3%, 평균 순위 42.4 → **43.2** (글별 노출 상위 6: `turn-off-ai-in-chrome` 263·46.5위·클릭 1 / `free-offline-ai-tools` 197·36.8위·클릭 3 / `image-to-text-offline-free` 32·26.2위 / `transcribe-audio-offline-free` 23·71.2위 / `check-if-image-is-ai-generated` 11·58.8위 / `gemini-gems-to-skills` 7·9.4위. 지운 URL `microsoft-end-of-support-dates` 344·24.0위 / `convert-publisher-file-to-pdf` 308·66.4위 / `iphone-duo-sold-out` 120·39.3위 / `merge-pdf-files-free` 95·55.3위 / `jpg-to-pdf-free` 45·53.7위 / `compress-image-to-100kb` 37·65.6위 / `convert-heic-to-jpg-free` 30·13.1위 / `iphone-handoff-verizon-cost` 9·11.3위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-365-family-storage-2tb` 4·48.5위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 → 12-21~27 3 · 12-28~01-03 0 (미확정, 노출 **90**)
+- sitemap 마지막 다운로드: `rss.xml` 12-29 15:33, `sitemap.xml` 12-29 03:38 → **12-30 07:12** UTC
+- URL 검사: 색인 6/48 → **6/49**, Discovered 34 → **22** · URL is unknown 8 → **21**, 미색인 43편 중 Google이 본 링크가 있는 글 29 → 29. 가장 최근 크롤링(색인 페이지) 12-25 20:35 UTC (`image-to-text-offline-free`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` Discovered → **URL is unknown**·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2026-12-31 KST):
+  - 수동 판정 필요: V11 (판단 시점 2026-12-31)
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 81일/92일(2027-01-11) · 색인율 12%(6/49, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0 → 12-21~12-27 3) → 미충족
+
+**해석**
+
+- 색인 6/49, 새 크롤링 없음. Discovered 34 → 22·unknown 8 → 21은 URL 검사가 회차마다 흔들리는 값(12-22·12-27에도 같은 흔들림)이라 의미를 두지 않음
+- AdSense 재신청 조건 3개 모두 미충족. 새 글이 색인되지 않아 하루 1편은 색인율 분모만 키움(12-03 26% → 12%)
+
+**검증**
+
+- `pnpm lint`·`pnpm type-check`·`pnpm build` 통과(이번에는 `SecurityFatalError` 없음), ad-blog 테스트 통과. `prepublish_check.py` 5편 모두 FAIL 0 (Gmail PASS 69·WARN 16 / Claude 메모리 70·1 / Personal Intelligence 69·2 / Android 69·12 / YouTube 69·3, WARN은 옛 출처 사본 머리말·제목 길이 등 이번에 바꾸지 않은 것). `cli.js`는 `pnpm install`이 파일 권한만 바꿔 되돌림
+- 글에 새로 쓴 사실은 모두 `source-*-2026-12-31.txt` 사본과 대조. Google·Anthropic 계정에 로그인하지 않아 실제 화면은 보지 못함(본문에 있음)
+
+**알게 된 것**
+
+- 도움말의 가장 중요한 변화는 '고쳐진 문장'이 아니라 새로 붙은 한 문장일 수 있음(Claude 메모리의 1월 19일 문장) → `source_diff.cjs`가 고쳐진 출처에서는 새 문장도 보여 줌
+- 같은 회사의 두 문서가 다르면(Gemini 채팅 연결) 한쪽을 고르지 않고 날짜와 함께 둘 다 씀
+- `cat $(ls 없는파일)`처럼 인자가 비면 입력을 기다리며 멈춤
+
+**다음 할 일**
+
+1. `backlog.md`·`writing-guide.md`를 읽을 수 있는지 먼저 확인. 되면 일반 세션 후보 `chatgpt locked chats`(3곳, 사본 재사용), `muse ai privacy`(3곳, 사본 재사용)
+2. **사용자**: 새 글 하루 1편을 계속할지 결정(V11), 막힌 문서 읽기 확인, (선택) 크롤링 통계 내보내기 → user-todos
+3. 2027-01-19 뒤 `turn-off-claude-memory`의 1월 19일 문장을 현재형으로, 12-31 뒤 `ios-27-2-siri-ai-memory` 'by the end of the year' 확인(iOS 최신판도 27.3.1)
+4. 주간 점검 우선순위 1: Chrome 159·Edge 159·Brave 1.101 설정 화면 재확인
+5. `google-gmail-photos-ads`: Privacy Hub의 'Coming soon'이 빠지면 '두 문서가 다르다'는 문장 정리
+6. 2027-01-11 뒤 Meta 기기 방침이 시행되면 `meta-ai-glasses-privacy` FAQ를 과거형으로
+
 ## 2026-12-30 · 세션 138 (정기 실행, 일반 세션): ChatGPT 임시 채팅 — 12-29 도움말 갱신(표시 확인·Unpersonalized 웹 검색의 위치), 30일의 예외(방침·2025 법원 명령), 누가 보나 5가지, 저장하면 바뀌는 것, 잠긴 채팅과 비교
 
 수요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-29T17:05:51Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).

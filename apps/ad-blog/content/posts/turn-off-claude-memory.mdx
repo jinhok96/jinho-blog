@@ -3,7 +3,7 @@ title: How to Turn Off Claude Memory and Delete What It Saved
 description: "Turn off Claude memory in Settings > Your Claude, then choose Pause or Reset. Deleting a chat doesn't erase what Claude saved from it, and incognito differs."
 category: ai-tools
 createdAt: 2026-12-08T09:25:00Z
-updatedAt: 2026-12-08T09:25:00Z
+updatedAt: 2026-12-30T17:33:00Z
 tags:
   - Claude
   - privacy
@@ -28,7 +28,7 @@ We read Anthropic's Claude Help Center articles on memory, incognito chats and m
 | Leave one conversation out and keep the chat | **+** menu, turn off **Memory** | Unchanged. The chat stays in your history |
 | Leave no trace in your chat history | Incognito chat, ghost icon | Unchanged. The chat isn't saved to your history |
 | Stop Claude from digging through old chats | Turn off **Search and reference chats** | Unchanged |
-| Remove one thing Claude remembers | **Settings > Your Claude > Manage**, then **Delete** on that topic | That topic is removed |
+| Remove one thing Claude remembers | **Settings > Your Claude > Open**, then **Delete** on that topic | That topic is removed |
 
 ## How do you turn off Claude memory?
 
@@ -41,7 +41,7 @@ You turn off Claude memory with the **Generate memory from chats** switch in **S
 
 ![Turn off Claude memory image 1: Anthropic's help page section "Turn memory on or off for your account", showing the Settings > Your Claude path and the Pause memory and Reset memory options](./images/turn-off-claude-memory/claude-help-pause-or-reset.webp)
 
-Anthropic's own pages don't use one name for this switch. The memory article says **Generate memory from chats**, while the memory import article calls it **Memory from chats**. If you see **Memory** under **Settings > Capabilities**, or a switch called **Generate memory from chat history**, your account still has the older version of memory, which Anthropic says only a small number of Team and Enterprise organizations use. The pause and reset choices are the same there.
+The switch can have a slightly different name on your screen. Anthropic's memory and import articles both say **Generate memory from chats** now, but earlier in December 2026 the import article called it **Memory from chats**. If you see **Memory** under **Settings > Capabilities**, or a switch called **Generate memory from chat history**, your account still has the older version of memory, which Anthropic says only a small number of users still have. The pause and reset choices are the same there.
 
 On a Team or Enterprise plan, you can turn memory off for yourself unless the organization has turned it off for everyone. On Enterprise plans with custom roles, memory also has to be included in one of your roles.
 
@@ -54,7 +54,7 @@ Pause keeps everything Claude has saved but stops it from using or adding to tha
 
 Pausing also stops the background tidy-up that Claude does on Pro, Max and Ultra plans, where it merges duplicate notes and moves outdated lines under a History heading. Anthropic says lines set aside that way are usually deleted within a week of pausing or resetting, and, as with other deleted data, copies can stay in its systems for up to 30 more days.
 
-If you want a copy before you reset, Anthropic's [memory import and export page](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude) suggests opening **Settings > Your Claude**, selecting **Manage** next to **Your memory**, and copying what's there, or asking Claude in a chat to "Write out your memories of me verbatim, exactly as they appear in your memory."
+If you want a copy before you reset, Anthropic's [memory import and export page](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude) suggests opening **Settings > Your Claude**, selecting **Open** next to **Claude's memory**, and copying what's there, or asking Claude in a chat to "Write out your memories of me verbatim, exactly as they appear in your memory."
 
 ![Turn off Claude memory image 2: what Pause memory, Reset memory, deleting a topic, deleting a chat and an organization switch-off each do to what Claude already remembers](./images/turn-off-claude-memory/claude-memory-what-gets-deleted.webp)
 
@@ -66,7 +66,7 @@ This changed in 2026. The older version of memory was one summary written once a
 
 To delete something Claude remembers:
 
-1. Open **Settings > Your Claude** and select **Manage** next to **Your memory**.
+1. Go to **Settings > Your Claude** and select **Open** next to **Claude's memory**. Older screens say **Manage** instead.
 2. Under **Topics**, select the topic.
 3. Select **Delete**, or use the edit icon to change part of it.
 
@@ -112,7 +112,7 @@ On Team and Enterprise plans, incognito chats are hidden from your own history b
 
 To stop Claude from searching your old conversations, turn off **Search and reference chats** in **Settings > Your Claude** (or **Settings > Memory** in the older layout). This switch is separate from memory and exists only on paid plans: Pro, Max, Ultra, Team and Enterprise.
 
-Past-chat search is turned on by default once it reaches your account. When Claude uses it, the search shows up in your chat as a tool call, with links back to the chats it found and an option to delete them. It covers your chats outside projects, and each project's chats only from inside that project. The same switch also controls whether Claude Duet, a research preview, can search your past chats.
+Past-chat search is turned on by default once it reaches your account. When Claude uses it, the search shows up in your chat as a tool call, with links back to the chats it found and an option to delete them. It covers your chats outside projects, and each project's chats only from inside that project. The same switch also controls whether Claude Duet can search your past chats.
 
 ![Turn off Claude memory image 5: what a regular chat, Pause memory, Reset memory, a chat with memory off and an incognito chat each do with memory, chat history and past-chat search](./images/turn-off-claude-memory/claude-memory-controls-compared.webp)
 
@@ -120,7 +120,7 @@ Past-chat search is turned on by default once it reaches your account. When Clau
 
 Claude saves everyday working context as separate topics while you chat: your role and projects, the people and places in your work and life, how you like to communicate, technical preferences and ongoing work. It saves on its own, and you can also say "remember this."
 
-- **Sensitive topics are off by default.** Claude doesn't store health, race, ethnicity, religious beliefs, politics, gender identity and similar subjects unless you turn on **Include sensitive topics in memory**. Turning that setting off later removes the sensitive items already saved.
+- **Sensitive topics are off by default.** Claude doesn't store health, race, ethnicity, religious beliefs, politics, gender identity and similar subjects unless you turn on **Include sensitive topics in memory**. When you turn that setting off later, **Reset sensitive topics** deletes what's already saved, and **Pause sensitive topics** keeps it but stops new saves.
 - **Some things are never saved**, even if you ask: government ID numbers, criminal history, financial account numbers and immigration status.
 - **Some chats never feed memory**: incognito chats, chats with memory turned off, and chats where Claude used accounts you linked in Personal Finance.
 
@@ -130,7 +130,7 @@ On Pro, Max and Ultra plans, lines removed by Claude's background tidy-up are ke
 
 Each Claude project keeps its own memory, which Reset also deletes. In a project, Claude uses that project's memory plus your memory from chats outside projects, but never another project's memory. To keep a project fully separate, turn off **Use account memory** under **Memory** on the project's page. Deleting a project deletes its memory.
 
-On Team and Enterprise plans, owners decide whether memory is available at all, in **Organization settings > Capabilities**. Most organizations created on or after October 31, 2026 start each member with memory on, unless that member turned it off before with the same account. Older organizations start members with memory off. Owners can't read or edit your individual memories. If an owner turns memory off for the whole organization, existing entries aren't deleted, and you can't view or delete them until it's turned back on.
+On Team and Enterprise plans, owners decide whether memory is available at all, in **Organization settings > Capabilities**. Most organizations created on or after October 31, 2026 start each member with memory on, unless that member turned it off before with the same account. Older organizations start members with memory off, but Anthropic says that on January 19, 2027, memory turns on for members who haven't chosen a setting, unless an owner turns it off for everyone first. It adds that this may not apply to organizations with custom data retention. Owners can't edit your individual memories, but the organization's data exports include them. If an owner turns memory off for the whole organization, existing entries aren't deleted, and you can't view or delete them until it's turned back on.
 
 ![Turn off Claude memory image 6: timeline of Claude memory from its September 11, 2025 launch for teams to the October 31, 2026 default for new team accounts](./images/turn-off-claude-memory/claude-memory-timeline.webp)
 
@@ -149,17 +149,17 @@ ChatGPT and Gemini split these controls differently. For comparison, see how [Ch
 
 It depends on what bothers you about it, and resetting is rarely the only fix.
 
-- **Claude brought up something you'd rather it forgot**: delete that topic in **Settings > Your Claude > Manage**. Deleting the chat isn't enough.
+- **Claude brought up something you'd rather it forgot**: delete that topic in **Settings > Your Claude > Open**. Deleting the chat isn't enough.
 - **You want Claude to stop personalizing for a while**: pause memory. Your saved memory waits until you unpause.
 - **You're starting over or leaving Claude**: copy your memory first if you want it, then reset.
 - **One conversation is for someone else or a one-off task**: turn off **Memory** in the **+** menu, or use incognito if you don't want the chat in your history at all.
-- **You use a work account**: check with whoever runs your organization's Claude account before relying on incognito, since owners can export those chats.
+- **You use a work account**: check with whoever runs your organization's Claude account before relying on incognito, since owners can export those chats. If you never touched the memory setting and don't want it, check it again after January 19, 2027.
 
 ## How we checked
 
 On December 7, 2026, we saved copies of these Anthropic pages: the Claude Help Center articles "Use Claude's chat search and memory to build on previous context," "Use incognito chats," "Import and export your memory from Claude" and "Understanding Claude's personalization features"; the Anthropic Privacy Center pages "Is my data used for model training?," "How do I change my model improvement privacy settings?" and "How long do you store my data?"; the Claude changelog entries of July 10 and August 25, 2026; and Anthropic's September 11, 2025 announcement "Bringing memory to Claude," updated October 23, 2025. The help-page screenshots were taken the same day.
 
-We couldn't sign in to Claude, so we haven't seen the settings screens ourselves, and the dialogs may look different on your account. Where Anthropic's pages disagree, such as the two names for the memory switch, we've given both.
+We couldn't sign in to Claude, so we haven't seen the settings screens ourselves, and the dialogs may look different on your account. On December 30, 2026, we compared the memory and import articles with our copies. Several buttons had new names, turning off sensitive topics now offers two choices, and the memory article had added the January 19, 2027 change for older Team and Enterprise organizations. Our screenshots and charts show the pages as they were on December 7.
 
 ## FAQ
 
@@ -173,4 +173,4 @@ Anthropic says the **Memory** option doesn't appear if memory is already off for
 
 ### Can you import ChatGPT memory into Claude?
 
-Yes, on the web and in Claude Desktop. Select **Start import** in **Settings > Your Claude**, paste the list your other assistant gives you using the prompt Anthropic provides, and select **Add to memory**. Anthropic calls imports experimental and says Claude may leave out personal details that aren't about work.
+Yes, on the web and in Claude Desktop. Select **Import** in **Settings > Your Claude**, paste the list your other assistant gives you using the prompt Anthropic provides, and select **Add to memory**. Anthropic calls imports experimental and says Claude may leave out personal details that aren't about work.

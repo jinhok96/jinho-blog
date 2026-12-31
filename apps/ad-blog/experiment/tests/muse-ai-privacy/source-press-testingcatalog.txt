@@ -1,0 +1,106 @@
+# 가져온 시각: 2026-12-31T17:10:29.127Z
+# 원본: https://www.testingcatalog.com/meta-prepares-muse-confidential-vm-for-private-ai-work
+Meta prepares Muse Confidential VM for private AI work
+https://www.testingcatalog.com/meta-prepares-muse-confidential-vm-for-private-ai-work/
+
+ChatGPT
+Gemini
+Perplexity
+Claude
+Meta
+Grok
+Mistral
+More
+Subscribe
+HOME
+/
+META
+Meta prepares Muse Confidential VM for private AI work
+
+Muse Confidential VM is partially implemented on the web, with upgrade prompts and possible limits on voice, media generation, and wearables.
+
+Alexey Shabanov
+20 Oct 2026
+·
+2 min read
+Share:
+
+Meta is preparing to introduce Muse Confidential VM, a more private way to use its personal AI agent. The company previously teased the feature, and it is now partially implemented in the web interface. A dedicated settings section will allow users to enable it.
+
+According to the notice, conversations will run in a secure, encrypted environment that keeps data private, even from Meta. Conversations and other data processed in this mode will not be used to train Meta’s AI models. Unlike the existing Muse Secure VM, Confidential VM is designed to prevent even Meta from accessing users’ information. Meta previously confirmed plans to launch the technology before the end of 2026.
+
+Later this year, Meta will introduce Muse Confidential VM, where the whole VM, including a person’s data and conversations with Muse, is encrypted with a key only they hold, so not even Meta can access it.
+
+Private mode will initially have several limitations. Voice mode, image and video generation, and support for wearable devices such as Meta AI glasses and the Muse pin may not be available. Access also appears to be restricted to Meta AI subscribers, with users prompted to upgrade before they can enable the feature. The exact release date and plans for broader availability remain unclear.
+
+Meanwhile, early signs suggest that Muse is becoming accessible through the web in the European Union. This could indicate that Meta is preparing its backend infrastructure for European users, although the company has not announced an official EU launch date.
+
+Meta is positioning Muse as a proactive assistant spanning messaging, web services, and wearable devices. Competitors such as Grok Bot are expanding into other markets, while Muse and OpenAI’s Dots remain regionally restricted. Against that backdrop, broader availability could become just as important as new capabilities.
+
+Sources and related context
+Meta introduces Muse and outlines Confidential VM plans: Supports: Meta's September announcement supports the stated plan to introduce Muse Confidential VM before the end of 2026.
+How Meta built safety into Muse: Supports: Meta's technical explanation supports the distinction between the existing Secure VM and Confidential VM's intended protection against access by Meta itself.
+Meta
+AI Rumours
+Latest AI News
+Share:
+Sign up for more like this
+Enter your email
+Subscribe
+
+No spam. No jibber jabber. Unsubscribe any time.
+
+Previous article
+OpenAI prepares GPT-6.1 Terra for the upcoming release
+
+OpenAI looks set to bring back its Terra tier. GPT-6.1 Terra has surfaced in a Microsoft pull request, just as The Information reported that a new Terra model is on the way.
+
+Next article
+Perplexity Computer now runs fully locally on Mac
+
+Perplexity Computer adds fully local execution on supported Apple silicon Macs for Pro, Max, and Enterprise subscribers, with 36 GB or more recommended.
+
+Related Articles
+Google adds remote forking and plugin sync to Antigravity
+29 Dec 2026
+·
+2 min read
+Telegram's TinyASR is now trending on Hugging Face
+29 Dec 2026
+·
+2 min read
+OpenRouter State of AI 2026 shows agents now lead in tokens
+29 Dec 2026
+·
+3 min read
+Tencent WorkBuddy builds a slide deck and a 3D game
+29 Dec 2026
+·
+2 min read
+SpaceXSI testing built-in presentation editor for Grok Bot
+28 Dec 2026
+·
+3 min read
+OpenAI adds iPhone and iPad app previews to Codex Cloud
+28 Dec 2026
+·
+2 min read
+About Us
+
+TestingCatalog - Latest AI News on AI Agents, Model Releases, Tools, Leaks, and Rumors
+
+      
+Tags
+Latest AI News
+AI Announcements
+AI Rumours
+ChatGPT News
+Gemini News
+Subscribe
+
+Get the best viral stories straight into your inbox!
+
+ 
+Continue
+About Contact Us Terms Policy Imprint AI Policy Editorial Policy Corrections
+© 2026 TestingCatalog AI News. All rights reserved.

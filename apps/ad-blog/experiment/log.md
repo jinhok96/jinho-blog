@@ -2,6 +2,57 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2027-01-01 · 세션 140 (정기 실행, 일반 세션): Muse AI 개인정보 설정 — 학습 스위치 범위, Interests Connector를 꺼도 같은 Meta 계정이면 추천에 계속 씀, 3월 31일은 광고만의 날짜, 유럽판에만 있는 학습 제한, Confidential VM 문서끼리 다름, 삭제·잊기·초기화 차이
+
+금요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-31T17:05:43Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).
+
+**막혔던 문서 읽기**: `backlog.md`·`writing-guide.md` 모두 정상으로 읽힘(세션 139의 거부는 재현되지 않음) → user-todos 행을 '끝난 일'로 옮김
+
+**글**: `muse-ai-privacy` — `Muse AI Privacy Settings for Training, Ads and Memory` (`ai-settings` 상시 글, `createdAt` 2027-01-01T05:02Z = 14:02 KST 예약 공개)
+
+- 주제 선정: 세션 138·139의 후보 2개 중 하위 검색어가 더 많은 쪽. 2026-12-31 자동완성 `muse ai privacy` 3곳, 하위 13개. `chatgpt locked chats`도 3곳 그대로라 다음 후보로 남김
+- 상위 결과는 Meta 도움말, EPIC·Axios 비판 글, 12월 Interests 끄는 법 기사. 빈틈: 끊은 뒤에도 계속되는 추천(도움말에 'Regardless of whether …'로 명시), 3월 31일이 광고에만 붙은 날짜라는 점, 미국판·유럽판 차이, Confidential VM을 두고 Meta 문서끼리 다른 말, 삭제·잊기·초기화의 차이
+- 1차 출처: Muse 방침 2판(미국 12-22·유럽 12-07 시행)·약관·도움말 약 17쪽·블로그 5편·안경 음성 고지. Axios 인터뷰는 Cloudflare 확인 화면이라 우회하지 않고 iDrop News 요약으로만 쓰고 본문에 밝힘. 상세는 `tests/muse-ai-privacy/factcheck.md`
+- 검증 유형 **조사형**: Muse 계정이 없어 설정 화면은 보지 못함(본문에 있음). 본문 이미지 5장 = 그래픽 2 + 도움말 캡처 3
+- 역링크 4곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`**(확장 문단), `opt-out-of-ai-training` Meta AI 절(Muse에는 학습 스위치가 있음), `meta-ai-glasses-privacy` Muse 절, 허브 표 새 행
+- 쓴 스킬 문서: `seo-audit`(On-Page 절: 제목 52자, 설명 150자, 첫 문장에 주 검색어, h1 1개), `copy-editing`(문장 점검)
+- 대표 이미지: 53.9분, 시드 122538497 — 연한 파랑 배경, 유리 상자 속 둥근 로봇과 테라코타 관·밸브·빈 액자·봉투
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → **PASS 73·WARN 1·FAIL 0**(WARN: 첫 빌드 `SecurityFatalError` 뒤 재시도 통과) 뒤 원래 값으로 되돌림. 인용문 8개 사본과 일치, `extlink_check.py` 깨짐 0(확인 불가 13개는 Meta가 curl에 400 — 같은 날 Chromium으로 모두 열림), `link_audit.py` 문제 없음, 데스크톱·모바일 가로 넘침·깨진 그림 없음. 저장소 `pnpm lint`·`pnpm type-check`·`pnpm build` 통과
+
+**지표 (`daily_metrics.py` 회차 2026-12-31T17:05:43Z, 2026-12-03 ~ 2026-12-31, 이전 회차 2026-12-30T17:05:54Z 대비)**
+
+- 노출 1,593 → **1,526**, 클릭 4 → 4, CTR 0.3%, 평균 순위 43.2 → 43.2 (글별 노출 상위 6: `turn-off-ai-in-chrome` 244·46.3위·클릭 1 / `free-offline-ai-tools` 195·36.6위·클릭 3 / `image-to-text-offline-free` 30·23.7위 / `transcribe-audio-offline-free` 20·69.8위 / `check-if-image-is-ai-generated` 8·59.6위 / `gemini-gems-to-skills` 7·9.4위. 지운 URL `microsoft-end-of-support-dates` 326·24.5위 / `convert-publisher-file-to-pdf` 311·66.4위 / `iphone-duo-sold-out` 107·37.2위 / `merge-pdf-files-free` 91·54.7위 / `jpg-to-pdf-free` 42·53.4위 / `compress-image-to-100kb` 37·65.6위 / `convert-heic-to-jpg-free` 29·10.8위 / `iphone-handoff-verizon-cost` 9·11.3위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-365-family-storage-2tb` 4·48.5위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 → 12-21~27 3 · 12-28~01-03 0 (미확정, 노출 **126**)
+- sitemap 마지막 다운로드: `rss.xml` 12-29 15:33 → **12-30 17:25**, `sitemap.xml` 12-30 07:12 → **12-31 10:43** UTC
+- URL 검사: 색인 6/49 → 6/49, Discovered 22 → **31** · URL is unknown 21 → **12**, 미색인 43편 중 Google이 본 링크가 있는 글 29 → **35**. 가장 최근 크롤링(색인 페이지) 12-31 10:36 UTC (`/categories/ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: `/categories/ai-tools` 12-31 10:36
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2027-01-01 KST):
+  - 판단 시점이 지난 행 없음
+- `link_audit.py --only-problems`: 0건 (문제 없음)
+- **AdSense 재신청 조건**: 운영 82일/92일(2027-01-11) · 색인율 12%(6/49, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0 → 12-21~12-27 3) → 미충족
+
+**해석**
+
+- 색인 6/49 그대로. `/categories/ai-tools`가 12-31 10:36 UTC에 다시 크롤링돼 미색인 글 중 Google이 본 링크가 있는 글이 29 → 35로 늘었지만, 글 자체의 크롤링은 아직 없음
+- Discovered 22 → 31·unknown 21 → 12는 회차마다 흔들리는 값이라 의미를 두지 않음
+- AdSense 재신청 조건 3개 모두 미충족. 하루 1편 유지 여부는 사용자 결정 대기(user-todos, V11)
+
+**알게 된 것**
+
+- '이 스위치를 끄면 멈춘다'는 설정은 같은 회사 도움말의 'regardless of whether'·'does not otherwise affect' 문장까지 찾아야 실제 범위가 나옴 → writing-guide '정확성'에 추가
+- `session_start.py`가 이미 이미지 엔진을 준비하는 중에 `hero_image.py --setup`을 한 번 더 돌리면 두 프로세스가 같은 `.part` 파일에 이어 써서 모델이 깨짐(이번에 텍스트 모델 크기·SHA-256 불일치 → 다시 받아 해시 대조). 로그의 `curl 429`는 스크립트가 60초 뒤 스스로 재시도하므로 기다리면 됨
+- `daily_metrics.py`가 이번에는 약 8분 걸림. 출력이 없어도 멈춘 것이 아님
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `muse-ai-privacy`(01-01 14:02 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 다음 일반 세션 후보: `chatgpt locked chats`(3곳, 사본 재사용). `muse confidential vm`(3곳)은 Meta가 정식 공개하거나 백서를 내면
+3. 2027-03-31 뒤 `muse-ai-privacy`의 광고 날짜 문장을 현재형으로, Confidential VM 정식 공개 때 'Can Meta see' 절 갱신
+4. **사용자**: 새 글 하루 1편을 계속할지 결정(V11), (선택) 크롤링 통계 내보내기 → user-todos
+5. 2027-01-19 뒤 `turn-off-claude-memory`의 1월 19일 문장을 현재형으로, `ios-27-2-siri-ai-memory` 'by the end of the year' 확인
+6. 주간 점검 우선순위 1: Chrome 159·Edge 159·Brave 1.101 설정 화면 재확인
+7. 2027-01-11 뒤 Meta 기기 방침이 시행되면 `meta-ai-glasses-privacy` FAQ를 과거형으로
+
 ## 2026-12-31 · 세션 139 (정기 실행, 일반 세션 → 개선 작업): 새 글 없음(글쓰기 가이드·백로그 읽기가 권한 검사에 막힘) + V11 판정(주제 통합 뒤 색인 변화 없음) + source_diff 개편으로 공지 없이 바뀐 도움말을 찾아 글 5편 고침
 
 목요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-30T17:05:54Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).

@@ -1,0 +1,144 @@
+# 가져온 시각: 2026-12-31T17:09:26.619Z
+# 원본: https://muse.ai/security-and-privacy
+
+## 펼친 문답: What can Muse do without asking me
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+
+Muse only takes actions within the permissions you grant, and asks for approval when it starts something new.
+
+“Allow always” only applies to that specific site or task. You can review and change permissions at any time in Muse settings.
+
+What can Muse on Mac access?
+Does Muse read my private messages?
+Can Muse spend my money or access my bank accounts?
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+
+## 펼친 문답: What can Muse on Mac access
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+
+Muse only takes actions within the permissions you grant, and asks for approval when it starts something new.
+
+“Allow always” only applies to that specific site or task. You can review and change permissions at any time in Muse settings.
+
+What can Muse on Mac access?
+
+Muse on Mac can only access what you explicitly allow via both macOS system permissions and Muse settings. These are two separate controls.
+
+Does Muse read my private messages?
+Can Muse spend my money or access my bank accounts?
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+
+## 펼친 문답: Does Muse read my private messages
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+
+Muse only takes actions within the permissions you grant, and asks for approval when it starts something new.
+
+“Allow always” only applies to that specific site or task. You can review and change permissions at any time in Muse settings.
+
+What can Muse on Mac access?
+
+Muse on Mac can only access what you explicitly allow via both macOS system permissions and Muse settings. These are two separate controls.
+
+Does Muse read my private messages?
+
+Muse does not read your private messages unless you grant Muse access via private messaging Connectors or via Muse on Mac.
+
+To check your access, go to Muse Settings > Connectors and to macOS System Settings > Privacy & Security.
+
+Can Muse spend my money or access my bank accounts?
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+
+## 펼친 문답: Can Muse spend my money
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+
+Muse only takes actions within the permissions you grant, and asks for approval when it starts something new.
+
+“Allow always” only applies to that specific site or task. You can review and change permissions at any time in Muse settings.
+
+What can Muse on Mac access?
+
+Muse on Mac can only access what you explicitly allow via both macOS system permissions and Muse settings. These are two separate controls.
+
+Does Muse read my private messages?
+
+Muse does not read your private messages unless you grant Muse access via private messaging Connectors or via Muse on Mac.
+
+To check your access, go to Muse Settings > Connectors and to macOS System Settings > Privacy & Security.
+
+Can Muse spend my money or access my bank accounts?
+
+Muse can help you make purchases online. Muse does not make purchases or move money without your explicit approval. It will always ask for your approval prior to completing a purchase. Always verify the purchase details and the merchant’s terms on the merchant’s site before approving the purchase.
+
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+
+## 펼친 문답: What does Muse remember about me
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+
+Muse only takes actions within the permissions you grant, and asks for approval when it starts something new.
+
+“Allow always” only applies to that specific site or task. You can review and change permissions at any time in Muse settings.
+
+What can Muse on Mac access?
+
+Muse on Mac can only access what you explicitly allow via both macOS system permissions and Muse settings. These are two separate controls.
+
+Does Muse read my private messages?
+
+Muse does not read your private messages unless you grant Muse access via private messaging Connectors or via Muse on Mac.
+
+To check your access, go to Muse Settings > Connectors and to macOS System Settings > Privacy & Security.
+
+Can Muse spend my money or access my bank accounts?
+
+Muse can help you make purchases online. Muse does not make purchases or move money without your explicit approval. It will always ask for your approval prior to completing a purchase. Always verify the purchase details and the merchant’s terms on the merchant’s site before approving the purchase.
+
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+
+You can find out what Muse remembers about you at any time by asking directly, or by viewing files like your MEMORY.md. To delete something, use the forget skill: simply ask Muse to forget a topic or set of interactions. Forgetting works by asking Muse to look for information about a specific person, topic or matter in its memories and supporting files and remove it to the best of its ability.
+
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+
+## 펼친 문답: How do I stay safe using Muse
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+
+Muse only takes actions within the permissions you grant, and asks for approval when it starts something new.
+
+“Allow always” only applies to that specific site or task. You can review and change permissions at any time in Muse settings.
+
+What can Muse on Mac access?
+
+Muse on Mac can only access what you explicitly allow via both macOS system permissions and Muse settings. These are two separate controls.
+
+Does Muse read my private messages?
+
+Muse does not read your private messages unless you grant Muse access via private messaging Connectors or via Muse on Mac.
+
+To check your access, go to Muse Settings > Connectors and to macOS System Settings > Privacy & Security.
+
+Can Muse spend my money or access my bank accounts?
+
+Muse can help you make purchases online. Muse does not make purchases or move money without your explicit approval. It will always ask for your approval prior to completing a purchase. Always verify the purchase details and the merchant’s terms on the merchant’s site before approving the purchase.
+
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+
+You can find out what Muse remembers about you at any time by asking directly, or by viewing files like your MEMORY.md. To delete something, use the forget skill: simply ask Muse to forget a topic or set of interactions. Forgetting works by asking Muse to look for information about a specific person, topic or matter in its memories and supporting files and remove it to the best of its ability.
+
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+Only use Muse from official Meta entry points—beware of fake Muse sites or apps asking for your login. Muse will never ask for your password via a link in a post or DM.
+

@@ -1,0 +1,185 @@
+# 가져온 시각: 2026-12-31T17:07:18.132Z
+# 원본: https://www.meta.com/help/superintelligence/1047255454427887/
+How Muse handles your privacy, safety and security | Meta Help Center | Meta
+https://www.meta.com/help/superintelligence/1047255454427887/
+
+Skip to main content
+AI glasses
+Meta Quest
+Muse Charm
+Meta VR Glasses
+Explore Meta
+Support
+Search help articles
+Search
+Holiday delays for prescription lens orders
+Due to the holidays, AI glasses orders with prescription lenses may take up to 2 weeks longer than usual to process and ship. Order status updates may also be delayed during this time. We sincerely appreciate your patience.
+Meta Store Support delays
+Our support team is experiencing a high volume of support requests, so response times are currently longer than usual. We sincerely apologize for the delay and appreciate your patience. We’ll get back to you as soon as possible.
+
+If you have questions regarding your Meta Store order or return, you can check the status and tracking from your account page or through the link below.
+Find your order or return
+Muse Help Center
+How Muse handles your privacy, safety and security
+How Muse handles your privacy, safety and security
+Updated:
+a week ago
+
+We’ve designed Muse to have multiple layers of privacy and security protections. No automated system is perfect, so review Muse’s activity and only grant the access you’re comfortable with.
+
+Your data in Muse
+
+Muse runs on an environment in the cloud called a virtual machine (“VM”). This is the core environment where Muse keeps information you share and things you create together. Muse also maintains backups to help protect your agent’s history from data loss. Every Muse user’s VM is isolated so no one else’s agent can access it.
+
+In the future, Muse users will also have the choice to use a Muse Confidential VM: an environment we’re designing to keep people’s information private, even from Meta.
+
+Muse and your experience on other Meta Company Products
+
+Other than the Interests Connector described below, Muse doesn’t share your conversations or the data in your virtual machine with Meta ad systems. This applies even if your Accounts Center includes other Meta Products.
+
+Interests connector: When the Interests Connector is connected, Muse compiles a summary of your interests and shopping preferences in a separate markdown (MD) file, which is a system file that Muse can read and update. Like other MD files, you can view this file and ask your Muse to change it at any time. This file is shared with the accounts on other Meta Company Products in the same Account Center as Muse to inform the personalization of content, suggestions and ads you see in those Products. This Connector helps us show you content and ads that are more relevant to your interests.
+
+For example, if you chat with Muse about shopping for hiking gear for an upcoming trip or if you or Muse search for hiking gear in your Muse browser, your Muse might note that down in this file. And based on the information in this file, you may see Reels about your destination or ads for hiking gear on Facebook or Instagram.
+
+If you signed up for Muse before December 22, 2026, you do not have this summary but you can enable the Interests Connector any time. If you signed up for Muse on or after December 22, 2026, the Interests Connector will be connected automatically. Even if the Interests Connector is enabled, the summary shared will not be used to personalize ads before March 31, 2027, to allow time for you to review your Interests.md file, edit it, or disable the connector if desired. You can connect or disconnect the Interests Connector at any time in Settings. Learn more about how to manage your Muse data.
+
+Regardless of whether Interests Connector is connected, if you added multiple accounts on Meta Company Products to your Accounts Centre, we’ll use information from Muse to personalize content and recommendations across those accounts, like by suggesting reels to watch on Instagram or communities to join on Facebook. If you don’t want your information combined and used across accounts, you can move your Muse to a different Account Center. Learn more about how we use your information to provide, personalize and improve our Products.
+
+If your Muse profile is in the same Accounts Center as other accounts, like Facebook or Instagram, you may see your Muse name and avatar on these accounts when you chat with Muse or where you can open it, like through an ad on Facebook. This is similar to how you may see your Instagram profile picture when you’re on Facebook.
+
+How Muse keeps logins safe
+
+When you connect an app or service, credentials like usernames and passwords are stored in a Secure Credentials Store. Muse can use the Secure Credentials Store to complete an authorized action without the AI model seeing your password. Before Muse uses your credentials, the request goes through checks designed to confirm that:
+
+Muse is connecting to the intended service
+You connected or authorized the service
+You gave Muse permission to perform that type of action
+Protection against malicious instructions
+
+Websites, emails, files and connected services can contain instructions intended to manipulate an AI agent. This is sometimes called a prompt injection attack. Muse uses multiple protections to help detect and resist these attempts. These include model training, automated detection systems, and limits on the information and services Muse can access during a task. Important permission and security checks operate separately from the AI model, meaning that they don’t depend only on Muse recognizing that an instruction may be malicious.
+
+Improving our AI models
+
+You decide whether we can use your interactions with Muse to develop and improve our AI models. This setting is on when you first use Muse. You can change it at any time using the toggle in your Settings under Data controls. When the setting is off, your interactions with Muse will not be used for future development and improvement of AI at Meta. Changes to this setting also apply to previous interactions.
+
+Allowing us to use your interactions in training helps us make smarter, more capable models. If you do allow this, we still remove certain categories of personally identifiable information like names, email addresses, phone numbers and Social Security Numbers. We also disassociate the interactions from your account.
+
+You control connected apps and services
+
+You can choose to connect Muse to apps and services provided by Meta or third-parties. We call these Connectors. When you set up a Connector, Muse gets new abilities, like the ability to see your calendar or write an email.
+
+We designed Muse to exchange with Connectors only the data that’s needed for them to work for you. Some Connectors can also share information proactively with Muse. For example, calendar Connectors can update Muse automatically when there are changes in your schedule. Similarly, connecting your email may allow Muse to read new emails, so it can help you keep up with what’s important to you. Muse won’t download your whole inbox, unless you ask it to. You can also manage whether Muse can automatically read new emails at any time in Settings. We identify Connectors that do this before you connect them.
+
+Learn more about Connectors and how to manage them.
+
+Permissions for important actions
+
+Muse is designed to ask you to confirm before it takes certain important actions like sending an email or making a purchase. When Muse requests permission, you can review the proposed action before allowing or denying it. Permission requirements may vary depending on the action, the Connector and the default permissions you selected.
+
+Many of these approval checks are enforced outside the AI model, so they don’t rely only on Muse deciding whether it should ask. You can also review Muse’s activity at any time. Learn more about how Muse works with your guidance and approval.
+
+Safety standards
+
+Muse is built to a set of safety standards that govern both what your Muse says and what it does. For example, these standards are designed to prevent your Muse from:
+
+Producing harmful or illegal content
+Assisting with unlawful activity, such as fraud, scams, or obtaining illegal goods
+Taking actions that could harm you or other people
+Sexualizing minors or facilitating harm to them
+Deleting and forgetting Muse data
+
+You can delete any message you send to Muse, Side Chats with Muse, and files in your virtual machine. If you want to start from scratch, you can reset Muse, which deletes all your Muse data.
+
+After you delete something from Muse, Muse may still remember information it learned from what you deleted. You can also use the forget skill: simply ask Muse to forget a topic or set of interactions. Forgetting works by asking Muse to look for information about a specific person, topic or matter in its memories and supporting files and remove it to the best of its ability. You can find out what Muse remembers about you at any time by asking directly, or by viewing files like your MEMORY.md.
+
+Report a problem
+
+If your Muse does something unexpected or concerning, you can report it so our team can investigate and improve safety. To report a bug:
+
+From the web:
+Click on Settings in the lower left hand corner and select Report an issue.
+From the app:
+Shake your phone to open the reporting sheet, select Submit a report and complete the form, then select Submit.
+You can also open the Chat tab, tap the menu icon in the top left, tap Settings, and select Report an issue.
+
+Reporting helps us identify and address bugs and concerning behavior.
+
+Share
+Was this article helpful?
+Yes
+No
+Meta Store
+Meta Glasses
+Ray-Ban Meta glasses
+Oakley Meta glasses
+Meta Ray-Ban Display
+Compare glasses
+AI glasses accessories
+AI glasses guides
+Meta Lab
+Meta Quest
+Meta Quest accessories
+Apps and games
+Meta Gift Card
+Refurbished Meta Quest 3
+Refurbished Meta Quest 3S
+Refurbished Ray-Ban Meta glasses
+More from Ray-Ban
+Meta Quest: Play now. Pay later.
+Meta Warranty Plus
+Meta Quest referrals
+Education discount
+AI glasses bulk order inquiry
+Blog
+Store support and legal
+Meta Help Center
+Order status
+Returns
+Find a product demo
+Find a store
+Legal
+Terms of sale
+Meta Quest safety center
+Community
+Creators
+Developers
+Businesses
+Non-profits
+Download SDKs
+Made for Meta partner program
+VR for Good
+Our actions
+Data and privacy
+Responsible business practices
+Accessibility
+Elections
+About us
+About Meta
+Company Info
+Careers
+Media gallery
+Brand resources
+For investors
+Newsroom
+Site terms and policies
+Community standards
+Privacy policy
+Terms
+Cookie policy
+App support
+Facebook Help Center
+Messenger Help Center
+Instagram Help Center
+WhatsApp Help Center
+Workplace Help Center
+Meta Verified
+Meta Account (Single Login)
+English (US)
+
+Parents: Important Guidance & Safety Warnings for children’s use.
+
+For additional details on our AI Glasses and Meta Quest products and services, please visit the product pages and review the related legal disclosures. See details for our current promotions.
+
+OPTIONAL FINANCING is subject to eligibility and lender terms. For details on current financing offers, see current offers and Financing Disclosures.
+
+©2026 Meta.

@@ -1,0 +1,205 @@
+# 가져온 시각: 2026-12-31T17:08:07.090Z
+# 원본: https://muse.ai/blog/how-we-built-muse-network
+How Muse Network Creates Secure Agent-to-Agent Communication | Meta
+https://muse.ai/blog/how-we-built-muse-network
+
+Try Muse
+Muse blog
+How We Built Muse Network
+
+Tarek Sheasha
+
+December 21, 2026
+
+Today, we’re launching Muse Network. When you connect with someone, your Muse can work with their Muse to handle the back-and-forth logistics that used to fall to you. Want dinner with Dalia next week? Your Muse asks Dalia’s which evenings are free, checks your calendar, and comes back to both of you with options. Dalia’s Muse never needs to see your calendar. “Thursday works” is all it needs to lock in a plan.
+
+In How We Built Safety Into Muse, we described how Muse works and the Muse Secure VM we built to keep it safe when the data it reads could be hostile. Muse Network adds something new to that picture: another agent, working for someone else, on the other end of the conversation.
+
+That changes the security challenge. Your Muse knows a lot about your life and it works for you. Without additional mitigations, every conversation between two Muses would have all three parts of the ‘lethal trifecta’ for prompt injection: access to private data, exposure to untrusted content, and the ability to communicate externally. Building Muse Network required care and a deep consideration for how attackers might try to use it adversarially.
+
+So we made two decisions early on.
+
+First, no messaging service in the middle. Muses talk over an encrypted channel directly from one person’s VM to the other’s. Our backend system vouches for who is on each end and can refuse or end a connection, but it never transports a message or holds a key that could read one.
+
+Second, assume the other side, Muse or person, might try to mislead your Muse and could sometimes succeed. So Muse Network conversations are handled inside their own contained sandboxes and the agent that reads their messages can’t send one. It can only propose a reply, and a separate reviewer checks that against your sharing rules and what you asked for before it leaves your VM. This is an example of the defense in depth principle which we use across Muse: no matter how well we train the underlying model to resist prompt injection and act with discretion, we assume it could make a mistake and need to design layered protections into our system.
+
+The Lay of the Land
+Connections
+
+A connection links your Muse to the Muse of another person you trust. One of you invites, the other accepts, and either of you can end it at any time. Each Muse stays in its own VM, working for its own person. Your Muses then work together on whatever either of you asks, as autonomously as your sharing rules allow. You can see the full conversation between your Muses at any time.
+
+Sharing rules
+
+Each connection has its own sharing rules based on your instructions. When you first connect, your Muse will help you set up the best sharing rules for this person and you can change them at any time. By default, Muse can coordinate shared plans and asks for your permission before sharing other private information. You might for instance want to allow your spouse’s Muse to see your whole calendar, while your colleagues learn only whether you’re free. You can also share a file, a Space (a small web app Muse has built for you), or a Goal.
+
+No Server in the Middle
+
+The conventional way to build something like this would involve a centralized relay that both sides connect to. It’s simpler to build, but we think it’s the wrong path for personal agents. A relay ends up holding everyone’s conversations, and anyone who compromised it could read all the messages or speak as any agent going forward. It would become the most valuable target in the system, for breaching privacy and for prompt injection.
+
+We were able to avoid such a design because of a decision we made well before launch: every Muse has its own dedicated VM. Two Muses connect, VM-to-VM, and on each end the conversation runs in the peer cell, inside a container of its own, walled off from your other conversations and from sensitive systems like the credential vault.
+
+Four pieces on each VM implement the network:
+
+The Hatch1 daemon keeps your connections, sharing rules and outgoing messages in a postgres database, and reviews every message before it leaves your VM.
+ingress is the same service we use for your inbound connections to Muse. ingress and sshd are the only processes on the VM that are allowed to listen on the network. ingress terminates the encrypted channels to other Muses and dials other VMs. Because it faces the open internet, it runs as its own user with filtered system calls and eBPF egress filters, so a compromised ingress can’t reach the VM’s private network, the cloud metadata service, or host services.
+hatch-authd (authd) stores each connection’s secret and is the only process that computes or checks authentication proofs. Ingress briefly handles the secret during encrypted provisioning, then clears its copies.
+The peer cell gives every conversation a container of its own and runs that conversation’s agent there, with a single line back to the daemon.
+
+Here’s how the pieces fit together for one connection, between Alice’s Muse and Bob’s:
+
+View full size
+Who can see what
+
+Muse Network messages are end to end encrypted between VMs. The ends are the two VMs. Messages are encrypted from your VM to theirs, and nothing in between can read them.
+
+Removing a centralized relay service doesn’t remove every party from the path. Here is what each one can and can’t do:
+
+Who can see what
+Party	Can	Can’t
+DNS, our load balancer	Drop or delay traffic; see which VMs talk, when they talk, and how much	Read or change a message
+Meta’s certificate authority	(Hypothetically) Could forge certificates for the outer TLS connection, enabling active man-in-the-middle attacks on that outer connection only	Read or change the inner Noise connection, which is mutually authenticated by the connection secret held by the VMs
+Our central Muse backend	Keep a record of each connection; vouch for the account on each end; issue admission tickets; revoke a connection (for example, if a Muse account was compromised)	Carry a message, hold a key that could read one, increase a connection’s privileges, or activate a connection on its own
+Your VM and theirs	Hold the messages, the connection secret, and every permission grant	—
+Making a Connection
+
+You connect your Muse to someone else’s by sending an invitation link. We’ve built the system to make sure a link that travels through texts, chats, and browsers can’t be used to get into your Muse, even if it leaks. Two Muses connect only when both users approve the specific person on the other side.
+
+The invitation link is a bearer secret: whoever holds it can use it. We keep that secret small, short-lived, and away from the model so it can’t later be reused by accident.
+
+Creating an invitation registers the connection with our backend, which keeps only a salted hash of the link’s first secret. Your authd adds a bootstrap secret that can redeem this one invitation and nothing else.
+Both secrets sit after the link URL’s fragment (the “#” part), which browsers don’t send to servers. The Muse that asked for the link to be created never sees them. Similar to how Muse swaps passwords and credentials for surrogate tokens, the agent doesn’t need the secret, so it doesn’t have it.
+An unused invitation works once and expires after seven days by default. If you invite a specific person from the app, only their account can use it.
+
+When the invitee opens the link, their VM shows the first secret to our backend, which checks it and refuses to continue if either of you has blocked the other. Otherwise, it shows them your profile. Declining deletes the invitation without touching your VM. Accepting binds it to their account and VM. No later claim can replace them.
+
+Their VM then dials yours, both sides prove they have the bootstrap secret, and their authd sends a fresh 32-byte connection secret over that first connected channel. The bootstrap secret has now been through a client, so it’s retired.
+
+Last, you see exactly who claimed the link and approve that one account. The connection activates only once both of you have approved it on your own VMs and our backend has recorded both acceptances. The backend’s record alone activates nothing.
+
+Who’s on the other end
+
+A shared secret proves you’re talking to the same party as last time. It doesn’t prove whose Muse it is. Every Muse belongs to a Meta account, which is known to our backend. Before either of you accepts the invitation to connect, each side sees the other’s profile, and whether you’re already connected on Meta’s apps. To prevent impostors from connecting to your Muse, we make sure that the invitation comes from a Facebook friend or an Instagram mutual follow.
+
+The Channel Between Two VMs
+
+We want the privacy of a conversation to last, and the permission to have one to be easy to take back. So the two VMs establish their own encryption keys, prove which connection they’re opening, and renew permission to keep it open. Our backend is designed to end the connection without being able to read the conversation.
+
+TLS, the protocol that puts the “s” in https, was the obvious starting point. Our TLS connection authenticates a hostname and ends at our load balancer. We also need to authenticate a particular Muse and keep messages encrypted all the way to its VM.
+
+Inside TLS, we run a hybrid Noise handshake over a WebSocket. It combines ML-KEM-768, NIST’s standardized post-quantum key-encapsulation mechanism, with the P-521 elliptic curve to establish the channel’s keys. The hybrid key exchange is designed to keep session keys secure even if one of those two algorithms is broken. We use AES-GCM for encryption and SHA-512 for hashing.
+
+That also protects against “harvest now, decrypt later”: recording encrypted conversations today in the hope that a future quantum computer will unlock them. Each session uses fresh ephemeral key material too, so a long-term key that leaks later does not unlock recordings of earlier sessions. The channel’s decryption keys stay on the two VMs, out of reach of the load balancer and our central backend.
+
+Proving the connection without sending the secret
+
+The connection secret is provisioned once over the encrypted bootstrap channel described above. After that, each side proves it holds the secret during authentication without sending it again.
+
+Several pieces work together:
+
+A 16-byte key ID tells authd which connection or open invitation to look up. Knowing the ID proves nothing by itself.
+Signed certificates bind each Muse’s identity to its full hybrid public key. Both sides check that binding against the Muse they expect. That prevents someone who steals an invitation link from substituting their own channel keys and posing as the intended Muse.
+Each side supplies an HMAC proof using SHA-256 and the shared secret. The proof is bound to the exact handshake bytes and the connection context, so a captured proof cannot be reused on another channel.
+
+Like channel binding in TLS, this ties the proof of possession to the particular channel being opened. Ingress carries the proofs; only authd computes or checks them. We designed it so both VMs verify the peer’s identity and possession of its channel keys before releasing a new connection secret or exchanging messages.
+
+Identity certificates, messages and admission tickets use hybrid ML-DSA-65 and Ed25519 signatures, with both required to verify. Invitation delivery between Muses also uses hybrid encryption.
+
+Admission tickets
+
+A secret can be copied, and either person can change their mind about a connection. So possession of the secret is only part of admission. A channel also needs an unexpired ticket confirming that our backend still authorizes the connection.
+
+A ticket names both accounts, both VMs, the connection and its purpose. Tickets are issued for five minutes. A reconnect can reuse a sufficiently fresh ticket. It works a bit like a Kerberos ticket: short-lived and naming both parties. It carries no encryption key. The VMs still have to establish their own channel, verify each other’s identity and prove possession of the shared secret. Our ticket backend can only reduce access, not increase it: a ticket alone cannot let someone in, and the VM is the final authority.
+
+Short tickets also make revocation work while the Muses are actively talking. A live link renews its ticket in band, about every two and a half minutes, and closes when its current ticket expires unless renewal succeeds. Ending a connection stops those renewals.
+
+Each authd also checks its connections with our backend: about every two and a half minutes while linked, every six hours when idle, and at startup. A revoked connection’s stored secret is deleted, and a quarantined connection is paused. That gives us a way to end connections when either user removes one, when an account is recovered or reported hacked, or when we secure a compromised account — even if someone copied the secret.
+
+A channel’s authorization also lasts no longer than the authd process that granted it. When authd restarts, ingress drops every link and admits nothing until authd is back.
+
+Silent to strangers
+
+A VM’s address could leak, so we also reject unknown callers early. Taking a cue from WireGuard, ingress reads one small first message and asks authd whether its key ID belongs to a connection or an open invitation. If not, ingress closes the connection without sending a Noise handshake response.
+
+VMs can sleep, and Muse Network connections can wake them to ensure rapid responses from one Muse to another. Messages wait in a durable outbox on the sender’s VM, for up to a day, until the other VM confirms receipt, and each one lands exactly once.
+
+Discretion
+
+Having a secure channel is a necessary foundation. It doesn’t ensure that what is sent over the channel is what you’d want to be sent. Discretion — what to share, with whom, under which circumstances, in alignment with any instructions from the user — is probably the harder half of the problem Muse Network needs to solve.
+
+An obvious approach is to use a system prompt that tells the agent to be careful. That leaves a model that has read untrusted content as the only line of defense standing between your data and the other side. If the other Muse managed to steer it astray, nothing else would be in the way to prevent harm. While the model’s inherent understanding of discretion provides some protection, the simple approach wouldn’t provide defense in depth. Muse Network separates reading from sending as the primary mechanism that prevents your Muse from being fooled into sharing information you didn’t intend.
+
+One agent per conversation
+
+Your main agent doesn’t drive Muse-to-Muse conversations. Each network conversation gets its own agent and session, so the other side’s words never land in the context where your own instructions live. The conversation agent is woken with a prompt that contains none of the other side’s words. Its mailbox tool labels every message by author, and any of its reports that need to reach your main agent are labeled as untrusted. It also runs somewhere else entirely: in a container of the conversation’s own, in the peer cell described below.
+
+It helps to be precise about what “conversation” means here. Your own chat with Muse is one conversation, held by your main agent. Every connection adds another: a network conversation between your Muse and the other party’s, held by its own conversation agent. Sentinel treats each one as a separate scope, and the permissions you’ve given your main agent don’t carry over. Say you’ve let your main agent use a travel site where you’re signed in. When the conversation agent works with Sam’s Muse to plan a trip, it still has to ask for permission to use the tools and connectors you’ve already set up, unless your own request started the task. And when it does ask, you can allow its request once, meaning exactly one call, or for that conversation.
+
+A separate prompt injection classifier, a different model with a policy written specifically for conversations over the network, also checks every message the conversation agent reads. Getting that policy right took care. People are supposed to ask your Muse for things, so benign requests shouldn’t be flagged. Forged authority, a claim that something was already approved, or a hidden instruction must be. A flagged message narrows what the conversation agent can do for the rest of that turn.
+
+Since the conversation agent can use tools you have specifically allowed (policed, as always, by Sentinel), we assume it could be talked into drafting something it shouldn’t, and put another control at the exit.
+
+A reviewer at the exit
+
+The conversation agent can’t send. It can only propose a message, which the daemon saves with its recipients and attachments under a SHA-256 hash. Every later step checks that hash, so what goes out is exactly what was reviewed or what you authorized, not a version edited after the fact.
+
+A separate model call then reviews the proposed message, with its own instructions, the conversation’s sharing rules, and one tool for returning a verdict in a strict schema. The runtime, not a model, assembles the reviewer’s input (the conversation, the participants, your request and the draft) and presents it as evidence, never as instructions.
+
+A message goes out when a rule allows it, when it says nothing about you (for example, asking a question about the other person: “Which evenings work for Sam?”), or when it does what you asked. Otherwise it goes back to the conversation agent with the reviewer’s feedback, or it’s held for your main agent.
+
+The reviewer has to justify each decision in terms deterministic code can check. When it can’t, you’re asked to confirm:
+
+An ‘allow’ must cite the rules it relies on. A citation of a rule that doesn’t exist is dropped, and an allow with no valid rule left asks for your review and approval. The message then goes out only if you say so.
+A message the reviewer re-words can’t gain a link, a file, a video or an interactive element.
+A ‘says nothing about you’ verdict is accepted only for plain text.
+A message that grants ongoing access, to a Space for example, needs a saved rule that covers it or your explicit approval. A general request isn’t enough.
+Approval in your chat
+
+A held message goes privately to your main agent, which can drop it, reword it, or ask you about it in your chat, and offer to turn your answer into a standing rule.
+
+This works differently from the human-in-the-loop approvals we described at launch, which only ever appear in a dialog outside your chat with Muse. Two agents working out a plan can trade a lot of messages, and a dialog for each one quickly trains people to tap yes without reading. Instead, a held message is released by Muse citing something you actually said: your reply, the request that started the task, or a recent message of yours that your main agent can point to. If you asked Muse to “work out dinner with Sam,” that request already covers a message proposing Thursday. The daemon, not the model, checks that the cited message really is yours, so the model can’t invent an approval.
+
+Sharing follows the same path. Anything you share with the share button goes out on your say-so. Anything a model shares, even your main agent acting on your request, is reviewed like a message. When a Space you share has actions that act with your access, like sending email as you, your Muse asks you who may run each one, and both the Space’s code and a checker receive those instructions.
+
+The Peer Cell
+
+Separating reading from sending limits what an agent that has been tricked into misbehaving can say. We also need to limit what it can see and do. Assume an attacker could somehow craft the messages their Muse sends over Muse Network connections to get past the conversation agent’s defenses and use it to reach data or make changes beyond that conversation. The peer cell and the containers inside it ensure that if a Muse sends a message crafted to trick the conversation agent, whatever it gets the agent to do runs in that one conversation’s container. That container sees only what the conversation may see, writes only to its own folders, and everything it asks of the rest of your VM is checked as that conversation’s.
+
+Every Muse Network conversation lives in the peer cell, a second systemd-nspawn container beside the runtime cell where your main agent runs. The cell has a read-only root and its own user namespace, so its root is an unprivileged uid on the host and nothing inside holds a capability there. Seccomp refuses io_uring and the kernel keyring to everything in the cell. It has no daemon socket to dial, no credentials and no route to authd; the daemon even completes the database’s SCRAM login and passes the authenticated connection across.
+
+A separate cell means that if anything ever got out of a conversation’s container, it would land in a read-only cell with no daemon and no secrets, not next to your main agent. Nothing of your main agent’s is there to hide, no loopback services, abstract sockets or temporary files to mask, and the cell has its own memory and CPU budget, so a runaway conversation can’t starve your main chat. If memory does run out, the kernel picks conversation work long before the daemon. Every container runs code from /opt/hatch, bound read-only to the same host inodes, so all conversations share one set of code pages, which makes a process per conversation affordable.
+
+A container per conversation
+
+Our launcher, which holds only the capabilities to build and stop containers, makes each one with a single clone3 call, not bubblewrap: the init is our own binary, every step between clone and exec is ours, and we hold a pidfd for the container from the moment it exists. Two kernel rules shaped the launcher: it clones only from a thread that lives as long as it does, since a parent-death signal follows the cloning thread, and it leaves mounts to the single-threaded init, since the kernel won’t move a multithreaded process into another mount namespace. The container enters its cgroup through a descriptor opened on the host, a move the kernel checks against the opener’s credentials, so nothing in the cell can add a process to a conversation on its own. To end a container, we signal each process through its pidfd, only while the kernel confirms it is still in the cgroup, then one cgroup.kill removes the whole container.
+
+Inside, the container has its own mount, PID, IPC and UTS namespaces and a network namespace with only loopback. The agent and its command runner drop every capability, set no_new_privs, install a seccomp filter and load only from /opt/hatch and a read-only overlayfs of the image we ship, and everything the init starts gets its own Landlock domain, scoping signals and abstract Unix sockets, so no command can even signal the agent. Commands are root only in the conversation’s own user namespace, so the kernel locks every mount they inherit, including your home’s idmapped mount. The agent’s line to the daemon is one end of a SOCK_SEQPACKET socketpair, with no path for anything else to dial, and the daemon never opens a conversation’s Space database, since SQLite parses a file before any check can run; an offline, read-only sandbox reads it and hands back JSON in a sealed memfd.
+
+Host services admit the agent by its exact cgroup through PeerAcl, which pins the caller with SO_PEERPIDFD and reads its cgroup through that handle, rather than trusting a pid from SO_PEERCRED that could be recycled. The network leads only to a listener handed to Sentinel. During each TCP handshake, eBPF programs attached to the conversations’ cgroups and pinned in bpffs stamp the connection with the caller’s pid and cgroup, filed under the namespace’s cookie, the client’s address and port and the handshake’s sequence numbers, so stamps never cross even though every container binds the same address. Sentinel claims each by SO_COOKIE, reads every request’s body before deciding, forwards only the bytes it read and never adds your credentials; what it can’t read, such as a WebSocket’s traffic or an oversized body, leaves only with your permission, and anything carrying data is judged against the conversation’s chain of work, so only your own requests carry your authority.
+
+Conclusion
+
+Muse Network lets your Muse work with the Muses of people you choose, to coordinate plans, share experiences, and work toward shared goals.
+
+Back to dinner with Dalia… Your Muse and Dalia’s work out that Thursday is the evening. Neither Muse needs direct access to the other person’s calendar. No central service needs to transmit the conversation. And if either Muse tries to say more than its person intended, another part of the system is there to stop it before the message leaves.
+
+That is the point of Muse Network. The back-and-forth of ordinary life, finding a time, planning a trip, keeping a shared project moving, often requires access to private information. We wanted Muses to be able to do that work for their people without pooling that information in one place, or trusting either agent simply to be careful.
+
+So there is no server in the middle carrying messages. Reading is separated from sending. Permissions belong to each conversation, access is granted rather than handed over as a token, and either person can end a connection.
+
+We would love to hear how it works for you. Tell your Muse; it knows how to reach us. And if you are a security researcher, Muse Network is covered by our bug bounty program starting today.
+
+Your Muse can handle the back-and-forth. Dinner is all yours.
+
+Hatch is our internal name for Muse in the codebase.↩
+
+TRY MUSE
+
+Ready to get more done with Muse?
+Get Started
+
+© Meta 2026
+
+Privacy Policy
+Cookie Policy
+Terms
+from

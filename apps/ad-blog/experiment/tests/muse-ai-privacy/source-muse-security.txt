@@ -1,0 +1,88 @@
+# 가져온 시각: 2026-12-31T17:07:28.141Z
+# 원본: https://muse.ai/security-and-privacy
+Muse Keeps Your Data Safe: Security & Privacy By Design | Meta
+https://muse.ai/security-and-privacy
+
+Log in
+
+SAFETY, SECURITY, AND PRIVACY
+
+Muse is designed to protect your information
+Get started
+Built to be safe, secure, and private
+Get started
+Your own dedicated virtual machine
+
+Your Muse works inside a Secure Virtual Machine (VM)—a dedicated computer in the cloud. It has first of its kind safeguards and protections so no one else’s agent can reach it.
+
+Layers of defense
+
+Muse is built with Defense in Depth—layered security protections to avoid reliance on possible single points of failure.
+
+Every interaction with the outside world runs through a Sentinel, which is a separate agent from your Muse. Muse proposes actions, but only Sentinel can grant permission to perform an action.
+
+You’re in control
+
+You stay in control of your Muse and decide the access it gets, what apps it connects to, and how much it’s able to do for you on its own. You set your permissions per connector to help ensure you have the oversight you want.
+
+It’s easy for you to stay in control and make changes—all you have to do is write in your main Muse chat.
+
+Muse: An agent you can trust, options you control
+Link’s purchase protection
+
+Muse checks out with Link built by Stripe, issuing a one-time card number for each purchase, so your real card number stays private. Eligible purchases are covered by Link’s purchase protections
+(opens in a new tab)
+.
+
+Muse requires your approval where it matters
+Your passwords stay private
+You choose your connectors
+Memory you control
+Learn more about privacy & security at Meta
+How We Built Safety Into Muse
+
+By going into detail about how Muse works under the hood, we hope to give you a sense of how — and how much — you can trust it in practice.
+
+Securing Muse: More Than $1 Million in Bug Bounties Paid Out
+
+We’ve now paid out more than $1 million to security researchers who found and responsibly disclosed issues via the Muse bug bounty program.
+
+How We Designed Muse
+
+For us, Muse gives us back the scarcest thing we have: time with the people we love.
+
+Resources
+
+Find more resources you can use to learn about how Muse builds privacy into its products.
+
+Muse Privacy Policy
+
+The Muse Privacy Policy outlines privacy details specific to Muse and explains what information we collect and how we use it.
+
+Read more
+AI at Meta Research
+
+The latest from AI at Meta research, including the new Muse Wonder series, Muse Spark, and open-weights AI models.
+
+Read more
+(opens in a new tab)
+Muse Help Center
+
+Important information to help you use Muse.
+
+Read more
+(opens in a new tab)
+FREQUENTLY ASKED QUESTIONS
+What can Muse do without asking me? What does “Allow always” include?
+What can Muse on Mac access?
+Does Muse read my private messages?
+Can Muse spend my money or access my bank accounts?
+What does Muse remember about me? How do I see or delete what Muse remembers about me?
+How do I stay safe using Muse? How do I spot a fake Muse?
+
+© Meta 2026
+
+Privacy Policy
+Cookie Policy
+Terms
+from

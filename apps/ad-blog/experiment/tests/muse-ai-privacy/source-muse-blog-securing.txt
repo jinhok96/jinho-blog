@@ -1,0 +1,46 @@
+# 가져온 시각: 2026-12-31T17:08:06.766Z
+# 원본: https://muse.ai/blog/securing-muse
+Muse's Bug Bounty Program Has Paid Over $1 Million | Meta
+https://muse.ai/blog/securing-muse
+
+Try Muse
+Muse blog
+Securing Muse: More Than $1 Million in Bug Bounties Paid Out
+
+David Singleton
+
+November 2, 2026
+
+We’ve now paid out more than $1 million to security researchers who found and responsibly disclosed issues via the Muse bug bounty program.
+
+Most security reviews ask: did we build what we said we’d build? Attackers ask a different question: what did you forget, and how can I chain it together to break in? Any system that claims to be secure must do adversarial testing. Bug bounties are one of the most effective ways to do that at scale—ours helps us validate the robustness of the security architecture we’ve built and meaningfully improves Muse’s security posture as the system evolves.
+
+The bug bounty program has been covering Muse privately since April and publicly since we launched on September 8th. We’ve received more than 630 submissions, identified 64 valid findings among them, and awarded ~$1.2 million USD in payouts to date.
+
+The largest single award was paid out four months before launch for a bug that allowed a researcher to get access to conversations and tokens in pre-release VMs used by employees and engineers testing the product. An authentication check treated a header added by a local HTTPS proxy as proof that a request came from a trusted source. During a system migration, the environment gained a second proxy layer. That meant requests from outside could carry the trusted header too. A researcher found this and demonstrated the exploit. We paid a $300,000 bounty for this report.
+
+At that time, the product was still in early internal testing. We shut the service down, addressed it immediately and continued by removing all trust in the local machine. Every report like this helps us structurally improve the system.
+
+Muse’s top award ($300,000) is several times higher than other major AI labs’ published maximums. We pay out bounties on a sliding scale: larger bounties for more serious exploits. All of them are among the most generous we’ve seen because we want the best researchers to direct their attention to Muse. To all of those researchers—thank you! We appreciate your work. Since the program began, we’ve paid bounties for bugs like:
+
+Prompt injection disguised as Muse’s own tools (bug bounty payment $90,000). A researcher built a web page that, when a user asked Muse to summarize it, imitated the status messages from Muse’s browsing tool. It got the agent to execute some actions which should have been caught. This helped us identify some additional signals to add to our prompt injection detection. We also changed how Muse handles suspicious tool output. In our testing, the classifiers now flag the original attack and 100 variations of it.
+
+One-time passcode detection missed certain cases (one part of an end-to-end attack, bug bounty payment $90,000). To protect user credentials, Muse redacts one-time passcodes from emails. A bug bounty report showed that certain types of formatting could bypass these filters. In response, we improved our redaction logic.
+
+A malicious Android app could obtain credentials (bug bounty payment $50,000). A bounty report showed that a malicious app could send a link into a privileged Muse web view inside our Android app. The link handler recognized a shared-page path without validating its host and loaded it. An attacker-controlled page could therefore obtain the web view’s credentials. We corrected our validation logic and credential scoping.
+
+Privilege escalation in the Mac app (bug bounty payment $1,000). To protect our users, the Mac app updates automatically. A bug bounty report showed that an attacker with access to the machine could abuse the automatic update functionality to run code with the privileges of the app. We updated the automatic update component to remove the vulnerability.
+
+If you like breaking things, our bug bounty continues to pay up to $300,000 for valid reports, including up to $130,000 for prompt injection attacks that affect one user. And if you’d like to put your bounty toward a good cause, we’ll double it. You can donate to a recognized charity through the program, and we’ll match the donation. You can also find a lot of detail on the design of Muse Secure VM and our approach to mitigate prompt injection in the detailed post we made at launch.
+
+TRY MUSE
+
+Ready to get more done with Muse?
+Get Started
+
+© Meta 2026
+
+Privacy Policy
+Cookie Policy
+Terms
+from

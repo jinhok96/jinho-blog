@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:05:54Z",
+ "updatedAt": "2026-12-31T17:05:43Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -11,7 +11,9 @@
     "/rss.xml"
    ]
   },
-  "chatgpt-temporary-chat": {},
+  "chatgpt-temporary-chat": {
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z"
+  },
   "check-if-image-is-ai-generated": {
    "indexedAt": "2026-10-12",
    "firstCrawlAt": "2026-10-11T16:44:14Z",
@@ -104,8 +106,10 @@
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
   "meta-ai-glasses-privacy": {
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z",
    "discoveredAt": "2026-12-29T17:05:51Z",
    "feedSeenAt": "2026-12-29T17:05:51Z",
+   "sitemapSeenAt": "2026-12-31T17:05:43Z",
    "discoveredVia": [
     "/rss.xml"
    ]
@@ -140,6 +144,7 @@
    ]
   },
   "pinterest-turn-off-ai": {
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z",
    "discoveredAt": "2026-12-24T17:06:14Z",
    "feedSeenAt": "2026-12-24T17:06:14Z",
    "sitemapSeenAt": "2026-12-24T17:06:14Z",
@@ -164,6 +169,7 @@
    "sitemapSeenAt": "2026-11-04T21:54:53Z"
   },
   "snapchat-my-selfie": {
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z",
    "discoveredAt": "2026-12-28T17:05:50Z",
    "feedSeenAt": "2026-12-28T17:05:50Z",
    "sitemapSeenAt": "2026-12-29T17:05:51Z",
@@ -361,6 +367,7 @@
    ]
   },
   "turn-off-my-ai-snapchat": {
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z",
    "discoveredAt": "2026-12-23T17:05:55Z",
    "feedSeenAt": "2026-12-23T17:05:55Z",
    "sitemapSeenAt": "2026-12-25T17:06:02Z",
@@ -398,6 +405,7 @@
    ]
   },
   "youtube-ai-age-verification": {
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z",
    "discoveredAt": "2026-12-24T17:06:14Z",
    "feedSeenAt": "2026-12-24T17:06:14Z",
    "sitemapSeenAt": "2026-12-25T17:06:02Z",

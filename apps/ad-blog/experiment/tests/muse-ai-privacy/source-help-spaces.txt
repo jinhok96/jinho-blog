@@ -1,0 +1,231 @@
+# 가져온 시각: 2026-12-31T17:09:47.065Z
+# 원본: https://www.meta.com/help/superintelligence/2074655449783957/
+How to use Muse Spaces | Meta Help Center | Meta
+https://www.meta.com/help/superintelligence/2074655449783957/
+
+Skip to main content
+AI glasses
+Meta Quest
+Muse Charm
+Meta VR Glasses
+Explore Meta
+Support
+Search help articles
+Search
+Holiday delays for prescription lens orders
+Due to the holidays, AI glasses orders with prescription lenses may take up to 2 weeks longer than usual to process and ship. Order status updates may also be delayed during this time. We sincerely appreciate your patience.
+Meta Store Support delays
+Our support team is experiencing a high volume of support requests, so response times are currently longer than usual. We sincerely apologize for the delay and appreciate your patience. We’ll get back to you as soon as possible.
+
+If you have questions regarding your Meta Store order or return, you can check the status and tracking from your account page or through the link below.
+Find your order or return
+Muse Help Center
+How to use Muse Spaces
+How to use Muse Spaces
+Updated:
+a week ago
+
+Spaces lets you build your own personal Muse mini-apps, from trackers and planners to games and creative projects, just by describing your idea. You do not need to know how to code.
+
+You can open a Space again whenever you need it. You can also ask Muse to change it. Customize Muse by adding Spaces to your sidebar or main tabs.
+
+Create or change a Space
+Go to Spaces and tap Create a space, or simply Chat in Muse.
+Describe what you want. For example: “Make a trip planner where I can save ideas and track bookings.”
+Open the Space that Muse creates. Check that it works as you expect.
+Ask Muse for changes. For example: “Add a packing list.”
+
+You can give Muse files or information to use in the Space. If you want it to use a calendar or another app, you may need to connect that app first. Learn more about Connectors.
+
+Save information in a Space
+
+Some Spaces show information, such as a trip itinerary. Other Spaces let you add information and save it for later.
+
+For example, a workout tracker can save each workout you enter. Your entries are still there when you open the tracker again.
+
+To save information this way, Muse can give the Space a backend. A backend is a service that saves information for the app. You do not need to set it up yourself.
+
+Tell Muse what you want to save. For example: “Make a workout tracker that enables me to add workouts every day and shows my progress.” Check that your entries are still there after you close and reopen the Space.
+
+Delete a Space
+Open the Space and tap •••.
+Choose Delete, then confirm.
+
+If you shared the Space, deleting it also removes your collaborators’ access. If you published it, choose Unpublish first so the web copy goes offline too.
+
+Deleting a Space doesn’t remove information someone already saved or copied, and Muse may still remember what it learned from the Space. Learn more in How to manage your Muse data.
+
+Move a Space in Muse
+
+You can add a Space to your sidebar or main navigation so it is easy to open.
+
+Ask Muse to move it. For example: “Add my trip planner to the main navigation.” You can also open the Space’s menu and use the navigation options shown there. The options may differ by device.
+
+Moving a Space only changes where you find it. It does not share the Space or stop sharing it.
+
+Ways to share a Space
+
+There are two ways to share a Space. They work differently, so choose based on who needs access and whether they should see your future changes.
+
+Invite collaborators: share a live view of a Space privately with selected people
+
+People need a Muse account to use private sharing.
+They open your Space in Muse and always see the current version, including anything you or Muse add later.
+You choose the permissions for what each person can do: Can view, Can use or Can edit code.
+New collaborators get Can use by default, which lets them add information that is saved to the Space.
+
+Share link: publish a separate copy to the web
+
+Publishing puts a separate copy on the web and gives you a link to share. People with the link can open and interact with that copy, even without a Muse account.
+The copy reflects your Space as it was when you created the link. Changes you make in Muse don’t appear there until you choose Sync updates.
+Visitors can use its features. Anything they add is saved in the web copy, not your original Space. They can’t change how it looks or works.
+
+You can use private sharing and publishing for the same Space. They have separate controls. Removing private access does not disable the web link. Unpublishing does not remove private access.
+
+Share a Space privately
+Open the Space and tap •••, then Invite collaborators.
+Choose someone from Connections, or search by name or phone number. To invite someone else, choose Invite with a link, send it to the person and ask them to sign in to Muse and accept.
+Tap Invite.
+
+To change what someone can do, tap ••• next to their name:
+
+Can view. They can read the Space and see your live updates. For example, a friend can read your trip itinerary.
+Can use (default). They can use the Space’s existing features and add information, which is saved to the Space. For example, they can add groceries or check off items.
+Can edit code. They can ask Muse to change how the Space looks or works. For example, they can add an expense tab to your trip planner. They do not need to write code themselves.
+
+Sharing privately does not give access to your other Spaces, chats, memories, unrelated files or connected accounts. Check what is in the Space before sharing it.
+
+Publish a Space on the web
+Open the Space and tap •••, then Share link.
+Check the Space for private or sensitive information, including saved entries and files. Anyone with the link can see what you publish, and people can forward the link. Test the features visitors will use.
+Tap Create link. Copy the full link and send it to others.
+
+The first publication can copy saved information and files from your original Space. Check these before publishing. New information that visitors add, such as dish sign-ups on a potluck planner, is saved in the web copy and may be visible to other visitors.
+
+Some features may not work in the web copy. It cannot use your Muse agent or its connected accounts to do tasks for visitors.
+
+How updates and syncing work
+
+If your Space is already published, open it and tap •••, then Share link, then Sync updates to publish your latest changes. This includes updates from a connected calendar or another service.
+
+Sync updates publishes changes to the app. It keeps the entries already saved in the web copy. Syncing does not copy visitors’ entries back to your original Space.
+
+Before you sync, check what’s changed. Syncing publishes the latest version of your Space to everyone with the link, so remove anything private or sensitive first.
+
+Change permissions or stop sharing
+Change what someone can do: open the Space and tap •••, then Invite collaborators. Tap ••• next to the person and choose a new permission. This does not undo changes they already made.
+Remove someone: follow the same steps and choose Remove. If they also have a published link, they can still open the web copy while it is published.
+Unpublish the web copy: open the Space and tap •••, then Share link. Choose Unpublish. People with private access can still open your original Space. Unpublishing does not move the web copy’s saved information into your original Space.
+Stop all sharing: remove every person you shared with and unpublish the web copy. Moving the Space out of your sidebar or main navigation does not stop sharing.
+Your responsibilities when sharing
+
+Spaces start private to you. Check the Space before you invite people or publish it. Make sure it works as you expect.
+
+You are responsible for your Space and its content. This includes content visitors add. You must follow laws that apply to your Space or the service it provides.
+
+Before sharing:
+
+Check who can open the Space and what they can do. People can forward a published link.
+Check its content, saved information and files. Only share information you have the right to share. Consider information about other people too.
+Check any forms, uploads or comments. Decide what visitors can submit and who can see it.
+
+If visitors can add content, you must monitor and moderate it. Remove content that is inappropriate or unlawful.
+
+The Meta AI Terms of Service and Muse Terms of Service explain prohibited uses. We may remove or restrict Spaces that break our policies.
+
+We may use safety systems and review processes to reduce harmful uses. These do not replace your own checks. They do not ensure that your Space follows the law or our policies.
+
+Information for people who use Spaces published on the web
+
+A shared Space may let you enter information or upload files. Its creator and other people who use the Space may be able to see what you add. This depends on how the Space was built and shared.
+
+You may not be able to edit or delete what you add. This depends on how the Space’s creator set it up. Before you add personal information, check whether the Space lets you remove it. If you can’t, ask the Space’s creator to remove it.
+
+We process this information to provide and host the Space, and to keep it secure and safe. The Muse user who created the Space may ask Muse to make changes to, or perform other tasks using the Space. When this happens, the Space becomes part of the Muse user’s interactions with Muse, and may be used to develop and improve our AI models as described in the Muse Privacy Policy, depending on the Muse user’s settings.
+
+Learn more at Information for people who don’t use Muse.
+
+Things to keep in mind
+Muse may make mistakes. Test the Space and ask Muse to fix problems.
+A complex Space may take time to build or update. It also needs the services it uses to be available.
+Test the version other people will use. Check their permissions too.
+Use the report option on a published Space to report a policy violation or abuse. This includes illegal content, impersonation, phishing, malware or infringement of your rights.
+Share
+Was this article helpful?
+Yes
+No
+Meta Store
+Meta Glasses
+Ray-Ban Meta glasses
+Oakley Meta glasses
+Meta Ray-Ban Display
+Compare glasses
+AI glasses accessories
+AI glasses guides
+Meta Lab
+Meta Quest
+Meta Quest accessories
+Apps and games
+Meta Gift Card
+Refurbished Meta Quest 3
+Refurbished Meta Quest 3S
+Refurbished Ray-Ban Meta glasses
+More from Ray-Ban
+Meta Quest: Play now. Pay later.
+Meta Warranty Plus
+Meta Quest referrals
+Education discount
+AI glasses bulk order inquiry
+Blog
+Store support and legal
+Meta Help Center
+Order status
+Returns
+Find a product demo
+Find a store
+Legal
+Terms of sale
+Meta Quest safety center
+Community
+Creators
+Developers
+Businesses
+Non-profits
+Download SDKs
+Made for Meta partner program
+VR for Good
+Our actions
+Data and privacy
+Responsible business practices
+Accessibility
+Elections
+About us
+About Meta
+Company Info
+Careers
+Media gallery
+Brand resources
+For investors
+Newsroom
+Site terms and policies
+Community standards
+Privacy policy
+Terms
+Cookie policy
+App support
+Facebook Help Center
+Messenger Help Center
+Instagram Help Center
+WhatsApp Help Center
+Workplace Help Center
+Meta Verified
+Meta Account (Single Login)
+English (US)
+
+Parents: Important Guidance & Safety Warnings for children’s use.
+
+For additional details on our AI Glasses and Meta Quest products and services, please visit the product pages and review the related legal disclosures. See details for our current promotions.
+
+OPTIONAL FINANCING is subject to eligibility and lender terms. For details on current financing offers, see current offers and Financing Disclosures.
+
+©2026 Meta.

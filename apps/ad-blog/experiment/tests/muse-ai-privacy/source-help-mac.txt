@@ -1,0 +1,164 @@
+# 가져온 시각: 2026-12-31T17:09:46.477Z
+# 원본: https://www.meta.com/help/superintelligence/1126304576638594/
+How Muse works with your Mac | Meta Help Center | Meta
+https://www.meta.com/help/superintelligence/1126304576638594/
+
+Skip to main content
+AI glasses
+Meta Quest
+Muse Charm
+Meta VR Glasses
+Explore Meta
+Support
+Search help articles
+Search
+Holiday delays for prescription lens orders
+Due to the holidays, AI glasses orders with prescription lenses may take up to 2 weeks longer than usual to process and ship. Order status updates may also be delayed during this time. We sincerely appreciate your patience.
+Meta Store Support delays
+Our support team is experiencing a high volume of support requests, so response times are currently longer than usual. We sincerely apologize for the delay and appreciate your patience. We’ll get back to you as soon as possible.
+
+If you have questions regarding your Meta Store order or return, you can check the status and tracking from your account page or through the link below.
+Find your order or return
+Muse Help Center
+How Muse works with your Mac
+How Muse works with your Mac
+Updated:
+2 weeks ago
+
+When you use the Muse app on your Mac, your agent can work across your computer to complete actions you ask it to, including:
+
+Find, organize, and manage the files you ask it to work with. (Example: "Pull the three invoices from last month into one folder.")
+Read info from the apps on your computer like Apple Message, Notes, Reminders, Mail, Calendar. (Example: "Summarize my messages from the week.")
+Open and use the apps already installed on your Mac
+Click and type for you, so it completes the task instead of describing it. (Example: "Fill in this rental application based on the info from these files")
+Look at what's on your screen when you ask for help with it. (Example: "What's wrong with the spreadsheet I have open?")
+How it works
+
+To let your agent use your computer, you'll be asked if you want to grant Muse permissions that are set and controlled by macOS, not by Meta:
+
+Accessibility, so your agent can click and type for you
+Screen & System Audio Recording, so your agent can see what's on your screen when you ask it to. Your agent takes screenshots of the app or window it's working in for you, not of everything else you have open behind it.
+Full Disk Access, so your agent can find, read or update files. This permission covers all the files on your Mac, but your agent only uses the files and app information you ask it to work with.
+Automation, so your agent can perform actions on apps that store information locally, like send messages or delete notes.
+Notifications, so your agent can tell you when a task it was working on is done.
+
+You'll see the actions your agent is taking as it takes them, and you can stop it and take over at any point. Before your agent takes an action — like sending a message, making a purchase, or deleting something — it asks you to confirm first. When your agent deletes a file, it moves it to your Trash, where you can restore it. Learn more.
+
+When you ask your agent to do something that requires it to see your screen, it takes screenshots of the app or window it's working in as it moves through the steps. This is so it can understand the state of the window, so it understands if its prior step worked and what to do next. For example, if you ask it to start a FaceTime call, it takes screenshots as it opens the FaceTime app. It doesn't take screenshots when it isn't working on a task you asked for, and it doesn't take screenshots of work it does through a Connector.
+
+You stay in control
+
+You can stop your agent using a particular app you have installed. Open Settings, then Computer use, and add the app to your blocked apps. When an app is blocked, your agent can't see it in a screenshot and can't click or type into it.
+
+Some apps store your information on your Mac locally rather than only online, for example your messages, notes and mail. Your agent reads these from your Mac directly.
+
+You'll see some of these apps that store information locally listed during setup. For each one, you choose:
+
+Off: your agent can't use the information that app keeps on your Mac.
+Read only: your agent can read that information when you ask it something, but can't do anything in the app.
+Read and interact: your agent can read that information and take actions in the app, like sending a message.
+
+You can also choose to turn off Muse access to these apps later in Settings.
+
+Third party apps you have installed on your Mac use any information shared with them in accordance with their own terms and privacy policies. Review the apps Muse can use carefully, as well as each privacy policy.
+
+How using Muse on your Mac works with your Connectors
+
+If you've connected a service to Muse as a Connector, your agent uses that connection when you ask it to do something with that service — even if you also have that service's app installed on your Mac. If there's no Connector, but the app is installed on your device, the agent can use your device to access the app.
+
+How we use info we collect
+
+Your interactions with Muse can also include information from the apps and services Muse uses to perform tasks for you, including screenshots of your screen. You decide whether we can use your interactions with Muse to develop and improve our AI models, as described in the Muse Privacy Policy. You can change it at any time using the toggle in Settings under Data controls.
+
+You can ask your agent to delete information it has stored from your files, your apps, or your screen at any time.
+
+How to manage access
+Open Settings, then click Computer use to block any app you don't want it to work in.
+Open Settings, then click Full disk access to turn off some of the apps that keep your information on your Mac.
+To turn off a single capability — clicking and typing, access to your files, seeing your screen, directing your apps, or notifications — open your Mac's System Settings, go to Privacy & Security, and remove Muse's permission for Accessibility, Screen & System Audio Recording,Full Disk Access, Automation, or Notifications.
+To turn off computer use entirely, remove these permissions in System Settings.
+Things to keep in mind
+Your agent may be inaccurate or take unexpected actions. Monitor its actions carefully and intervene as needed.
+Computer use gives your agent broad reach across your Mac and the apps on it, so only grant access you're comfortable with.
+Your agent sees what's on your screen and in the apps you allow, which may include information about sensitive topics. Close anything you don't want your agent to see before you ask it to work on your screen.
+Blocking an app stops your agent working in that app. Your Mac needs to be on and the Muse app open for your agent to use your computer.
+Working through your screen is slower and less reliable than using a Connector.
+Share
+Was this article helpful?
+Yes
+No
+Meta Store
+Meta Glasses
+Ray-Ban Meta glasses
+Oakley Meta glasses
+Meta Ray-Ban Display
+Compare glasses
+AI glasses accessories
+AI glasses guides
+Meta Lab
+Meta Quest
+Meta Quest accessories
+Apps and games
+Meta Gift Card
+Refurbished Meta Quest 3
+Refurbished Meta Quest 3S
+Refurbished Ray-Ban Meta glasses
+More from Ray-Ban
+Meta Quest: Play now. Pay later.
+Meta Warranty Plus
+Meta Quest referrals
+Education discount
+AI glasses bulk order inquiry
+Blog
+Store support and legal
+Meta Help Center
+Order status
+Returns
+Find a product demo
+Find a store
+Legal
+Terms of sale
+Meta Quest safety center
+Community
+Creators
+Developers
+Businesses
+Non-profits
+Download SDKs
+Made for Meta partner program
+VR for Good
+Our actions
+Data and privacy
+Responsible business practices
+Accessibility
+Elections
+About us
+About Meta
+Company Info
+Careers
+Media gallery
+Brand resources
+For investors
+Newsroom
+Site terms and policies
+Community standards
+Privacy policy
+Terms
+Cookie policy
+App support
+Facebook Help Center
+Messenger Help Center
+Instagram Help Center
+WhatsApp Help Center
+Workplace Help Center
+Meta Verified
+Meta Account (Single Login)
+English (US)
+
+Parents: Important Guidance & Safety Warnings for children’s use.
+
+For additional details on our AI Glasses and Meta Quest products and services, please visit the product pages and review the related legal disclosures. See details for our current promotions.
+
+OPTIONAL FINANCING is subject to eligibility and lender terms. For details on current financing offers, see current offers and Financing Disclosures.
+
+©2026 Meta.

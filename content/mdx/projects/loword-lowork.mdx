@@ -1,0 +1,53 @@
+---
+title: 로워크 데스크톱 앱 및 웹 개선
+description: 사내 업무 도구 로워크의 데스크톱 앱 개발과 웹 사용성 개선
+
+# category 옵션: loword | tripmoney | personal
+category: loword
+
+# tech 옵션 (복수 선택 가능):
+# html | javascript | typescript | react | vue | nextjs | react-native
+# css | sass | styled-components | tailwindcss
+# tanstack-query | axios | swr | zustand | pinia | react-hook-form | jest | vitest | motion
+# webpack | babel | electron | turbopack | vite | vercel
+# figma | illustrator | photoshop | in-design | after-effects
+# git | github | slack | trello | jira | notion
+tech:
+  - typescript
+  - react
+  - vite
+  - tanstack-query
+  - tailwindcss
+  - notion
+
+# period: '2025.01 ~ 2025.06 (상시 업무)'
+period: '2026.12 ~ 진행 중 (상시 업무)'
+
+# members: '5명 (FE 2, BE 2, DE 1)'
+members: '2명 (FE 1, BE 1)'
+---
+
+이슈, 문서, 공지를 다루는 사내 업무 도구 로워크의 데스크톱 앱을 만들고 웹 사용성을 개선했습니다. 웹의 기반과 대부분의 기능은 동료 개발자가 만들었으며, 데스크톱 앱과 노션 가져오기, 디자인 시스템 적용, 편집기·문서 트리·보드 개선을 맡았습니다.
+
+# 상세 내용
+
+## 1. 데스크톱 앱
+
+- 브라우저 탭을 닫으면 알림을 받을 수 없던 문제를 풀기 위해 macOS·Windows 앱 개발 (시험판). 창을 닫아도 트레이에 남아 기존 알림 연결을 이어 가므로 백엔드 변경이 필요 없음
+- Electron 대신 Tauri 2 선택. Apple 서명 없이 macOS 자동 업데이트를 구성할 수 있고, 브라우저 엔진을 포함하지 않아 설치 파일이 작음 (macOS 4.2MB, Windows 3.8MB)
+- 대신 처음 설치할 때 운영체제의 경고를 직접 허용해야 하고, 운영체제마다 엔진이 달라 화면과 알림을 각각 확인해야 함
+- 운영 웹을 그대로 여는 구조로 만들어 화면은 웹 배포만으로 갱신하고, 앱 업데이트는 네이티브 기능이 바뀔 때만 배포
+- 작성 중인 글을 잃지 않도록 앱이 스스로 재시작하지 않고, 사용자가 다시 시작할 때 업데이트 적용
+
+## 2. 기능 구현
+
+- 노션에서 내보낸 zip을 읽어 문서 구조, 링크, 데이터베이스, 첨부를 되살리는 가져오기 구현. 붙여넣기로는 권한이 필요한 이미지를 가져올 수 없고, 한 번 옮기면 끝나는 일에 계정 연결을 따로 만들지 않기 위해 zip 방식 선택
+- 실제로 내보낸 문서 425개를 해석하고, 데이터베이스 5개의 값이 원본 CSV와 일치하는 것을 확인
+- 슬랙·노션과 주고받는 붙여넣기 서식 지원
+- 담당자 선택 중 Esc를 누르면 담당자가 모두 지워지는 문제 등 데이터가 사라지는 버그를 우선 수정
+
+## 3. 성능과 사용성 개선
+
+- 너비를 끌 때 표가 끊기던 문제 해결. 1px마다 표를 복제해 열 너비를 다시 재고 모든 칸의 스타일을 다시 계산하는 것이 원인이라, 멈춘 뒤 한 번만 재고 표 전체에 물려주던 CSS 변수를 제거 (100행 안팎 이슈 목록의 프레임 시간 중앙값 82ms → 17ms, 시험용 API)
+- 디자인 시스템을 v0.7.0에서 v0.34.2로 업데이트. 3-way 병합으로 앱에서 직접 고친 부분을 지키고, 충돌한 파일은 직접 병합
+- 화면·폼·모달·문구·접근성 규칙을 문서로 만들고, 어긋난 129건을 찾아 대부분 수정

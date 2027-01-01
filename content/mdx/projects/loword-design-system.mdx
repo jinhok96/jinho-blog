@@ -1,0 +1,56 @@
+---
+title: 디자인 시스템 LDS 2.0 개발
+description: 사내 서비스가 함께 쓰는 디자인 시스템을 소스 복사 방식으로 재설계 및 구축
+
+# category 옵션: loword | tripmoney | personal
+category: loword
+
+# tech 옵션 (복수 선택 가능):
+# html | javascript | typescript | react | vue | nextjs | react-native
+# css | sass | styled-components | tailwindcss
+# tanstack-query | axios | swr | zustand | pinia | react-hook-form | jest | vitest | motion
+# webpack | babel | electron | turbopack | vite | vercel
+# figma | illustrator | photoshop | in-design | after-effects
+# git | github | slack | trello | jira | notion
+tech:
+  - typescript
+  - react
+  - nextjs
+  - tailwindcss
+  - react-hook-form
+  - vitest
+  - vite
+
+# period: '2025.01 ~ 2025.06 (상시 업무)'
+period: '2026.11 ~ 진행 중 (상시 업무)'
+
+# members: '5명 (FE 2, BE 2, DE 1)'
+members: '1명 (FE 1)'
+---
+
+사내 여러 서비스가 함께 쓰는 디자인 시스템 LDS 2.0의 설계, 구현, 릴리스를 단독으로 맡았습니다. 기존 1.0을 동료와 약 넉 달 동안 고도화하며 확인한 구조 문제를 풀기 위해, npm 패키지 대신 shadcn처럼 소스를 저장소에 복사하는 방식으로 새로 만들었습니다. 현재 프레스런 5개 앱과 로워크에 적용했습니다.
+
+# 상세 내용
+
+## 1. 설계
+
+- 1.0은 완성형 컴포넌트와 설정 props만 공개하고 빌드된 파일로 배포. 앱은 겉모양을 CSS로 덮을 수 있을 뿐 컴포넌트 안쪽의 원본은 고칠 수 없었음
+- 저장소가 다른 서비스도 필요한 부분을 안쪽까지 직접 고칠 수 있도록 shadcn CLI registry로 소스를 복사하는 방식 선택. 급한 결함은 앱의 복사본에서 먼저 고치고, 같은 코드를 원본에 반영한 뒤 정식 수정으로 교체
+- 대신 원본의 수정이 자동으로 퍼지지 않고 복사본이 서로 달라질 수 있음. 한 저장소의 앱들은 복사본 한 벌을 공유하고, 새 버전은 차이를 비교해 병합하는 규칙으로 관리
+- 기반 라이브러리는 Radix 대신 Base UI 선택. Radix에 없는 Drawer·Combobox를 제공하고 닫힘 애니메이션을 transition만으로 처리할 수 있음. 번들이 더 큰 것은 측정한 뒤 감수 (컴포넌트 10종 기준 gzip 56.6KB와 108.4KB)
+- 토큰을 원시·시맨틱·컴포넌트 3단계로 나눠 브랜드 색과 용도별 색을 앱에서 정할 수 있게 구성
+
+## 2. 기능 구현
+
+- 모달, 드로어, 표, 날짜, 콤보박스, 편집기, 업로드, 트리 등 구현 (테마·유틸·lint 규칙 포함 배포 항목 60개)
+- 명도가 같아도 채도가 높으면 더 밝아 보이는 현상을 보정해 색상 팔레트 생성. 같은 단계의 체감 밝기 차이를 0.4 이하로 맞추고(0\~100 척도의 계산값), 최소 대비는 테스트로 따로 보장
+- 라우터에 닿는 부분만 어댑터로 분리해 Next.js와 TanStack Router를 같은 소스로 지원
+- 창 크기를 바꿀 때 표의 스크롤바가 깜빡이던 문제 해결. 열 너비가 한 프레임 늦게 반영되는 것이 원인이라, 크기 변화를 감지한 프레임 안에서 바로 반영 (815프레임 → 0프레임, 헤드리스 Chrome)
+- 표가 끝까지 스크롤되지 않던 문제 해결. 너비를 재려고 화면의 표를 잠시 바꿀 때 스크롤 위치가 줄어드는 것이 원인이라, 복사본에서 재도록 변경. 다시 그리는 시간은 늘었지만(100행 중앙값 10ms → 18ms) 정확한 스크롤을 우선
+
+## 3. 적용과 품질 관리
+
+- 운영 중인 프레스런 5개 앱을 두 디자인 시스템이 공존하는 상태로 단계적으로 이관. 첫 모달을 옮길 때 첫 로드 JS가 경로별로 15\~25KB(gzip) 늘어나는 것을 재고 이관 기간의 비용으로 감수
+- 전후 화면을 비교하는 `ui-diff`와 저장 요청을 비교하는 도구 제작. 달라진 곳을 기계로 찾은 뒤, 새 디자인에 따른 차이인지 회귀인지 검토 (관리자 화면 277개 비교)
+- 스펙 문서와 테스트를 ID로 연결해, 테스트가 없는 스펙과 중복된 ID를 자동으로 검사
+- 문서로만 있던 사용 규칙을 Biome 플러그인으로 만들어 각 앱에 배포하고, 현장에 맞지 않는 규칙은 제거하거나 완화

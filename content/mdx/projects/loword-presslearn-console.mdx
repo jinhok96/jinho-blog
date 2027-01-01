@@ -1,0 +1,56 @@
+---
+title: 프레스런 콘솔 4개 앱 공용화
+description: 관리자·강사·협력사·서포터즈 콘솔의 공용 패키지 설계 및 리팩토링
+
+# category 옵션: loword | tripmoney | personal
+category: loword
+
+# tech 옵션 (복수 선택 가능):
+# html | javascript | typescript | react | vue | nextjs | react-native
+# css | sass | styled-components | tailwindcss
+# tanstack-query | axios | swr | zustand | pinia | react-hook-form | jest | vitest | motion
+# webpack | babel | electron | turbopack | vite | vercel
+# figma | illustrator | photoshop | in-design | after-effects
+# git | github | slack | trello | jira | notion
+tech:
+  - typescript
+  - nextjs
+  - react
+  - tailwindcss
+  - react-hook-form
+  - vitest
+
+# period: '2025.01 ~ 2025.06 (상시 업무)'
+period: '2026.11 ~ 진행 중 (상시 업무)'
+
+# members: '5명 (FE 2, BE 2, DE 1)'
+members: '3명 (FE 1, BE 2)'
+---
+
+형식이 거의 같은데도 코드를 복제해 쓰던 프레스런의 관리자·강사·협력사·서포터즈 콘솔을 리팩토링했습니다. 대부분 동료가 만든 앱이며, 문제 제기와 구조 결정, 공용 패키지 이관을 맡았습니다.
+
+# 상세 내용
+
+## 1. 공용 패키지 설계
+
+- 인증 흐름, API 호출, 레이아웃, 메뉴, 모달, 폼, 업로드, 목록 상태를 공용 패키지로 통합
+- 「앱이 달라도 규칙이 같은가」를 기준으로 옮길 것을 정하고, 우연히 모양이 비슷한 코드는 앱에 유지
+- 앱별 차이는 패키지 안의 조건문이 아니라 설정으로 받도록 제한
+- 내용이 완전히 같은 파일의 중복 축소 (3,216줄 → 1,029줄)
+- 표 위의 탭이 필터·검색과 한 줄에 섞이던 배치를 공용 부품 한 곳에서 고쳐, 그 부품을 쓰는 3개 콘솔에 함께 반영
+- 대신 공용 패키지의 버그도 여러 앱에 동시에 퍼지므로, 인증과 목록 상태에는 테스트를 두고 화면은 전후를 비교
+
+## 2. 문제 해결
+
+- 목록에서 뒤로 가면 데이터와 강조된 페이지 번호가 어긋나는 버그 해결. 화면이 페이지 번호를 처음 그릴 때만 주소에서 읽어 따로 보관한 것이 원인이라, 주소를 유일한 원본으로 통일
+- 강사 다시보기 모달이 늦게 도착한 내용 때문에 움직이던 문제 해결. 내용마다 최종 높이가 달라 높이를 고정했고, 짧은 내용은 아래가 비는 것을 감수 (CLS 최대 0.279 → 0, 모바일 폭 헤드리스 Chrome)
+- 시청자 그래프가 5초마다 화면을 멈추던 문제 해결. 값이 같아도 숨은 표 약 7,000줄과 선을 다시 그리는 것이 원인이라, 값이 같으면 이전 데이터를 재사용 (12초 동안 0.8초대 멈춤 2회 → 50ms 넘는 멈춤 0회, 로컬 개발 서버)
+- 저장에 실패해도 성공 안내가 뜨는 등 이관 중 발견한 기존 버그 수정
+
+## 3. 코드 품질 개선
+
+- 콘솔 4개 앱에 TypeScript `strict`를 적용하고, 타입을 확인하지 않고 쓰던 에러 처리를 수정
+- 인증과 접근 검사는 상황을 문서로 확정한 뒤 테스트 작성
+- 수수료율처럼 0으로 메우면 실제 계약으로 보이는 값은 기본값 없이 실패로 처리
+- TypeScript를 5.8에서 7로 올려 타입 검사 시간 단축 (관리자 5.67초 → 0.77초, 캐시 없이 로컬 3회 중앙값)
+- ESLint와 Prettier를 Biome 하나로 합쳐 린트 시간 단축 (관리자 5.77초 → 0.48초, 같은 조건. 검사 규칙의 구성도 일부 달라짐)

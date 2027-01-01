@@ -17,6 +17,8 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: mdx
+          # GITHUB_TOKEN으로 푸시하면 열린 PR의 CI가 승인 대기로 멈춰 자동 머지가 막힌다
+          token: ${{ secrets.GH_PAT }}
           fetch-depth: 0
 
       - uses: pnpm/action-setup@v4

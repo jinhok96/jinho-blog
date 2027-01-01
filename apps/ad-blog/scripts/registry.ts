@@ -1,5 +1,5 @@
-import * as fs from 'fs';
-import * as path from 'path';
+import * as fs from 'node:fs';
+import * as path from 'node:path';
 
 import { buildContentRegistry, copyContentMedia } from '@jinho-blog/mdx-handler/build';
 import { generateOgImage, generateThumbnail } from '@jinho-blog/thumbnail-generator';

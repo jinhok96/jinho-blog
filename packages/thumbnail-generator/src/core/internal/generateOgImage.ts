@@ -1,5 +1,5 @@
-import * as fs from 'fs';
-import * as path from 'path';
+import * as fs from 'node:fs';
+import * as path from 'node:path';
 import sharp from 'sharp';
 
 /** OG 이미지 권장 규격 (페이스북/카카오톡/링크드인 공통 1.91:1) */

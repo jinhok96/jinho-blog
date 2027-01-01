@@ -17,12 +17,7 @@ export async function MDXComponent({ fileContent, hideTableOfContents }: Props) 
 
       {/* 목차 사이드바 */}
       <Show when={!hideTableOfContents}>
-        <div
-          className={`
-            sticky top-(--height-header) w-48 shrink-0 overflow-y-visible pt-0.5
-            @max-4xl:hidden
-          `}
-        >
+        <div className="sticky top-(--height-header) w-48 shrink-0 overflow-y-visible pt-0.5 @max-4xl:hidden">
           <Toc toc={toc} />
         </div>
       </Show>

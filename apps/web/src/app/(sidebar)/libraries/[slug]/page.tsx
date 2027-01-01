@@ -1,5 +1,5 @@
-import type { Library } from '@/entities/libraries';
 import type { Metadata } from 'next';
+import type { Library } from '@/entities/libraries';
 
 import { notFound } from 'next/navigation';
 
@@ -68,10 +68,10 @@ export default async function LibraryPage({ params }: Props) {
   const sortedGroups = sortLibraryGroupsByCategory(groups);
 
   const flatGroups: Library[][] = sortedGroups
-    .map(category => (groups[category] ?? []).flatMap(item => item))
+    .map(category => (groups[category] ?? []).flat())
     .filter(group => group.length > 0);
 
-  const flatList: Library[] = flatGroups.flatMap(item => item);
+  const flatList: Library[] = flatGroups.flat();
 
   const currentItemIndex = flatList.findIndex(item => item.slug === slug);
 
@@ -93,11 +93,7 @@ export default async function LibraryPage({ params }: Props) {
           {flatGroups.map(group => (
             <div
               key={group[0].category}
-              className={`
-                w-full border-b border-gray-2 pt-6 pb-4
-                first:pt-0
-                last:border-0
-              `}
+              className="w-full border-b border-gray-2 pt-6 pb-4 first:pt-0 last:border-0"
             >
               {/* 카테고리 */}
               <p className="mb-1.5 font-caption-14 text-foreground">{TECH_STACK_MAP[group[0].category]}</p>
@@ -109,11 +105,8 @@ export default async function LibraryPage({ params }: Props) {
                     <LinkButton
                       href={routes({ pathname: '/libraries/[slug]', params: { slug: item.slug } })}
                       className={cn(
-                        `
-                          py-1.5 text-gray-5
-                          hover:text-gray-8
-                        `,
-                        item.slug === slug && 'text-blue-7 hover:text-blue-7 font-semibold',
+                        'py-1.5 text-gray-5 hover:text-gray-8',
+                        item.slug === slug && 'font-semibold text-blue-7 hover:text-blue-7',
                       )}
                     >
                       {item.title}
@@ -128,12 +121,7 @@ export default async function LibraryPage({ params }: Props) {
 
       {/* 본문 */}
       <div className="flex-col-center size-full flex-1">
-        <div
-          className={`
-            flex-col-start size-full container-768 flex-1 p-layout
-            wide:container-1024
-          `}
-        >
+        <div className="flex-col-start size-full container-768 flex-1 p-layout wide:container-1024">
           {/* 헤더 */}
           <ContentHeader
             category={TECH_STACK_MAP[category as TechStack]}

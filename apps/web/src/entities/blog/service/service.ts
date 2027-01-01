@@ -1,5 +1,5 @@
-import type { Blog, GetBlogContent, GetBlogPost, GetBlogPosts } from '@/entities/blog/types';
 import type { GetBlogPostsOptions, PaginatedResult } from '@jinho-blog/shared';
+import type { Blog, GetBlogContent, GetBlogPost, GetBlogPosts } from '@/entities/blog/types';
 
 import { filterByCategory, paginateContentWithMeta, searchContent, sortContent } from '@jinho-blog/mdx-handler';
 
@@ -33,7 +33,7 @@ async function getBlogPost(slug: string): Promise<Blog | null> {
  */
 async function getBlogContent(slug: string): Promise<string | null> {
   const post = await getBlogPost(slug);
-  if (!post || !post.content) return null;
+  if (!post?.content) return null;
 
   return post.content;
 }

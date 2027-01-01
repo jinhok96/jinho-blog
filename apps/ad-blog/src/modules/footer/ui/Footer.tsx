@@ -20,12 +20,7 @@ export function Footer() {
 
   return (
     <footer className="mt-16 border-t border-border">
-      <Container
-        className={`
-          flex flex-col gap-2 py-6 text-sm text-muted
-          sm:flex-row sm:items-center sm:justify-between
-        `}
-      >
+      <Container className="flex flex-col gap-2 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
         <nav aria-label="Site information">
           <ul className="-mx-2 flex flex-wrap">
             {pages.map(page => (

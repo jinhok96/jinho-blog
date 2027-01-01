@@ -1,8 +1,8 @@
 'use client';
 
+import type { PropsWithChildren } from 'react';
 import type { PORTAL } from '@/core/config';
 
-import { type PropsWithChildren } from 'react';
 import { createPortal } from 'react-dom';
 
 import { useIsHydrated } from '@/core/hooks';

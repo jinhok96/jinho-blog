@@ -31,11 +31,7 @@ function CopyButton({ textRef }: CopyButtonProps) {
 
   return (
     <Button
-      className={`
-        absolute top-2.5 right-2.5 size-10 p-2 text-foreground-5
-        hover:text-foreground-7
-        tablet:top-3 tablet:right-3
-      `}
+      className="absolute top-2.5 right-2.5 size-10 p-2 text-foreground-5 hover:text-foreground-7 tablet:top-3 tablet:right-3"
       color="background"
       size="md"
       aria-label={isCopied ? '복사됨' : '코드 복사'}
@@ -66,11 +62,9 @@ export default function Callout({ children, className, copyable, ...props }: Pro
       {/* 스크롤 영역: 키보드 사용자도 가로 스크롤할 수 있도록 포커스 대상으로 노출 */}
       <div
         ref={textRef}
+        // biome-ignore lint/a11y/noNoninteractiveTabindex: 키보드 스크롤용 포커스 대상
         tabIndex={0}
-        className={`
-          scrollbar-margin-2.5 size-full overflow-auto p-4 pb-2
-          tablet:p-5 tablet:pb-3
-        `}
+        className="scrollbar-margin-2.5 size-full overflow-auto p-4 pb-2 tablet:p-5 tablet:pb-3"
       >
         {children}
       </div>

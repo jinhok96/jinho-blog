@@ -3,7 +3,7 @@
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 
-import { AD_SLOTS, type AdPlacement, ADSENSE_CLIENT } from '../../config';
+import { AD_SLOTS, ADSENSE_CLIENT, type AdPlacement } from '../../config';
 import { cn } from '../../utils';
 import { getAdSlotAttributes, resolveAdSlotState } from './adsense';
 
@@ -37,7 +37,8 @@ export function AdSlot({ placement, className }: Props) {
     if (state !== 'live') return;
 
     try {
-      (window.adsbygoogle = window.adsbygoogle || []).push({});
+      window.adsbygoogle ??= [];
+      window.adsbygoogle.push({});
     } catch (error) {
       console.error(`[ads] ${placement} 광고 요청 실패`, error);
     }
@@ -49,13 +50,7 @@ export function AdSlot({ placement, className }: Props) {
     <aside
       aria-label="Advertisement"
       data-ad-placement={placement}
-      className={cn(
-        `
-          flex min-h-70 flex-col gap-1
-          has-[ins[data-ad-status=unfilled]]:hidden
-        `,
-        className,
-      )}
+      className={cn('flex min-h-70 flex-col gap-1 has-[ins[data-ad-status=unfilled]]:hidden', className)}
     >
       <p className="text-xs text-muted">Advertisement</p>
       {state === 'live' ? (
@@ -65,11 +60,7 @@ export function AdSlot({ placement, className }: Props) {
           {...getAdSlotAttributes(ADSENSE_CLIENT, slot)}
         />
       ) : (
-        <div
-          className={`
-            flex flex-1 items-center justify-center rounded-lg border border-dashed border-border text-sm text-muted
-          `}
-        >
+        <div className="flex flex-1 items-center justify-center rounded-lg border border-dashed border-border text-sm text-muted">
           광고 자리 · {placement}
           {slot.slotId ? '' : ' (광고 단위 ID 미설정)'}
         </div>

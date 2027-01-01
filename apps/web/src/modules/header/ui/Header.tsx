@@ -22,32 +22,16 @@ export function Header({ leftMenuButton, leftMenuButtonClassName, onLeftMenuButt
   return (
     <>
       {/* 배경 */}
-      <div
-        className={`
-          pointer-events-auto fixed top-0 left-0 z-header-background h-header w-full mask-b-from-85% mask-b-to-100%
-          mask-alpha backdrop-blur-md
-        `}
-      />
+      <div className="h-header pointer-events-auto fixed top-0 left-0 z-header-background w-full mask-b-from-85% mask-b-to-100% mask-alpha backdrop-blur-md" />
 
       {/* 헤더 */}
-      <header className="pointer-events-none fixed top-0 left-0 z-header h-header w-screen">
-        <div
-          className={`
-            mx-auto flex-row-center size-full justify-between px-layout
-            touch:px-[calc(var(--padding-layout-x)-0.75rem)]
-          `}
-        >
+      <header className="h-header pointer-events-none fixed top-0 left-0 z-header w-screen">
+        <div className="mx-auto flex-row-center size-full justify-between px-layout touch:px-[calc(var(--padding-layout-x)-0.75rem)]">
           {/* 메뉴, 홈 */}
           <div className="flex-row-center">
             <Show when={leftMenuButton}>
               <Button
-                className={cn(
-                  `
-                    aspect-square size-11 p-2.5 text-gray-5
-                    hover:text-gray-8
-                  `,
-                  leftMenuButtonClassName,
-                )}
+                className={cn('aspect-square size-11 p-2.5 text-gray-5 hover:text-gray-8', leftMenuButtonClassName)}
                 color="background"
                 size="md"
                 aria-label="메뉴 열기"
@@ -62,12 +46,7 @@ export function Header({ leftMenuButton, leftMenuButtonClassName, onLeftMenuButt
 
           {/* 네비게이션 */}
           <nav aria-label="주요 메뉴">
-            <ul
-              className={`
-                flex-row-center
-                tablet:gap-1
-              `}
-            >
+            <ul className="flex-row-center tablet:gap-1">
               <li>
                 <HeaderNavButton href={routes({ pathname: '/projects' })}>프로젝트</HeaderNavButton>
               </li>

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../node_modules/@biomejs/biome/configuration_schema.json",
+  "root": false,
+  "extends": "//",
+  "files": {
+    "includes": [
+      "src/**",
+      "!src/styles/utility.css"
+    ]
+  },
+  "tailwind": {
+    "stylesheet": "./src/styles/globals.css",
+    "mergeFunctions": [
+      "clsx",
+      "cn",
+      "cva",
+      "twJoin",
+      "twMerge"
+    ]
+  },
+  "plugins": [
+    {
+      "path": "../../biome-plugins/layer-boundaries.grit",
+      "resolutionKind": "config",
+      "includes": [
+        "**/src/**"
+      ]
+    }
+  ],
+  "linter": {
+    "rules": {
+      "nursery": {
+        "useTailwindSortedClasses": "error",
+        "useTailwindShorthandClasses": "error",
+        "useTailwindVariablesShorthand": "error",
+        "noTailwindLegacyImportant": "error",
+        "noTailwindLegacyUtilities": "warn",
+        "noTailwindConflictingClasses": "error"
+      }
+    }
+  }
+}

@@ -15,10 +15,7 @@ function AdjacentLink({ post, label, className }: AdjacentLinkProps) {
     <Link
       href={post.path}
       className={cn(
-        `
-          flex h-full flex-col gap-1 rounded-lg border border-border p-4 transition-colors
-          hover:border-muted hover:bg-surface
-        `,
+        'flex h-full flex-col gap-1 rounded-lg border border-border p-4 transition-colors hover:border-muted hover:bg-surface',
         className,
       )}
     >
@@ -39,10 +36,7 @@ export function AdjacentPostNav({ previous, next }: Props) {
   return (
     <nav
       aria-label="Previous and next posts"
-      className={`
-        grid gap-3
-        sm:grid-cols-2
-      `}
+      className="grid gap-3 sm:grid-cols-2"
     >
       {previous && (
         <AdjacentLink

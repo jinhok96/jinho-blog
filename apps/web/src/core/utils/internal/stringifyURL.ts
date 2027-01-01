@@ -1,4 +1,4 @@
-import type { UrlObject } from 'url';
+import type { UrlObject } from 'node:url';
 
 export function stringifyURL(href: string | UrlObject): string {
   if (typeof href === 'string') return href;

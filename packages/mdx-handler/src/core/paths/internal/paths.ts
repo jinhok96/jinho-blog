@@ -1,6 +1,6 @@
 import type { ContentConfig } from '../../collection';
 
-import * as path from 'path';
+import * as path from 'node:path';
 
 export type ContentPaths = {
   /** 컬렉션 MDX 디렉토리 (절대 경로) */

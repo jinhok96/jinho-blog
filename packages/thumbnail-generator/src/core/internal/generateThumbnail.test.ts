@@ -45,7 +45,7 @@ vi.mock('sharp', () => ({
   default: mocks.mockSharp,
 }));
 
-import * as fs from 'fs';
+import * as fs from 'node:fs';
 import satori from 'satori';
 
 import { generateThumbnail, loadFont } from './generateThumbnail.js';
@@ -113,18 +113,18 @@ describe('generateThumbnail', () => {
     await generateThumbnail({ title: 'Hello World' });
     expect(mockSatori).toHaveBeenCalledOnce();
     const [, options] = mockSatori.mock.calls[0] as [unknown, Record<string, unknown>];
-    expect(options['width']).toBe(1280);
-    expect(options['height']).toBe(720);
+    expect(options.width).toBe(1280);
+    expect(options.height).toBe(720);
   });
 
   it('satori의 fonts 옵션에 Pretendard weight:900 폰트가 포함된다', async () => {
     await generateThumbnail({ title: 'Hello World' });
     const [, options] = mockSatori.mock.calls[0] as [unknown, Record<string, unknown>];
-    const fonts = options['fonts'] as Record<string, unknown>[];
+    const fonts = options.fonts as Record<string, unknown>[];
     expect(fonts).toHaveLength(1);
-    expect(fonts[0]['name']).toBe('Pretendard');
-    expect(fonts[0]['weight']).toBe(900);
-    expect(fonts[0]['style']).toBe('normal');
+    expect(fonts[0].name).toBe('Pretendard');
+    expect(fonts[0].weight).toBe(900);
+    expect(fonts[0].style).toBe('normal');
   });
 
   it('satori에 전달되는 노드에 title이 포함된다', async () => {

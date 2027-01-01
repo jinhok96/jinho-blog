@@ -1,6 +1,6 @@
+import type { ReactNode } from 'react';
 import type { BreadcrumbItem } from '@/core/seo';
 import type { Page } from '@/entities/page';
-import type { ReactNode } from 'react';
 
 import { Breadcrumbs, Container, LocalDate, PageHeader, Prose } from '@/core/ui';
 
@@ -18,10 +18,7 @@ export function StaticPageView({ page, content, breadcrumbs }: Props) {
   return (
     <Container
       size="narrow"
-      className={`
-        py-8
-        sm:py-12
-      `}
+      className="py-8 sm:py-12"
     >
       <Breadcrumbs
         items={breadcrumbs}

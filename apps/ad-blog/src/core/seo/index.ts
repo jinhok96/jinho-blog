@@ -1,7 +1,7 @@
 export {
-  blogPostingJsonLd,
   type BlogPostingJsonLdParams,
   type BreadcrumbItem,
+  blogPostingJsonLd,
   breadcrumbJsonLd,
   extractFaq,
   type FaqItem,
@@ -9,5 +9,5 @@ export {
   websiteJsonLd,
 } from './internal/buildJsonLd';
 export { JsonLd } from './internal/JsonLd';
-export { buildMetadata, type BuildMetadataParams, DEFAULT_OG, type OgImage, selectOgImage } from './internal/metadata';
+export { type BuildMetadataParams, buildMetadata, DEFAULT_OG, type OgImage, selectOgImage } from './internal/metadata';
 export { absoluteUrl } from './internal/url';

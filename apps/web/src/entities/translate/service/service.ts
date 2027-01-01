@@ -1,5 +1,5 @@
-import type { GetTranslateContent, GetTranslatePost, GetTranslatePosts, Translate } from '@/entities/translate/types';
 import type { GetBlogPostsOptions, PaginatedResult } from '@jinho-blog/shared';
+import type { GetTranslateContent, GetTranslatePost, GetTranslatePosts, Translate } from '@/entities/translate/types';
 
 import { filterByCategory, paginateContentWithMeta, searchContent, sortContent } from '@jinho-blog/mdx-handler';
 
@@ -33,7 +33,7 @@ async function getTranslatePost(slug: string): Promise<Translate | null> {
  */
 async function getTranslateContent(slug: string): Promise<string | null> {
   const post = await getTranslatePost(slug);
-  if (!post || !post.content) return null;
+  if (!post?.content) return null;
 
   return post.content;
 }

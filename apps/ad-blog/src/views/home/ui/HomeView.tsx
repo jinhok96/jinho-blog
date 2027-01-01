@@ -20,12 +20,7 @@ type Props = {
  */
 export function HomeView({ hubs, posts, totalPages }: Props) {
   return (
-    <Container
-      className={`
-        py-10
-        sm:py-14
-      `}
-    >
+    <Container className="py-10 sm:py-14">
       <PageHeader
         title={SITE_NAME}
         description={SITE_DESCRIPTION}

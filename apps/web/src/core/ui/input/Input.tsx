@@ -12,10 +12,7 @@ export function Input({ className, error, highlight, ...props }: Props) {
     <input
       {...props}
       className={cn(
-        `
-          rounded-lg border border-foreground-3 animated-100
-          placeholder:text-gray-5
-        `,
+        'rounded-lg border border-foreground-3 animated-100 placeholder:text-gray-5',
         !error && 'focus:border-blue-7',
         !error && highlight && 'border-blue-7',
         error && 'focus:border-red-7',

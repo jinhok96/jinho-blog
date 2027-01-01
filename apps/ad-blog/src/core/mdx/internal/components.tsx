@@ -1,6 +1,6 @@
-import type { HeadingLevel } from './heading';
 import type { MDXComponents } from 'next-mdx-remote-client/rsc';
 import type { ComponentPropsWithoutRef } from 'react';
+import type { HeadingLevel } from './heading';
 
 import Link from 'next/link';
 
@@ -109,7 +109,7 @@ function MdxImage({ src, alt = '', title }: ComponentPropsWithoutRef<'img'>) {
 
   return (
     // 정적 export(최적화 로더 없음): 원본 파일을 그대로 쓰고 크기만 명시
-    // eslint-disable-next-line @next/next/no-img-element
+    // biome-ignore lint/performance/noImgElement: 정적 export라 next/image 최적화를 쓰지 않음
     <img
       src={src}
       alt={alt}

@@ -11,10 +11,7 @@ type ArchiveBoxLinkButtonProps = {
 export function ArchiveBoxLinkButton({ href }: ArchiveBoxLinkButtonProps) {
   return (
     <LinkButton
-      className={`
-        flex-row-center gap-1.5 leading-none text-gray-5
-        hover:text-gray-7
-      `}
+      className="flex-row-center gap-1.5 leading-none text-gray-5 hover:text-gray-7"
       color="background"
       size="sm"
       href={href}

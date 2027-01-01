@@ -1,4 +1,11 @@
-import type { ComponentProps, HTMLAttributes, TableHTMLAttributes, TdHTMLAttributes, ThHTMLAttributes } from 'react';
+import type {
+  AnchorHTMLAttributes,
+  ComponentProps,
+  HTMLAttributes,
+  TableHTMLAttributes,
+  TdHTMLAttributes,
+  ThHTMLAttributes,
+} from 'react';
 
 import Image from 'next/image';
 
@@ -71,13 +78,10 @@ export function createMDXComponents() {
       />
     ),
 
-    a: ({ children, className, href, ...props }: ComponentProps<typeof LinkButton>) => (
+    a: ({ children, className, href, color: _color, ...props }: AnchorHTMLAttributes<HTMLAnchorElement>) => (
       <LinkButton
         className={cn(
-          `
-            group/a mr-1.5! inline p-0! wrap-anywhere underline underline-offset-2 animated-100
-            hover:text-blue-7
-          `,
+          'group/a mr-1.5! inline p-0! wrap-anywhere underline underline-offset-2 animated-100 hover:text-blue-7',
           className,
         )}
         target="_blank"
@@ -86,12 +90,7 @@ export function createMDXComponents() {
         {...props}
       >
         <span>{children}</span>
-        <span
-          className={`
-            h-full pl-1 text-gray-5 animated-100
-            group-hover/a:text-inherit
-          `}
-        >
+        <span className="h-full pl-1 text-gray-5 animated-100 group-hover/a:text-inherit">
           <div className="flex-row-center inline-block size-4 h-full pb-0.5 align-middle">
             <LinkIcon strokeWidth={1.5} />
           </div>
@@ -101,13 +100,7 @@ export function createMDXComponents() {
 
     ul: ({ className, ...props }: HTMLAttributes<HTMLUListElement>) => (
       <ul
-        className={cn(
-          `
-            ml-7 list-disc space-y-1
-            in-[li]:ml-5 in-[li]:pt-2
-          `,
-          className,
-        )}
+        className={cn('ml-7 list-disc space-y-1 in-[li]:ml-5 in-[li]:pt-2', className)}
         {...props}
       />
     ),
@@ -135,20 +128,17 @@ export function createMDXComponents() {
       />
     ),
 
-    code: ({ className, ...props }: ComponentProps<typeof Code>) => {
+    code: ({ className, style: _style, children, ...props }: HTMLAttributes<HTMLElement>) => {
       const language = className?.replace('language-', '');
 
       return (
         <Code
-          className={`
-            not-group-has-[pre]/code:mr-0.5! not-group-has-[pre]/code:inline not-group-has-[pre]/code:bg-foreground-2!
-            not-group-has-[pre]/code:box-decoration-clone not-group-has-[pre]/code:px-1.5!
-            not-group-has-[pre]/code:py-0.5! not-group-has-[pre]/code:wrap-anywhere!
-            not-group-has-[pre]/code:whitespace-pre-wrap! not-group-has-[pre]/code:[&>code]:whitespace-pre-wrap!
-          `}
+          className="not-group-has-[pre]/code:mr-0.5! not-group-has-[pre]/code:inline not-group-has-[pre]/code:bg-foreground-2! not-group-has-[pre]/code:box-decoration-clone not-group-has-[pre]/code:px-1.5! not-group-has-[pre]/code:py-0.5! not-group-has-[pre]/code:wrap-anywhere! not-group-has-[pre]/code:whitespace-pre-wrap! not-group-has-[pre]/code:[&>code]:whitespace-pre-wrap!"
           language={language}
           {...props}
-        />
+        >
+          {children as ComponentProps<typeof Code>['children']}
+        </Code>
       );
     },
 
@@ -180,44 +170,28 @@ export function createMDXComponents() {
 
     tr: ({ className, ...props }: HTMLAttributes<HTMLTableRowElement>) => (
       <tr
-        className={cn(
-          `
-            border-b border-gray-3
-            last:border-0
-          `,
-          className,
-        )}
+        className={cn('border-b border-gray-3 last:border-0', className)}
         {...props}
       />
     ),
 
     th: ({ className, ...props }: ThHTMLAttributes<HTMLTableCellElement>) => (
       <th
-        className={cn(
-          `
-            border-r border-gray-3 px-3 py-2 text-left font-semibold
-            last:border-0
-          `,
-          className,
-        )}
+        className={cn('border-r border-gray-3 px-3 py-2 text-left font-semibold last:border-0', className)}
         {...props}
       />
     ),
 
     td: ({ className, ...props }: TdHTMLAttributes<HTMLTableCellElement>) => (
       <td
-        className={cn(
-          `
-            border-r border-gray-3 px-3 py-2
-            last:border-0
-          `,
-          className,
-        )}
+        className={cn('border-r border-gray-3 px-3 py-2 last:border-0', className)}
         {...props}
       />
     ),
 
-    img: ({ src, alt, ...props }: HTMLAttributes<HTMLImageElement> & { src: string; alt: string }) => {
+    img: ({ src, alt = '', ...props }: HTMLAttributes<HTMLImageElement> & { src?: string | Blob; alt?: string }) => {
+      if (typeof src !== 'string' || !src) return null;
+
       const ext = src.split('?')[0].split('#')[0].split('.').pop()?.toLowerCase();
       if (ext && (VIDEO_EXTENSIONS as readonly string[]).includes(`.${ext}`)) {
         return (

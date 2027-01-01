@@ -15,9 +15,9 @@ export const buttonVariants = cva('animated-100', {
     },
 
     size: {
-      sm: 'px-2.5 py-2 rounded-xl font-button-14',
-      md: 'px-3.5 py-3 rounded-xl font-button-16',
-      lg: 'px-4.5 py-3.5 rounded-2xl font-button-20',
+      sm: 'rounded-xl px-2.5 py-2 font-button-14',
+      md: 'rounded-xl px-3.5 py-3 font-button-16',
+      lg: 'rounded-2xl px-4.5 py-3.5 font-button-20',
     },
 
     rounded: {
@@ -30,7 +30,7 @@ export const buttonVariants = cva('animated-100', {
     },
 
     disabled: {
-      true: 'opacity-40 cursor-not-allowed pointer-events-none',
+      true: 'pointer-events-none cursor-not-allowed opacity-40',
       false: 'pointer-events-auto cursor-pointer',
     },
   },
@@ -45,7 +45,7 @@ export const buttonVariants = cva('animated-100', {
     {
       variant: 'solid',
       color: 'foreground',
-      className: 'text-background bg-foreground border border-foreground',
+      className: 'border border-foreground bg-foreground text-background',
     },
     {
       variant: 'solid',
@@ -55,7 +55,7 @@ export const buttonVariants = cva('animated-100', {
     {
       variant: 'solid',
       color: 'blue',
-      className: 'text-background dark:text-foreground bg-blue-6 border border-blue-6',
+      className: 'border border-blue-6 bg-blue-6 text-background dark:text-foreground',
     },
 
     // Solid variants - hover styles (disabled가 아니고 disableHover가 아닐 때만)
@@ -71,7 +71,7 @@ export const buttonVariants = cva('animated-100', {
       color: 'foreground',
       disableHover: false,
       disabled: false,
-      className: 'hover:bg-foreground-9 hover:border-foreground-9',
+      className: 'hover:border-foreground-9 hover:bg-foreground-9',
     },
 
     {
@@ -86,29 +86,29 @@ export const buttonVariants = cva('animated-100', {
       color: 'blue',
       disableHover: false,
       disabled: false,
-      className: 'hover:bg-blue-5 hover:border-blue-5',
+      className: 'hover:border-blue-5 hover:bg-blue-5',
     },
 
     // Outline variants - base styles
     {
       variant: 'outline',
       color: 'background',
-      className: 'border text-foreground border-foreground-3',
+      className: 'border border-foreground-3 text-foreground',
     },
     {
       variant: 'outline',
       color: 'foreground',
-      className: 'border text-foreground border-foreground',
+      className: 'border border-foreground text-foreground',
     },
     {
       variant: 'outline',
       color: 'gray',
-      className: 'border text-foreground-6 border-foreground-3',
+      className: 'border border-foreground-3 text-foreground-6',
     },
     {
       variant: 'outline',
       color: 'blue',
-      className: 'border text-blue-7 dark:text-blue-7 border-blue-7',
+      className: 'border border-blue-7 text-blue-7 dark:text-blue-7',
     },
 
     // Outline variants - hover styles (disabled가 아니고 disableHover가 아닐 때만)

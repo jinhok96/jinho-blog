@@ -1,8 +1,8 @@
 export {
   AD_SLOTS,
+  ADSENSE_CLIENT,
   type AdLayout,
   type AdPlacement,
-  ADSENSE_CLIENT,
   type AdSlotConfig,
   validateAdsConfig,
 } from './internal/ads';
@@ -12,7 +12,7 @@ export {
   validateAnalyticsConfig,
   validateGaMeasurementId,
 } from './internal/analytics';
-export { CATEGORIES, type Category, CATEGORY_MAP } from './internal/categories';
+export { CATEGORIES, CATEGORY_MAP, type Category } from './internal/categories';
 export {
   AUTHOR_NAME,
   AUTHOR_SAME_AS,

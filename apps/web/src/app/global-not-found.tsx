@@ -37,7 +37,7 @@ export default function GlobalNotFound() {
       <body className={cn('flex-row-start size-full min-h-screen flex-1 antialiased', pretendard.className)}>
         <ThemeStoreProvider theme="system">
           <main className="relative flex-col-center h-fit w-full flex-1">
-            <div className={`container flex-col-center gap-6 p-layout`}>
+            <div className="container flex-col-center gap-6 p-layout">
               <div className="text-center">
                 <h2 className="mb-3 font-title-24">요청하신 페이지를 찾을 수 없습니다</h2>
                 <p className="leading-relaxed text-gray-5">

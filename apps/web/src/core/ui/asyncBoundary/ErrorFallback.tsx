@@ -1,7 +1,7 @@
 'use client';
 
-import type { ErrorFallbackProps } from './ErrorBoundary';
 import type { HttpError } from '@/core/http';
+import type { ErrorFallbackProps } from './ErrorBoundary';
 
 import { getErrorMessage } from '@/core/error/messages';
 import { isHttpError } from '@/core/http';
@@ -41,12 +41,7 @@ export function ErrorFallback({ error, reset }: ErrorFallbackProps) {
 
       <Show when={process.env.NODE_ENV === 'development'}>
         <details className="mt-4 size-full">
-          <summary
-            className={`
-              cursor-pointer font-caption-14 text-gray-5 animated-100
-              hover:text-gray-8
-            `}
-          >
+          <summary className="cursor-pointer font-caption-14 text-gray-5 animated-100 hover:text-gray-8">
             에러 상세 정보
           </summary>
           <pre className="mt-3 max-w-full rounded-xl bg-foreground-1 p-4 font-body-12 whitespace-pre-wrap">

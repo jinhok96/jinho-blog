@@ -39,10 +39,7 @@ export function Breadcrumbs({ items, className }: Props) {
               ) : (
                 <Link
                   href={item.path}
-                  className={`
-                    inline-block py-1 underline-offset-4
-                    hover:text-foreground hover:underline
-                  `}
+                  className="inline-block py-1 underline-offset-4 hover:text-foreground hover:underline"
                 >
                   {item.name}
                 </Link>

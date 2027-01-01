@@ -9,6 +9,9 @@ export type {
   SortOption,
 } from './internal/content';
 export type { ContentErrorCode, ErrorCode, ErrorResponse, HttpErrorCode, ValidationErrorCode } from './internal/error';
+export type { Params, ParamsWithSearchParams } from './internal/params';
+export type { SearchParams } from './internal/searchParams';
+
 export {
   CONTENT_ERROR_CODES,
   ERROR_CODES,
@@ -17,5 +20,3 @@ export {
   HTTP_ERROR_CODES,
   VALIDATION_ERROR_CODES,
 } from './internal/error';
-export type { Params, ParamsWithSearchParams } from './internal/params';
-export type { SearchParams } from './internal/searchParams';

@@ -1,6 +1,6 @@
-import * as fs from 'fs';
-import * as path from 'path';
-import { setTimeout as sleep } from 'timers/promises';
+import * as fs from 'node:fs';
+import * as path from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
 
 import { SITE_INDEXABLE, SITE_URL } from '../src/core/config';
 import { contentConfig } from '../src/core/content';

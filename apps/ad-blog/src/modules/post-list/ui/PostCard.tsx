@@ -24,14 +24,7 @@ export function PostCard({ post, headingLevel = 2, priority = false }: Props) {
   const Heading = `h${headingLevel}` as const;
 
   return (
-    <article
-      className={`
-        group relative flex h-full flex-col overflow-hidden rounded-xl border border-border bg-background
-        transition-colors
-        hover:border-muted
-        has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-accent
-      `}
-    >
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-border bg-background transition-colors hover:border-muted has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-accent">
       {/* 썸네일이 없어도 같은 영역을 유지해 카드 높이 통일 */}
       <div className="relative aspect-video overflow-hidden border-b border-border bg-surface">
         {post.thumbnail && (
@@ -52,11 +45,7 @@ export function PostCard({ post, headingLevel = 2, priority = false }: Props) {
         <Heading className="text-lg/snug font-semibold text-balance">
           <Link
             href={post.path}
-            className={`
-              underline-offset-4 outline-none
-              group-hover:underline
-              after:absolute after:inset-0
-            `}
+            className="underline-offset-4 outline-none group-hover:underline after:absolute after:inset-0"
           >
             {post.title}
           </Link>

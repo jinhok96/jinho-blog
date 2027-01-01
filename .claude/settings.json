@@ -22,7 +22,7 @@
       "Bash(mkdir:*)",
       "Bash(node --check:*)",
       "Bash(node -e:*)",
-      "Bash(npx eslint:*)",
+      "Bash(npx biome:*)",
       "Bash(npx next:*)",
       "Bash(npx tsc:*)",
       "Bash(npx tsx:*)",

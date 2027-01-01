@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 
 import {
   buildAdsTxt,
-  getAdsenseScriptSrc,
   getAdSlotAttributes,
+  getAdsenseScriptSrc,
   resolveAdSlotState,
   shouldLoadAdsense,
 } from './adsense';

@@ -13,10 +13,7 @@ function FooterLinkButton({ href, ariaLabel, children }: { href: string; ariaLab
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel}
-      className={`
-        aspect-square w-11 rounded-full bg-gray-8 p-2 text-gray-4
-        hover:bg-gray-6
-      `}
+      className="aspect-square w-11 rounded-full bg-gray-8 p-2 text-gray-4 hover:bg-gray-6"
     >
       {children}
     </LinkButton>
@@ -27,7 +24,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="light w-full bg-black px-layout font-body-14 text-gray-5">
+    <footer className="light w-full bg-black font-body-14 text-gray-5 px-layout">
       <div className="flex-col-center w-full justify-center gap-8 border-t border-gray-8 pt-18 pb-layout">
         {/* 링크 버튼 */}
         <div className="flex-row-center gap-3">

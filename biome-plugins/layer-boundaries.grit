@@ -1,0 +1,51 @@
+// FSD 레이어 경계: core < entities < features < modules < views < app
+// - 하위 레이어는 상위 레이어를 import할 수 없음
+// - 같은 레이어의 다른 슬라이스는 import할 수 없음
+// - 다른 레이어의 슬라이스는 Public API(`@/{layer}/{slice}`)로만 import
+language js
+
+or {
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\]core[/\\].*",
+    $source <: r"['\"](?:@/|(?:\.\./)+)(?:entities|features|modules|views|app)(?:/.*)?['\"]",
+    register_diagnostic(span=$source, message="core 레이어는 상위 레이어를 가져올 수 없습니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\]entities[/\\].*",
+    $source <: r"['\"]@/(?:features|modules|views|app)(?:/.*)?['\"]",
+    register_diagnostic(span=$source, message="entities 레이어는 상위 레이어를 가져올 수 없습니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\]features[/\\].*",
+    $source <: r"['\"]@/(?:modules|views|app)(?:/.*)?['\"]",
+    register_diagnostic(span=$source, message="features 레이어는 상위 레이어를 가져올 수 없습니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\]modules[/\\].*",
+    $source <: r"['\"]@/(?:views|app)(?:/.*)?['\"]",
+    register_diagnostic(span=$source, message="modules 레이어는 상위 레이어를 가져올 수 없습니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\]views[/\\].*",
+    $source <: r"['\"]@/app(?:/.*)?['\"]",
+    register_diagnostic(span=$source, message="views 레이어는 app 레이어를 가져올 수 없습니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\](entities|features|modules|views)[/\\]([^/\\]+)[/\\].*"($fileLayer, $fileSlice),
+    $source <: r"['\"]@/(entities|features|modules|views)/([^/'\"]+)(?:/.*)?['\"]"($layer, $slice),
+    $layer <: $fileLayer,
+    ! $slice <: $fileSlice,
+    register_diagnostic(span=$source, message="같은 레이어의 다른 슬라이스는 가져올 수 없습니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\](core|entities|features|modules|views|app)[/\\].*"($fileLayer),
+    $source <: r"['\"]@/(entities|features|modules|views)/[^/'\"]+/.+['\"]"($layer),
+    ! $layer <: $fileLayer,
+    register_diagnostic(span=$source, message="슬라이스 내부 파일 대신 Public API(@/{layer}/{slice})에서 가져와야 합니다.")
+  },
+  JsModuleSource() as $source where {
+    $filename <: r".*[/\\]src[/\\](?:entities|features|modules|views)[/\\].*",
+    $source <: r"['\"]\.\./\.\./.*['\"]",
+    register_diagnostic(span=$source, message="슬라이스 밖은 상대 경로 대신 @/ 별칭으로 가져와야 합니다.")
+  }
+}

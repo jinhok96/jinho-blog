@@ -25,12 +25,7 @@ export function CategoryView({ category, posts, currentPage, totalPages, totalIt
   const { name, description } = CATEGORY_MAP[category];
 
   return (
-    <Container
-      className={`
-        py-8
-        sm:py-12
-      `}
-    >
+    <Container className="py-8 sm:py-12">
       <Breadcrumbs
         items={breadcrumbs}
         className="mb-6"

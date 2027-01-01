@@ -1,16 +1,16 @@
 import type {
+  GetLibrariesOptions,
+  GetLibraryGroupsByCategoryOptions,
+  PaginatedResult,
+  SortOption,
+} from '@jinho-blog/shared';
+import type {
   GetLibraries,
   GetLibrary,
   GetLibraryContent,
   GetLibraryGroupsByCategory,
   Library,
 } from '@/entities/libraries/types';
-import type {
-  GetLibrariesOptions,
-  GetLibraryGroupsByCategoryOptions,
-  PaginatedResult,
-  SortOption,
-} from '@jinho-blog/shared';
 
 import {
   filterByCategory,
@@ -83,7 +83,7 @@ async function getLibrary(slug: string): Promise<Library | null> {
  */
 async function getLibraryContent(slug: string): Promise<string | null> {
   const library = await getLibrary(slug);
-  if (!library || !library.content) return null;
+  if (!library?.content) return null;
 
   return library.content;
 }

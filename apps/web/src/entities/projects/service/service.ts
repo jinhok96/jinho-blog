@@ -1,5 +1,5 @@
-import type { GetProject, GetProjectContent, GetProjects, Project } from '@/entities/projects/types';
 import type { GetProjectsOptions, PaginatedResult } from '@jinho-blog/shared';
+import type { GetProject, GetProjectContent, GetProjects, Project } from '@/entities/projects/types';
 
 import {
   filterByCategory,
@@ -40,7 +40,7 @@ async function getProject(slug: string): Promise<Project | null> {
  */
 async function getProjectContent(slug: string): Promise<string | null> {
   const project = await getProject(slug);
-  if (!project || !project.content) return null;
+  if (!project?.content) return null;
 
   return project.content;
 }

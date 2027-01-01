@@ -18,18 +18,5 @@ type Props = PropsWithChildren<{
  * 가운데 정렬 + 좌우 여백 레이아웃 컨테이너
  */
 export function Container({ size = 'wide', className, children }: Props) {
-  return (
-    <div
-      className={cn(
-        `
-          mx-auto w-full px-4
-          sm:px-6
-        `,
-        SIZE_CLASS_NAME[size],
-        className,
-      )}
-    >
-      {children}
-    </div>
-  );
+  return <div className={cn('mx-auto w-full px-4 sm:px-6', SIZE_CLASS_NAME[size], className)}>{children}</div>;
 }

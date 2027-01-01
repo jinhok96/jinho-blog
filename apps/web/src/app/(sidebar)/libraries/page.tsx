@@ -72,10 +72,7 @@ export default async function LibrariesListPage() {
                     })}
                     size="md"
                     color="background"
-                    className={`
-                      flex-row-center gap-1.5 leading-none text-gray-5
-                      hover:text-gray-8
-                    `}
+                    className="flex-row-center gap-1.5 leading-none text-gray-5 hover:text-gray-8"
                   >
                     더보기
                     <div className="size-4">

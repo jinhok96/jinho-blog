@@ -15,26 +15,11 @@ export default function HomeHeroSection() {
       `}
     >
       {/* 바디 */}
-      <div
-        className={`
-          flex-col-center h-full w-fit flex-1 justify-center gap-12 pt-header
-          tablet:gap-14
-        `}
-      >
+      <div className="flex-col-center h-full w-fit flex-1 justify-center gap-12 pt-header tablet:gap-14">
         {/* 본문 */}
-        <div
-          className={`
-            flex-col-center w-fit gap-6
-            tablet:gap-8
-          `}
-        >
+        <div className="flex-col-center w-fit gap-6 tablet:gap-8">
           {/* 타이틀 */}
-          <h1
-            className={`
-              font-title-56 text-gray-4
-              tablet:font-title-64
-            `}
-          >
+          <h1 className="font-title-56 text-gray-4 tablet:font-title-64">
             안녕하세요,
             <br />
             <span className="text-foreground"> 프론트엔드</span>
@@ -46,12 +31,7 @@ export default function HomeHeroSection() {
           </h1>
 
           {/* 텍스트 */}
-          <p
-            className={`
-              w-full pl-1 font-body-18 leading-relaxed text-gray-5
-              tablet:font-body-20
-            `}
-          >
+          <p className="w-full pl-1 font-body-18 leading-relaxed text-gray-5 tablet:font-body-20">
             사용자 중심 UI/UX를 고민합니다.
             <br />
             지속 가능한 서비스를 만들고 싶습니다.
@@ -64,10 +44,7 @@ export default function HomeHeroSection() {
           download
           size="md"
           color="background"
-          className={`
-            flex-row-center gap-2 bg-gray-1 text-gray-6
-            hover:bg-gray-2
-          `}
+          className="flex-row-center gap-2 bg-gray-1 text-gray-6 hover:bg-gray-2"
         >
           이력서 다운로드
           <div className="size-4">

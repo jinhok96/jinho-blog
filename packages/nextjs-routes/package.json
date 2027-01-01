@@ -22,10 +22,10 @@
     "next": "*"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@vitest/coverage-v8": "^4.0.18",
-    "typescript": "^5",
-    "vitest": "^4.0.18"
+    "@types/node": "^24.19.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "sideEffects": false
 }

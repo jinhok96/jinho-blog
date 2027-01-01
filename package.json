@@ -2,40 +2,26 @@
   "name": "jinho-blog-monorepo",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@10.30.3",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "dev": "turbo dev",
     "build": "turbo lint && turbo test && turbo build",
     "start": "pnpm --filter @jinho-blog/web run start",
     "registry": "pnpm --filter @jinho-blog/web run registry",
     "lint": "turbo lint",
-    "lf": "turbo lf",
-    "eslint": "turbo eslint",
+    "biome": "biome check --write",
+    "biome:ci": "biome ci",
     "type-check": "turbo type-check",
     "test": "turbo test",
     "translate": "pnpm --filter @jinho-blog/mdx-handler translate-posts",
     "kill-port": "for /f \"tokens=5\" %a in ('netstat -ano ^| findstr :3401 ^| findstr LISTENING') do taskkill /F /PID %a"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.0.18",
-    "baseline-browser-mapping": "^2.9.19",
-    "cross-env": "^7.0.3",
-    "prettier": "^3.6.2",
-    "turbo": "^2.8.10",
-    "typescript": "^5",
-    "vitest": "^4.0.18"
-  },
-  "pnpm": {
-    "overrides": {
-      "@types/react": "19.3.0",
-      "@types/react-dom": "19.3.0"
-    },
-    "onlyBuiltDependencies": [
-      "@google/genai",
-      "esbuild",
-      "protobufjs",
-      "sharp",
-      "unrs-resolver"
-    ]
+    "@biomejs/biome": "2.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "baseline-browser-mapping": "^2.11.46",
+    "turbo": "^2.11.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }

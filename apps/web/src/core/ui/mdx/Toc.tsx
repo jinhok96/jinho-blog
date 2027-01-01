@@ -38,10 +38,7 @@ function TocLinkButton({ children, href, activeId, depth, className, onClick, ..
     <LinkButton
       href={href}
       className={cn(
-        `
-          py-1 transition-colors
-          hover:text-gray-8
-        `,
+        'py-1 transition-colors hover:text-gray-8',
         depth && depthClassNameMap[depth],
         activeId === href && 'text-blue-7 hover:text-blue-7',
         className,

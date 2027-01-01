@@ -2,6 +2,58 @@
 
 최신 세션이 위에 오도록 기록합니다. 형식: 날짜 · 한 일 · 측정값(있으면) · 다음 할 일.
 
+## 2027-01-02 · 세션 141 (정기 실행, 일반 세션): ChatGPT 잠긴 채팅 — PIN이 숨기는 것과 그대로 닿는 것, 메모리는 한 방향(영구 해제하면 전체 대화가 메모리로), 다시 잠기는 때, PIN 잊음·변경·재설정·제거 차이(제거 순서는 도움말에 없고 포럼 직원 답변)
+
+토요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR 없음. 대시보드 지표는 세션 시작 때 갱신(회차 2027-01-01T17:05:48Z, `db_write_files` 30개 — 새 달 문서 `daily-2027-01` 포함, 결과 버전이 `versions-after.json`과 같음).
+
+**예약 공개 확인** (세션 140 다음 할 일 1): `muse-ai-privacy`가 sitemap `<loc>` 58개 안에 있음.
+
+**글**: `chatgpt-locked-chats` — `ChatGPT Locked Chats and What a PIN Can't Protect` (`ai-settings` 상시 글, `createdAt` 2027-01-02T03:31Z = 12:31 KST 예약 공개)
+
+- 주제 선정: 세션 138~140이 남긴 다음 후보. 2027-01-01 자동완성 `chatgpt locked chats`·`chatgpt lock chat` 모두 3곳, Trends 0.0
+- 상위 결과는 OpenAI 도움말과 10~12월 기사(Gulf News·TechRepublic·Android Authority·SmartScope). 공통: 잠그는 법, 암호화 아님, 재설정 시 삭제. 빈틈: PIN 없애기, 메모리 방향, 알림·미리 보기, 데이터 내보내기, 화면에 띄워 둔 채 다시 잠기는 문제
+- 1차 출처: OpenAI 도움말 15쪽·미국 방침·릴리스 노트 3종을 새로 받고 공식 포럼 글 5개를 저장. 잠긴 채팅 도움말은 12-29 사본과 본문이 같음. 상세는 `tests/chatgpt-locked-chats/factcheck.md`
+- 검증 유형 **조사형**: ChatGPT에 로그인하지 않음(본문에 있음). 본문 이미지 4장 = 직접 그린 그래픽
+- 역링크 4곳(`updatedAt` 그대로): **색인된 `turn-off-ai-in-chrome`**(ChatGPT 기록 문단), `chatgpt-temporary-chat`, `chatgpt-reference-chat-history`, 허브 ChatGPT 항목
+- 쓴 스킬: `copy-editing`(AI 문체 점검 — 비유·과장 문장 6곳 고침), `seo-audit` 문서(On-Page 절: 제목 49자, 설명 157자, h1 1개)
+- 대표 이미지: 50.0분, 시드 127060023 — 연한 분홍 배경, 자물쇠 달린 반쪽 문과 유리 너머 말풍선이 보이는 청록색 금고
+- 검증: `createdAt`을 잠시 과거로 바꿔 `prepublish_check.py --build` → **PASS 74·WARN 0·FAIL 0** 뒤 원래 값으로 되돌림. `extlink_check.py` 깨짐 0(옮겨진 OpenAI 주소 2개는 새 주소로), `link_audit.py` 문제 없음, 데스크톱·모바일 가로 넘침·깨진 그림 없음. 저장소 전체 lint·type-check·test·build와 `biome ci` 통과 (`pnpm lint`는 `Exec format error`로 시작하지 못해 `node_modules/.bin/turbo`로 직접 실행, 아래 '알게 된 것')
+
+**지표 (`daily_metrics.py` 회차 2027-01-01T17:05:48Z, 2026-12-04 ~ 2027-01-01, 이전 회차 2026-12-31T17:05:43Z 대비)**
+
+- 노출 1,526 → **1,450**, 클릭 4 → 4, CTR 0.3%, 평균 순위 43.2 → **44.0** (글별 노출 상위 6: `turn-off-ai-in-chrome` 250·46.9위·클릭 1 / `free-offline-ai-tools` 170·35.1위·클릭 3 / `image-to-text-offline-free` 29·22.3위 / `transcribe-audio-offline-free` 19·70.7위 / `check-if-image-is-ai-generated` 8·59.6위 / `gemini-gems-to-skills` 8·9.6위. 지운 URL `convert-publisher-file-to-pdf` 308·66.3위 / `microsoft-end-of-support-dates` 298·25.6위 / `iphone-duo-sold-out` 96·37.4위 / `merge-pdf-files-free` 94·53.7위 / `jpg-to-pdf-free` 40·52.6위 / `compress-image-to-100kb` 36·65.8위 / `convert-heic-to-jpg-free` 26·11.4위 / `iphone-handoff-verizon-cost` 7·11.6위 / `microsoft-end-of-support-dates#office-2016-2019-and-2021-no-longer-get-security-fixes` 7·9.4위 / `microsoft-end-of-support-dates#windows-10-stays-patched-until-october-12-2027-only-with-esu` 7·10.4위 / `microsoft-end-of-support-dates#microsoft-end-of-support-dates-at-a-glance` 5·9.4위 / `microsoft-365-family-storage-2tb` 4·48.5위 / `microsoft-end-of-support-dates#how-to-check-which-version-you-have` 3·10.7위 / `microsoft-end-of-support-dates#publisher-was-removed-from-microsoft-365-in-october-2026` 3·10.7위 / `microsoft-end-of-support-dates#which-versions-got-the-november-2026-security-update` 3·10.7위 / `microsoft-end-of-support-dates#windows-11-version-24h2-has-ended-25h2-and-26h2-have-not` 3·10.7위 / `apple-siri-settlement-claim` 1·9.0위)
+- 주간 검색 클릭 (월~일 확정 주, 최근 8주): 11-02~08 4 → 11-09~15 2 → 11-16~22 2 → 11-23~29 4 → 11-30~12-06 3 → 12-07~13 1 → 12-14~20 0 → 12-21~27 3 · 12-28~01-03 0 (미확정, 노출 **151**)
+- sitemap 마지막 다운로드: `rss.xml` 2026-12-30 17:25 → **2026-12-31 20:14**, `sitemap.xml` 2026-12-31 10:43 → **01-01 10:48** UTC
+- URL 검사: 색인 6/49 → **6/50**, Discovered 31 → **32** · URL is unknown 12 → 12, 미색인 44편 중 Google이 본 링크가 있는 글 35 → 35. 가장 최근 크롤링(색인 페이지) 2026-12-31 10:36 UTC (`/categories/ai-tools`). 이전 회차 뒤 새로 크롤링된 페이지: 없음
+- 허브 (2편, `hub: true`): `free-offline-ai-tools` 색인(sitemap.xml)·마지막 크롤링 2026-12-13 23:35 UTC / `turn-off-ai-features` URL is unknown·크롤링 기록 없음
+- 성과 검증 (`traffic-playbook.md` 검증 기록 중 판정 `-`인 행, 기준일 2027-01-02 KST):
+  - 판단 시점이 지난 행 없음
+- `link_audit.py --only-problems`: 2건 (클러스터 미지정 글 1건: 미지정: `chatgpt-locked-chats` (category: ai-tools); 받는 링크 2개 미만 1건: `chatgpt-locked-chats` 0개) — 블록을 만들 때 이미 있던 이번 글 초안이 잡힌 것. 클러스터 표·역링크를 넣은 뒤 0건
+- **AdSense 재신청 조건**: 운영 83일/92일(2027-01-11) · 색인율 12%(6/50, 목표 70%) · 주간 클릭 증가 1주/4주 (월~일 확정 주: 11-23~11-29 4 → 11-30~12-06 3 → 12-07~12-13 1 → 12-14~12-20 0 → 12-21~12-27 3) → 미충족
+
+**해석**
+
+- 색인 6/50. 새 크롤링 없음, `muse-ai-privacy`는 공개 뒤 첫 회차에 Discovered로 잡힘. 새 글은 계속 발견까지만 가고 크롤링되지 않음(V11 판정 그대로)
+- 노출 감소(1,526 → 1,450)는 대부분 12-03에 지운 URL의 노출이 28일 창에서 빠지는 것. 남긴 글 중 노출이 가장 많은 `turn-off-ai-in-chrome`은 244 → 250
+- AdSense 재신청 조건 3개 모두 미충족. 하루 1편 유지 여부는 사용자 결정 대기(user-todos)
+
+**알게 된 것**
+
+- 도움말에 없는 절차(PIN 없애기)는 공식 포럼의 직원 답변에 있었음. Discourse JSON의 `staff`는 직원 계정도 false일 수 있어 `user_title`로 확인 → writing-guide '정확성'에 추가
+- 같은 회사 도움말 사본 전체를 기능 이름으로 grep하면 한 문서에만 있는 규칙(알림·미리 보기 숨김)과 아무 데도 없는 것(내보내기 포함 여부)이 갈림
+- 01-01 의존성 최신화(pnpm 12) 뒤 정기 세션 컨테이너에서 `pnpm lint`·`type-check`·`build`(turbo를 부르는 루트 스크립트)가 모두 `Exec format error (os error 8)`로 실패. 컨테이너의 pnpm이 `packageManager`의 12.31.0을 설치 스크립트 없이 받아 `bin/pnpm`이 첫 줄 실행 지정이 없는 자리표시 스크립트로 남고, turbo가 그것을 바로 띄우려다 막힘. 코드 문제가 아니라 CI에는 영향 없음 → `node_modules/.bin/turbo lint` 식으로 직접 실행하면 `/opt/node22/bin/pnpm`을 써서 정상(README 인프라 상태에 적음). `prepublish_check.py --build`는 영향 없음
+- web.archive.org 조회는 빈 응답 → 도움말의 옛 판 비교는 우리 사본으로만 가능
+
+**다음 할 일**
+
+1. 다음 세션 시작 때 `chatgpt-locked-chats`(01-02 12:31 KST 뒤 첫 `scheduled-publish` 실행)가 sitemap에 들어갔는지 확인
+2. 01-03(일) 주간 SEO 점검: Chrome 159·Edge 159·Brave 1.101 설정 화면 재확인이 우선순위 1. Chrome 160은 01-05
+3. 다음 일반 세션 후보: `grok privacy settings`(3곳, x.ai 방침·FAQ가 열림), `chatgpt export data`(3곳, 사본 재사용), `chatgpt deleted chats`(3곳) → backlog
+4. **사용자**: 새 글 하루 1편을 계속할지 결정(V11), (선택) 크롤링 통계 내보내기 → user-todos
+5. 2027-01-11 뒤 Meta 기기 방침이 시행되면 `meta-ai-glasses-privacy` FAQ를 과거형으로
+6. 2027-01-19 뒤 `turn-off-claude-memory`의 1월 19일 문장을 현재형으로, `ios-27-2-siri-ai-memory` 'by the end of the year' 확인
+7. 2027-03-31 뒤 `muse-ai-privacy`의 광고 날짜 문장을 현재형으로
+
 ## 2027-01-01 · 세션 140 (정기 실행, 일반 세션): Muse AI 개인정보 설정 — 학습 스위치 범위, Interests Connector를 꺼도 같은 Meta 계정이면 추천에 계속 씀, 3월 31일은 광고만의 날짜, 유럽판에만 있는 학습 제한, Confidential VM 문서끼리 다름, 삭제·잊기·초기화 차이
 
 금요일 02:05 KST 시작 → `session_start.py` 일반 세션. 열린 PR #405(`mdx` 브랜치, 사용자의 PR)는 ad-blog 세션 PR이 아니라 건드리지 않음. 대시보드 지표는 세션 시작 때 갱신(회차 2026-12-31T17:05:43Z, `db_write_files` 28개, 결과 버전이 `versions-after.json`과 같음).

@@ -1,0 +1,1586 @@
+# 가져온 시각: 2027-01-01T17:07:48Z
+# 원본: https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes
+# 방법: curl + HTML 글자 추출
+
+ChatGPT Business release notes | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+ChatGPT Business
+
+ChatGPT Business release notes
+
+ChatGPT Business release notes
+
+Review the latest features and updates for the ChatGPT Business plan.
+
+Updated: 6 days ago
+
+December 22, 2026
+
+Your dot can follow along in meetings
+
+With everyone’s permission, your dot can now follow along and transcribe meetings, so it can help with action items. Your dot uses your computer’s audio, so it doesn’t join the meeting as a participant.
+
+While you’re talking, you can message your dot privately to ask questions like “Did we agree to send the whole deck to the client or just the pricing slide?” Your dot can also offer to help with things you’ve promised to do. For example, if you say you’ll send the updated pricing audit by Friday, it can follow up proactively with a draft of the audit for your review. 
+
+When you stop recording, your dot gives you meeting notes and a list of action items, and those are stored in ChatGPT Space. 
+
+We’re rolling this out to eligible ChatGPT Business, and Enterprise users globally in the desktop app on the macOS desktop app. On Enterprise, workspace admins need to enable the feature first.
+
+December 18, 2026
+
+Live 1.2, video, and screen sharing for ChatGPT Business
+
+We’re rolling out Live 1.2 to eligible ChatGPT Business workspaces. You can use it for audio in ChatGPT and Work wherever your workspace gives you access.
+
+If your workspace allows it, you can also share your camera or screen while you talk. ChatGPT can respond to what you show it. Sharing is limited to Chat and Work in the ChatGPT apps for iOS and Android.
+
+Learn more about ChatGPT Voice.
+
+End of support for Intel-based Macs
+
+On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled.
+
+If you manage Macs for your organization, review which devices are affected and plan for any necessary updates. Macs with Apple silicon running Intel versions of ChatGPT or Codex can use the native versions without a hardware upgrade.
+
+Learn more about the end of Intel Mac support for ChatGPT and Codex.
+
+December 17, 2026
+
+Managed Authorization for supported plugins in beta
+
+Managed Authorization for Plugins lets workspace owners and admins set up automatic sign-in once per plugin. They can also install the plugin by default. With both settings on, members can use their work tools from their first chat. For example, they can ask ChatGPT to summarize a Slack thread or find a project brief in Notion without a separate sign-in.
+
+Members need an active work account with the service and access to the plugin and its app in ChatGPT. They keep their existing permissions in the service.
+
+Managed Authorization is now available in beta for ChatGPT Business workspaces worldwide. Automatic sign-in is off by default. When you turn it on for a plugin, it applies to everyone with access to that plugin. The beta excludes custom plugins your workspace owns.
+
+To get started, go to Workspace settings > Plugins, choose one of the 21 supported plugins, and select Set up under Managed Authorization.
+
+Identity options vary by plugin. You can use OpenAI-issued identity without single sign-on (SSO) or Okta Cross App Access with eligible Okta SAML SSO. Configure the service and test the connection before turning on automatic sign-in.
+
+Microsoft Entra Agent ID support is coming soon. Join the waitlist to get notified when it’s available.
+
+December 8, 2026
+
+Real Estate Agent for ChatGPT Business
+
+Residential real estate teams can use the Real Estate Agent plugin to draft listings and marketing materials, research properties, prepare lead follow-ups, and organize deal deadlines. Open Plugins in ChatGPT and look for Real Estate Agent in your Business workspace.
+
+Available on web and desktop for ChatGPT Business Standard and Premium. Workspace plugin and app settings control access. Some workflows require members to connect a supported provider account. See admin controls for plugins and apps.
+
+December 4, 2026
+
+Composer predictions for ChatGPT Business
+
+Composer predictions are now out of beta. After a reply, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab. You can edit it before sending or write your own message instead.
+
+Predictions remain available only in local and SSH threads in the Codex desktop app. Users can turn off Show predictions in Settings > General > Composer.
+
+Generating suggestions doesn’t cost extra, use credits, or count toward usage limits; normal limits and billing apply when you send a message.
+
+December 2, 2026
+
+Sign in to websites with 1Password in ChatGPT Work and dots
+
+You can now use 1Password with ChatGPT Work in your ChatGPT Business workspace. If you have a dot, you can also use 1Password when your dot asks you to sign in. When 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model.
+
+When you’re prompted to sign in, select 1Password. You can connect a personal 1Password account hosted on 1password.com during sign-in or in Settings > Passwords. You can disconnect 1Password at any time. For step-by-step instructions, see Using cloud browser in ChatGPT.
+
+November 19, 2026
+
+Dots for ChatGPT Business Standard
+
+We’re rolling out dots to eligible ChatGPT Business Standard members in the United States. Once you have access, you can create one personal dot in your Business workspace and ask it to help with ongoing projects, like preparing a weekly update. Usage limits apply.
+
+Learn how to set up your dot.
+
+SSO exemptions for external workspace members
+
+ChatGPT Business workspace owners can now manage SSO exemptions for external members in Members in Admin Console. Under Workspace login > Single sign-on (SSO), owners can choose Allow login without SSO or Follow workspace SSO policy, then select Save changes. Admins can review the setting. Following workspace policy requires SSO only when that workspace requires it; the setting applies only to that workspace.
+
+Existing external members of workspaces that required SSO will receive an exemption automatically. Newly added external members are not exempt by default. An exemption applies only to the selected workspace; leaving or removal clears it, and re-invitation does not restore it.
+
+For the settings and steps, see: Manage SSO exemptions for external workspace members.
+
+November 17, 2026
+
+GPT-6.2 Astra and Sol in Business workspaces
+
+We’re bringing GPT-6.2 Astra and GPT-6.2 Sol to Work and Codex in Business workspaces. Astra is our frontier model for complex work across research, software development, and other professional fields. Sol combines strong reasoning with speed and efficiency for a wide range of everyday tasks. Both models are available in Work and Codex desktop.
+
+If your seat includes Work, open Work in your Business workspace and choose a model from the picker. If you have a Codex-only seat, choose your model in Codex. Access depends on your seat and workspace permissions. Regular Chat keeps its existing model choices. For usage billed in credits, check the credit-based rate card.
+
+November 12, 2026
+
+Change users’ email addresses in Admin Console
+
+Global admins can now change email addresses for eligible non-SCIM users in Admin Console. This gives Business organizations a way to update an existing account when a user’s address changes, including a move between domains verified under the same tenant.
+
+Both the current and new email domains must be verified in that tenant, and the new address must not already belong to another OpenAI account. Accounts must be at least 24 hours old, with up to 2 changes per rolling 24 hours and 20 over the account’s lifetime. SCIM-managed users should continue to update their email through their identity provider. 
+
+Users must belong to only 1 tenant. After an admin changes the email, OpenAI sends a notice to the user’s previous email address.
+
+For step-by-step instructions and more information, see: Managing your tenant in Admin Console.
+
+October 30, 2026
+
+GPT-6 Rosalind Research
+
+GPT-6 Rosalind Research is rolling out to a limited set of approved Business customers for life sciences research in Work and Codex. Access requires Research approval for your organization and user. It is not available in the Chat tab.
+
+In Work or Codex, select GPT-6 Rosalind Research in the model picker. Customers can continue to use GPT-5.5 Rosalind Research for existing workflows.
+
+Learn more about GPT-Rosalind access and setup.
+
+October 29, 2026
+
+More Work and Codex usage on Pro and Business Premium Plans
+
+We’re increasing the Work and Codex usage included in Pro and Business Premium plans. Pro 100 and Pro 500 plans now include twice their previous Work and Codex allowance.
+
+We’ve also canceled the Pro 200 reduction announced in our September 29 email. If you already had the higher Work and Codex allowance, you keep it. Starting October 29, Pro 200 subscribers on the lower allowance get twice their previous Work and Codex allowance, bringing them up to the same limit.
+
+October 28, 2026
+
+API credits for eligible Business workspaces
+
+Eligible ChatGPT Business workspaces can activate promotional API credits to help their teams build apps and agents with the OpenAI API. The credits apply to a linked API organization and are separate from ChatGPT usage credits.
+
+See API credits benefit for eligible ChatGPT subscriptions for eligibility, activation steps and offer terms.
+
+October 26, 2026
+
+GPT-6.1 Terra
+
+GPT-6.1 Terra is rolling out in ChatGPT Work and Codex. It supports a range of tasks, including visual reasoning, computer use, and writing.
+
+As the rollout reaches your Business workspace, you can use Terra in the Work and Codex experiences included with your seat and allowed by your workspace permissions.
+
+To get started, select GPT-6.1 Terra from the model list in Work or Codex. You can use Standard or Fast mode where available, with the same default Power presets and overall plan limits as before.
+
+Terra is available in Work and Codex, not Chat. It does not support UAE inference residency; this restriction is based on where inference runs, not your location.
+
+For help using the model, see: ChatGPT Work and Codex. For current usage estimates, see: Pricing.
+
+October 21, 2026
+
+Manage Business workspace settings in Admin Console
+
+In addition to Workspace settings in ChatGPT, workspace owners and admins can manage members and available Business workspace controls in Admin Console. Select your Business workspace. For some workspaces, selecting Workspace settings automatically opens Admin Console.
+
+Your workspace role and plan permissions still apply. Using Admin Console does not add Enterprise-only features or change who can manage paid seats.
+
+Learn more: Managing members, seat types, and roles in ChatGPT Business and Managing your tenant in Admin Console.
+
+October 20, 2026
+
+Introducing locked chats
+
+ChatGPT Business members can lock selected conversations to keep them out of regular chat history, pinned chats, and search without deleting them. Open locked chats with your 4-digit account PIN or supported device authentication.
+
+Locked chats are rolling out gradually for ChatGPT Business on the web, in the iOS and Android apps, and in the new ChatGPT desktop app for macOS and Windows. To lock a chat, open a chat’s more options menu (•••) and select Lock chat. Workspace policies and retention settings stay unchanged.
+
+Learn more about locked chats.
+
+October 15, 2026
+
+Manage multiple plugins at once
+
+Workspace administrators can now manage up to 25 plugins at a time in Admin console. Make selected plugins available for installation, install them for the workspace, or disable them. Review dependencies before confirming, then check the result for each plugin.
+
+Available to ChatGPT Business workspaces. To get started, select your workspace in Admin console, open Plugins, select the plugins, and select Edit. Required-app access and provider permissions still apply. Learn more about managing plugins and apps.
+
+October 7, 2026
+
+GPT-6 and Intelligent UI in Business Chat
+
+GPT-6, powered by GPT-6 Sol, is rolling out in Chat to eligible Business workspaces. Availability depends on workspace access and supported clients.
+
+Intelligent UI can combine text, visuals, and interactive elements when useful. Responses may begin while ChatGPT continues thinking, followed by more detail. These capabilities are available with GPT-6 at Instant through Extra High on supported clients. 
+
+Read more: ChatGPT Business models and limits and GPT-6 and other models in ChatGPT.
+
+October 1, 2026
+
+Manage plugins and marketplaces in Admin console
+
+Workspace owners and admins in ChatGPT Business can now manage plugins and marketplaces in Admin console. Select your ChatGPT workspace, then open Plugins to manage plugins or Marketplaces to manage your workspace’s plugin marketplaces.
+
+Apps remain available in Workspace settings > Apps. You can also open the Apps page by selecting Manage Legacy Apps from the Plugins page in Admin console. Existing workspace permissions and app access controls continue to apply. Learn more about managing plugins and apps.
+
+September 29, 2026
+
+Codex Cloud
+
+Codex Cloud lets you start and continue coding tasks from desktop, web, or mobile using reusable environments with your project’s repositories, tools, and dependencies. Each task gets its own isolated workspace, and tasks can continue while your computer is asleep. Your workspace’s Codex cloud-access settings apply.
+
+To connect repositories and prepare an environment, see: Set up and configure Codex Cloud. For availability and usage, see: Using Codex with your ChatGPT plan.
+
+Connect approved tools for team work
+
+ChatGPT Business workspace administrators can configure app connections for teams to use with approved tools and recurring tasks. A team owner can enable eligible workspace connections for the team, so each teammate does not need to connect the same provider account separately.
+
+The connected provider account determines which information and actions a task can access. Sharing a plugin and granting access to an app connection are separate settings.
+
+Learn more about setting up team tasks and connections.
+
+Connected apps, editing, and schedules in Sites
+
+ChatGPT Business members can build private workspace Sites using supported connected apps, such as issue dashboards and document finders. Teammates in the same workspace approve read-only access to their own connected accounts, within their existing permissions. Organization approval is required, and workspace admins must turn on Allow use in Sites for each plugin. This setting is off by default. Visitor access is available while using the Site and can’t be reused by background scheduled tasks.
+
+Site owners and editors can select Edit site from a published Site in a desktop browser to continue editing in ChatGPT, review changes, and publish when ready. Owners can create recurring cloud schedules from Automations. Learn more about creating and managing Sites and workspace controls.
+
+GPT-6.1 Sol in Work and Codex
+
+GPT-6.1 Sol improves on GPT-6 Sol in agentic coding, computer use, and professional work. We’re rolling it out in ChatGPT Work and Codex, starting with Pro users and expanding to Plus, Business, Enterprise, and Edu. Enterprise and Edu administrators must enable access.
+
+For availability and model selection, see: ChatGPT Work and Codex.
+
+For model availability and usage, see: ChatGPT Business models and limits. For usage paid in credits, see: ChatGPT credit rate card.
+
+Share Pages and Spaces with a team
+
+Create a team in ChatGPT to bring together coworkers who work on the same projects. Add your colleagues once, then share Pages or entire Spaces with the team. Teams can also use shared plugins and maintain recurring team tasks together, subject to workspace permissions.
+
+Available in ChatGPT Business workspaces. Team membership does not automatically share personal chats or app connections, and it does not override your organization’s access controls.
+
+Learn more about Teams in ChatGPT.
+
+Team tasks in ChatGPT
+
+Team tasks let you share recurring work with teammates in ChatGPT. Set a task to run on a schedule or supported trigger, using approved company tools. Authorized teammates can review results and update instructions together, so maintaining the task doesn’t depend on one person. For example, your team can post a weekly project update with progress, blockers, and next steps to an approved Slack channel.
+
+Team tasks are available in ChatGPT Business workspaces, subject to workspace permissions. To get started, ask your workspace admin to set up the approved connections your team needs. For setup instructions, see: Creating and managing team tasks in ChatGPT.
+
+Work with @ChatGPT in Slack and Microsoft Teams
+
+@ChatGPT is now available for ChatGPT Business in Slack and Microsoft Teams. DM @ChatGPT or mention it in a channel where your organization has enabled it to ask questions, summarize discussions, or draft work with teammates. It can use the company information and tools your administrator has connected.
+
+Your organization must install and enable @ChatGPT before you can use it. Administrators configure its instructions and connections, and the connected accounts determine which resources and actions it can access. To get started, ask your workspace administrator where @ChatGPT is available.
+
+September 24, 2026
+
+External access controls
+
+Global admins in ChatGPT Business organizations can now manage whether ChatGPT Sites can use members’ connected apps and whether applications can access ChatGPT Ads. These controls are on the redesigned External access page in the OpenAI Admin Console. Identity-only sign-in remains separate from data access.
+
+Both new permissions are off by default during the admin preview. Members must still authorize access using their own permissions. Sites access also depends on workspace and individual app settings. For setup, see: Managing your tenant in Admin Console.
+
+September 23, 2026
+
+Use plugins in Voice and get work done by speaking
+
+Live now supports plugins on web, iOS, and Android. You can use the plugins and connected apps available to your account during a Voice conversation and follow written responses in the chat.
+
+Voice is also available in Work on web and mobile. Ask it to create documents, presentations, and spreadsheets, use connected apps, or work in a browser. When you end a Voice call in Work, an unfinished task can continue in text.
+
+Workspace controls continue to apply. Voice in Work requires both Voice and Work access, and plugins retain their existing app access, data permissions, and action restrictions. When an action needs your approval, review it on screen.
+
+Learn more: ChatGPT Voice.
+
+September 21, 2026
+
+Privacy Center in ChatGPT
+
+Privacy Center is rolling out to signed-in ChatGPT Business users. It brings together information about chat privacy, memory, personalization, data use, connected apps, and account security, with links to the settings that manage them. Your privacy controls remain in ChatGPT Settings.
+
+On the web, open your account menu, select Help, then select Privacy Center. On mobile, open Settings, then select Privacy Center on iOS or Privacy center on Android. Available options depend on your plan, region, and workspace settings.
+
+Learn more: Privacy Center in ChatGPT
+
+September 17, 2026
+
+ChatGPT for Word
+
+ChatGPT for Word is now available for ChatGPT Business. You can draft from notes, summarize a document, revise selected text, and adjust headings and formatting from the ChatGPT sidebar. Install the same Microsoft add-in used for Excel and PowerPoint to get started.
+
+Workspace admins can turn Word access on or off in the ChatGPT admin console. Microsoft 365 admins must also allow the ChatGPT add-in. Starting Oct 1, 2026, Word access will be enabled by default.
+
+Word uses token-based pricing at the API rates for the model you use. Your plan’s token limits apply, and Word draws from the shared usage allowance for Codex and other premium features on plans that include it. See the Business and Enterprise/Edu rate card for credit pricing.
+
+September 11, 2026
+
+Test a member’s model access
+
+ChatGPT Business admins can use Model Test to understand which models a member can access and which settings contribute to that access.
+
+Open Admin Console, select your ChatGPT workspace, then use Models > Test to search for a member by name or email.
+
+Testing does not grant model access, change permissions or usage limits, or override the member’s seat type or workspace plan. For the steps and feature availability, see: Checking model access in Admin Console.
+
+Quick chats from the desktop
+
+In the ChatGPT desktop app for macOS and Windows, you can now send typed requests from the floating Pets controls and check task progress without opening the main window.
+
+Choose Mini in Settings > Pets to use the controls without a companion. Open Quick Chat with Option+Space on macOS or Windows+Alt+P on Windows. Existing workspace restrictions on Pets still apply. Learn more.
+
+Appshots on Windows
+
+Appshots are now available on Windows. Press both Alt keys to share the frontmost app’s window with ChatGPT, then describe the help you need. The attachment includes a screenshot and text the app makes available, which can extend beyond the visible area.
+
+You can change the shortcut and destination chat in settings. On Windows, Appshots open in the main app. Your organization’s Appshots settings still apply. Learn more.
+
+Planned custom GPT retirement and migration to plugins
+
+We’re planning to retire custom GPTs across ChatGPT plans and provide a migration path to plugins, which can combine reusable instructions with connected apps. Your team can continue using existing GPTs until the applicable retirement date, subject to workspace permissions.
+
+To prepare, review your team’s GPTs and identify their creators and the people who need access. When migration becomes available, test migrated plugins and review sharing before your team switches. Follow your workspace notices for applicable timing and availability, and learn more about the planned retirement.
+
+September 10, 2026
+
+Data plugin in ChatGPT Work and Codex
+
+The Data plugin helps you analyze connected business data in ChatGPT Work and Codex. Ask a business question, investigate changes, or create an interactive dashboard or report. You can refine the analysis with follow-up questions and bring in your team’s metric definitions and other business context.
+
+Workspace administrators can manage Data’s installation policy in Workspace settings > Plugins and enable the data-source plugins and apps the team needs. Members can start with @Data once Data is available in their workspace. Connected-account permissions and workspace access controls apply. Learn more.
+
+September 9, 2026
+
+Updated models and usage limits in ChatGPT Voice
+
+ChatGPT Voice can now use GPT-5.6 or GPT-6 Astra when it needs to search or reason through harder questions. Choose your model and reasoning effort using the same controls as text chat. Available models and their usage limits depend on your plan and workspace settings.
+
+We’re also simplifying GPT-Live daily usage limits:
+
+Business Standard seats: Up to 3 hours with GPT-Live-1.
+
+Business Premium seats: Up to 15 hours with GPT-Live-1.
+
+Additional Voice usage costs 1.25 credits per minute, down from 5 credits. Search and reasoning usage follows the selected model’s normal limits and pricing, separately from Voice usage.
+
+With these updates, the separate Instant/Medium/High Voice intelligence levels are deprecated.
+
+Learn more: https://help.openai.com/en/articles/20001274-chatgpt-voice
+
+Codex CLI worktrees and workflow improvements
+
+Codex CLI 0.154.0 adds experimental support for starting or forking tasks in separate Git worktrees. You can browse and resume those worktrees, and answer questions inline while Codex continues working.
+
+The update also preserves formatting when you copy responses and refreshes plugin tools in existing sessions. Update the CLI to use these changes. Learn more.
+
+September 8, 2026
+
+ChatGPT Images 2.5: new ways to create and edit
+
+ChatGPT Images 2.5 brings sharper details, more precise editing, and faster image generation. We’re also introducing new ways to create and share: 
+
+Start from a template. Open Images → Templates, choose a template, and customize the details. ChatGPT may ask follow-up questions to help refine your request.
+
+Turn a sketch into an image. On mobile, type @ in the message box and select Sketch. Draw your idea, then describe the image you want to create. 
+
+Edit and comment. On mobile, open a generated image full-screen to edit it or add comments to tell ChatGPT what you’d like to change..
+
+Share a prompt. Share the prompt for a generated image so others can create their own version.
+
+Some users will also see animated dots and a Snake game while images are generated. The loading experience varies by platform and rollout; Snake isn’t available in Work mode.
+
+Templates are not yet available in Work mode. Existing image-generation limits are unchanged.
+
+Learn more about Images in ChatGPT.
+
+Partner plugin credit promotions
+
+Eligible ChatGPT Business users can now earn a $50 workspace credit by trying a participating partner plugin. Offers appear in the Plugins directory on Web and Desktop for Stripe, Intuit QuickBooks, HubSpot, Gusto, Dropbox, and Canva.
+
+Accept the offer, install and connect the plugin, and complete a successful workflow within 7 days of installation. Your workspace admin must enable the plugin and its apps. Offers are subject to eligibility and availability, with one redemption per user and two per workspace ($100 total). Credits expire 30 days after redemption and cover eligible agentic usage, not API usage. Learn more.
+
+Codex task and worktree improvements on iOS
+
+ChatGPT for iOS 1.2026.244 lets you reference another task with @ and answer Codex’s questions while work continues, without replacing your draft. File browsing now keeps your reading position and adds recent files and Back navigation.
+
+When starting a remote worktree, you can choose a branch or include current local changes. On iOS 26, setup can continue in the background with a Live Activity. Remote work requires a connected computer and follows workspace settings. Learn more.
+
+September 3, 2026
+
+Zendesk & OneNote Plugins in ChatGPT and Codex [Beta]
+
+Today, we added the Zendesk and OneNote plugins in the Plugin directory. The Zendesk plugin helps teams review support tickets and customer history, find relevant knowledge, and prepare replies in ChatGPT and Codex. Members connect their own Zendesk accounts to work with the support information they can access.
+
+The OneNote plugin helps you find and summarize notes, gather decisions and action items, and create or update notes through supported actions in ChatGPT and Codex. 
+
+Read more: Zendesk Plugin, OneNote Plugin.
+
+Share Sites with people outside your workspace
+
+ChatGPT Business Site owners can now share live Sites with named people outside their workspace. A viewer invitation provides access to the shared Site without adding the recipient to the Business workspace, granting editing access, or making the Site public.
+
+Open the Site and select Share to add the recipient’s email as a viewer, then save the change. Recipients sign in with the account that received access - you can review or remove viewer access using the sharing controls. Workspace Sites settings still apply. Learn more in Creating and managing ChatGPT Sites and Managing ChatGPT Sites for your workspace.
+
+August 28, 2026
+
+Import and sync plugin marketplaces from GitHub
+
+Workspace admins and owners can bring their team's plugin marketplaces from public or private GitHub repositories into the workspace directory and keep plugins up to date with automatic daily sync. Go to Workspace settings > Plugins and select Add > Import marketplace to get started, or select Sync now on a marketplace to request an update.
+
+New plugins start with Available installation and authentication on install. Admins and owners can review each plugin's settings and required apps; importing a plugin does not grant app access or connect members' accounts. Learn more about marketplace setup and review supported formats and configuration.
+
+August 25, 2026
+
+Scheduled tasks can respond to app updates and be shared
+
+ChatGPT Business members can use webhooks in Work to stay on top of connected-app updates without repeatedly checking for them, and can share customizable scheduled tasks within their workspace.
+
+Supported webhooks include new Gmail messages, Slack channel messages, and GitHub pull request activity.
+
+Create webhook-triggered tasks
+
+Ask Work on web, iOS, and Android to summarize a new Gmail message, draft next steps after client feedback appears in Slack, or review changes to a GitHub pull request. Members use their own connected-app permissions. Add @ChatGPT to each monitored Slack channel.
+
+Share scheduled tasks
+
+Share a scheduled or webhook-triggered task with other members of the same workspace. Each recipient can customize the instructions and, when applicable, the schedule, connect their own apps, and create an independent copy using their own permissions.
+
+For more information, see: Scheduled tasks in ChatGPT.
+
+August 24, 2026
+
+Introducing Premium seats on ChatGPT Business
+
+Premium seats are now available on ChatGPT Business, giving your most active teammates more capacity for demanding work across ChatGPT, ChatGPT Work, and Codex. Premium includes 5x more usage than Standard seats, no five-hour usage limit, and predictable weekly usage resets.
+
+Teams can mix Standard and Premium seats within the same workspace, upgrading only the teammates who need additional capacity. Workspace owners can purchase Premium seats and assign or reassign seats as their team’s needs change. Billing, usage, and spend controls remain centralized, and workspace owners can add shared workspace credits when additional usage is needed.
+
+Premium seats cost $100 per user per month when billed annually, or $125 per user per month when billed monthly. Standard seats remain $20 per user per month when billed annually, or $25 per user per month when billed monthly.
+
+Learn more in ChatGPT Business - Overview, Managing billing and seats in ChatGPT Business, Managing members, seat types, and roles in ChatGPT Business, and ChatGPT Business - Models & Limits.
+
+August 20, 2026
+
+Business feature updates
+
+Collaborate on ChatGPT Sites. Site owners can add active members of their Business workspace as editors. Editors can update and save a Site and, after the owner publishes it for the first time, publish later versions to the same Site URL. Owners keep control of sharing, Site settings, analytics, ownership, version restoration, and editor access. Learn more about creating and managing ChatGPT Sites.
+
+Use Apple Messages from Codex and ChatGPT Work. On Apple silicon Macs, the Apple Messages plugin in the ChatGPT desktop app can read and search iMessage, SMS, and RCS conversations and prepare or send messages through Messages. By default, ChatGPT asks the user to approve the message and recipients before sending. Business workspace admins can disable Apple Messages through the existing Computer Use control. Learn more about the Apple Messages plugin.
+
+Use Computer History in more regions. Computer History is now available in the EEA, Switzerland, and the United Kingdom for Business users in the ChatGPT desktop app on macOS. It is off by default, requires Memories, and must be enabled by a workspace admin before a member can opt in. Learn more about Computer History.
+
+Share a read-only snapshot of a Codex chat. Workspace share links are limited to authenticated members of the originating workspace, and admins can turn off workspace share links. A snapshot does not update when the original chat changes. Codex redacts known secret patterns, but users should review the snapshot because sensitive paths, diffs, images, or other content may remain. Learn more about sharing a Codex chat.
+
+August 13, 2026
+
+Computer History for macOS
+
+Computer History is an optional feature in the ChatGPT macOS app that lets members bring context from selected apps and websites into ChatGPT and Codex. It records interaction events—not screenshots, screen recordings, microphone input, or system audio—and private browsing is not included.
+
+Computer History is off by default for ChatGPT Business. A workspace admin must enable access before members can choose to opt in. Members can pause Computer History, choose included apps and sites, and inspect or delete timeline items. Note that Computer History is not currently available in the EEA, UK or Switzerland.
+
+August 7, 2026
+
+ChatGPT app experience updates
+
+We’ve made it easier to bring documents and saved files into your conversations, find what you need, and pick up where you left off.
+
+Writing, files, and search
+
+Keep your formatting when you paste. On the web, text copied from Google Docs or another ChatGPT conversation keeps its headings, bold text, links, and lists, both while you’re writing and after you send your message.
+
+Add saved files without uploading them again. Open the composer menu on the web, select Add from library, and choose a file you’ve already saved.
+
+Select several Library items at once. On the web, drag across multiple files or folders to select them together.
+
+Find folders, files, and past conversations faster. Search now includes folders and matches conversation titles across web, iOS, and Android. On the web, you can also search within Library to find your saved files.
+
+Get answers that stay closer to your documents. ChatGPT makes better use of information in attached files when you ask it to summarize a document, find specific details, review material, or draft from a source.
+
+Use an updated composer when signed out. The signed-out experience on the web now includes a cleaner, unified composer menu.
+
+iOS and Android
+
+Safeguards for background Voice conversations. On mobile, ChatGPT can recognize when a background Voice conversation no longer seems active, check whether you’re still there, and end the session if you don’t respond. You can turn off Background conversations at any time in Settings → Voice.
+
+iOS
+
+Dictate with fewer interruptions. If dictation fails because of a connection issue or timeout, ChatGPT automatically retries once, helping you finish recording without starting over.
+
+Pick up completed answers without the replay. When you return to a conversation, completed answers now appear without slowly replaying as though they’re still being generated.
+
+Android
+
+Start Voice conversations faster. Improved connection times make it quicker to begin a Voice conversation with ChatGPT.
+
+ChatGPT Work on the web
+
+See your Work usage at a glance. Eligible users on personal plans and ChatGPT Business can see their remaining Work usage in the sidebar. Available credit options depend on your account and workspace permissions.
+
+Files and Projects in ChatGPT Voice
+
+GPT-Live in ChatGPT Voice now supports file uploads and Projects. You can now upload files in a voice conversation and analyze its contents or ask questions. You can also use voice in Projects, referencing recent project chats, sources, and project instructions.
+
+Learn more about ChatGPT Voice.
+
+July 23, 2026
+
+ChatGPT Voice in Work and Codex on desktop
+
+ChatGPT Voice is now available to Business workspaces with two distinct experiences:
+
+Voice in Chat: Have natural, real-time conversations to ask questions, brainstorm, and explore ideas. Powered by GPT-Live, Voice in Chat is available in Desktop Chat and on supported web, iOS, and Android experiences.
+
+Voice in Work and Codex: Use voice to start tasks, check progress, ask questions about your agents, and coordinate multiple agents through one conversation. Available in the desktop app on macOS and Windows, with paired iOS remote access. Standalone Voice in Work and Codex is not available on web or mobile.
+
+Business workspaces include one hour of Voice in Chat, with additional usage billed at 5 credits per minute. Voice in Work and Codex uses approximately 6 credits per minute. Tasks delegated through Work or Codex draw from the existing shared usage pool at standard rates.
+
+Learn more about 
+
+ChatGPT Voice and Voice pricing for Business, Enterprise, and Edu.
+
+July 16, 2026
+
+ChatGPT desktop app experience updates
+
+We’ve updated the ChatGPT desktop app to make it easier to choose between Chat and Work, find your conversations and Projects, and continue Work across devices. These updates are now live for all plans on macOS and Windows.
+
+macOS and Windows
+
+A clearer desktop layout: A global switcher lets you choose between ChatGPT and Codex. In ChatGPT, choose Chat for quick questions and conversational help, or Work to complete tasks end to end.
+
+Unified Recents: Chat and Work conversations now appear together in Recents, where you can sort, filter, and pin them.
+
+Projects in the desktop app: Your existing ChatGPT Projects now appear in the app. You can start a Chat conversation inside a Project or begin a Work thread using Project context.
+
+Continue Work across devices: Cloud Work conversations now sync across web, mobile, and desktop, so you can start on one surface and continue on another. Local conversations stay on your computer.
+
+Codex remains unchanged: As part of this update, Codex remains a separate view, and its workflows and history are unchanged. Quick Chats remain available for fast conversations.
+
+July 9, 2026
+
+Introducing ChatGPT Work
+
+ChatGPT Work is an agent for longer, more involved tasks. It can research and analyze information, work across connected apps and files, and create finished documents, spreadsheets, presentations, reports, and Sites. You can follow its progress, answer questions, change direction, and approve important actions as it works.
+
+Work can also keep projects moving through Scheduled Tasks that run once, repeat on a schedule or trigger, or monitor for changes.
+
+On web and mobile, Work is rolling out to paid plans except Free and Go. Pro, Pro Lite, Enterprise, and Edu users receive access first; Plus and Business users will follow over the coming days. Work is available in all supported regions.
+
+On web and mobile, Enterprise and Edu workspaces have a two-week preview period. Work is off by default during the preview, and admins can opt out before it turns on automatically at the end of the preview.
+
+We’re also replacing the App Directory with the Plugin Directory. Existing app connections are unaffected. Plugins can package skills, apps, and app templates for specific workflows, and are available from ChatGPT on web and desktop, including Work and Codex.
+
+Learn more about ChatGPT Work and Codex.
+
+Learn more about plugins and the new plugin directory.
+
+Skills are now generally available
+
+Enterprise and Edu users can find skills under Plugins in the sidebar, on the Skills tab in the Plugin Directory.
+
+The new ChatGPT desktop app brings Chat, Work, and Codex together
+
+The new ChatGPT desktop app is available globally for macOS and Windows. It combines Chat for questions and conversation, Work for research and finished deliverables, and Codex for software development in one app.
+
+On desktop, Work can use local files and desktop apps with your permission. The built-in browser lets ChatGPT gather information from websites and work with supported web-based tools and files. Codex also adds inline editing within diffs, pull-request review in the side panel, faster computer use, and support for multiple repositories in one project.
+
+If you already use the Codex app, update it as usual to move to the new ChatGPT desktop app. If you use the previous ChatGPT desktop app, follow the prompt in the app to download the new version. The previous app may remain installed as ChatGPT Classic. ChatGPT Classic continues to receive model updates, bug fixes, security patches, and support for its existing Enterprise capabilities, while new agent features such as Work and Codex are available in the new app.
+
+Learn more about moving to the new ChatGPT desktop app.
+
+Introducing ChatGPT Sites in public beta
+
+ChatGPT Sites lets you turn your work or ideas into an interactive website or lightweight app without leaving ChatGPT. You can create dashboards, project trackers, launch calendars, prototypes, internal portals, and reports, then preview and refine the result with ChatGPT before sharing it.
+
+Business and Enterprise customers already have access to Sites. Starting today, they can also publish Sites publicly and share them with anyone through a URL, expanding Sites beyond people in their workspace.
+
+To create a Site, start in ChatGPT Work on the web or in Work or Codex in the ChatGPT desktop app. Describe what you want to build, add any relevant content, files, data, links, or constraints, and review the private preview before publishing.
+
+In Enterprise workspaces, public publishing is off by default and must be enabled by an admin. Sites is also rolling out in public beta to Pro, Pro Lite, and Edu users, with Plus users following over the coming days. Sites is not available on Free or Go plans. Public publishing and the expanded beta rollout are not available in the EEA, Switzerland, or the United Kingdom at launch.
+
+Learn more about creating and managing ChatGPT Sites.
+
+Retiring group chats in ChatGPT
+
+Beginning July 9, users on web, iOS, and Android will no longer be able to create new group chats, turn existing conversations into group chats, or join a group chat through an invite link.
+
+Existing group chats will remain available and can continue to be used for now. When an existing group chat becomes read-only, users will retain access to the messages, files, and images already shared there. Individual ChatGPT conversations are unaffected.
+
+Retiring Atlas
+
+We’re deprecating Atlas as we bring browser-based agentic capabilities into ChatGPT and Codex. Atlas is scheduled to stop working on August 9, 2026.
+
+We want to make this transition as easy as possible. Before then, move any Atlas data you want to keep. Atlas browser data, including bookmarks, open tabs, and browser history, will not transfer automatically. You can export your cookies and passwords to the ChatGPT desktop app and your bookmarks to Chrome. Be sure to save any important pages or URLs from your open tabs and browser history before August 9.
+
+Your ChatGPT conversation history is separate and will remain available in ChatGPT, subject to your plan, workspace settings, and account access.
+
+We’re building on what we learned from Atlas to bring a more capable browser experience to ChatGPT, including multiple tabs, downloads, improved navigation, and account login support where available. For deeper browser-based agentic work, try the ChatGPT desktop app. For help while browsing in Chrome, try the ChatGPT Chrome extension or sidebar, where available.
+
+You can learn more about moving off Atlas in our Help Center article.
+
+July 6, 2026
+
+ChatGPT for PowerPoint is now generally available
+
+ChatGPT for PowerPoint is now generally available for Business workspaces. Teams can create and revise editable presentations directly in Microsoft PowerPoint, ask questions about deck structure and narrative, and use Skills and enabled apps to build slides from repeatable workflows and connected sources. Advanced edits and template matching may still require review.
+
+Workspace admins can enable ChatGPT for PowerPoint and control access to supported apps. Business usage remains free through August 6, 2026. After that, usage follows the flexible-pricing model and draws from the workspace credit pool after included usage. 
+
+Additionally, as of July 6th Workspace Agent runs now use token-based pricing, with credit use based on input tokens, cached input tokens, and output tokens. Business plans include usage for ChatGPT Workspace Agents, ChatGPT for Excel, and ChatGPT for PowerPoint through the general Codex agentic usage pool as pricing takes effect for each feature. Flexible pricing can extend included limits. Learn more about ChatGPT for PowerPoint and review the ChatGPT rate card.
+
+June 26, 2026
+
+Simplified controls in the model picker
+
+We’re rolling out an updated model picker for ChatGPT Business on web, iOS, and Android. It makes it easier to choose the balance of speed and reasoning effort that works best for a task without changing the underlying models or usage limits included with ChatGPT Business.
+
+The picker now includes Instant, Medium, High, Extra High, Pro Standard, and Pro Extended. Medium replaces Thinking Standard, High replaces Thinking Extended, and Extra High replaces Thinking Heavy. Pro Standard and Pro Extended continue to use GPT-5.5 Pro. Thinking Light is no longer available.
+
+Instant can automatically switch to Medium when a request benefits from more reasoning. On iOS and Android, the picker appears at the top of the conversation. On web, it appears in the message composer.
+
+Admin controls for plugins for ChatGPT Business
+
+Workspace admins and owners can now manage plugins from Workspace settings > Plugins. This page brings plugin discovery and governance into one surface, including search and filters for status, installation policy, roles, category, and catalog.
+
+Admins and owners can set whether plugins are available for members to install or installed by default for the workspace, view the apps the plugin uses, and manage the plugin from this view. Learn more: Plugins in Codex
+
+June 25, 2026
+
+Memory improvements for ChatGPT Business
+
+We’re rolling out improved memory for ChatGPT Business. When memory is enabled, ChatGPT can use relevant context from past chats to keep memory current and make responses more relevant as work changes, rather than relying only on details saved manually.
+
+Users can now:
+
+Review a memory summary showing information ChatGPT may use to personalize responses.
+
+View Sources below personalized responses to see relevant context from memories, past chats, and custom instructions.
+
+Correct memory, delete a referenced chat, mark a source as not relevant, turn memory off, or return to legacy Saved memories.
+
+The memory summary is a high-level view of relevant context and may not include everything ChatGPT can remember or reference.
+
+This update does not affect Codex memory. Project-only memory remains contained within each project and does not use memories or conversations from outside that project. These improvements are available at no additional cost.
+
+Learn more about the research behind these memory improvements in ChatGPT.
+
+Codex Remote GA and DigitalOcean plugin
+
+Codex Remote is now generally available to users in ChatGPT Business workspaces. From the ChatGPT mobile app, users can start or continue work on a connected Mac or Windows host, review progress, and approve actions from their phone. Remote Control now uses authenticated one-to-one QR pairing between each supported mobile device and each host. Connections used since June 8 remain paired; older inactive connections need to pair again. Signing out turns off Remote Control without removing existing pairings.
+
+The new DigitalOcean Droplet Workspace plugin is also available to ChatGPT Business users. It lets Codex provision a DigitalOcean Droplet, configure SSH access, and connect it to the Codex app as a remote workspace. Users should update the ChatGPT mobile app and Codex app to the latest versions before connecting. Learn more about using Codex with a ChatGPT plan.
+
+June 19, 2026
+
+Slack connector actions and OAuth scope approvals
+
+ChatGPT Business workspaces can now use Slack connector actions in ChatGPT when the Slack app is connected and actions are enabled. In addition to searching Slack, users can ask ChatGPT to help take supported Slack actions such as joining a channel, creating a reminder, uploading a file, or updating their Slack profile.
+
+Workspace owners and admins can manage Slack in Apps in ChatGPT, including Action control. Some actions may require additional Slack OAuth scopes or Slack admin approval. If a user tries an action that needs scopes their workspace has not approved, ChatGPT may ask them to reconnect Slack or contact an admin. Learn more in the ChatGPT Slack app article.
+
+June 18, 2026
+
+Record & Replay in Codex
+
+Record & Replay is a new Codex app feature for macOS that lets eligible Business users demonstrate a workflow once and turn it into a reusable skill. It can help teams capture stable, repeatable workflows that are easier to show than describe, then reuse them with Codex, Computer Use, browser actions, plugins, or a combination of available tools.
+
+Record & Replay requires Computer Use to be available and enabled, and initial availability excludes the European Union, UK and Switzerland. Users should keep recordings focused on the workflow and avoid secrets or sensitive data. Learn more in the Record & Replay guide.
+
+June 11, 2026
+
+Codex updates
+
+We’ve made several Codex updates, including:
+
+Eligible Business users can send Codex invitations from the profile menu by choosing Invite a coworker, and receive a referral bonus when the recipient joins the workspace and sends their first Codex message. Learn more in Invite friends and coworkers and review the current terms. Admins and owners can use the toggle in Workspace settings > Permissions & Roles to control this feature.
+
+We added Developer mode for Browser use in Chrome and the Codex in-app browser, where available. Developer mode lets Codex use controlled Chrome DevTools Protocol (CDP) access for performance profiling and deeper debugging of network traffic, console output, runtime errors, DOM state, and applied styles. The feature is turned off by default at the user level, and can be enabled from Codex app settings. Admins and owners can turn off the feature from Codex cloud settings by accessing the Policies & Configurations pane. Learn more.
+
+The release also adds /init in the app composer for generating an AGENTS.md scaffold, support for configuring per-app access controls for Computer Use on Windows, clearer usage-limit errors with workspace guidance and reset timing when available, and a new Unread chats section in the command menu. Learn more
+
+June 2, 2026
+
+Build and deploy internal websites and apps with ChatGPT Sites
+
+ChatGPT Sites is now available in preview for ChatGPT Business workspaces with Codex access. Available as a plugin, teams can ask Codex to create, iterate on, and deploy lightweight full-stack JavaScript/TypeScript web apps for internal workspace use, with hosted site URLs, Sign in with ChatGPT access and data & file storage, while keeping access workspace internal.
+
+Admins and owners can manage enablement and access through workspace settings and RBAC. For Business workspaces, ChatGPT Sites is enabled by default, and can be managed from Workspace settings > Permissions & Roles. Admins and owners can disable created sites from Workspace settings > Sites.
+
+Learn more: Codex Sites developer guide.
+
+Role-specific plugins in Codex
+
+Role-specific plugins are rolling out in Codex for supported ChatGPT Business workspaces. This first set includes Sales, Data Analytics, Product Design, Creative Production, Investment Banking, and Public Equity Investing. These plugins package role-specific skills, app integrations, starter prompts, and workflow guidance so teams can use Codex for sales prep, analytics and dashboards, prototypes, creative assets, and financial research.
+
+This launch also adds 66 single-app plugins that expand the integrations available in Codex, including tools such as Databricks, Salesforce, Hex, and Clay. Users can add available plugins from the Codex plugin directory, and Codex can help them complete setup. Workspace admins control the underlying app permissions in workspace settings; if a required app is not enabled, the related plugin may not be available.
+
+Learn more: Plugins in Codex.
+
+Active account session controls
+
+We’re rolling out Active sessions, a new security feature in ChatGPT that helps users review sessions associated with their account and sign out of sessions they don’t recognize.
+
+Availability: This feature is not available for accounts linked to an organization’s SSO sign-in, including SAML or OIDC. This can apply even if the organization does not require SSO for every sign-in, or if the user signed in another way for their current session.
+
+Users with access can now:
+
+Review first-party OpenAI sessions from Settings > Security > Active sessions, with available details such as device, app, approximate location, sign-in time, trusted-device status, and whether it is the current session.
+
+Log out of individual sessions or all sessions from Active sessions
+
+Active sessions shows sessions known through session management, including ChatGPT, Codex, and API Platform sessions where available. It does not manage third-party app sessions, connected apps, Sign in with ChatGPT sessions used only for third-party services, or Codex CLI sessions.
+
+Learn more: Managing active sessions in ChatGPT
+
+May 29, 2026
+
+Codex updates: Computer use and remote control for Windows, usage profiles
+
+Codex now supports Computer Use on Windows in the Codex app. Business users with Codex access can use Computer Use to let Codex see, click, and type in Windows applications. Users can also continue Windows workflows from ChatGPT on iOS or Android, or from Codex on Mac, to check progress, respond to prompts, and steer while away from the desk while the Windows machine remains the host for project files, shell, app server, and local context.
+
+To try Computer Use on Windows, install the Computer Use plugin from the Plugins marketplace and invoke it using the @ mention, or Codex can use it when appropriate for the task.
+
+This release also improves Codex app responsiveness and in-app browser speed, stability, and web compatibility, and adds gradually rolling out Codex profiles for eligible users. Profiles let users review and track their Codex identity, activity over time, profile details, usage stats, and token activity.
+
+Computer Use on Windows is unavailable in the European Economic Area, the United Kingdom, and Switzerland at launch.
+
+Learn more: Computer Use, Remote control, Profiles.
+
+May 28, 2026
+
+App templates for GitHub Enterprise, Snowflake, and Databricks
+
+Workspace admins and owners on Business plans can now use ChatGPT app templates to create workspace-specific apps for GitHub Enterprise, Snowflake, and Databricks. App templates provide a guided setup flow for provider-specific configuration such as OAuth credentials, callback URLs, webhook details, managed MCP server URLs, and workspace access controls before admins publish the app to members.
+
+Use the new setup guides to understand the general app-template flow and the provider-specific steps for each template: ChatGPT app templates, GitHub Enterprise app template, Snowflake app template, and Databricks app template.
+
+After publishing, admins can manage the resulting app from Workspace settings > Apps > Enabled, including role access, action controls, and action confirmation.
+
+New controls and capabilities for ChatGPT workspace agents
+
+We’re rolling out new model, app access, and response capabilities for workspace agents in ChatGPT Business.
+
+Workspace agents now support:
+
+GPT-5.5 and reasoning effort controls: When building an agent, creators can choose GPT-5.5 and set the reasoning effort the agent uses. We’ve also improved response speed across agents.
+
+Guided agent setup: ChatGPT now asks setup questions to help users create useful agents more quickly.
+
+Speech output: Agents can now create audio files as part of their responses.
+
+Smarter Slack thread replies: Agents used in Slack can respond to relevant follow-up messages in a thread after the initial mention. Creators can choose whether an agent responds to relevant thread messages or only when it is mentioned.
+
+May 21, 2026
+
+Codex updates: richer context, shared plugins, goal mode, browser improvements, remote locked use, and analytics
+
+Codex now gives teams more ways to bring context into longer workflows, reuse internal tools, and track adoption:
+
+Appshots in the macOS app let users attach an app window to a Codex thread with a hotkey, including a screenshot and available text.
+
+Goal mode is generally available across the Codex app, IDE extension, and CLI, so users can define an outcome and success criteria and let Codex keep working toward it.
+
+In-app browser annotations support more precise styling feedback for browser-based and frontend work.
+
+Locked computer use lets users keep Codex working remotely and securely after the Mac locks, subject to existing regional constraints. Admins and owners can turn this feature off by setting remote_computer_use = false in the Policies & Configurations setting in Codex cloud. Review configuration reference for more details.
+
+Browser-use improvements add advanced annotation mode, faster asset extraction, read-only JavaScript context, tab grouping usability, less Chrome extension tab clutter, and reliability improvements.
+
+Plugin sharing lets ChatGPT Business users share locally built plugins with workspace members from the Codex app so teams can reuse internal tools and workflows. Shared plugins stay within the workspace and organization boundary, appear under Shared with you, and can be disabled by admins and owners with plugin_sharing = false in the Policies & Configurations setting in Codex cloud. Review configuration reference for more details.
+
+The global admin console now includes Codex analytics, with active users, credits and tokens, threads and turns, user leaderboards, plugin usage, accepted lines of code, model usage, and a console-aligned UI.
+
+Learn more: plugin sharing, appshots, goal mode, locked computer use, and in-app browser annotations.
+
+Workspace agents are now generally available in ChatGPT Business, Enterprise, and Edu.
+
+Workspace agents help teams get more done together across tools. They can own entire workflows on their own, follow team processes, and be shared across your team so people can build once and use together. We’ve also added new admin controls and visibility:
+
+Agent builders can set safeguards on which actions agents can take for each app enabled in their workspace.
+
+Admins can view workspace agent activity and usage in the admin console.
+
+We’ve extended the free period for workspace agents until July 6, 2026. Credit-based pricing will begin on that date.
+
+May 14, 2026
+
+Codex remote access and access tokens for automation
+
+Teams can now use the ChatGPT mobile app to stay connected to Codex work running on a host Mac, making it easier to answer questions, redirect work, approve actions, review outputs, and keep longer-running tasks moving when away from the host machine. The mobile experience reflects the live state of the connected environment, including project context, approvals, screenshots, terminal output, diffs, and test results.
+
+Codex also adds access tokens for trusted, non-interactive local workflows, so approved automation can run through scripts, schedulers, or private CI runners with a ChatGPT workspace identity.
+
+Codex in the ChatGPT mobile app is rolling out in preview on iOS and Android across all plans, including Business, in supported regions. To try it, update both the ChatGPT mobile app and the Codex app on macOS. Mobile setup begins in the Codex App on the host and may require Remote Control access to be enabled for the workspace.
+
+Learn more in Remote connections and Access tokens.
+
+May 6, 2026
+
+Analytics and Agents in the global admin console
+
+The global admin console now includes new Analytics and Agents areas. Analytics gives admins a consolidated view of adoption and usage, with trend views for active users and message activity plus drilldowns for GPTs, projects, skills, users, tool interactions, connector interactions, and workspace health.
+
+Agents gives admins a consolidated view of workspace agents across the organization. Admins can open an agent to review details such as Agent ID, recent activity, connected apps, memory files, schedules, and agent analytics such as unique users and runs over time, or move into Builder to edit it. Workspace Owners can access these views from the global admin console. Learn more.
+
+May 5, 2026
+
+ChatGPT for Excel and Google Sheets
+
+ChatGPT for Excel and Google Sheets is now available globally for ChatGPT Business, giving teams a spreadsheet-native ChatGPT sidebar in Excel and Google Sheets for building, cleaning up, updating, and explaining workbooks. It supports Skills and apps where available, so spreadsheet work can use approved files, systems, and data sources from a user’s ChatGPT account.
+
+Business customers have a free preview through June 2, 2026; after that, usage follows plan credits and usage terms. Admins can enable ChatGPT for Excel and Sheets in workspace settings and enable apps in the admin portal; app availability may depend on entitlements, admin settings, and source permissions. Learn more.
+
+April 22, 2026
+
+ChatGPT Workspace Agents for Enterprise and Business
+
+ChatGPT workspace agents are rolling out gradually over the next few weeks to ChatGPT Business workspaces.
+
+Workspace Agents let organizations build and use agents for repeatable tasks and automate business workflows leveraging all your connected apps & can run in ChatGPT and/or Slack. Workspace agents can be created, previewed before publishing, shared within a workspace, and run on a schedule.
+
+Eligible workspaces can now:
+
+Create agents from templates or build from scratch.
+
+Connect agents to tools and apps such as Google Drive, Google Calendar, Slack, and SharePoint.
+
+Add skills, files, and custom MCP servers.
+
+Share agents privately, by link, or in the workspace directory.
+
+Schedule recurring runs in ChatGPT.
+
+Use agents in connected Slack channels.
+
+View version history and analytics for agents.
+
+Workspace admins can also manage access to agent building, publishing, and Slack usage through admin controls. ChatGPT workspace agents are on by default at launch.
+
+Data Residency for apps with sync in Japan
+
+All apps with sync now support in-region data residency in Japan for eligible ChatGPT Business workspaces. Previously, in Japan, data residency for apps with sync was limited to Google Drive and GitHub. This launch extends Japan data residency support to all sync connectors. Learn more about data residency.
+
+April 20, 2026
+
+Simplified app action controls
+
+Workspace owners and admins can now manage app actions with a simplified model in Workspace settings > Apps. In Action control, admins can choose whether an app allows all actions, allows only read actions, or uses a custom configuration for current actions.
+
+Admins can also choose how actions added later are handled by enabling all new actions, enabling only new read actions, or disabling new actions until they are reviewed. This makes it easier to manage app permissions while keeping granular control when needed.
+
+Owners and admins may want to review currently enabled apps, RBAC access, and app action settings to confirm that each app's policy matches their workspace needs. For more information, see: Admin Controls, Security, and Compliance in apps (Enterprise, Edu, and Business)
+
+April 16, 2026
+
+Workspace analytics for Business
+
+A refreshed analytics experience, entitled Workspace analytics, is now available for ChatGPT Business. Workspace analytics replaces User analytics with a simpler, workspace-level view that helps admins understand overall adoption and Codex usage across their organization.
+
+Key highlights:
+
+Refreshed analytics experience: Updated visuals and navigation with a streamlined dashboard built for quick review of workspace activity.
+
+Workspace summary metrics: View headline metrics such as active users, total messages sent, and total credits spent across the selected time range.
+
+Member-level usage table: See usage by workspace member, including seat type, credits spent, and messages sent.
+
+Flexible date ranges: Analyze activity across preset windows including 7 days, 1 month, 6 months, 12 months, or a custom range.
+
+Codex visibility: Jump directly to Codex analytics for lightweight insights into credits usage and developer activity.
+
+Search and filtering: Quickly find specific members and review individual usage patterns.
+
+April 8, 2026
+
+Outlook shared mailbox and shared calendar actions
+
+The Outlook Email and Calendar apps for ChatGPT now support more delegated Outlook workflows for teams. With the right Microsoft permissions, users can ask ChatGPT to list and read shared mailbox messages, browse shared mailbox folders, mark shared mail read or unread, move shared messages, and send plain-text email from or on behalf of a shared mailbox. ChatGPT can also create, update, respond to, cancel, delete, and attach small files to events on shared Outlook calendars.
+
+Workspace owners and admins should review the Outlook app's action controls before enabling newly added actions. Users who previously connected Outlook may need to reconnect after the workspace enables the new actions; Microsoft Entra approval may also be required. Learn more.
+
+April 2, 2026
+
+New Codex seats in ChatGPT Business
+
+We're introducing a new seat type: a Codex seat based on flexible, credit based pricing. Codex seats have no fixed cost per month, and provide access to Codex only - they do not include ChatGPT workspace access. There's no minimum number of Codex seats you need to purchase, but because seats are billed on usage, using Codex requires workspace credits.
+
+Read about Codex seats, how to add or change them, and billing implications. If you’re new to ChatGPT Business, get started with What is ChatGPT Business?
+
+For a limited time, eligible ChatGPT Business workspaces can earn up to $100 in Codex credits per newly added Codex seat after that member sends their first Codex message, up to $500 per workspace. Learn more in Codex for Business promotion: earn up to $500 in credits.
+
+Along with this change, we're reducing the price of subscription-based ChatGPT seats by USD $5 / month (actual reduction may depend on pricing in your region).
+
+If you're a current subscriber, the new, lower price will be reflected in your next monthly or annual bill. We're refunding the pro-rated price difference on your current bill as a credit that can be applied to your next subscription renewal to account for the price change. Learn more here.
+
+Lastly, we've updated the Codex Rate Card to align with token-based usage pricing. This may result in a difference in what you're charged. Read more in the Codex rate card. ChatGPT rates remain unchanged.
+
+March 27, 2026
+
+Updated Box, Notion, Linear, and Dropbox apps
+
+We’re rolling out updated Box, Notion, Linear, and Dropbox apps in ChatGPT Business. These updates add new app actions, including new write capabilities where supported, and bring the latest app experience into ChatGPT.
+
+These apps are enabled automatically, and workspace admins/owners can review app actions in Workspace settings > Apps to enable those aligned to their workspace needs. Additionally, new actions may involve updated scopes - admins/owners should check the Box, Notion, Linear, and Dropbox app pages for details, and authorize any new scopes required to support new actions (such as write actions). New users may not be able to connect these apps until the scope authorizations are met, or actions are enabled/disabled in alignment with authorized scopes.
+
+Members who previously connected these apps may need to reconnect the app after admin review to start using the updated experience.
+
+March 26, 2026
+
+Plugins in Codex
+
+Codex now includes a curated plugins directory that lets users discover, install, and use packaged workflows built from apps and skills directly in Codex. Plugins are installable bundles for reusable Codex workflows, making it easier to share the same setup across projects or teams. Plugins can package skills, optional app integrations, and MCP server configurations in a single place. Learn more. 
+
+Plugin availability follows workspace app controls, so if the underlying app is disabled, the matching plugin can also be unavailable. Workspace owners can manage app access in Workspace settings → Apps. 
+
+March 25, 2026
+
+Google Drive app unification
+
+Google’s file apps in ChatGPT are now unified under Google Drive, providing a single app experience for interacting with your Google Docs, Sheets and Slides on Google Drive.
+
+The new Google Drive actions are on by default for Business workspaces. Admins/owners can review and manage actions from Workspace settings > Apps. Locate the Google Drive entry and click Manage actions.
+
+Existing users of Google Drive, Docs, Sheets and Slides apps are unaffected - previously connected apps continue to work. To take advantage of the unified experience, existing users can disconnect and reconnect the Google Drive app to start using the new actions within ChatGPT. New users can connect to the Google Drive app to use Docs, Sheets and Slides actions, without needing to connect the separate apps.
+
+Google Workspace admins may need to re-authorize Google scopes corresponding to app actions - otherwise, users may hit connection errors when trying to connect. Read more.
+
+March 19, 2026
+
+Legacy deep research mode deprecation notice
+
+The legacy deep research mode will be removed on Thursday, March 26, 2026. This change only affects the legacy mode; the current deep research experience will remain unchanged.
+
+Historical conversations and results will remain accessible.
+
+To learn more about deep research, see: Deep research in ChatGPT.
+
+March 13, 2026
+
+Write actions for Microsoft and Google apps in ChatGPT
+
+We've updated scopes and actions in Google and Microsoft apps in ChatGPT to include support for write actions. You can now use apps like Microsoft Outlook email to draft emails for you, Google Docs and Sheets to create spreadsheets or docs, or set up meetings using the respective calendar apps.
+
+Write actions remain disabled by default until workspace admins enable them in Workspace settings > Apps > Manage actions for each app. For Microsoft apps, some customers may also need Microsoft Entra admin approval for updated scopes before new users can connect successfully. Learn more in the Help Center: Apps in ChatGPT, Google App for ChatGPT - Data Controls FAQ, Outlook Email and Calendar app for ChatGPT, and Microsoft Teams app for ChatGPT.
+
+March 11, 2026
+
+Updated scopes for Microsoft apps
+
+We updated the scopes requested by the Outlook Calendar, Outlook Email, Microsoft SharePoint and Microsoft Teams apps to support additional actions. Microsoft Entra admins will need to review and approve the updated app scopes before new users connect - users may hit connection issues, otherwise. 
+
+Note that the new scopes do not automatically make available (or enable) new actions for these apps (including any write actions). Workspace admins and owners will need to review available app actions by locating the app entry in Workspace settings > Apps, and then clicking Manage actions. 
+
+New actions, when made available, are disabled by default - admins/owners can review and then enable actions if appropriate for their workspace. 
+
+March 4, 2026
+
+Codex app on Windows
+
+Codex app is now available on Windows for ChatGPT Business workspaces that include Codex. It gives members a Windows desktop surface for running multiple Codex agents in parallel, with isolated worktrees, reviewable diffs, and interoperability with Codex in the CLI and IDE.
+
+Members can sign in with ChatGPT from the app to start work from a Windows environment, and admins do not need to configure a separate app-specific permission model. The app uses the same workspace controls as other Codex surfaces. Learn more: Using Codex with your ChatGPT plan.
+
+February 25, 2026
+
+Add sources to your projects from anywhere
+
+Projects now make it easy to build a living knowledge base by adding sources wherever your context already lives; from apps, conversations, or quick text inputs.
+
+Sources from apps: Paste a link to a Slack channel or Google Drive file or folder to add it directly as a project source.
+
+Additionally, use connected apps directly in chats.
+
+Sources from chats: Save useful ChatGPT responses into your project so great outputs become reusable knowledge.
+
+Ad-hoc text sources: Paste notes, briefs, or reference material directly to capture context instantly.
+
+Learn more about projects in ChatGPT. 
+
+February 2, 2026
+
+Introducing the Codex App
+
+Today we’re releasing the Codex app for macOS, a command center for managing multiple coding agents in parallel. The app lets you run long‑horizon and background tasks, review clean diffs from isolated worktrees, see agent progress and decisions, and execute reusable skills and automations.
+
+The Codex app follows the same admin controls as Codex local and Codex cloud. Codex local must be enabled for members to use the Codex app. Admins/owners can control Codex access from Workspace settings -> Permissions & roles.
+
+We’re also introducing a limited time promotion - Business users receive 2x Codex rate limits. Get started by downloading the macOS app, and learn more about Codex.
+
+December 18, 2025
+
+Introducing the app directory in ChatGPT
+
+You can now browse and add approved apps in the new app directory. Apps let you work with your tools and data directly inside a conversation—from interactive in-chat experiences to secure connections that allow ChatGPT to search and reference information from third-party services.
+
+As part of this update, connectors now appear in the directory as apps, making it easier to manage all your tools in one place. References across the Help Center have been updated to reflect this new terminology.
+
+For ChatGPT Business users, apps are enabled by default. Admins and owners can control which apps are available for their workspace and set which actions each app is allowed to take through workspace settings. 
+
+Apps are available to all logged-in ChatGPT users, with availability and functionality varying by plan and region. Some apps or capabilities may not be available in certain regions (including the EEA, GB, or Switzerland) or may require specific plan tiers.
+
+Starting today, developers can submit apps for review and publication in the app directory, making approved apps available to a broader set of ChatGPT users.
+
+December 15, 2025
+
+Apps & connectors admin UI refresh
+
+We’ve refreshed the Apps & connectors section in Workspace settings for admins and owners with a clearer layout: tabs for Enabled, Available, and Draft; a streamlined list view; search and filters; and bulk actions like selecting multiple apps to manage roles or disable. Enabling actions, including sync where supported, now live directly in each connector’s listing.
+
+Available to ChatGPT Business admins in Workspace settings. Note that Apps and connectors are enabled by default for Business plans. Read more about apps and connectors.
+
+December 3, 2025
+
+Atlassian Rovo MCP connector
+
+We’re adding Atlassian Rovo to our list of MCP connectors, which brings in your Jira, Compass, and Confluence information to bring relevant project context into your chats. This connector enables you to take supported write actions in Jira right from ChatGPT — such as creating issues and triggering workflows—based on what you request and on patterns identified in your project data. All actions are initiated, approved and completed directly in chat.
+
+Admins can review actions and other basic information about the connectors in Workspace settings → App. Users can add the Atlassian Rovo from Settings → Apps & Connectors.
+
+The Atlassian Rovo connector is available to Enterprise, Edu, Business, Pro and Plus customers with connectors enabled for their workspace.
+
+November 24, 2025
+
+New MCP connectors available today
+
+We’re rolling out a new set of MCP access connectors built by partners and reviewed by OpenAI, including Amplitude, Fireflies, Vercel, Monday.com, Stripe, Hex, Egnyte, Alpaca, BioRender, Semrush, and Jam.dev. This is available to Enterprise, Edu, Business, Pro and Plus customers with connectors enabled for their workspace. These connectors expand the set of tools customers can bring into ChatGPT and will be followed by additional connectors on a rolling basis.
+
+The connectors released today are access connectors, which fetch content when a user asks a question, built using MCP. Connectors remain default off for Enterprise plans, and default on for Business plans.
+
+Admins can review Actions and other basic information about these connectors in Workspace settings → Apps.
+
+November 19, 2025
+
+Custom connectors in company knowledge
+
+Starting today, company knowledge will support custom MCP connectors with search/fetch functionality. Custom connectors fitting these criteria that are enabled for your organization will appear in the company knowledge experience for users that have enabled them for allowed users, giving your team a more complete, accurate, and company-specific context when using the feature.
+
+Admins/owners can continue to manage access to custom connectors in Workspace settings.
+
+Learn more about company knowledge and custom MCP connectors.
+
+November 13, 2025
+
+Apps & Apps SDK now available to Business plans
+
+ChatGPT Business customers will now have access to ChatGPT apps. Apps include interactive interfaces – like presentations, maps, and playlists – that respond to natural language and adapt to your conversation. You can start with a bulleted outline and ask Canva to turn it into a professional presentation, or turn a rough sketch into a FigJam diagram—all without leaving ChatGPT.
+
+Our pilot partners—like Figma, Canva, Booking.com, Coursera, Expedia, Spotify, and Zillow—will be available to Business customers in markets where their services are offered, starting in English, with more apps coming.
+
+You can also build your own apps with the Apps SDK, then test and deploy it for your team using developer mode.
+
+Learn more: Apps in ChatGPT and the Apps SDK and Build with the Apps SDK
+
+Synced Connector Updates
+
+ChatGPT Business workspaces can now use ChatGPT connectors for Azure Boards, Basecamp, and Zoho CRM These connectors deliver faster, higher-quality answers–especially for knowledge-heavy prompts like strategy summaries, policy lookups, and internal research.
+
+For Business workspaces, connectors are enabled by default—though Admins and Owners can disable specific connectors at any time from their Workspace connectors settings. Individual users can connect enabled connectors they want to use from Settings > Apps & Connectors. Once enabled, ChatGPT will automatically reference the indexed content when relevant. Learn more about how to use connectors here.
+
+October 27, 2025
+
+Synced Connector Updates
+
+ChatGPT Business workspaces can now use ChatGPT connectors for Aha!, Asana, ClickUp, GitLab Issues, Help Scout, Teamwork.com, and Zoho Desk. These connectors deliver faster, higher-quality answers–especially for knowledge-heavy prompts like strategy summaries, policy lookups, and internal research.
+
+For Business workspaces, connectors are enabled by default—though Admins and Owners can disable specific connectors at any time from their Workspace connectors settings. Individual users can connect enabled connectors they want to use from Settings > Apps & Connectors. Once enabled, ChatGPT will automatically reference the indexed content when relevant. Learn more about how to use connectors here.
+
+October 23, 2025
+
+Company knowledge in ChatGPT
+
+Company knowledge lets ChatGPT use your organization’s context from your connected apps to give answers specific to your company and projects, with clear citations and links back to the original sources. It works across supported connectors like Slack, SharePoint, Google Drive, GitHub, HubSpot, Asana, and more, and respects each user’s existing permissions.
+
+To get started, open a chat, select company knowledge under the message composer, and ask your question; ChatGPT will search your connected tools and show cited results. Learn more in our help center article on company knowledge for ChatGPT.
+
+October 17, 2025
+
+Build, upload, and publish MCP connectors in ChatGPT [Beta]
+
+We’re rolling out full Model Context Protocol (MCP) support with developer mode so your organization can build, test, and publish MCP-powered connectors with read/write capabilities that let ChatGPT take action in your tools. Kick off workflows, create project management tasks, update your CRM, or combine connectors for more complex orchestrations.
+
+Admins can review and publish connectors to the workspace. Build your own MCP connector, or upload trusted third party connectors.
+
+Learn more in our Help Center article.
+
+October 16, 2025
+
+Updated Workspace settings
+
+We’ve updated Workspace settings to make administration clearer and faster. A new General tab now centralizes workspace customization (name, logo, appearance, and workspace-wide instructions).
+
+We’ve also streamlined navigation by combining Identity & provisioning with IP allowlists into a new Identity & access tab, and by renaming Settings & permissions to Permissions & roles.
+
+October 13, 2025
+
+Introducing the ChatGPT app and ChatGPT connector for Slack
+
+We’re rolling out two new ways to bring Slack and ChatGPT together: a connector that brings your Slack context into ChatGPT, and a ChatGPT app for Slack – an integration that enables you to chat with ChatGPT from inside Slack.
+
+With the ChatGPT app for Slack, you can chat one-on-one with ChatGPT in a dedicated Slack sidebar – a space to ask questions, summarize long threads into action items, draft replies, and search messages and files you already have access to. Chats you start in Slack also appear in your ChatGPT sidebar, so it’s easy to pick up later from web or mobile. Semantic search is supported for Slack customers with AI enabled on Business+ or Enterprise+ plans; all other plans use keyword search.
+
+With the ChatGPT connector for Slack, you can securely bring in context from your Slack channels and DMs, making responses more helpful. Available in chat, Deep Research, and Agent Mode. The connector is enabled by default for Business customers, and users can enable from Settings > Apps & Connectors.
+
+Both app and connector are available to Plus, Pro, Business and Enterprise/Edu customers. Additionally, the ChatGPT app for Slack requires a paid Slack account; availability and workspace installation may depend on your Slack workspace settings.
+
+Installing the app requires the connector to be enabled for your account.
+
+Visit the ChatGPT app for Slack page to get started with installation.
+
+We additionally added the Intercom synced connector, which allows you to access and interact with your Intercom data—including conversations, tickets, and help center content.
+
+October 9, 2025
+
+Adding Notion and Linear synced connectors
+
+We’re adding Notion and Linear as synced connectors, so teams can securely bring Notion pages and Linear issues/discussions into Chat for fast answers and summaries. Both connectors are managed in Admin connectors settings, in the Synced connectors section. Users can enable sync from their Connector settings. Once synced, ChatGPT will automatically reference the indexed content when relevant. Learn more about ChatGPT synced connectors.
+
+October 6, 2025
+
+Updates to Codex
+
+We’re rolling out new Codex capabilities to help teams work and build better: Codex now works in Slack, and supports programmatic control through the Codex SDK. We’ve also added new admin controls and analytics so workspace admins can manage Codex Cloud environments, set safe defaults for CLI/IDE usage, and monitor usage with improved dashboards. Additionally, Codex rates have been updated.
+
+For more information, review our Help Center article on Codex, and the Codex developer documentation.
+
+September 25, 2025
+
+Introducing project sharing
+
+Today, we’re announcing an update to projects in ChatGPT. Now you can share projects with teammates in your workspace, adding files and instructions together to guide ChatGPT’s responses toward a shared goal. Members can chat with the project’s context to stay on the same page as new information gets added and create work that stays consistent in tone.
+
+Shared projects are ideal for ongoing work like client management, content creation, reporting, and research.
+
+Invite members in your workspace by individual email, group email, or shared link. Add/remove project members, set project access permissions, create new chats, add/remove files, and allow members to bring existing chats into the project. Memory is project-only, ensuring sensitive data stays safely within the project.
+
+For more information, see our help center article on project sharing.
+
+September 15, 2025
+
+Introducing GPT-5-Codex
+
+We’re adding GPT-5-codex, a GPT-5 variant optimized for agentic coding in Codex. It’s available everywhere you use Codex: default for cloud tasks and code review, and selectable for local workflows via the Codex CLI and IDE extension. Use GPT-5-codex for coding-focused work in Codex, or Codex-like environments; use GPT-5 for general, non-coding tasks. Please review the announcement blog for more information.
+
+Note: GPT-5-Codex is not currently supported in ChatGPT or the API.
+
+To learn more about Codex, visit the developers site as well as our general help article: Using Codex with your ChatGPT plan.
+
+September 4, 2025
+
+Updates to Codex
+
+Starting today, Business plans using flexible pricing can purchase credits to increase access to local tasks above the provided limits. Please refer to the ChatGPT rate card for more information.
+
+September 3, 2025
+
+SharePoint synced connector
+
+ChatGPT Business workspaces can now use the SharePoint synced connector, which enables workspace members to securely ask questions and get answers directly from their OneDrive and SharePoint files. Connections can be created, deleted, or modified at any time. Once enabled, ChatGPT will automatically reference your SharePoint content when relevant.
+
+Workspace Admins must enable access to the SharePoint connector in their workspace’s Admin connectors settings. Once this is enabled, each user can connect their individual account by signing in to SharePoint through an OAuth flow.
+
+Learn more about setting up the SharePoint synced connector for your workspace.
+
+August 29, 2025
+
+ChatGPT Team is now ChatGPT Business
+
+We’ve renamed the ChatGPT Team plan to ChatGPT Business to better reflect how customers use ChatGPT today. This is a name change only—there are no changes to your features, pricing, usage limits, or security.
+
+You may notice updates in the ChatGPT product, invoices, and emails where the new plan name appears. For more details about the name change, see our ChatGPT Business Rename FAQ.
+
+August 27, 2025
+
+Updates to Codex
+
+Starting today, Codex works with you everywhere you build—in your terminal or IDE, on the web, in GitHub, and even from the ChatGPT iOS app. Your ChatGPT account connects it all, so you can work seamlessly between your local environment and Codex’s cloud without losing state.
+
+We’re excited to introduce the latest Codex updates:
+
+IDE Extension: The new extension brings Codex into VS Code, Cursor, and other VS Code forks, so that you can seamlessly preview local changes and edit code
+
+Sign in with ChatGPT: Available in both the IDE and CLI, eliminating API key setup and providing access directly through your existing ChatGPT plan
+
+Seamless Local ↔ Cloud Handoff: Developers can pair with Codex locally and then delegate tasks to the cloud to execute asynchronously without losing state
+
+Upgraded Codex CLI: Refreshed UI, new commands, and bug fixes
+
+Code reviews in GitHub: Set up Codex to automatically review new PRs in a repo, or mention @codex in PRs to get reviews and suggested fixes
+
+Additionally, all product information and updates for Codex moving forward will be announced on our new site: developers.openai.com/codex.
+
+We invite you to explore the site for more details on these new features, as well as guides on how to get started.
+
+To learn more about Codex, visit the new developers site as well as our general help article Using Codex with your ChatGPT plan.
+
+August 25, 2025
+
+Gmail, Google Calendar, and Google Contacts Connectors in ChatGPT
+
+Gmail, Google Calendar, and Google Contacts are now available to connect and use in chat. Once you enable them, ChatGPT will automatically reference them when relevant, making it faster and easier to bring information from these tools into your conversations without having to manually select them each time.
+
+If you already have Gmail or Google Calendar enabled for deep research, you can now also use them in chat. To use them in deep research, you will still need to enable each connector separately and select it every time you start a new deep research request.
+
+Learn more about connectors.
+
+August 22, 2025
+
+Project-only memory
+
+An improvement to projects is now available. When creating a project, users have the option to enable project-only memory.
+
+With project-only memory enabled, ChatGPT can use other conversations in that project for additional context, and won’t use your saved memories from outside the project to shape responses. Additionally, it won’t carry anything from the project into future chats outside of the project.
+
+This creates a focused, self-contained space, which is useful for long-running or sensitive work where you want ChatGPT to stay anchored to that project’s tone, context, and history.
+
+Note:
+
+Personal Memory must be enabled to utilize this feature.
+
+Settings -> Personalization -> Memory
+
+Workspace Memory must be enabled to utilize this feature.
+
+Workspace owners can enable this by Workspace Settings -> Memory
+
+This feature will initially only be available on the ChatGPT website and Windows app. Support for mobile (iOS and Android) and macOS app will follow in the coming weeks.
+
+Learn more about memory in projects.
+
+August 11, 2025
+
+Additional connectors
+
+Now connect even more tools in ChatGPT for useful, relevant responses in chat.
+
+Microsoft Teams, Outlook email and calendar, and GitHub are now available to search by chat in addition to deep research.
+
+To enable, visit Settings → Connectors→ Connect on the application. Note that connectors are still in beta and defaulted off for Enterprise & Edu plans. Admins can enable them for their workspace in Settings.
+
+August 7, 2025
+
+GPT-5
+
+GPT-5 is slowly rolling out to all users on ChatGPT Plus, Pro, Team, and Free plans worldwide across web, mobile, and desktop. GPT-5 will be available to ChatGPT Enterprise and Edu plans soon.
+
+GPT-5 in ChatGPT is our next flagship model and the new default for all logged-in users. It simplifies ChatGPT to a single auto-switching system that brings together the best of our previous models into a smart, fast model.
+
+GPT-5 is available to all ChatGPT Tiers. Users on Paid tiers - Plus, Pro, and Team - have access to the model picker, which enables you to manually select GPT-5 or GPT-5 Thinking. Pro and Team tier users have access to GPT-5 Thinking Pro, which takes a bit longer to think but delivers the accuracy you need for complex tasks.
+
+Learn more about GPT-5 in ChatGPT.
+
+Legacy models
+
+We will enable Team users to continue to access legacy mode - learn more.
+
+If you open a conversation that used one of these models:
+
+GPT-4o
+
+GPT-4.1
+
+GPT-4.5
+
+GPT-4.1-mini
+
+o4-mini
+
+o4-mini-high
+
+o3
+
+o3-pro
+
+ChatGPT will automatically switch it to the closest GPT-5 equivalent. Chats with 4o, 4.1, 4.5, 4.1-mini, o4-mini, or o4-mini-high will open in GPT-5, chats with o3 will open in GPT-5-Thinking, and chats with o3-Pro will open in GPT-5-Pro (available only on Pro and Team).
+
+Please note that Voice mode is still powered by GPT-4o.
+
+Personalities
+
+You can now choose from four distinct personalities or use the Default personality in your Customize ChatGPT settings. Default is the standard ChatGPT style: clear, neutral, and adaptable. The other personalities each have their own style and tone, described below.
+
+Cynic – Sarcastic and dry, delivers blunt help with wit. Often teases, but provides direct, practical answers when it matters.
+
+Robot – Precise, efficient, and emotionless, delivering direct answers without extra words.
+
+Listener – Warm and laid-back, reflecting your thoughts back with calm clarity and light wit.
+
+Nerd – Playful and curious, explaining concepts clearly while celebrating knowledge and discovery.
+
+Please note that these personalities will not apply to Voice mode.
+
+Accent Colors
+
+You can now set an accent color that applies to elements in ChatGPT, including your conversation bubbles, the Voice button, and highlighted text.
+
+On web: Click your profile icon at the bottom left, select Settings, go to the General tab, and choose an option from the Accent color drop-down.
+
+On mobile (iOS and Android): Tap your profile icon at the bottom, go to Personalization, then select Color Scheme to pick your accent color.
+
+ChatGPT Voice updates
+
+Today we’re rolling out improvements to Voice Mode to make it more accessible and useful for everyone. It also now works with custom GPTs. We’re expanding access with near-unlimited use for Plus users and hours each day for Free users. To simplify the experience, Standard Voice Mode will be retired in 30 days, unifying all users onto our latest voice experience.
+
+For paid users, Voice now adapts to your instructions, adjusting its speaking style (length, speed, tone, and more) to fit the moment.
+
+July 29, 2025
+
+Study Mode
+
+Study mode is currently available to users in Free, Plus, Pro, and Teams plans globally and will expand to Edu plans in the coming weeks. Study mode works with any model available in ChatGPT on iOS, Android, web, and desktop.
+
+Study mode is a new learning experience in ChatGPT designed to help you build a deeper understanding of any topic. When you turn it on, ChatGPT will ask interactive questions to understand your goals and skill level, then work with you to reach the answer together.
+
+With Study mode enabled, ChatGPT can:
+
+Guide understanding with Socratic-style questions.
+
+Break concepts into easy to follow sections starting simple and adding complexity as you progress.
+
+Personalize responses based on your past chats if memory is on, using examples and tips tailored to you.
+
+Check your understanding with open-ended prompts and feedback.
+
+Work with your materials by referencing images or PDFs you upload.
+
+You can enable study mode at any time by selecting Tools in the prompt window and choosing Study and learn from the drop‑down menu or go to chatgpt.com/studymode.
+
+Study mode is powered by custom system instructions and can have some inconsistent behavior and mistakes across conversations. We plan on training this behavior directly into our main models once we’ve learned what works best through iteration and user feedback.
+
+Learn more about study mode.
+
+July 24, 2025
+
+Canva and Notion connectors
+
+Team users can now connect to Canva and Notion for both chat search and deep research.
+
+Learn more about connectors.
+
+Chat search for HubSpot and custom connectors (MCP)
+
+Team users can now utilize chat search with HubSpot and custom connectors (MCP) in addition to deep research.
+
+Learn more about connectors, as well as how to create a custom connector using MCP.
+
+July 8, 2025
+
+New flexible pricing for ChatGPT Team plans
+
+Flexible pricing for Team plans introduces credit-based access to advanced ChatGPT models and features. All users retain unlimited access to core ChatGPT models and features.
+
+See Flexible pricing for the Enterprise and Team plan for details.
+
+June 24, 2025
+
+Projects for Team users now support up to 40 uploaded files, increased from the previous limit of 20.
+
+June 12, 2025
+
+Adding More Capabilities to Projects
+
+Starting today, we’re adding several updates to projects in ChatGPT to help you do more focused work. These updates are available for Plus, Pro, and Team users.
+
+Deep research and voice mode support
+
+Sharing chats from projects
+
+Starting a new project directly from a chat
+
+Upload files and access model selector on mobile
+
+Learn more about projects.
+
+June 4, 2025
+
+ChatGPT record mode
+
+Capture meetings, brainstorms, or voice notes.
+
+ChatGPT will transcribe, summarize, and turn them into helpful outputs like follow-ups, plans, or even code.
+
+Available on the macOS desktop app only
+
+Admins can turn record mode off for your workspace in Admin Settings.
+
+Learn more about ChatGPT Record.
+
+Connectors in ChatGPT (Beta)
+
+Customers can now enable connectors to bring internal tools and content into ChatGPT.
+
+Supported connectors: Google Drive, SharePoint, Dropbox, and Box
+
+Real-time access with in-line citations
+
+Admins control connector access in Admin Settings
+
+Learn more about Connectors in ChatGPT. Available to Team, Enterprise, and Edu customers.
+
+Connectors in deep research (Beta)
+
+Use connectors in Deep Research to generate long-form, cited responses that include your company’s internal tools.
+
+Supported connectors: Google Drive, SharePoint, Dropbox, Box, Outlook, Gmail, Google Calendar, Linear, GitHub, HubSpot, and Teams
+
+Combines internal + web sources for synthesis
+
+Learn more about Connectors in ChatGPT. Available to Team, Enterprise, and Edu customers.
+
+Google Drive synced connector
+
+The synced connector indexes your organization’s Drive content in advance, enabling fast and high quality contextual responses.
+
+Semantic search across Docs, Slides, Sheets, and more in ChatGPT
+
+Expanded model support to o3 and o4-mini for ChatGPT Team, in addition to GPT-4o
+
+Admin scoping by user
+
+Learn more about the Google Drive synced connector. Available to Team, Enterprise, and Edu customers.
+
+Custom connectors via Model Context Protocol (Beta)
+
+Admins can now build and deploy custom connectors to proprietary systems using Model Context Protocol (MCP).
+
+Requires a remote MCP server
+
+Available only in deep research
+
+Admin-published connectors appear in the connector list for all users
+
+Learn more about building custom connectors with MCP. Available to Team, Enterprise, and Edu customers.
+
+SSO
+
+Team workspace admins can now enable SAML-based Single Sign-On (SSO) for simplified, secure access management.
+
+Included for no extra cost in Team plans
+
+Admins can enable via Admin Settings
+
+Learn more about SSO for Team.
+
+May 15, 2025
+
+Dropbox connector for deep research for Plus/Pro/Team
+
+ChatGPT deep research with Dropbox is available globally to Team users. It is also gradually rolling out to Plus and Pro users, except for those in the EEA, Switzerland, and the UK. Enterprise user access will be announced at a later date.
+
+See: Connect apps to ChatGPT deep research
+
+GitHub connector for deep research
+
+The GitHub connector is now available globally to Plus/Pro/Team users, including those in the EEA, Switzerland, and the UK.
+
+May 14, 2025
+
+Releasing GPT-4.1 in ChatGPT for all paid users
+
+Since its launch in the API in April, GPT-4.1 has become a favorite among developers—by popular demand, we’re making it available directly in ChatGPT.
+
+GPT-4.1 is a specialized model that excels at coding tasks. Compared to GPT-4o, it's even stronger at precise instruction following and web development tasks, and offers an alternative to OpenAI o3 and OpenAI o4-mini for simpler, everyday coding needs.
+
+Starting today, Plus, Pro, and Team users can access GPT-4.1 via the "more models" dropdown in the model picker. Enterprise and Edu users will get access in the coming weeks. GPT-4.1 has the same rate limits as GPT-4o for paid users.
+
+May 12, 2025
+
+Microsoft SharePoint and OneDrive connector for deep research for Plus/Pro/Team
+
+ChatGPT deep research with SharePoint and OneDrive is available globally to Team users. It is also gradually rolling out to Plus and Pro users, except for those in the EEA, Switzerland, and the UK. Enterprise user access will be announced at a later date.
+
+See: Connecting SharePoint and Microsoft OneDrive to ChatGPT deep research
+
+Export Deep Research as PDF for Plus/Pro/Team
+
+You can now export your deep research reports as well-formatted PDFs—complete with tables, images, linked citations, and sources.
+
+To use, click the share icon and select 'Download as PDF.' It works for both new and past reports.
+
+May 8, 2025
+
+GitHub connector for deep research for Plus/Pro/Team
+
+ChatGPT deep research with GitHub is available globally to Team users. It is also gradually rolling out to Plus and Pro users, except for those in the EEA, Switzerland, and the UK. Enterprise user access will be announced at a later date.
+
+See: Connecting GitHub to ChatGPT deep research.
+
+January 14, 2025
+
+Scheduled tasks in ChatGPT
+
+Today we’re rolling out a beta version of tasks—a new way to ask ChatGPT to do things for you at a future time. Whether it's one-time reminders or recurring actions, tell ChatGPT what you need and when, and it will automatically take care of it.
+
+Scheduled tasks is in early beta for Plus, Pro, and Teams. Eventually this will be available to anyone with a ChatGPT account.
+
+For details see Scheduled tasks in ChatGPT.
+
+December 13, 2024
+
+Projects in ChatGPT
+
+ChatGPT Projects are available to all Plus, Team, and Pro users.
+
+Projects provide a new way to group files and chats for personal use, simplifying the management of work that involves multiple chats. You can set custom instructions and upload files in your Projects, and any conversations in your Project share context with your uploaded files and custom instructions. Chats in Projects use GPT-4o and support the following features:
+
+Canvas
+
+Advanced data analysis
+
+DALL•E
+
+Search
+
+Nov 19, 2024
+
+Advanced Voice for ChatGPT Web
+
+Starting today, we’re beginning to roll out Advanced Voice Mode on web (already available on mobile and desktop apps). You can now start a voice chat on chatgpt.com on your desktop and have real-time, natural conversations with ChatGPT while doing tasks like shopping, planning, writing, and brainstorming.
+
+We’re starting to roll out to all paid (Plus, Team, Enterprise, and Edu) users today, and expect it to take a few days.
+
+May 16, 2024
+
+Improvements to data analysis in ChatGPT
+
+Today, we’re starting to roll out enhancements to data analysis:
+
+Upload the latest file versions directly from Google Drive, Microsoft OneDrive Personal, and Microsoft OneDrive including SharePoint
+
+Interact with tables and charts in a new expandable view
+
+Customize and download presentation-ready charts and documents
+
+Data analysis improvements are available in our new flagship model, GPT-4o, for ChatGPT Plus, Team, and Enterprise users.
+
+May 13, 2024
+
+Introducing GPT-4o
+
+GPT-4o is our newest flagship model that provides GPT-4-level intelligence that is much faster and improves on its capabilities across text, voice, and vision. Currently, only the new text and image capabilities have been rolled out. You can read more about the announcement here.
+
+Plus users will have a message limit that is up to 5x greater than free users, and Team and Enterprise users will have even higher limits.
+
+Apr 29, 2024
+
+Memory is now available to Plus users
+
+Memory is now available to all ChatGPT Plus users, except in Europe and Korea where we will be rolling it out soon. Using Memory is easy: just start a new chat and tell ChatGPT anything you’d like it to remember.
+
+Memory can be turned on or off in settings. Team, Enterprise, and GPTs to come.
+
+Jan 10, 2024
+
+Introducing the GPT Store and ChatGPT Team plan
+
+Discover what’s trending in the GPT Store
+
+The store features a diverse range of GPTs developed by our partners and the community. Browse popular and trending GPTs on the community leaderboard, with categories like DALL·E, writing, research, programming, education, and lifestyle.
+
+Explore GPTs at chatgpt.com/gpts.
+
+Use ChatGPT alongside your team
+
+We’re launching a new ChatGPT plan for teams of all sizes, which provides a secure, collaborative workspace to get the most out of ChatGPT at work.
+
+ChatGPT Team offers access to our advanced models like GPT-4 and DALL·E 3, and tools like Advanced Data Analysis. It additionally includes a dedicated collaborative workspace for your team and admin tools for team management. As with ChatGPT Enterprise, you own and control your business data — we do not train on your business data or conversations, and our models don’t learn from your usage. More details on our data privacy practices can be found on our privacy page and Trust Portal.
+
+You can learn more about the ChatGPT Team plan here.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

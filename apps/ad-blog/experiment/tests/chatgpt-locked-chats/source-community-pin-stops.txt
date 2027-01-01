@@ -1,0 +1,40 @@
+# 가져온 시각: 2027-01-01T17:09:43Z
+# 원본: https://community.openai.com/t/locked-chat-pin-bug-report/1429262
+# 방법: Discourse 공개 JSON
+
+Locked Chat PIN Bug Report
+posts 4 · created 2026-12-10T23:08:39.422Z · last 2026-12-14T00:58:56.396Z · closed True
+
+[1] user (-) · 2026-12-10T23:08:39.490Z · -
+Bug Report: Locked Chats PIN Stops Working After Leaving ChatGPT
+Description:
+I’m experiencing a bug with ChatGPT’s Locked Chats feature. After leaving ChatGPT open for a few minutes while using another app, the PIN entry stops working.
+Steps to reproduce:
+Open a locked chat.
+You can send messages if you want, but this may not be necessary.
+Leave ChatGPT open and use another app.
+Mobile: Leave ChatGPT running in the background.
+Laptop: Leave the ChatGPT website open, for example, in an Opera GX sidebar popup.
+Wait at least a couple of minutes.
+Return to ChatGPT.
+Try entering your PIN to unlock the chat.
+Expected result:
+Entering the correct PIN should unlock the chat normally.
+Actual result:
+Entering the correct PIN does nothing, even after multiple attempts. The popup continues displaying “Enter code”.
+Temporary workaround:
+I have to completely close and reopen ChatGPT or reload the webpage to fix the issue.
+AI assistance disclosure:
+This bug report was written with assistance from ChatGPT AI. The issue itself was experienced and reported by me, and the reproduction steps are based on my own observations.
+
+[2] staff (OpenAI Support) · 2026-12-12T00:45:13.286Z · -
+Hi @michael.burge, welcome to our community! Thanks for the clear report. The correct PIN should open your locked chats, so the prompt staying on “Enter code” after you return is unexpected.If it gets stuck again, try closing the prompt and reopening Projects > Locked chats. On your laptop, you can also open chatgpt.com in a regular browser tab outside the Opera GX sidebar. On mobile, if you’ve already set up device authentication and the prompt offers it, you can use that to open your chats. The Locked Chats guide covers those options.If the prompt still hangs, the workaround you found is a good fallback: refresh the page or fully close and reopen the app.– GG
+
+[3] user (-) · 2026-12-13T21:09:21.017Z · -
+If I close the pop-up and reopen projects and locked chats it still happens until I reload or close it.
+
+[4] staff (OpenAI Support) · 2026-12-14T00:58:56.396Z · -
+Hi @michael.burge, thanks for checking. It helps to know that reopening Locked Chats still leaves the PIN prompt stuck.If the PIN prompt is still getting stuck, please reach out to Support through the chat bubble in the bottom-right corner of the Help Center so we can take a closer look at what’s happening on both devices.Your phone’s OS and ChatGPT app version, plus your Opera GX version, will help. If you already have a screenshot or short recording, feel free to share it with your PIN and chat details hidden. Please keep any account-specific details in that private support conversation.~ GG
+
+[5] staff (-) · 2026-12-18T18:33:18.506Z · -
+

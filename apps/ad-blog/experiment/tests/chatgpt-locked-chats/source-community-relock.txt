@@ -1,0 +1,31 @@
+# 가져온 시각: 2027-01-01T17:09:45Z
+# 원본: https://community.openai.com/t/locked-chats-relock-in-under-2-minutes-while-reading-and-lose-unsent-drafts-macos-app-and-brave/1449097
+# 방법: Discourse 공개 JSON
+
+Locked Chats relock in under 2 minutes while reading and lose unsent drafts (macOS app and Brave)
+posts 2 · created 2026-12-27T03:59:54.554Z · last 2026-12-27T19:30:52.387Z · closed True
+
+[1] user (-) · 2026-12-27T03:59:54.640Z · -
+Environment
+ChatGPT desktop app for macOS
+ChatGPT on the web in Brave on the same Mac
+Feature affected — Locked Chats (PIN protection)
+Bug
+A locked chat asks me for my PIN again in under two minutes, even while I’m still reading a response with the same tab or app window in the foreground. I sometimes have to enter my PIN several times just to finish reading a single answer.
+If I’ve started writing a reply, the entire unsent draft is gone when I re-enter my PIN. Losing what I’ve written and having to start over makes it extremely frustrating to work in these chats.
+Reproduction
+Open a conversation in Locked Chats and enter the PIN.
+Read a long response without switching tabs, windows or apps. The chat locks again while the response is still on screen.
+To reproduce the draft loss, reopen the chat, type a few words in the message box and leave them unsent while you continue reading.
+When the PIN prompt returns, enter the PIN and reopen the same conversation. The message box is empty.
+Expected behavior
+The Help Center describes auto-locking after leaving the tab or window. I’d expect to be able to finish reading while the chat stays in the foreground. If the chat does lock, I’d expect my draft to stay hidden until I authenticate again, then reappear in the message box.
+Diagnostics
+This happens repeatedly in both clients. I see the usual PIN prompt. Another user reported a similar interruption while reading in Edge.
+Could the team investigate what triggers the lock while the chat is still in the foreground and why the draft disappears after unlocking?
+
+[2] staff (OpenAI Support) · 2026-12-27T19:30:52.387Z · -
+Hey @nerkaid, I appreciate the detailed steps and the similar Edge report you shared. Having to re-enter your PIN multiple times just to finish reading a response, then losing your draft after unlocking, sounds frustrating.As you pointed out, our Locked Chats guide explains that chats automatically relock after you step away from the tab or window. Seeing this happen in under two minutes while the chat stays in the foreground on both the macOS app and Brave deserves a closer look.Please reach out to OpenAI Support through the chat bubble at help.openai.com and include:Your macOS, ChatGPT app and Brave versionsA recent occurrence date and time, including your time zoneA short screen recording using sample text, if possible, keeping your PIN and personal details hiddenThese details will help the team investigate what triggers the relocking and why your unsent draft disappears after unlocking. Keep any account-specific details in the support conversation.~ GG
+
+[3] staff (-) · 2026-12-31T22:56:09.250Z · -
+

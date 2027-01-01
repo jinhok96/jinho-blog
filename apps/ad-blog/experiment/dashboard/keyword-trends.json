@@ -31,6 +31,16 @@
    "refAvg": 34.45,
    "refMax": 100
   },
+  "chatgpt locked chats": {
+   "avg": 0.0,
+   "max": 0.0,
+   "measuredAt": "2027-01-01",
+   "points": 93,
+   "raw": 0.0,
+   "recent7": 0.0,
+   "refAvg": 74.41,
+   "refMax": 100
+  },
   "chatgpt reference chat history": {
    "avg": 0.0,
    "max": 0.0,

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:05:43Z",
+ "updatedAt": "2027-01-01T17:05:48Z",
  "discoverySince": "2026-11-07T09:49:23Z",
  "posts": {
   "chatgpt-reference-chat-history": {
@@ -12,7 +12,14 @@
    ]
   },
   "chatgpt-temporary-chat": {
-   "firstSeenLinkAt": "2026-12-31T10:36:03Z"
+   "firstSeenLinkAt": "2026-12-31T10:36:03Z",
+   "discoveredAt": "2027-01-01T17:05:48Z",
+   "feedSeenAt": "2027-01-01T17:05:48Z",
+   "sitemapSeenAt": "2027-01-01T17:05:48Z",
+   "discoveredVia": [
+    "/rss.xml",
+    "/sitemap.xml"
+   ]
   },
   "check-if-image-is-ai-generated": {
    "indexedAt": "2026-10-12",
@@ -121,6 +128,13 @@
    "sitemapSeenAt": "2026-12-12T17:15:57Z",
    "discoveredVia": [
     "/rss.xml",
+    "/sitemap.xml"
+   ]
+  },
+  "muse-ai-privacy": {
+   "discoveredAt": "2027-01-01T17:05:48Z",
+   "sitemapSeenAt": "2027-01-01T17:05:48Z",
+   "discoveredVia": [
     "/sitemap.xml"
    ]
   },

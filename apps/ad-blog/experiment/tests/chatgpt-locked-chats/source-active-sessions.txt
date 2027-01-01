@@ -1,0 +1,122 @@
+# 가져온 시각: 2027-01-01T17:08:22Z
+# 원본: https://help.openai.com/en/articles/20001257-managing-active-sessions-in-chatgpt
+# 방법: curl + HTML 글자 추출
+
+Managing active sessions in ChatGPT | OpenAI Help Center
+
+OpenAI Support
+
+LanguageEnglish
+Login
+
+All Collections
+
+Account, login and billing
+
+Account management
+
+Managing active sessions in ChatGPT
+
+Managing active sessions in ChatGPT
+
+Learn how to review active sessions, log out of individual sessions, and log out of all sessions from ChatGPT security settings.
+
+Updated: 21 days ago
+
+Note: This feature is not available for accounts linked to an organization’s SSO sign-in, including SAML or OIDC.
+
+Overview
+
+Active sessions helps you review recent sessions and trusted devices associated with your OpenAI account from ChatGPT security settings.
+
+A session can represent a signed-in browser session or a first-party OpenAI app session. When available, a session row may show:
+
+Device or browser information.
+
+First-party app context, such as ChatGPT, Codex, or API Platform.
+
+Approximate location.
+
+Sign-in date and time.
+
+Whether the device is a trusted device.
+
+Whether it is your current session.
+
+Session details may be approximate or incomplete. A single browser row can represent sessions across multiple first-party OpenAI products.
+
+Active sessions does not show or manage:
+
+Third-party app sessions.
+
+Connected apps.
+
+Sign in with ChatGPT sessions used only for third-party services.
+
+Codex CLI sessions.
+
+Active sessions only shows active sessions known through session management. It does not show recently signed-out sessions.
+
+Availability
+
+The Active sessions feature is available across all ChatGPT accounts and workspace types, including personal and managed workspaces.
+
+It is not available for accounts linked to an organization’s SSO sign-in, including SAML or OIDC. This can apply even if your organization does not require SSO for every sign-in, or if you used another sign-in method for your current session.
+
+Open active sessions
+
+In ChatGPT, go to Settings.
+
+Select Security and login. If you see Security, select it instead.
+
+Select Active sessions.
+
+Review a session
+
+Look for devices, locations, or apps you don’t recognize.
+
+ChatGPT can renew web sessions automatically, so you may stay signed in longer than the default 90 days. You may need to sign in sooner if you use Advanced Account Security or your work or school sets a sign-in schedule.
+
+Current session marks the session you’re using. You can’t log out of it from that row. To end it, sign out of ChatGPT or follow the steps below to log out of all sessions.
+
+Log out of a session
+
+In Active sessions, find the session you want to end.
+
+Select Log out.
+
+Select Log out to confirm.
+
+If the session is a trusted device, the confirmation action may be Log out and remove. This logs out the device and removes it from trusted devices.
+
+Log out of all sessions
+
+In Active sessions, find Log out of all sessions.
+
+Select Log out all.
+
+Select Log out of all devices to confirm.
+
+This logs you out of all active sessions across devices, including your current session. It may take up to 30 minutes.
+
+When a session has no log out option
+
+A row may not have Log out when it is your current session or when session status is unavailable.
+
+If you see Session status unavailable, use Log out of all sessions if you want to sign out across devices.
+
+Troubleshoot active sessions
+
+If active sessions cannot load, try again later.
+
+If Active sessions does not appear in Settings > Security and login, it may not be available for your account. This can happen for accounts linked to an organization’s SSO sign-in.
+
+If a row remains visible after you log it out, wait for normal propagation, refresh Active sessions, or use Log out of all sessions.
+
+If you suspect unauthorized account activity, change your password if you use one and review your sign-in methods. To report the activity, open the unauthorized activity form and select Report unauthorized activity involving my account.
+
+Was this article helpful?
+
+Submit
+
+ChatGPTAPIService StatusCookie Preferences

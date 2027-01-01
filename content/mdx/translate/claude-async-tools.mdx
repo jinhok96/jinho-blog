@@ -1,0 +1,20 @@
+---
+title: Claude 비동기 도구를 통한 에이전트 작업 연속성 확보
+description: Claude 비동기 도구를 통해 도구 실행 대기 시간을 줄여 에이전트의 작업 효율성을 높입니다.
+category: claude
+sourceUrl: https://claude.com/resources/articles/async-tools
+createdAt: 2026-12-09
+---
+
+> 원문: [Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools) — Claude Blog
+> 이 글은 원문의 핵심 내용을 요약한 것입니다. 저작권은 원문 저자에게 있으며, 자세한 내용은 원문에서 확인하세요.
+
+Claude가 비동기 도구를 지원하면서, 도구 실행 완료를 기다리는 동안에도 다른 작업을 계속할 수 있게 되었습니다. 기존에는 하나의 도구 호출이 완료되어야 다음 단계로 진행할 수 있었지만, 이제는 응답을 나중에 받을 수 있다고 애플리케이션이 Claude에게 알리면 Claude는 다른 작업을 먼저 처리할 수 있습니다.
+
+-   **비동기 도구 소개:** Messages API 및 Claude Managed Agents(공개 베타)에서 일반적으로 사용 가능하며, 도구 실행 대기 시간 동안 Claude가 다른 작업을 지속할 수 있도록 합니다.
+-   **작동 방식:** 애플리케이션은 도구 결과가 나중에 도착할 것임을 Claude에게 알리고, Claude는 해당 결과를 기다리는 동안 다른 작업을 수행합니다. 작업 완료 후 결과가 전달되면 Claude는 이를 활용합니다.
+-   **주요 활용 사례:** 시간이 오래 걸리는 테스트 실행, 대규모 데이터셋 분석, 여러 문서 검색 등 Claude가 대기하는 동안 다른 처리할 작업이 있을 때 유용합니다.
+-   **Claude Managed Agents:** 세션 생성 시 비동기 도구를 활성화하면, Claude와 서브 에이전트들이 도구 실행 중에 작업을 중단하지 않고 메시지에 응답할 수 있습니다.
+-   **지원 모델 및 환경:** Claude Opus 4.8 이상 모델에서 Messages API와 Claude Managed Agents를 통해 사용할 수 있으며, Claude Platform, Claude Platform on AWS, Claude Models on Google Cloud 등 다양한 환경에서 지원됩니다.
+
+자세한 내용은 원문에서 확인하세요.

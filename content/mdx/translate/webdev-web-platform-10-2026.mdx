@@ -1,0 +1,122 @@
+---
+title: 10월의 웹 플랫폼 신규 기능
+description: 2026년 10월에 안정화 및 베타 버전으로 출시된 웹 브라우저의 새로운 기능들을 소개합니다.
+category: webdev
+sourceUrl: https://web.dev/blog/web-platform-10-2026?hl=en
+createdAt: 2026-11-02
+---
+
+> 원문: [New to the web platform in October](https://web.dev/blog/web-platform-10-2026?hl=en) — web.dev
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+# 안정화 브라우저 릴리스
+
+2026년 10월에 [Chrome 155](https://chromestatus.com/release-notes/155), [Chrome 156](https://chromestatus.com/release-notes/156), [Firefox 158](https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/158), [Firefox 159](https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/159), [Safari 27.1](https://developer.apple.com/documentation/safari-release-notes/safari-27_1-release-notes), 및 [Safari 27.2](https://developer.apple.com/documentation/safari-release-notes/safari-27_2-release-notes)가 안정화 버전으로 출시되었습니다. 이번 달에는 여러 주요 기능이 Baseline Newly Available에 도달하며 브라우저 전반에 걸쳐 새로운 기능들이 선보입니다.
+
+## 스크롤 기반 애니메이션이 Baseline이 되었습니다
+
+Firefox 159에서는 [스크롤 기반 애니메이션](https://developer.mozilla.org/docs/Web/CSS/Guides/Scroll-driven_animations)을 기본적으로 지원합니다.
+
+스크롤 기반 애니메이션을 사용하면 CSS 애니메이션 또는 Web Animations API 애니메이션의 진행 상황을 스크롤 컨테이너의 스크롤 오프셋에 연결할 수 있습니다. 이는 [`scroll-timeline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline) 및 [`scroll()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline/scroll) 함수를 사용하거나, [`view-timeline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline) 및 [`view()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline/view) 함수를 사용하여 스크롤 포트 내 요소의 가시성에 연결할 수 있으며, [`animation-timeline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline)으로 할당됩니다.
+
+Chrome, Safari, 그리고 이제 Firefox 159까지 지원이 확대됨에 따라 스크롤 기반 애니메이션은 Baseline Newly Available 상태가 되었습니다.
+
+[Scroll-driven animations: The road to Baseline Newly available](https://scroll-driven-animations.style/demos/baseline-newly-available/css/) 문서를 참조하고 타임라인을 스크롤하여 스크롤 기반 애니메이션이 2014년 초의 제안에서 어떻게 상호 운용 가능한 웹 표준으로 발전하여 모든 주요 브라우저 엔진에 출시되었는지 살펴보시기 바랍니다.
+
+## 범위 지정 사용자 정의 요소 레지스트리가 Baseline이 되었습니다
+
+Firefox 159는 [범위 지정 사용자 정의 요소 레지스트리](https://developer.mozilla.org/docs/Web/API/Web_components/Using_custom_elements#scoped_custom_element_registries)에 대한 지원을 추가합니다.
+
+이전에는 모든 사용자 정의 요소가 단일 전역 `window.customElements` 레지스트리에 등록되어야 했으며, 이는 서로 다른 라이브러리나 팀의 구성 요소를 결합할 때 이름 충돌을 일으킬 수 있었습니다. 이제 [`CustomElementRegistry()`](https://developer.mozilla.org/docs/Web/API/CustomElementRegistry/CustomElementRegistry) 생성자를 사용하여 독립적인 [`CustomElementRegistry`](https://developer.mozilla.org/docs/Web/API/CustomElementRegistry) 인스턴스를 만들고 해당 정의를 특정 섀도우 트리에 범위 지정할 수 있습니다. `customElementRegistry` 속성은 [`Document`](https://developer.mozilla.org/docs/Web/API/Document), [`Element`](https://developer.mozilla.org/docs/Web/API/Element), 및 [`ShadowRoot`](https://developer.mozilla.org/docs/Web/API/ShadowRoot/customElementRegistry)에서도 사용할 수 있습니다.
+
+Chrome, Safari, Firefox 159까지 지원이 확대됨에 따라 범위 지정 사용자 정의 요소 레지스트리는 이제 Baseline Newly Available 상태가 되었습니다.
+
+## JPEG XL 이미지 지원
+
+Chrome 155와 Firefox 158 모두 [JPEG XL](https://developer.mozilla.org/docs/Web/Media/Guides/Formats/Image_types#jpeg_xl_image) (`image/jxl`) 이미지 형식에 대한 지원을 기본적으로 활성화합니다.
+
+JPEG XL은 ISO/IEC 18181로 표준화된 로열티 프리 래스터 이미지 형식입니다. 무손실 및 손실 압축, 점진적 디코딩, 넓은 색 영역, HDR(High Dynamic Range), 높은 비트 심도, 투명도, 애니메이션을 지원하며 기존 JPEG 파일을 무손실 트랜스코딩하는 기능도 제공합니다. Firefox 158은 또한 이미지 요청에 대한 기본 HTTP [`Accept`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Accept) 헤더를 업데이트하여 `image/jxl`을 포함합니다.
+
+Chrome에서 JPEG XL 출시 관련 자세한 내용은 [Shipping JPEG XL in Chrome](https://developer.chrome.com/blog/jpeg-xl-in-chrome)에서 확인할 수 있습니다.
+
+## CSS Typed Arithmetic이 Baseline이 되었습니다
+
+Firefox 158은 [`calc()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc)과 같은 수학 함수에 [CSS Typed Arithmetic](https://developer.mozilla.org/docs/Web/CSS/Guides/Values_and_units/Using_typed_arithmetic)에 대한 지원을 추가합니다.
+
+CSS Typed Arithmetic을 사용하면 동일한 데이터 유형의 두 값을 나누어 단위 없는 `<number>` 몫을 생성할 수 있습니다. 이 단위 없는 결과는 숫자(예: `opacity` 또는 `line-height`)를 허용하는 속성에 직접 사용하거나 다른 단위와 곱하여 유형 간에 변환할 수 있습니다.
+
+Firefox 158이 Chrome과 Safari의 기존 지원에 추가되면서 CSS Typed Arithmetic은 이제 Baseline Newly Available 상태가 되었습니다.
+
+## `PerformanceResourceTiming.deliveryType`
+
+Firefox 158은 [`PerformanceResourceTiming.deliveryType`](https://developer.mozilla.org/docs/Web/API/PerformanceResourceTiming/deliveryType) 속성에 대한 지원을 추가합니다.
+
+이 속성은 리소스가 어떻게 전달되었는지 나타냅니다. 예를 들어, 리소스가 캐시에서 제공된 경우 `"cache"`를 반환합니다.
+
+## CSS `random()` 함수
+
+Chrome 156은 CSS [`random()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/random) 함수에 대한 지원을 추가합니다.
+
+`random()` 함수는 지정된 최소 및 최대 범위 내에서 무작위 숫자 값을 생성하며, 선택적으로 단계 간격을 지정할 수 있습니다. 기본적으로 각 `random()` 호출은 고유한 무작위 값으로 해석되지만, `<random-key>`를 첫 번째 인수로 전달하여 속성 또는 요소 간에 무작위 값을 공유할 수 있습니다.
+
+Smashing Magazine의 [Embracing playful imperfection with the CSS `random()` function](https://www.smashingmagazine.com/2026/10/embracing-playful-imperfection-css-random-function/) 기사에서 예제를 확인해 보세요.
+
+## CSS `margin-trim` 속성
+
+Chrome 155는 블록 컨테이너 및 다중 열 컨테이너에 대한 CSS [`margin-trim`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-trim) 속성에 대한 지원을 추가합니다.
+
+컨테이너에서 `margin-trim`을 사용하면 자식 요소의 여백이 컨테이너의 가장자리에 만나는 부분을 생략하여 `:first-child` 또는 `:last-child` 재정의 없이 첫 번째 자식 앞이나 마지막 자식 뒤의 추가 공간을 방지할 수 있습니다.
+
+[Remove start and end margins with the `margin-trim` property](https://rachelandrew.co.uk/archives/2026/09/15/remove-start-and-end-margins-with-the-margin-trim-property/)에서 자세한 내용을 알아보세요.
+
+## `symbols()` CSS 함수를 사용한 인라인 카운터 스타일
+
+Chrome 155는 CSS [`symbols()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/symbols) 함수에 대한 지원을 도입합니다.
+
+`symbols()` 함수를 사용하면 별도의 명명된 `@counter-style` at-rule을 선언하지 않고 [`list-style-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-type), `list-style` shorthand, `counter()`, 또는 `counters()` 내에서 익명 카운터 스타일을 직접 정의할 수 있습니다.
+
+## CSS `text-decoration-skip-spaces` 속성
+
+Chrome 155는 텍스트 장식 선(밑줄, 윗줄, 취소선 등)이 공백 문자를 건너뛰는지 여부를 제어하는 `text-decoration-skip-spaces` CSS 속성을 추가합니다. 이를 통해 선행, 후행 또는 단어 사이 공백 아래에 장식이 그려지는 것을 방지할 수 있습니다.
+
+## CSS `:navigation-source` 의사 클래스
+
+Chrome 156은 `:navigation-source` CSS 의사 클래스를 도입합니다. 이 클래스는 네비게이션을 시작한 링크, 버튼 또는 폼 요소를 일치시키고 네비게이션 전반에 걸쳐 해당 요소를 선택된 상태로 유지합니다.
+
+## JavaScript 텍스트 모듈 가져오기 및 실패한 모듈 로드 재시도
+
+Chrome 155는 Firefox에 이어 `import ... with { type: "text" }`를 사용한 [텍스트 모듈 가져오기](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/import/with#text_modules_type_text)에 대한 지원을 추가합니다. `type: "text"` 가져오기 속성은 대상 모듈의 내용을 JavaScript 문자열로 로드합니다.
+
+Chrome 156은 또한 실패한 모듈 로드가 더 이상 영구적으로 캐시되지 않도록 모듈 로드 동작을 업데이트합니다. 이제 애플리케이션은 임시 네트워크 오류 후 `import()`를 다시 호출하는 등 실패한 모듈 로드를 재시도할 수 있습니다.
+
+## Chrome 및 Firefox의 WebTransport 업데이트
+
+Firefox 158과 Chrome 156 모두 [`WebTransport`](https://developer.mozilla.org/docs/Web/API/WebTransport)를 확장합니다.
+
+Firefox 158은 연결 및 데이터그램 통계를 검색하기 위한 [`WebTransport.getStats()`](https://developer.mozilla.org/docs/Web/API/WebTransport/getStats) 메서드와 전적으로 신뢰할 수 있는 전송을 통한 WebTransport 세션을 브라우저가 지원하는지 여부를 나타내는 정적 [`WebTransport.supportsReliableOnly`](https://developer.mozilla.org/docs/Web/API/WebTransport/supportsReliableOnly_static) 속성을 추가합니다.
+
+Chrome 156은 초기 `CONNECT` 핸드셰이크 중에 `WebTransportOptions`에서 사용자 지정 HTTP 요청 헤더를 전달하고 `WebTransport` 인스턴스에서 서버 응답 헤더를 읽는 기능을 추가합니다.
+
+## Firefox의 Notification `navigate` 옵션
+
+Firefox 158은 Safari에 이어 [`Notification()`](https://developer.mozilla.org/docs/Web/API/Notification/Notification) 생성자 및 [`ServiceWorkerRegistration.showNotification()`](https://developer.mozilla.org/docs/Web/API/ServiceWorkerRegistration/showNotification), 그리고 [`Notification.navigate`](https://developer.mozilla.org/docs/Web/API/Notification/navigate) 속성에 `navigate` 옵션을 추가합니다. 이 옵션은 사용자가 시스템 알림을 클릭할 때 브라우저가 이동할 URL을 지정합니다.
+
+## Firefox의 HTML Sanitizer API 업데이트
+
+Firefox 158은 [HTML Sanitizer API](https://developer.mozilla.org/docs/Web/API/HTMLSanitizer)에 [`javascriptURLs`](https://developer.mozilla.org/docs/Web/API/SanitizerConfig/javascripturls) 구성 옵션과 `Sanitizer.setJavascriptURLs()`를 추가하여 [`Element.setHTMLUnsafe()`](https://developer.mozilla.org/docs/Web/API/Element/setHTMLUnsafe)과 같은 안전하지 않은 HTML 삽입 메서드를 사용할 때 `javascript:` URL을 포함하는 속성이 제거되는지 여부를 제어합니다.
+
+Firefox 159는 또한 [`Element.setHTML()`](https://developer.mozilla.org/docs/Web/API/Element/setHTML)과 같은 안전한 Sanitizer 메서드를 업데이트하여 DOM 트리를 구축한 후가 아니라 파싱 중에 원치 않는 요소 및 속성을 제거함으로써 이웃 텍스트가 단일 텍스트 노드로 유지되도록 보장합니다.
+
+## Safari에서 `flow-tolerance`를 `fit-tolerance`로 이름 변경
+
+Safari 27.2는 [그리드 레인 레이아웃](https://developer.mozilla.org/docs/Web/CSS/Guides/Grid_layout/Grid_lanes) (`display: grid-lanes`)에 대해 `flow-tolerance` 속성을 `fit-tolerance`로 이름을 변경하고, `flow-tolerance`를 사용 중단된 별칭으로 유지합니다.
+
+# 베타 브라우저 릴리스
+
+베타 브라우저 버전은 다음 안정화 버전에서 제공될 기능에 대한 미리 보기를 제공합니다. 출시 전에 웹사이트에 영향을 미칠 수 있는 새로운 기능이나 제거된 기능을 테스트하기에 좋은 시기입니다. 이번 달의 새로운 베타 버전은 [Chrome 157](https://chromestatus.com/release-notes/157), [Chrome 158](https://chromestatus.com/release-notes/158), 및 [Firefox 160](https://developer.mozilla.org/docs/Mozilla/Firefox/Releases/160)입니다.
+
+Chrome 157 베타에는 `border-radius` 및 `corner-shape`를 함께 설정하는 CSS `corner` shorthand 및 edge sub-shorthands, `text-decoration-inset`, `text-overflow: <string>`, 그리고 `position-visibility: anchor-valid` 및 `anchor-visible`이 포함됩니다. 또한 HTML-in-canvas 렌더링 지원과 `<camera>`, `<microphone>`, `<geolocation>` 기능 요소의 아이콘 전용 `displaymode` 속성도 포함됩니다.
+
+Chrome 158 베타는 크로스 오리진 웹 앱 설치를 위한 선언적 HTML `<install>` 요소 및 Web Install API (`navigator.install()`)를 소개합니다. CSS 및 SVG 추가 기능에는 `::highlight(*)` 범용 사용자 지정 하이라이트 선택자, 미디어 요소 상태 의사 클래스 (`:playing`, `:paused`, `:seeking`, `:buffering`, `:stalled`, `:muted`, `:volume-locked`), `flow-start` 및 `flow-end` 정렬 키워드, `circle()` 및 `ellipse()` 기본 도형을 위한 `closest-corner` 및 `farthest-corner` 반지름이 포함됩니다.
+
+Firefox 160 베타는 WebExtensions `runtime.PlatformInfo` API를 업데이트하여 ARM64 플랫폼에서 `arch`를 `aarch64` 대신 `arm64`로 반환하여 Chrome과 일치시킵니다.

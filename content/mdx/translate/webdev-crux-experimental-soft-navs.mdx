@@ -1,0 +1,64 @@
+---
+title: CrUX에서 실험적인 소프트 네비게이션 측정항목 사용 가능
+description: Chrome은 이제 CrUX 데이터 세트에 소프트 네비게이션을 포함하는 실험적 Core Web Vitals 측정항목을 제공하여 SPA 사용자 경험을 개선합니다.
+category: webdev
+sourceUrl: https://web.dev/blog/crux-experimental-soft-navs?hl=en
+createdAt: 2026-10-13
+---
+
+> 원문: [Experimental soft navigation metrics now available in CrUX](https://web.dev/blog/crux-experimental-soft-navs?hl=en) — web.dev
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+The Chrome User Experience Report (CrUX) 데이터 세트에 소프트 네비게이션을 포함하는 실험적 Core Web Vitals 측정항목이 추가되었습니다.
+
+# 새로운 실험적 측정항목
+
+Chrome 151에서 [Soft Navigations 웹 플랫폼 API](https://developer.chrome.com/docs/web-platform/soft-navigations)가 출시된 후, Chrome은 [Chrome 사용자 경험 보고서(CrUX)](https://developer.chrome.com/docs/crux) 데이터 세트에 소프트 네비게이션을 포함하는 Core Web Vitals 측정항목의 실험적 버전을 게시하고 있습니다.
+
+이 새로운 실험적 CrUX 측정항목은 싱글 페이지 애플리케이션(SPA)에서 사용자의 경험에 대한 더 완전한 그림을 제공합니다. 이 측정항목은 소프트 네비게이션과 하드 네비게이션을 통합한 세 가지 Core Web Vitals의 실험적 버전을 보고하여 [CrUX에서 이미 공개적으로 사용 가능한 집계 데이터](https://developer.chrome.com/docs/crux/methodology/metrics)를 확장합니다.
+
+*   **소프트 네비게이션을 포함한 Largest Contentful Paint (`experimental_largest_contentful_paint_with_softnavs`):** 하드 및 소프트 네비게이션 모두에서 LCP를 측정합니다.
+*   **소프트 네비게이션을 포함한 Interaction to Next Paint (`experimental_interaction_to_next_paint_with_softnavs`):** SPA 세션 전체의 모든 상호 작용을 초기 페이지 로드에 할당하는 대신, 개별 소프트 네비게이션 및 하드 네비게이션으로 세분화된 INP를 측정합니다.
+*   **소프트 네비게이션을 포함한 Cumulative Layout Shift (`experimental_cumulative_layout_shift_with_softnavs`):** 개별 뷰 및 URL당 시각적 안정성을 평가하며, 하드 및 소프트 네비게이션 모두에서 CLS를 세분화하여 측정합니다.
+
+이 측정항목은 [Core Web Vitals](https://web.dev/articles/vitals)와 동일한 속도, 응답성 및 시각적 안정성 차원을 측정하지만, Google의 안정적인 Core Web Vitals 점수는 이러한 실험적 버전이 함께 평가되는 동안 변경되지 않습니다.
+
+다음 CrUX 릴리스인 11월에는 [네비게이션 유형](https://developer.chrome.com/docs/crux/methodology/metrics#navigation-types) 및 [First Contentful Paint(FCP)](https://web.dev/articles/fcp)에 대한 실험적 소프트 네비게이션 측정항목을 추가할 예정입니다.
+
+# 소프트 네비게이션에 따른 Core Web Vitals 변경 사항
+
+## 변경 사항이 적용되는 사이트
+
+대부분의 웹사이트, 예를 들어 많은 블로그, 뉴스 사이트 및 표준 다중 페이지 웹사이트는 방문자가 링크를 클릭할 때마다 서버에서 새 HTML 페이지를 로드합니다. CrUX의 모든 오리진 중 약 70%는 소프트 네비게이션 트래픽이 거의 없거나 전혀 없습니다(페이지 뷰의 5% 미만이 "소프트"). 그리고 오리진의 약 **7–11%**만이 페이지 뷰의 절반 이상에서 소프트 네비게이션을 사용합니다. 사이트가 전체 브라우저 새로고침 없이 JavaScript를 사용하여 페이지 콘텐츠를 동적으로 교체하고 URL을 업데이트하지 않는다면, 측정항목에 변경 사항이 없을 것으로 예상해야 합니다.
+
+변경 사항은 **싱글 페이지 애플리케이션(SPA)으로 구축되었으며 후속 네비게이션 볼륨이 높은 사이트**에 집중되어 있으며, 이는 전체 웹에서 작은 부분을 차지하지만 Android 및 데스크톱 모두에서 상위 1,000개 웹사이트의 35–42%를 차지합니다.
+
+![소프트 네비게이션이 페이지 뷰의 백분율에 따른 CrUX 오리진의 공유. 모바일 및 데스크톱 모두에서 상위 1,000개 사이트는 평균 오리진보다 소프트 네비게이션 트래픽 비율이 훨씬 높으며, 약 절반의 상위 1,000개 사이트가 페이지 뷰의 50% 이상에서 소프트 네비게이션을 사용하는 반면, 전체 사이트는 20% 미만입니다.](https://web.dev/static/blog/crux-experimental-soft-navs/images/origins-by-soft-nav-traffic.png)
+
+[그림 1](#figure1): 소프트 네비게이션이 페이지 뷰의 백분율에 따른 CrUX 오리진의 공유. 모든 사이트에서 66–75%의 오리진은 소프트 네비게이션이 5% 미만이며(Android에서는 7.0%, 데스크톱에서는 10.6%만 50% 초과), 상위 1,000개 사이트의 경우 Android의 35%, 데스크톱의 42%가 페이지 뷰의 절반 이상에서 소프트 네비게이션에 의존합니다.
+
+## 측정항목별 영향
+
+이전에는 사용자가 SPA를 탐색할 때 CrUX는 사용자가 사이트에 처음 도착했을 때의 초기 "하드" 페이지 로드만 기록했으며, 후속 앱 내 페이지 전환은 별도의 로드로 무시하고 전체 세션의 모든 상호 작용 및 레이아웃 변경을 해당 초기 랜딩 페이지에 그룹화했습니다. 소프트 네비게이션이 포함됨에 따라 페이지 콘텐츠와 URL을 모두 업데이트하는 각 앱 내 보기 변경이 자체 네비게이션으로 측정됩니다. CrUX API에서 각 소프트 네비게이션의 측정항목은 초기 랜딩 페이지 대신 사용자가 이동한 특정 URL 아래에 보고됩니다(일반적인 자격 기준을 충족하는 경우). 이를 통해 개별 페이지의 문제를 더 쉽게 파악하고 디버그할 수 있습니다.
+
+소프트 네비게이션 비율이 높은 소수의 사이트( [그림 2](#figure2) 오른쪽의 >50% 영역으로 표시)의 경우 각 측정항목이 다음과 같이 변경됩니다.
+
+*   **더 빠르고 대표적인 Largest Contentful Paint(LCP):** 사용자가 사이트에서 많은 후속 보기를 클릭하면, 후속 소프트 네비게이션이 느린 초기 페이지 로드에서 이미 다운로드된 코드와 자산을 재사용하기 때문에 LCP 점수가 개선될 것으로 예상할 수 있습니다. [그림 2](#figure2)에서 75–100%의 소프트 네비게이션을 사용하는 오리진은 Android에서 LCP "Good" 비율이 **26%**(점선 회색)에서 **87%**(실선 파란색)로 이동합니다. 이는 SPA가 전반적으로 다중 페이지 웹사이트(MPA)보다 빠른 것이 아니라, 후속 클릭이 모든 사이트에서 빠르기 때문에 많은 후속 방문이 있는 SPA가 많은 후속 방문이 있는 MPA와 동일한 수준으로 조정되기 때문입니다.
+*   **향상된 Interaction to Next Paint(INP), JavaScript 작업은 여전히 중요:** 응답성이 전체 브라우징 세션에서 가장 느린 상호 작용을 가져오는 대신 페이지 뷰당 측정되므로, 주로 소프트 네비게이션을 사용하는 사이트의 Android 통과율이 약 두 배로 증가하여 INP 점수가 향상될 것입니다. 이 향상에도 불구하고 SPA 중심 사이트는 전반적인 "Good" INP에서 MPA 웹사이트에 뒤처져 있으므로, 라우트 전환 중의 무거운 메인 스레드 JavaScript 작업이 여전히 INP 문제를 유발할 수 있습니다.
+*   **향상된 Cumulative Layout Shift(CLS):** 레이아웃 변경이 긴 세션에 걸쳐 누적되는 대신 개별 페이지 뷰로 세분화되어 SPA 중심 사이트가 데스크톱에서 MPA 웹사이트와 동일한 수준으로, Android에서는 거의 일치하도록 CLS 점수가 개선될 것으로 예상할 수 있습니다.
+
+![다양한 그래프는 7.0%의 오리진만이 50% 이상의 소프트 네비게이션을 가지고 있으며, 이 오리진들의 경우 소프트 네비게이션이 측정항목에 포함될 때 좋은 LCP 및 CLS 점수의 비율이 극적으로 증가하는 반면 INP는 더 완만하게 증가하지만 다른 사이트에 비해 뒤처지는 것을 보여줍니다.](https://web.dev/static/blog/crux-experimental-soft-navs/images/change-in-core-web-vitals-pass-rates.png)
+
+[그림 2](#figure2): 소프트 네비게이션 공유별 "Good" Core Web Vitals(LCP, INP 및 CLS)를 달성한 오리진의 백분율. 기존 안정적인 측정항목(하드 네비게이션만, 점선 회색)과 새로운 실험적 측정항목(소프트 네비게이션 포함, 실선 파란색)을 비교합니다. 상단 행은 각 버킷의 모든 CrUX 오리진의 공유를 보여주며, 음영 영역은 큰 변화가 발생하는 >50%의 소프트 네비게이션을 사용하는 7.0%–10.6%의 사이트를 강조 표시합니다.
+
+# 실험적 측정항목 액세스
+
+2026년 10월 릴리스부터 [CrUX BigQuery 데이터 세트](https://developer.chrome.com/docs/crux/bigquery), [CrUX API](https://developer.chrome.com/docs/crux/api) 및 [CrUX History API](https://developer.chrome.com/docs/crux/history-api)에서 이러한 소프트 네비게이션 측정항목에 액세스할 수 있습니다.
+
+# 피드백 및 다음 단계
+
+각 측정항목은 "실험적"으로 레이블이 지정되어 있으며, 웹 전반의 소프트 네비게이션 측정 방식을 검증하고 발전시키는 동안 [커뮤니티 피드백](https://groups.google.com/a/chromium.org/g/web-vitals-feedback) 및 [소프트 네비게이션 사양 리포지토리](https://github.com/WICG/soft-navigations/issues)에 제출된 문제에 대해 열려 있음을 명확히 합니다. 저희는 피드백을 적극적으로 해결하고 있으므로, 측정 방식이 개선됨에 따라 월별로 일부 변경이 있을 수 있습니다.
+
+피드백에 따라 2027년 5월에 [실험에서 정식 출시](https://web.dev/articles/vitals#lifecycle)하는 것을 목표로 합니다. 정식 출시되면 Search Console은 새 데이터를 사용하도록 전환됩니다.
+
+Chrome이 소프트 네비게이션을 감지하는 방법과 자체 Real User Monitoring(RUM)에서 측정하는 방법에 대한 자세한 내용은 [소프트 네비게이션 측정](https://developer.chrome.com/docs/web-platform/soft-navigations) 설명서를 참조하십시오.

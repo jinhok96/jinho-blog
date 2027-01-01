@@ -1,0 +1,122 @@
+---
+title: "Chrome DevTools의 에이전트 시대 첫해: 모든 것이 어떻게 작동하는가"
+description: "Chrome DevTools는 MCP 서버, CLI, 에이전트 컨텍스트 주석, AI 지원을 통합하여 코딩 루프를 개선하고 에이전트가 브라우저에서 코드를 확인하도록 합니다."
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en
+createdAt: 2026-12-11
+---
+
+> 원문: [Chrome DevTools' first year in the agentic era: How it all fits together](https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+# Chrome DevTools의 에이전트 시대 첫해: 모든 것이 어떻게 작동하는가
+
+![Matthias Rohmer](https://web.dev/images/authors/mrohmer.jpg)
+
+![José Luis Zapata](https://web.dev/images/authors/zapata.jpg)
+
+발행일: 2026년 12월 11일
+
+![Chrome DevTools Elements 패널을 둘러싼 웹 애플리케이션 콜라주와 에이전트 컨텍스트 주석 응답, Chrome DevTools CLI 스크립트를 실행하는 코딩 에이전트, 접근성 스냅샷 출력을 보여주는 터미널.](https://developer.chrome.com/static/blog/chrome-devtools-agentic-era-2026/images/hero.webp)
+
+약 1년 전, 코딩 루프의 격차를 해소하기 위해 [Chrome DevTools MCP 서버의 공개 미리 보기](https://developer.chrome.com/blog/chrome-devtools-mcp-2025)를 출시했습니다. 에이전트는 코드를 빠르게 작성할 수 있었지만 실제 브라우저에서 실행되는 것을 볼 수 없었으므로 결과 확인은 여전히 여러분의 몫이었습니다.
+
+그 이후로 이 MCP 서버는 [Chrome DevTools for agents](https://developer.chrome.com/docs/devtools/agents)로 발전했으며, MCP 서버와 CLI를 모두 제공합니다. DevTools 내에는 [에이전트 컨텍스트 주석](https://developer.chrome.com/blog/devtools-agents-context-comments)과 재구축된 AI 지원이 추가되었습니다. 각 부분이 무엇을 하는지, 언제 사용해야 하는지, 그리고 어떻게 함께 작동하는지 살펴보겠습니다.
+
+# 코딩 에이전트가 검사할 수 있는 항목
+
+2025년 9월 출시에는 페이지 탐색, 콘솔 및 네트워크 활동 읽기, DOM 검사, 성능 추적 기록과 같은 기본 기능이 포함되었습니다. 이후 에이전트가 자체 작업 결과를 확인하는 데 필요한 것을 기반으로 [Chrome DevTools for agents](https://developer.chrome.com/docs/devtools/agents/get-started)에 도구를 추가했습니다. 최신 버전에서 에이전트가 수행할 수 있는 작업은 다음과 같습니다.
+
+*   **성능 및 품질:** Chrome UX Report(CrUX) 필드 데이터를 성능 추적 요약으로 가져오고, 대규모 추적 기록을 파싱하며, 실패한 검사와 DOM 노드를 인라인으로 반환하는 [Lighthouse 감사](https://developer.chrome.com/docs/devtools/agents/use-cases/lighthouse-audit)를 실행하고, 애니메이션을 검사하고 미세 조정하기 위한 스크린캐스트를 기록합니다.
+*   **메모리 및 런타임:** 도미네이터, 유지 경로, 중복 문자열, 차이점을 포함한 [메모리 및 힙 스냅샷](https://developer.chrome.com/docs/devtools/agents/memory)을 분석합니다. 소스 맵이 적용된 스택 추적, 전체 오류 원인 체인, DevTools 문제 및 서비스 워커 로그를 읽고, 로그 포인트와 페이지 범위 네트워크 모킹을 사용합니다.
+*   **CSS 및 에뮬레이션:** 해결된 사용자 정의 속성 값과 계산된 스타일을 사용하여 일치하는 CSS 스타일, 상속된 CSS 스타일, 키프레임 CSS 스타일 및 at-rule CSS 스타일을 쿼리하고, 라이트 모드 및 다크 모드, 사용자 지정 뷰포트, 지리적 위치 및 미디어 기능을 포함한 [장치 및 환경 에뮬레이션](https://developer.chrome.com/docs/devtools/agents/use-cases/emulation)으로 테스트합니다.
+*   **웹 페이지 너머:** 프로그레시브 웹 앱(PWA)을 자동화하고 [Chrome 확장 프로그램](https://developer.chrome.com/docs/devtools/agents/extensions), [WebMCP 도구](https://developer.chrome.com/docs/devtools/agents/webmcp-debugging), [타사 프레임워크 개발자 도구](https://developer.chrome.com/docs/devtools/agents/use-cases/third-party-tools)를 디버깅합니다.
+*   **안전 및 확장성:** 페이지 범위 라우팅 및 저장소 분리된 브라우저 컨텍스트로 병렬 에이전트를 실행하고, [구성 옵션](https://developer.chrome.com/docs/devtools/agents/get-started/configuration)에서 URL 허용 목록 및 차단 목록, 파일 시스템 루트, 유휴 시간 초과를 설정합니다.
+
+모든 변경 사항에 대해서는 [GitHub 릴리스 노트](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases)를 참조하거나 Claude Code, Cursor, Codex, Antigravity 및 기타 코딩 에이전트의 [공식 플러그인](https://developer.chrome.com/docs/devtools/agents/get-started)을 통해 최신 버전을 다운로드하십시오.
+
+# MCP 또는 CLI? 올바른 인터페이스 선택
+
+Chrome DevTools for agents에는 이제 [전용 CLI](https://developer.chrome.com/docs/devtools/agents/cli)가 포함되어 동일한 도구에 액세스할 수 있는 두 번째 방법을 제공합니다.
+
+두 인터페이스 모두 Chrome DevTools Protocol(CDP)을 사용하여 동일한 백그라운드 데몬에 연결됩니다. 컨텍스트 창 비용과 반복 가능성을 기준으로 선택하십시오.
+
+*   **개방형 탐색에는 MCP 서버 사용:** 문제가 발생한 이유를 아직 모르는 경우 MCP는 35개 이상의 도구를 모델에 미리 노출하므로 스스로 올바른 도구를 선택할 가능성이 더 높습니다.
+*   **토큰 효율성과 반복 가능한 흐름에는 CLI 사용:** MCP 도구 스키마는 각 턴에 토큰 오버헤드를 추가합니다. [DevTools CLI](https://developer.chrome.com/docs/devtools/agents/cli)와 간결한 스킬 요약을 사용하면 에이전트가 실행할 때만 브라우저 명령에 토큰을 소비합니다. CLI는 MCP를 사용할 수 없는 경우에도 모든 터미널 또는 CI 컨테이너에서 작동합니다.
+
+두 가지 모두 잘 작동합니다. 에이전트가 MCP를 사용하여 까다로운 재현을 해결하도록 한 다음, 단계를 CLI 셸 스크립트로 저장하도록 요청하십시오. 다음에 버그가 발생하면 흐름을 다시 발견하는 데 토큰을 소비하는 대신 스크립트를 재생하십시오.
+
+# 에이전트 컨텍스트 주석으로 검토 및 제어
+
+에이전트 컨텍스트 주석은 검증 루프에 여러분을 참여시킵니다. 코딩 에이전트에서 `/inspect-in-devtools`를 실행하고(공식 DevTools 플러그인에 포함됨), DevTools에서 페이지를 검토하고, **Elements**의 DOM 노드, **Network**의 요청 또는 **Performance**의 추적에 직접 주석을 남기십시오. DevTools는 또한 **Styles** 패널에서 CSS 편집을 에이전트에게 보낼 수 있는 주석으로 큐에 넣습니다.
+
+DevTools는 경량 ID를 첨부하므로 에이전트는 컨텍스트 창에 원시 HTML 또는 HAR 파일을 덤프하는 대신 필요한 세부 정보만 DevTools에서 가져옵니다. 반대도 마찬가지입니다. 에이전트는 실패한 요청이나 의심스러운 CSS 규칙을 열어 코드를 변경하기 전에 읽을 수 있도록 할 수 있습니다.
+
+![Chrome DevTools Elements 및 Styles 패널에 여러 개의 큐에 있는 에이전트 컨텍스트 주석과 Send to Agent 버튼이 표시됩니다.](https://developer.chrome.com/static/blog/chrome-devtools-agentic-era-2026/images/agent-context-comments.webp)
+
+**Send to Agent** 버튼이 있는 Chrome DevTools의 큐에 있는 에이전트 컨텍스트 주석.
+
+# DevTools 내 AI 지원: 더 빠른 답변, 더 부드러운 인계
+
+DevTools 내에서 [AI 지원](https://developer.chrome.com/docs/devtools/ai-assistance)도 재구축했습니다.
+
+AI 지원은 이제 Gemini 3.8 Flash(1월에 점진적으로 출시됨)와 주문형 스킬 기반 아키텍처로 구동됩니다. 더 이상 질문하기 전에 올바른 패널이나 노드를 선택할 필요가 없습니다. 기능이 어떻게 작동하는지 또는 배너가 표시되지 않는 이유를 질문하면 AI 지원이 **Elements**, **Sources**, **Network**, **Storage**, **Performance**에서 질문에 필요한 데이터만 가져옵니다. 로컬 스토리지와 같은 민감한 데이터를 읽기 전에 허가를 요청합니다.
+
+근본 원인을 찾으면 **Copy to coding agent**를 클릭합니다. DevTools는 대화, 발견 사항 및 임시 편집을 코딩 에이전트에 붙여넣을 수 있는 프롬프트로 묶습니다.
+
+![Chrome DevTools Performance 패널 뒤에 기록된 추적을 분석하는 AI 지원 패널이 표시되며, 근본 원인, 제안 및 Core Web Vitals 및 인사이트 단계를 보여주는 Agent walkthrough 패널이 표시됩니다.](https://developer.chrome.com/static/blog/chrome-devtools-agentic-era-2026/images/ai-assistance.webp)
+
+**Agent walkthrough** 패널과 함께 성능 추적을 분석하는 **AI assistance** 패널.
+
+다음 표를 사용하여 시작점을 선택하십시오.
+
+수행하려는 작업
+
+시작 위치
+
+기능
+
+빠른 조회 또는 명확한 시작점이 없는 조용한 버그
+
+DevTools의 AI 지원
+
+패널을 탐색하고 결과를 **Copy to coding agent**로 코딩 에이전트에 전달합니다.
+
+자율 빌드, 테스트 및 심층 런타임 조사
+
+Chrome DevTools for agents (MCP)
+
+에이전트가 라이브 브라우저에서 DOM, CSS, 네트워크, 메모리 및 성능을 검사할 수 있도록 합니다.
+
+토큰 효율적인 스킬, 터미널 자동화 또는 CI 재현
+
+Chrome DevTools for agents (CLI)
+
+셸 명령을 통해 동일한 데몬을 사용하므로 MCP 검색 결과를 반복 가능한 스크립트로 만들 수 있습니다.
+
+에이전트가 작성한 UI 검토 및 대상 수정
+
+에이전트 컨텍스트 주석
+
+DevTools에서 요소, 요청 또는 추적을 가리킨 다음 브라우저를 전환하지 않고 에이전트를 검토하고 제어합니다.
+
+처음부터 최신 크로스 브라우저 HTML, CSS 및 Web API 코드를 작성하도록 하려면 [Modern Web Guidance 1.0](https://developer.chrome.com/blog/modern-web-guidance-recap)을 추가하십시오.
+
+# 실제 적용 사례
+
+두 가지 사례 연구에서 팀이 실제 프로젝트에서 이러한 도구를 사용하는 방법을 보여줍니다.
+
+*   **운영 환경에서의 에이전트 UI 검증:** [P2ER 사례 연구](https://developer.chrome.com/blog/p2er-ui-verification-with-devtools-for-agents)에서 디지털 솔루션 에이전시는 엄격한 규칙 집합을 통해 에이전트 작성 코드에 대한 신뢰를 구축하기 위한 실질적인 패턴을 공유합니다. 에이전트는 실시간 동적 데이터를 테스트하고, 스크린샷을 Figma와 비교하고, 코드가 인간 검토에 도달하기 전에 누락된 번역이나 사용성 버그를 탐지합니다.
+*   **대규모 보안 문제 검색:** Chrome의 AI 보안 팀은 여러 에이전트 빌드-및-비평 하네스 내에서 Chrome DevTools for agents를 사용하는 합성 [에이전트용 미러 차원](https://blog.google/security/mirror-dimension-for-agents/)을 구축하여 현실적인 웹 환경을 생성하고 간접 프롬프트 주입과 같은 보안 위험에 대해 브라우저 에이전트를 레드팀으로 구성합니다.
+
+# 시작하기
+
+한 번에 모든 것을 채택할 필요는 없습니다. 현재 작업 방식에 맞는 진입점을 선택하십시오.
+
+1.  **Chrome DevTools for agents 설치 또는 업데이트:** [시작 가이드](https://developer.chrome.com/docs/devtools/agents/get-started)를 따라 MCP 서버, CLI 및 Claude Code, Cursor, Codex, Antigravity 및 기타 코딩 에이전트에 대한 공식 플러그인을 설정하십시오.
+2.  **Chrome 159 이상에서 에이전트 컨텍스트 주석 사용:** 로컬에서 구축 중인 페이지에서 `/inspect-in-devtools`를 실행하고, **Elements** 또는 **Network**에 몇 가지 주석을 남기고 에이전트가 어떻게 응답하는지 확인하십시오. 전체 안내는 [에이전트 컨텍스트 주석 문서](https://developer.chrome.com/docs/devtools/agents/use-cases/agent-context-comments)에서 에이전트 컨텍스트 주석에 대한 정보를 참조하십시오.
+3.  **다음 디버깅 세션에서 AI 지원 테스트:** 다음에 문제가 있어 보이면 DevTools 도구 모음에서 AI 지원 아이콘을 클릭하고 **Copy to coding agent**를 사용하여 결과를 전달해 보십시오.
+
+1년 전, 코딩 에이전트에게 브라우저 액세스 권한을 부여하는 것은 큰 도약처럼 느껴졌습니다. 오늘날에는 일상적인 연습입니다. 브라우저는 에이전트가 자체 코드를 확인할 수 있는 공유 작업 공간이며, 컨텍스트를 전환하지 않고 검사하고 제어할 수 있으며, 터미널, IDE 또는 Chrome에서 직접 작업하는 것을 선호하든 DevTools가 여러분을 만납니다.
+
+다음 프로젝트에서 이러한 표면을 페어링해 보십시오. 일부가 껄끄럽거나 워크플로우가 여전히 누락된 것처럼 느껴진다면, [이슈를 열고](https://github.com/ChromeDevTools/chrome-devtools-mcp/issues/new/choose) 다음에 무엇을 처리해야 할지 알려주십시오.

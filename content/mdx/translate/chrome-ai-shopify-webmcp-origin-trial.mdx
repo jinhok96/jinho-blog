@@ -1,0 +1,34 @@
+---
+title: "Shopify, WebMCP를 대규모로 출시하며 얻은 교훈 공유"
+description: "Shopify는 WebMCP를 사용하여 AI 에이전트 효율성을 높였으며, 사용자 경험 개선 및 도구 설계에 대한 실질적인 조언을 공유합니다."
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en
+createdAt: 2026-12-02
+---
+
+> 원문: [Shopify shares lessons from shipping WebMCP at scale](https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+Shopify는 웹사이트가 AI 에이전트와 구조적으로 상호 작용할 수 있도록 [WebMCP](https://developer.chrome.com/docs/ai/webmcp)를 도입했습니다. WebMCP를 통해 페이지는 인간을 위해 설계된 UI를 에이전트가 추측하며 탐색하는 대신, 사용자가 올바른 작업을 수행하도록 지원하는 도구를 에이전트에 등록할 수 있습니다. Shopify는 WebMCP 도구를 모든 Shopify 스토어프런트에 출시했으며, 이후 구매자와 함께 전체 체크아웃을 완료할 수 있는 [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp)를 선보였습니다. [이들의 엔지니어링 블로그 게시물](https://shopify.engineering/webmcp)에서 Web Platform 수석 엔지니어인 Yoav Weiss는 Shopify 엔지니어가 수백만 개의 판매자 사이트에 걸쳐 이러한 도구를 설계, 구축, 테스트 및 배포한 과정을 설명합니다.
+
+# WebMCP, 에이전트 효율성을 향상시킵니다
+
+Shopify의 체크아웃 벤치마크에서 WebMCP는 브라우저 자동화보다 **2.7배 더 빠르고** **58% 더 저렴했으며**, 신뢰성도 더 높았습니다. 60번의 실행 중 60번 모두 성공했으며, 이는 60번 중 56번 성공한 브라우저 자동화와 비교됩니다. 이러한 결과는 WebMCP가 왜 에이전트 웹에 적합하며, 우리가 왜 [표준화](https://webmachinelearning.github.io/webmcp/)를 추진하는지를 보여줍니다.
+
+Shopify는 우리가 공유하는 원칙을 믿습니다. 즉, 사람들이 웹을 탐색하기 위해 최첨단 모델이 필요해서는 안 된다는 것입니다. 명확하고 잘 정의된 도구는 더 작고, 더 빠르며, 심지어 온디바이스 모델에도 작업을 잘 수행할 수 있는 진정한 기회를 제공합니다.
+
+Shopify는 [WebMCP 오리진 트라이얼](https://developer.chrome.com/blog/ai-webmcp-origin-trial)에 참여하면서 이 모든 것을 출시했습니다. 판매자별 오리진에 대한 토큰을 등록하는 것은 실용적이지 않았기 때문에, 그들은 `cdn.shopify.com`을 [서드파티 오리진 트라이얼](https://developer.chrome.com/docs/web-platform/third-party-origin-trials)로 등록했습니다. 그런 다음 Shopify는 모든 스토어프런트에 이미 로드되는 스크립트에서 토큰을 주입할 수 있었습니다.
+
+Shopify 엔지니어들은 WebMCP 도구를 구축하는 모든 사람에게 실질적인 조언을 공유합니다.
+
+*   **서버 API뿐만 아니라 사용자 여정을 중심으로 계획하십시오**. 도구는 사용자가 볼 수 있는 상태를 업데이트해야 하므로, 사용자는 에이전트가 하는 일을 따라갈 수 있습니다.
+*   **도구의 모양이 설명보다 에이전트를 더 잘 안내하도록 하십시오**. Shopify는 처음에 `add_to_cart` 도구를 구축했지만, 체크아웃이 단일 도구로 처리하기에는 너무 복잡하다는 것을 발견했습니다. 수많은 설명 반복 후, 그들은 [UCP](https://ucp.dev/)를 기반으로 한 전체 상태의 `create_cart` 및 `update_cart` 도구로 해당 도구를 교체했습니다.
+*   **도구 설계를 코드처럼 취급하고 테스트하십시오**. Shopify는 Chrome 팀의 [WebMCP evals](https://github.com/GoogleChromeLabs/webmcp-tools/tree/main/webmcp-evals) 프로젝트를 사용하여 CI에서 평가를 실행하고, 개선 사항을 기여했습니다.
+
+Shopify는 아직 더 많은 작업이 필요하다는 것을 알고 있습니다. 그들은 에이전트 성공 측정, 인간-루프 강제 적용, 에이전트 식별, 프로덕션 에이전트에 대한 테스트, 페이지 전반에 걸쳐 도구를 등록 상태로 유지하는 방법에 대한 계획을 공유합니다.
+
+# 오리진 트라이얼에 참여하고 피드백을 공유하세요
+
+우리는 이러한 질문들을 웹 커뮤니티 전체와 함께 해결해 나가고 있습니다. WebMCP는 W3C의 제안된 [Agentic Web Working Group](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html)에 공식적인 거처를 두고 있습니다.
+
+[Shopify의 예시를 가이드](https://shopify.engineering/webmcp)로 삼아 자신만의 전자 상거래 도구를 구축할 수 있습니다. [WebMCP 오리진 트라이얼에 등록](https://developer.chrome.com/blog/ai-webmcp-origin-trial), [WebMCP evals 및 유틸리티](https://github.com/GoogleChromeLabs/webmcp-tools)로 구현을 테스트하고, [WebMCP 저장소](https://github.com/webmachinelearning/webmcp)에서 피드백을 공유하세요.

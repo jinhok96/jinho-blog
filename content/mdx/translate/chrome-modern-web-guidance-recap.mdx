@@ -1,0 +1,72 @@
+---
+title: "ICYMI: 최신 웹 가이드라인이 정식 출시되었습니다"
+description: "최신 웹 가이드라인 1.0이 정식 버전으로 출시되어, 프론티어 모델이 놓칠 수 있는 웹 개발 패턴을 개선하고 크로스 브라우저 호환성을 강화했습니다."
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/modern-web-guidance-recap?hl=en
+createdAt: 2026-11-13
+---
+
+> 원문: [ICYMI: Modern Web Guidance is now stable](https://developer.chrome.com/blog/modern-web-guidance-recap?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+최신 웹 가이드라인이 이제 안정적인 1.0 버전으로 출시되었습니다.
+
+![Matthias Rohmer](https://web.dev/images/authors/mrohmer.jpg)
+
+![Alexandra Klepper](https://web.dev/images/authors/alexandraklepper.jpg)
+
+이 사이트의 정기 독자이거나 Chrome for Developers를 X, LinkedIn 또는 Bluesky에서 팔로우하고 있거나 이번 주 DevTools의 **새로운 기능** 패널을 열었다면 이 소식을 거의 확실히 들었을 것입니다. 하지만 업무에 집중하느라 이 소식을 놓친 분들을 위해: 최신 웹 가이드라인이 이제 안정적인 1.0 버전으로 출시되었습니다.
+
+![블로그 게시물, 사례 연구, 소셜 미디어 게시물 및 Chrome DevTools의 새로운 기능 패널이 최신 웹 가이드라인 1.0을 발표하는 모습](https://developer.chrome.com/static/blog/modern-web-guidance-recap/image/modern-web-guidance-launch-week.png)
+
+Google I/O에서 초기 미리보기 버전을 공유한 이후로 많은 개선 사항을 적용했으며, 최신 웹 가이드라인을 Firefox 및 Edge와의 크로스 브라우저 협업으로 발전시켰습니다. 이번 주에는 이러한 내용들을 기사, 사례 연구, 동영상 및 문서를 통해 자세히 살펴보았습니다.
+
+# 요약
+
+최첨단 모델은 종종 웹 개발에 있어 레거시 패턴을 기본으로 사용합니다. 예를 들어, CSS 스크롤 기반 애니메이션 대신 JavaScript 애니메이션 라이브러리를 선호하거나, 사용자 지정 가능한 드롭다운을 위해 `appearance: base-select`를 사용하는 대신 복잡한 중첩 `div` 덩어리를 만듭니다.
+
+최신 웹 가이드라인은 프롬프트에 기반한 간결하고 작업 범위가 지정된 가이드를 삽입하여 이 문제를 해결합니다. 1.0 릴리스에서 제공하는 내용은 다음과 같습니다.
+
+*   **전문가가 검증한 더 많은 가이드**: 성능, 스타일, 접근성, 보안, 개인 정보 보호, 폼 등 광범위한 영역을 다룹니다. 각 기술은 도메인 전문가의 검토를 거치고 테스트되었습니다. 이 기술들은 [가이드 카탈로그](https://developer.chrome.com/docs/modern-web-guidance/guides)에서 찾아볼 수 있습니다.
+*   **기본적으로 크로스 브라우저 지원**: Mozilla Firefox, Microsoft Edge, Google Chrome을 구축하는 팀들의 협업입니다. 모든 가이드는 Baseline 호환성 데이터와 폴백으로 강화되었습니다.
+*   **공개 평가 도구**: [공개 평가 대시보드](https://googlechrome.github.io/modern-web-guidance-src/)에서 검사 가능한 수천 건의 평가 실행을 통해 합격률 향상을 보여줍니다.
+
+AI 지식 격차를 해결하는 구체적인 예시, 에이전트용 Chrome DevTools와의 엔드투엔드 워크플로, I/O 미리보기에서 업데이트하는 방법에 대한 자세한 내용은 [최신 웹 가이드라인 1.0 발표 게시물](https://developer.chrome.com/blog/modern-web-guidance-v1)을 읽어보세요.
+
+# 저희 말만 듣지 마세요
+
+최신 웹 가이드라인의 공동 제작자로서 저희는 약간 편향되어 있을 수 있습니다. 일상적인 워크플로에서 Chrome의 전체 AI 코딩 도구 모음을 테스트한 파트너들이 어떻게 느끼는지 살펴보세요.
+
+*   **[Policybazaar 및 Pensionbazaar](https://developer.chrome.com/blog/policybazaar-agentic-audit)**: 빌드 및 확인 루프를 닫아 새 페이지 전환 및 UI 버그를 **90% 이상** 줄였으며, Policybazaar는 약 30개의 랜딩 페이지에 대한 수동 Core Web Vitals 감사 노력을 **92%** 줄였습니다.
+*   **[MetaMask](https://developer.chrome.com/blog/metamask-modern-web-guidance)**: 약 480개의 풀 요청에 걸쳐 3줄짜리 자문 PR 검토 봇에 최신 웹 가이드라인을 통합하여 **15분이라는 중간 전환 시간**으로 **43개의 접근성 및 시맨틱 HTML 수정**을 이끌어냈습니다.
+*   **[WeTV](https://developer.chrome.com/blog/wetv-agentic-performance-debugging)**: CI/CD에 에이전트용 Chrome DevTools와 최신 웹 가이드라인을 추가하여 **반복되는 CLS 회귀의 90%**를 자동으로 진단하고 수정하여 디버깅 시간을 **87%** 단축했습니다.
+*   **[note inc.](https://developer.chrome.com/blog/mwg-with-internal-component)**: 최신 웹 가이드라인과 내부 디자인 시스템 규칙을 결합하여 최신 웹 검사 합격률을 **61%에서 94%**로 높이고 LCP 이미지 우선순위 지정을 **28%** 향상시켰습니다.
+
+# 시작하기
+
+에이전트에게 최신 웹 가이드라인 설치를 요청하면 운이 좋을 수도 있지만, 다음 `npx` 명령을 사용하여 프로젝트와 에이전트를 단계별 흐름으로 설정하는 것이 더 확실합니다.
+
+```
+npx modern-web-guidance@latest install
+
+```
+
+[GitHub에서 대체 설치 옵션을 탐색](https://github.com/GoogleChrome/modern-web-guidance#-alternative-installation-methods)할 수도 있습니다.
+
+설치가 완료되면 새로운 사용 사례와 최신 웹 가이드라인 1.0이 내부적으로 어떻게 작동하는지에 대해 자세히 알아볼 수 있습니다.
+
+*   **[기존 코드베이스 현대화](https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow)**: `npx modern-web-guidance@latest legacy-scan`이 로컬 빠른 구문 검사와 맥락적 에이전트 검토를 결합하여 번거로운 변경 없이 기술 부채를 줄이는 방법.
+*   **[코드 생성을 넘어: 지속적인 개발자 학습](https://developer.chrome.com/blog/beyond-code-generation)**: AI 에이전트와 코딩하는 동안 최신 HTML, CSS 및 Web API 기능에 대한 최신 정보를 유지하기 위한 대화형 학습 및 검색 도구로 최신 웹 가이드라인을 사용하는 방법.
+*   **[기본적으로 크로스 브라우저: Baseline 폴백 작동 방식](https://developer.chrome.com/blog/cross-browser-by-default)**: 가이드가 실시간 [web-features](https://github.com/web-platform-dx/web-features) 데이터를 사용하여 점진적 향상, `@supports` 쿼리 및 폴리필을 브라우저 대상에 맞추는 방법.
+*   **[AI가 웹 개발에서 잘못하는 상위 10가지](https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev)**: 최신 프론티어 모델조차도 현대 웹 검사의 절반 정도를 실패하는 접근성, UX, 성능 및 보안의 일반적인 10가지 격차를 탐색합니다.
+*   **[코딩 에이전트를 위한 로컬 벡터 검색: 507MB에서 7줄 루프로](https://developer.chrome.com/blog/mwg-technical-deep-dive)**: 최신 웹 가이드라인이 에이전트의 컨텍스트 창을 채우지 않고 몇 밀리초 안에 200개 이상의 가이드 지식 기반에서 관련 가이드를 검색하는 방법을 내부적으로 살펴봅니다.
+
+# Chrome을 이용한 에이전트 기반 웹 개발의 다음 단계
+
+코딩 에이전트와 최신 웹 가이드라인을 사용하면 훌륭한 시작을 할 수 있습니다. 하지만 더 나아가고(그리고 그렇게 해야 합니다). 에이전트는 실제 브라우저에서 코드를 실행, 검사 및 확인하는 방법이 필요합니다.
+
+1년 이상 동안 [에이전트용 Chrome DevTools](https://developer.chrome.com/docs/devtools/agents)는 코딩 에이전트에게 접근성 및 성능 검사부터 메모리 디버깅 및 애니메이션 녹화에 이르기까지 광범위한 도구 세트를 통해 실시간 런타임 가시성을 제공하여 에이전트가 이를 미세 조정할 수 있도록 했습니다.
+
+향후 몇 주 동안 저희는 에이전트용 Chrome DevTools의 다음 이정표를 기념할 것입니다. Chrome에서 에이전트로 올바른 컨텍스트를 전달하는 것이 훨씬 쉬워질 것입니다.
+
+최신 웹 가이드라인 1.0을 사용해 보시고 여러분의 의견을 들려주세요. [최신 웹 가이드라인](https://github.com/GoogleChrome/modern-web-guidance-src/issues)과 [에이전트용 Chrome DevTools](https://github.com/ChromeDevTools/chrome-devtools-mcp/issues) 모두 GitHub에서 공개적으로 개발됩니다. 에이전트가 여전히 잘못 처리하는 웹 플랫폼 작업이 있거나 다음에 무엇을 다루어야 할지에 대한 아이디어가 있다면 [이슈를 열어 알려주세요](https://github.com/GoogleChrome/modern-web-guidance-src/issues/).

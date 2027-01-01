@@ -1,0 +1,222 @@
+---
+title: "기본적으로 크로스 브라우저 호환: 모던 웹 가이드라인의 폴백 작동 방식"
+description: 모던 웹 가이드라인은 Baseline 데이터와 검증된 폴백 패턴을 결합하여 AI 코딩 에이전트가 지원되지 않는 브라우저에서도 작동하는 웹 코드를 생성하도록 안내합니다.
+category: chrome
+sourceUrl: https://developer.chrome.com/blog/cross-browser-by-default?hl=en
+createdAt: 2026-11-12
+---
+
+> 원문: [Cross-browser by default: How Baseline fallbacks work in Modern Web Guidance](https://developer.chrome.com/blog/cross-browser-by-default?hl=en) — Chrome Developers
+> 원문은 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) 라이선스로 제공되며, 이 글은 한국어로 번역한 2차 저작물입니다.
+
+AI 코딩 에이전트에게 툴팁이나 모달 대화 상자를 만들도록 요청하고 그 코드를 자세히 살펴보십시오. 대부분의 경우 에이전트는 브라우저에 내장된 기능을 재현하기 위해 JavaScript를 가져옵니다. 에이전트에게 최신 CSS 또는 HTML 기능을 대신 사용하도록 요청하면 기능 감지 및 폴백을 건너뛰는 경우가 많습니다. 이 누락으로 인해 지원되지 않는 브라우저의 사용자는 페이지가 작동하지 않게 됩니다.
+
+[모던 웹 가이드라인](https://developer.chrome.com/docs/modern-web-guidance)은 모든 권장 사항에 브라우저 호환성을 내장합니다. 모든 가이드에는 최신 웹 기능과 [Baseline](https://web.dev/baseline) 지원 데이터 및 검증된 폴백 패턴이 쌍으로 제공됩니다. 이 게시물에서는 에이전트가 해당 데이터를 사용하여 최신 크로스 브라우저 코드를 작성하는 방법을 살펴봅니다.
+
+# 왜 코딩 에이전트는 가이드라인 없이 브라우저 지원을 잘못 파악할까요?
+
+가이드라인이 없으면 코딩 에이전트는 코드를 작성하기 전에 프로젝트에서 지원해야 하는 브라우저를 거의 확인하지 않습니다. 대신, 두 가지 극단 중 하나로 빠지는 경향이 있습니다.
+
+*   **레거시 코드 기본값:** 모델 학습 데이터는 레거시 패턴으로 가득 차 있으며, 모던 웹 가이드라인 평가는 모델이 여전히 이러한 패턴 중 다수를 권장하고 있음을 보여줍니다. 에이전트는 내장된 HTML 또는 CSS 기능으로 할 수 있는 작업을 위해 복잡한 JavaScript를 작성하거나 외부 라이브러리를 추가하는 경우가 많습니다.
+*   **안전망 없이 새 기능 사용:** 최신 웹 기능을 사용하도록 에이전트에 요청하면 일반적으로 지원되는 브라우저에 대한 코드를 작성하고 거기서 멈춥니다. 기능 감지를 건너뛰고 폴백을 생략하여 해당 기능을 지원하지 않는 브라우저에서 페이지를 중단시킵니다.
+
+[모던 웹 가이드라인 평가 스위트](https://googlechrome.github.io/modern-web-guidance-src/)의 데이터는 이러한 격차가 얼마나 흔한지 보여줍니다. 아직 모든 주요 브라우저에서 작동하지 않는 기능의 경우, 평가 스위트는 기능 감지, `@supports` 규칙, 폴백 또는 조건부 폴리필을 테스트합니다. 가이드라인이 없는 모델은 이러한 검사를 43%의 경우에만 통과합니다. 모던 웹 가이드라인을 사용하면 통과율이 87%로 급증합니다.
+
+# Baseline 데이터가 모든 권장 사항을 안내하는 방법
+
+웹 기능에 폴백이 필요한 시점을 결정하기 위해 모던 웹 가이드라인은 [Baseline](https://web.dev/baseline)에 의존합니다. Baseline은 핵심 브라우저 세트(데스크톱 및 모바일의 Chrome, Edge, Firefox, Safari)의 지원을 세 가지 상태로 추적합니다.
+
+*   **Baseline 널리 사용 가능:** 해당 기능은 최소 30개월 동안 모든 핵심 브라우저에서 작동했습니다.
+*   **Baseline 새로 사용 가능:** 해당 기능은 마지막 브라우저가 지원을 추가한 날짜부터 모든 핵심 브라우저에서 작동합니다.
+*   **제한된 가용성:** 해당 기능은 아직 모든 핵심 브라우저에서 지원되지 않습니다.
+
+모든 모던 웹 가이드라인에는 [`web-features`](https://github.com/web-platform-dx/web-features) 패키지의 Baseline 상태 및 브라우저 버전 데이터가 내장되어 있습니다. 코딩 에이전트가 가이드를 로드하면 구현 지침과 함께 기능의 정확한 지원 상태, 릴리스 날짜 및 브라우저 버전 정보를 얻습니다. 예:
+
+```
+Browser support for <dialog closedby>: Limited availability.
+Supported by: Chrome 134 (Mar 2025), Edge 134 (Mar 2025), and Firefox 141 (Jul 2025).
+Unsupported in: Safari.
+
+```
+
+기본적으로 모던 웹 가이드라인은 해당 데이터를 기반으로 두 가지 규칙을 따릅니다.
+
+*   **Baseline 널리 사용 가능 기능:** 에이전트는 추가 기능 감지 또는 폴백 코드 없이 이러한 기능을 직접 사용합니다. 이 규칙은 코드베이스를 간결하게 유지하고 불필요한 해결책을 피합니다.
+*   **Baseline 새로 사용 가능 및 제한된 가용성 기능:** 이러한 기능에 대한 가이드에는 검증된 폴백 전략이 포함됩니다. 에이전트는 지원되는 곳에서는 최신 기능을 사용하고 다른 브라우저에는 깔끔한 폴백을 제공합니다.
+
+# 모던 웹 가이드라인에서 실제 사용하는 네 가지 폴백 패턴
+
+모든 웹 기능이 동일한 종류의 폴백을 필요로 하는 것은 아닙니다. 모던 웹 가이드라인은 각 기능을 지원되지 않는 브라우저에서의 기능 동작 방식에 따라 네 가지 폴백 접근 방식 중 하나에 일치시킵니다.
+
+폴백 패턴
+
+모던 웹 가이드라인이 사용하는 경우
+
+폴백 코드 없이 점진적 향상
+
+지원되지 않는 브라우저가 레이아웃이나 동작을 중단시키지 않고 안전하게 무시하는 장식용 또는 추가 기능.
+
+`@supports` 규칙을 사용한 CSS 기능 감지
+
+새로운 CSS 기능에 따라 화면에 요소가 위치하거나 스타일이 지정되는 방식이 변경되며, 부분적으로 적용되면 잘못 렌더링될 수 있습니다.
+
+경량 사용자 지정 JavaScript
+
+이전 브라우저에서 동작을 복제하기 위해 작고 종속성이 없는 스크립트가 필요한 대화형 HTML 속성 또는 API.
+
+조건부 로드된 폴리필
+
+네이티브 지원이 누락된 경우에만 동적으로 로드되는 검증된 폴리필을 필요로 하는 대규모 CSS 또는 JavaScript 기능.
+
+## 폴백 코드 없이 점진적 향상
+
+일부 최신 기능은 페이지의 작동 방식을 변경하지 않으면서 타이포그래피, 애니메이션 또는 페이지 로드 속도를 향상시킵니다. 브라우저가 이러한 기능을 인식하지 못하면 무시하고 나머지 페이지를 정상적으로 렌더링합니다.
+
+예를 들어, `text-wrap: balance` CSS 선언(Baseline 새로 사용 가능)은 제목의 줄 길이를 균등하게 만듭니다.
+
+```
+.balanced {
+  text-wrap: balance;
+}
+
+```
+
+Speculation Rules API(제한된 가용성)는 예정된 페이지를 미리 가져오거나 미리 렌더링합니다. 지원되지 않는 브라우저는 `<script type="speculationrules">` 블록과 인식되지 않는 CSS 선언을 안전하게 무시합니다.
+
+```
+<script type="speculationrules">
+  {
+    "prefetch": [{
+      "where": { "href_matches": "/*" },
+      "eagerness": "moderate"
+    }]
+  }
+</script>
+
+```
+
+이러한 동작으로 인해 에이전트는 추가 폴백 코드 없이 이러한 기능을 직접 추가할 수 있습니다.
+
+## `@supports` 규칙을 사용한 CSS 기능 감지
+
+다른 CSS 기능은 요소의 위치나 스타일을 화면에 변경합니다. 스타일의 일부를 조건 없이 적용하면 지원되지 않는 브라우저가 요소를 잘못된 위치에 렌더링할 수 있습니다.
+
+예를 들어, 위치 지정된 툴팁의 앵커 컨테이너 쿼리(`container-type: anchored`, 제한된 가용성)를 사용하면 툴팁의 화살표를 뷰포트 가장자리 근처에서 뒤집힐 때 뒤집을 수 있습니다. 앵커 컨테이너 쿼리 지원이 없는 브라우저에서는 화살표가 뒤집힘을 감지할 수 없으므로 잘못된 방향을 가리킬 수 있습니다. 모던 웹 가이드라인은 화살표 스타일을 `@supports (container-type: anchored)` 규칙으로 래핑하도록 에이전트에 지시하므로 기본 화살표는 `@container anchored()` 뒤집기 규칙을 지원하는 브라우저에서만 나타납니다.
+
+```
+@supports (container-type: anchored) {
+  .tooltip-content::before {
+    content: "▼";
+    position: absolute;
+    inset-block-end: 0;
+  }
+}
+
+@container anchored(fallback: flip-block) {
+  .tooltip-content::before {
+    content: "▲";
+    inset-block-start: 0;
+    inset-block-end: auto;
+  }
+}
+
+```
+
+## 경량 사용자 지정 JavaScript
+
+대화형 HTML 기능이 모든 핵심 브라우저에서 지원되지 않는 경우, 타사 라이브러리를 가져오는 것은 불필요할 수 있습니다. 독립 실행형 상호 작용의 경우, 모던 웹 가이드라인은 기능 확인 뒤에 작은 제로 종속성 JavaScript 폴백을 제공합니다.
+
+예를 들어, `<dialog>` 요소(제한된 가용성)의 `closedby="any"` 속성을 사용하면 사용자가 백드롭을 클릭하여 모달 대화 상자를 닫을 수 있습니다. `closedBy` 속성을 지원하지 않는 브라우저의 경우, 가이드에는 먼저 `HTMLDialogElement.prototype` 객체를 확인하는 작은 클릭 리스너가 포함됩니다.
+
+```
+const dialog = document.querySelector('dialog');
+
+if (!('closedBy' in HTMLDialogElement.prototype)) {
+  dialog.addEventListener('click', (event) => {
+    if (event.target !== dialog) return;
+
+    const rect = dialog.getBoundingClientRect();
+    const clickedInDialog =
+      rect.top <= event.clientY &&
+      event.clientY <= rect.top + rect.height &&
+      rect.left <= event.clientX &&
+      event.clientX <= rect.left + rect.width;
+
+    if (!clickedInDialog) {
+      dialog.close();
+    }
+  });
+}
+
+```
+
+## 조건부 로드된 폴리필
+
+CSS 앵커 포지셔닝(제한된 가용성) 또는 `Temporal` API(제한된 가용성)와 같은 대규모 플랫폼 기능의 경우, 사용자 지정 폴백을 수동으로 작성하는 것은 실용적이지 않습니다. 동시에 모든 사용자에게 폴리필을 번들로 제공하면 이미 해당 기능을 지원하는 브라우저에 추가 다운로드 비용이 발생합니다.
+
+이러한 경우, 모던 웹 가이드라인은 에이전트가 먼저 지원을 확인하고 번들러 또는 CDN의 `import()` 표현식을 사용하여 검증된 폴리필을 동적으로 로드하도록 지시합니다. 지원되는 브라우저는 추가 코드를 전혀 다운로드하지 않으며, 이전 브라우저는 필요할 때 폴리필을 가져옵니다.
+
+```
+if (!CSS.supports('anchor-name: --a')) {
+  await import('@oddbird/css-anchor-positioning');
+}
+
+```
+
+# 프로젝트의 브라우저 지원 대상 사용자 지정
+
+기본적으로 모던 웹 가이드라인은 Baseline 널리 사용 가능 기능을 폴백 없이 안전하게 사용할 수 있는 기능으로 취급합니다. Baseline 새로 사용 가능 및 제한된 가용성 기능에는 폴백이 필요합니다.
+
+프로젝트에는 다른 브라우저 요구 사항이 있을 수 있습니다. 예를 들어, 특정 Baseline 연도를 대상으로 하거나, Electron 앱을 구축하거나, 번들을 작게 유지하기 위해 폴리필을 제외할 수 있습니다.
+
+프로젝트의 `AGENTS.md` 또는 `CLAUDE.md` 파일에 사용자 지정 브라우저 지원 정책을 정의할 수 있습니다.
+
+```
+# Browser support policy
+
+- Target **Baseline 2024** or earlier. Omit fallbacks and `@supports` blocks for features that reached Baseline in or before 2024.
+- Allow **Baseline Newly available** features when paired with a custom fallback of 20 lines or fewer.
+- Don't add polyfill dependencies. Prefer CSS `@supports` rules or built-in HTML fallbacks instead.
+
+```
+
+모든 가이드에는 Baseline 상태, 릴리스 날짜 및 각 기능에 대한 최소 브라우저 버전이 포함됩니다. 에이전트는 코드를 작성하기 전에 정책을 이 호환성 데이터와 비교합니다. 기능이 이미 대상에 맞으면 에이전트는 최신 코드를 작성하고 폴백 코드는 건너뜁니다.
+
+# 최신 경로 및 폴백 경로 모두 테스트
+
+크로스 브라우저 코드 작성은 작업의 절반일 뿐입니다. 실제 브라우저에서 최신 코드 경로와 폴백 경로 모두를 테스트해야 합니다.
+
+단일 브라우저에서 테스트하면 코드의 한 분기만 확인할 수 있습니다. 예를 들어, Chrome과 Firefox는 `<dialog>` 요소에서 네이티브 `closedby="any"` 속성을 실행하는 반면, Safari는 JavaScript 클릭 외부 폴백을 실행합니다. Chrome만 사용하여 대화 상자를 검사하면 해당 폴백 리스너가 테스트 중에 실행되지 않습니다.
+
+두 코드 경로를 모두 확인하려면 코딩 에이전트를 여러 브라우저 엔진에 동시에 연결해야 합니다.
+
+*   **[에이전트용 Chrome DevTools](https://developer.chrome.com/docs/devtools/agents):** Chrome에 에이전트를 연결하여 레이아웃, 콘솔 로그 및 런타임 동작을 검사합니다.
+*   **[Firefox DevTools MCP](https://github.com/mozilla/firefox-devtools-mcp):** WebDriver BiDi를 통해 라이브 Firefox 인스턴스에 에이전트를 연결합니다.
+*   **[Safari MCP 서버](https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/):** 내장된 `safaridriver --mcp` 명령을 통해 Safari에 에이전트를 연결합니다.
+
+세 도구를 모두 연결하면 에이전트가 단일 워크플로에서 Chrome, Firefox 및 Safari를 통해 페이지를 열 수 있습니다. 그런 다음 네이티브 기능과 폴백 경험 모두 예상대로 작동하는지 확인할 수 있습니다.
+
+# 모던 웹 가이드라인으로 시작하기
+
+모던 웹 가이드라인을 프로젝트에 추가하려면 프로젝트 디렉토리에서 대화형 설치 프로그램을 실행합니다.
+
+```
+npx modern-web-guidance@latest install
+
+```
+
+이전 버전을 설치한 경우 업데이트 명령을 실행하여 버전 1.0으로 업그레이드합니다.
+
+```
+npx modern-web-guidance@latest update
+
+```
+
+Claude Code, Codex, Cursor, Antigravity, GitHub Copilot, WebStorm, Kimi Code 및 Grok용 플러그인 마켓플레이스를 통해 모던 웹 가이드라인을 설치할 수도 있습니다.
+
+자세한 내용은 다음 리소스를 참조하십시오.
+
+*   [모던 웹 가이드라인 문서](https://developer.chrome.com/docs/modern-web-guidance)
+*   [GitHub 리포지토리](https://github.com/GoogleChrome/modern-web-guidance)
+*   [평가 대시보드](https://googlechrome.github.io/modern-web-guidance-src/)
+*   [web.dev의 Baseline 문서](https://web.dev/baseline)

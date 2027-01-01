@@ -9,6 +9,7 @@ export const BLOG_CATEGORY_MAP: Record<BlogCategory, string> = {
 };
 
 export const PROJECT_CATEGORY_MAP: Record<ProjectCategory, string> = {
+  loword: '로워드',
   tripmoney: '트립머니',
   personal: '개인 프로젝트',
 };

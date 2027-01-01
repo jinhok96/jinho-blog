@@ -1,0 +1,51 @@
+---
+title: Loword Bridge 호스팅 콘솔 개발
+description: 워드프레스 호스팅 서비스의 콘솔 개편 및 입력 규칙 통일
+
+# category 옵션: loword | tripmoney | personal
+category: loword
+
+# tech 옵션 (복수 선택 가능):
+# html | javascript | typescript | react | vue | nextjs | react-native
+# css | sass | styled-components | tailwindcss
+# tanstack-query | axios | swr | zustand | pinia | react-hook-form | jest | vitest | motion
+# webpack | babel | electron | turbopack | vite | vercel
+# figma | illustrator | photoshop | in-design | after-effects
+# git | github | slack | trello | jira | notion
+tech:
+  - typescript
+  - nextjs
+  - react
+  - zustand
+  - react-hook-form
+
+# period: '2025.01 ~ 2025.06 (상시 업무)'
+period: '2026.07 ~ 2026.09'
+
+# members: '5명 (FE 2, BE 2, DE 1)'
+members: '3명 (FE 1, BE 2)'
+---
+
+워드프레스 사이트에 필요한 서버와 도메인을 제공하는 Loword Bridge에서 추가 기능 개발을 주로 담당했습니다.
+
+# 상세 내용
+
+## 1. 기능 구현
+
+- 워드프레스 관리 화면 개편. 한 항목만 저장해도 전체 폼이 로딩으로 보이던 것을, 저장 중인 항목만 로딩으로 표시하도록 개선
+- 워드프레스 서버 크론 활성화 기능 구현. 되돌릴 수 없는 작업이라 확인을 거치고 상태별로 안내
+- 회원 관리의 가입일 검색과 엑셀 다운로드 구현
+- 제휴 지급 정보를 개인·개인사업자·법인별 타입으로 나눠, 항목을 잘못 섞으면 컴파일되지 않도록 구현
+
+## 2. 사용성 개선
+
+- 고객 상담에서 화면 때문에 생긴 문의를 AI로 추려 증상·원인·개선안으로 정리하고 직접 검토
+- 상품별로 포함되지 않는 항목, 구매 후 목록에 보이기까지 걸리는 시간, 구매 단계와 남은 결제를 화면에서 안내
+- 블로그 사용량을 표시하고 한도에 도달하면 구매 방법 안내
+
+## 3. 코드 품질 개선
+
+- 20곳에 흩어진 연락처 검증식 4종을 공용 패키지의 규칙 하나로 통일
+- 화면마다 달랐던 워드프레스 관리자 ID와 비밀번호 규칙을 백엔드와 맞춰 통일
+- 표의 팝오버가 열지 않아도 반복해서 마운트되며 API를 중복 호출하던 문제 해결. 셀 함수가 렌더링마다 새로 만들어져 React가 다른 컴포넌트로 보는 것이 원인임을 확인
+- 메모이제이션은 의존하는 값이 늘면 다시 깨지기 쉬워, 목록 API가 필요한 값을 함께 내려주도록 바꾸고 마운트할 때의 조회를 제거

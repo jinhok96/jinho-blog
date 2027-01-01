@@ -31,6 +31,7 @@ const jsonLd = generateCollectionPageJsonLd({
 });
 
 const CATEGORY_OPTIONS: SelectOption<ProjectCategory>[] = [
+  { key: 'loword', label: PROJECT_CATEGORY_MAP.loword },
   { key: 'tripmoney', label: PROJECT_CATEGORY_MAP.tripmoney },
   { key: 'personal', label: <SafeHTML html={nbsp(PROJECT_CATEGORY_MAP.personal)} /> },
 ];

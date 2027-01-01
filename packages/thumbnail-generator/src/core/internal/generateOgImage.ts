@@ -18,7 +18,8 @@ type GenerateOgImageParams = {
 export async function generateOgImage({ inputPath, outputPath }: GenerateOgImageParams): Promise<void> {
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
 
-  await sharp(inputPath)
+  // 경로로 넘기면 sharp가 파일을 잡고 있어 Windows에서 호출부가 입력 파일을 지우지 못함
+  await sharp(fs.readFileSync(inputPath))
     .resize(OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT, { fit: 'cover' })
     .jpeg({ quality: 85, mozjpeg: true })
     .toFile(outputPath);

@@ -11,6 +11,7 @@ const mocks = vi.hoisted(() => {
 
 vi.mock('fs', () => ({
   mkdirSync: vi.fn(),
+  readFileSync: vi.fn(),
 }));
 
 vi.mock('sharp', () => ({
@@ -22,10 +23,13 @@ import * as fs from 'fs';
 import { generateOgImage, OG_IMAGE_HEIGHT, OG_IMAGE_WIDTH } from './generateOgImage.js';
 
 const mockMkdirSync = vi.mocked(fs.mkdirSync);
+const mockReadFileSync = vi.mocked(fs.readFileSync);
+const inputBuffer = Buffer.from('thumb');
 
 beforeEach(() => {
   vi.clearAllMocks();
 
+  mockReadFileSync.mockReturnValue(inputBuffer);
   mocks.mockToFile.mockResolvedValue({});
   mocks.mockJpeg.mockReturnValue({ toFile: mocks.mockToFile });
   mocks.mockResize.mockReturnValue({ jpeg: mocks.mockJpeg });
@@ -40,7 +44,8 @@ describe('generateOgImage', () => {
 
   it('입력 이미지를 1200x630 cover로 리사이즈한다', async () => {
     await generateOgImage({ inputPath: '/in/thumb.webp', outputPath: '/out/og/thumb.jpg' });
-    expect(mocks.mockSharp).toHaveBeenCalledWith('/in/thumb.webp');
+    expect(mockReadFileSync).toHaveBeenCalledWith('/in/thumb.webp');
+    expect(mocks.mockSharp).toHaveBeenCalledWith(inputBuffer);
     expect(mocks.mockResize).toHaveBeenCalledWith(OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT, { fit: 'cover' });
   });
 

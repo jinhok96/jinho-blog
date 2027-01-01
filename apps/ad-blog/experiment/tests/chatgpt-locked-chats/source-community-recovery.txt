@@ -1,0 +1,28 @@
+# 가져온 시각: 2027-01-01T17:09:48Z
+# 원본: https://community.openai.com/t/feature-request-allow-recovery-of-forgotten-locked-chats-pin-without-deleting-conversations/1445129
+# 방법: Discourse 공개 JSON
+
+Feature Request: Allow Recovery of Forgotten Locked Chats PIN Without Deleting Conversations
+posts 2 · created 2026-12-22T02:00:16.472Z · last 2026-12-30T20:15:04.649Z · closed True
+
+[1] user (-) · 2026-12-22T02:00:16.542Z · -
+Hello OpenAI Team,
+I would like to suggest an improvement to ChatGPT’s Locked Chats feature.
+Currently, if a user forgets their account PIN, the only available recovery option is to reset it, which permanently deletes ALL locked conversations and their associated protected files.
+I believe this creates an unnecessarily difficult situation for users who have important conversations stored in Locked Chats.
+I would like to propose introducing a secure recovery option that allows users to regain access to their locked conversations without deleting them.
+Some possible solutions include:
+Email verification: Verify ownership of the account through its registered email address before allowing a PIN change.
+Account authentication: Require the user to reauthenticate their OpenAI account before setting a new PIN.
+Recovery codes: Allow users to generate backup recovery codes when initially setting up their PIN.
+Security waiting period: Introduce a waiting period and additional verification before allowing a forgotten PIN to be changed.
+I understand that Locked Chats are designed to provide additional privacy and security. I am not suggesting removing that protection. I am suggesting providing a secure recovery mechanism for legitimate account owners.
+Losing access to important conversations permanently because of a forgotten PIN is a significant drawback.
+Please consider introducing a way to recover or change a forgotten PIN without deleting existing locked conversations.
+Thank you for considering this suggestion.
+
+[2] staff (OpenAI Support) · 2026-12-30T20:15:04.649Z · -
+Hey @brahmbhattjash749, Welcome to the community!I can see why having a secure recovery option would be helpful, especially when you've got important conversations saved in Locked Chats.Currently, changing your PIN requires your existing PIN, while resetting a forgotten one permanently deletes your locked chats and content protected only by that PIN.If you've previously enabled Face ID, Touch ID or device unlock on mobile, you may still be able to access your chats through Projects > Locked chats.I'll pass along your suggestions around recovery codes and additional verification. While I can't share implementation timelines or ongoing updates, I appreciate you thinking about both privacy and accessibility!~AD
+
+[3] staff (-) · 2026-12-30T20:15:09.311Z · -
+

@@ -1,0 +1,54 @@
+# 가져온 시각: 2027-01-01T17:09:40Z
+# 원본: https://community.openai.com/t/cannot-remove-or-disable-my-chatgpt-account-pin/1411790
+# 방법: Discourse 공개 JSON
+
+Cannot remove or disable my ChatGPT account PIN
+posts 8 · created 2026-11-02T00:30:59.740Z · last 2026-11-06T15:18:36.562Z · closed True
+
+[1] user (-) · 2026-11-02T00:30:59.817Z · -
+Hi everyone,
+I accidentally set a PIN for Locked chats and would like to remove it completely rather than just change it.
+I found the official instructions for changing or resetting a PIN. However, the instructions say that resetting the PIN permanently deletes locked chats and content protected only by the old PIN. I’d like to keep my chats and files, so I’m looking for a supported way to remove the PIN without deleting them.
+Is there a way to turn off the account PIN while keeping all my chats and files?
+Thanks for your help!
+
+[2] user (OpenAI Staff) · 2026-11-02T19:34:18.785Z · -
+Hey,
+Thanks for your question.
+If you don’t have any locked chats (you haven’t locked any chats), then using the Reset PIN option won’t delete any chats or content and once it asks you to create a new PIN, if you close that dialog you will be back into the state of having no Account PIN on your account.
+If you do have locked chats, you would need to unlock them to remove them from the Locked Chats project and have them back into your main chats list in order for the Reset PIN process to not delete them.
+Let me know if that helps.
+Gaspard
+
+[3] user (-) · 2026-11-03T06:36:51.206Z · -
+Hi Gaspard, thanks for the explanation!
+I don’t currently have any locked chats, so I followed your suggestion and tried resetting the PIN. Unfortunately, after about 30 seconds I get “Locked chats are temporarily unavailable” and never reach the screen to create a new PIN. I’m still prompted for my existing PIN when I open Locked Chats again.
+I’ve tried signing out and back in, reinstalling the Android app, turning off MFA, and using the web version, but the reset still fails. The browser logs show HTTP 500 “Request timeout” after about 30 seconds. Support confirmed a server timeout but couldn’t confirm the final PIN state or whether all locked chats were deleted.
+I’ve sent the logs and a screen recording to Support. If you could help look into this or point me in the right direction, I’d really appreciate it.
+
+[4] user (OpenAI Staff) · 2026-11-05T23:06:53.304Z · -
+Hey,
+We made a fix. Can you try again and let me know if it works for you? You might need to try on the web if you still get an error on Android.
+Thank you.
+Gaspard
+
+[5] user (-) · 2026-11-06T03:04:40.866Z · -
+Hi Gaspard,
+Thank you so much for fixing this! I tested it and was able to remove my PIN successfully.
+I noticed that “Locked chats” still appears under Projects on both my computer and phone. Clicking it prompts me to create a new PIN. It doesn’t affect normal use, but it’s something you might want to look into when you have time.
+Thanks again for your help!
+
+[6] user (OpenAI Staff) · 2026-11-06T04:44:05.850Z · -
+Hey,
+Glad to hear! As for the project still appearing that is expected for now. Would you prefer that it goes away when you don’t have an Account PIN set?
+Gaspard
+
+[7] user (-) · 2026-11-06T07:03:49.713Z · -
+I think either approach could work, as long as it’s consistent: the Locked chats project could always be visible, including for users who have never set a PIN, so they can discover the feature. Alternatively, it could appear only when a PIN is set, and be hidden when the PIN is removed or hasn’t been set yet.
+I’d prefer the second option, as it would keep the Projects list cleaner.
+
+[8] staff (OpenAI Support) · 2026-11-06T15:18:36.562Z · -
+Hi @xycq, glad you were able to remove the PIN successfully. Thanks for confirming and sharing your preference about the Locked chats project.Hiren
+
+[9] staff (-) · 2026-11-06T15:18:53.967Z · -
+

@@ -1,0 +1,9 @@
+# 가져온 시각: 2027-01-01T17:09:50Z
+# 원본: https://community.openai.com/t/allow-locked-chats-within-projects/1426359
+# 방법: Discourse 공개 JSON
+
+Allow locked chats within projects
+posts 1 · created 2026-12-06T18:31:32.573Z · last 2026-12-06T18:31:32.630Z · closed False
+
+[1] user (-) · 2026-12-06T18:31:32.630Z · -
+Chats within projects don’t have the ability to be locked. The only way to lock chat is to remove them from the project and then be individual chats.

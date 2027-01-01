@@ -35,7 +35,7 @@
 | 환경           | ![Node.js][badge-nodejs] ![pnpm][badge-pnpm] ![Turborepo][badge-turborepo]     |
 | 프레임워크     | ![Next.js][badge-nextjs] ![React][badge-react] ![TypeScript][badge-typescript] |
 | UI, 라이브러리 | ![Tailwind CSS][badge-tailwind] ![Zustand][badge-zustand]                      |
-| 개발           | ![ESLint][badge-eslint] ![Prettier][badge-prettier]                            |
+| 개발           | ![Biome][badge-biome]                                                          |
 | 테스트         | ![Vitest][badge-vitest] ![Codecov][badge-codecov]                              |
 | AI             | ![Gemini API][badge-gemini]                                                    |
 | 배포           | ![Vercel][badge-vercel]                                                        |
@@ -190,15 +190,14 @@ MDX 기반 콘텐츠를 읽고 가공합니다.
 <!-- Tech stack badges -->
 
 [badge-nodejs]: https://img.shields.io/badge/Node.js_24-339933?style=flat&logo=nodedotjs&logoColor=white
-[badge-pnpm]: https://img.shields.io/badge/pnpm_10-F69220?style=flat&logo=pnpm&logoColor=white
+[badge-pnpm]: https://img.shields.io/badge/pnpm_12-F69220?style=flat&logo=pnpm&logoColor=white
 [badge-nextjs]: https://img.shields.io/badge/Next.js_16-000000?style=flat&logo=nextdotjs&logoColor=white
 [badge-react]: https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black
-[badge-typescript]: https://img.shields.io/badge/TypeScript_5-3178C6?style=flat&logo=typescript&logoColor=white
+[badge-typescript]: https://img.shields.io/badge/TypeScript_7-3178C6?style=flat&logo=typescript&logoColor=white
 [badge-tailwind]: https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat&logo=tailwindcss&logoColor=white
 [badge-zustand]: https://img.shields.io/badge/Zustand_5-443E38?style=flat&logo=zustand&logoColor=white
 [badge-turborepo]: https://img.shields.io/badge/Turborepo-EF4444?style=flat&logo=turborepo&logoColor=white
-[badge-eslint]: https://img.shields.io/badge/ESLint_9-4B32C3?style=flat&logo=eslint&logoColor=white
-[badge-prettier]: https://img.shields.io/badge/Prettier_3-F7B93E?style=flat&logo=prettier&logoColor=black
+[badge-biome]: https://img.shields.io/badge/Biome_2-60A5FA?style=flat&logo=biome&logoColor=white
 [badge-vitest]: https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white
 [badge-codecov]: https://img.shields.io/badge/Codecov-F01F7A?style=flat&logo=codecov&logoColor=white
 [badge-gemini]: https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white

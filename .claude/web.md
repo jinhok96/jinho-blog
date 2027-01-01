@@ -40,7 +40,7 @@ import { Project } from '@/entities/project';
 
 ## Import 순서
 
-ESLint 자동 정렬 (`pnpm lint`):
+Biome 자동 정렬 (`pnpm lint`):
 
 **반드시 pnpm lint 먼저 시도**
 

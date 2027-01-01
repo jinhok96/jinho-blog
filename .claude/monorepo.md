@@ -41,7 +41,8 @@ Turborepo가 `turbo.json`의 `dependsOn: ["^build"]`로 자동 관리:
 ```bash
 pnpm dev           # 모든 워크스페이스 개발 서버
 pnpm build         # 의존성 순서대로 빌드 (테스트 포함)
-pnpm lint          # 전체 린팅 (lf + eslint + type-check) + 자동 수정
+pnpm lint          # 전체 린팅 (biome + type-check) + 자동 수정
+pnpm biome:ci      # 수정 없이 Biome 검사만 (CI와 동일)
 pnpm type-check    # TypeScript 타입 검사
 pnpm test          # 전체 테스트
 
@@ -54,7 +55,8 @@ pnpm --filter @jinho-blog/web dev
 - [turbo.json](turbo.json)
 - [package.json](package.json)
 - [apps/web/tsconfig.json](apps/web/tsconfig.json)
-- [apps/web/eslint.config.mjs](apps/web/eslint.config.mjs)
+- [biome.json](biome.json) (공통), [apps/web/biome.json](apps/web/biome.json), [apps/ad-blog/biome.json](apps/ad-blog/biome.json) (Tailwind·레이어 규칙)
+- [biome-plugins/layer-boundaries.grit](biome-plugins/layer-boundaries.grit) (FSD 레이어 경계 규칙)
 - [apps/web/next.config.ts](apps/web/next.config.ts)
 
 ## 배포 (Vercel)
@@ -83,17 +85,22 @@ import type { BlogMetadata } from '@jinho-blog/shared';
 import { BlogMetadata } from '@jinho-blog/shared';
 ```
 
-## Prettier 설정
+## Biome 설정
+
+린트·포맷·import 정렬을 Biome 하나로 처리. 루트 [biome.json](biome.json)이 공통 규칙이고 앱은 `extends: "//"`로 상속한다.
 
 | 옵션 | 값 |
 |------|-----|
-| `tabWidth` | `2` |
-| `useTabs` | `false` |
-| `singleQuote` | `true` |
-| `trailingComma` | `'all'` |
-| `printWidth` | `120` |
-| `endOfLine` | `'lf'` |
-| `singleAttributePerLine` | `true` |
+| `indentStyle` / `indentWidth` | `space` / `2` |
+| `quoteStyle` | `single` (JSX는 `double`) |
+| `arrowParentheses` | `asNeeded` |
+| `lineWidth` | `120` |
+| `lineEnding` | `lf` |
+| `attributePosition` | `multiline` |
+
+- 레이어·슬라이스 경계는 GritQL 플러그인이 검사 (앱에만 적용)
+- Tailwind 클래스 정렬·축약·충돌은 앱별 `tailwind.stylesheet` 기준으로 검사
+- 규칙 예외는 `// biome-ignore lint/<그룹>/<규칙>: 이유`
 
 ## Monorepo 체크리스트
 

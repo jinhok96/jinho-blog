@@ -8,23 +8,15 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "lint": "concurrently \"pnpm run lf\" \"pnpm run eslint\" \"pnpm run type-check\"",
-    "lf": "prettier --write -l --end-of-line lf src",
-    "eslint": "eslint src --fix --ext .ts,.tsx",
+    "lint": "pnpm run biome && pnpm run type-check",
+    "biome": "biome check --write src",
     "type-check": "tsc --noEmit"
   },
   "peerDependencies": {
     "react": "^19.2.1"
   },
   "devDependencies": {
-    "@types/react": "^19",
-    "@typescript-eslint/eslint-plugin": "^8.49.0",
-    "@typescript-eslint/parser": "^8.49.0",
-    "concurrently": "^9.2.1",
-    "eslint": "^9.39.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-simple-import-sort": "^12.1.1",
-    "prettier": "^3.7.4",
-    "typescript": "^5"
+    "@types/react": "19.3.4",
+    "typescript": "^7.1.2"
   }
 }

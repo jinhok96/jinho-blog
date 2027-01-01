@@ -1,6 +1,6 @@
 {
-  // ESLint 모노레포 설정
-  "eslint.useFlatConfig": true,
+  // Biome 설정
+  "biome.enabled": true,
   "editor.codeActionsOnSave": {
     "source.organizeImports": "never"
   },

@@ -17,7 +17,7 @@
       "@jinho-blog/shared": ["../shared/src"],
       "@jinho-blog/thumbnail-generator": ["../thumbnail-generator/src/index.ts"]
     },
-    "types": ["ts-node", "vitest/importMeta"]
+    "types": ["node", "vitest/importMeta"]
   },
   "include": ["src/**/*", "scripts/**/*"],
   "exclude": ["node_modules", "dist"]

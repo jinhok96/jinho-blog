@@ -1,11 +1,11 @@
 import type { ReactNode } from 'react';
 
+import * as fs from 'node:fs';
+import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { Resvg } from '@resvg/resvg-js';
-import * as fs from 'fs';
-import * as path from 'path';
 import satori from 'satori';
 import sharp from 'sharp';
-import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const FONT_PATH = path.join(__dirname, '../../../assets/Pretendard-Black.ttf');
@@ -44,6 +44,8 @@ export async function generateThumbnail({ title, outputPath }: GenerateThumbnail
             props: {
               style: {
                 display: 'flex',
+                // satori 기본값이 content-box라 지정하지 않으면 width에 좌우 여백이 더해짐
+                boxSizing: 'border-box',
                 width: '100%',
                 flex: 1,
                 flexDirection: 'column',

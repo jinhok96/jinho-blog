@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 async function loadJsonLd() {
   vi.resetModules();
   vi.stubEnv('NEXT_PUBLIC_SITE_URL', 'https://my-blog.com');
-  return import('./jsonLd');
+  return import('./buildJsonLd');
 }
 
 afterEach(() => {

@@ -1,7 +1,7 @@
 'use client';
 
-import type { ButtonProps } from '@/core/ui/button/types';
 import type { ButtonHTMLAttributes, DetailedHTMLProps, TouchEventHandler } from 'react';
+import type { ButtonProps } from '@/core/ui/button/types';
 
 import { usePressable } from '@/core/hooks';
 import { buttonVariants } from '@/core/ui/button/variants';

@@ -46,6 +46,7 @@ function latestModified(items: ContentItem[]): Date {
   if (!items.length) return new Date();
   return items.reduce<Date>((latest, item) => {
     const current = toLastModified(item);
+    // biome-ignore lint/complexity/useMathMinMax: Date 비교라 Math.max를 쓸 수 없음
     return current > latest ? current : latest;
   }, new Date(0));
 }

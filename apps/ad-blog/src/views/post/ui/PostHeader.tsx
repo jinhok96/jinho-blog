@@ -23,33 +23,14 @@ export function PostHeader({ post }: Props) {
       {/* 초안은 개발 서버에서만 노출되므로 배포 결과에는 나타나지 않음 */}
       {draft && (
         <p>
-          <span
-            className={`
-              inline-block rounded-md bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-900
-              dark:bg-amber-900 dark:text-amber-100
-            `}
-          >
+          <span className="inline-block rounded-md bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-900 dark:bg-amber-900 dark:text-amber-100">
             Draft
           </span>
         </p>
       )}
 
-      <h1
-        className={`
-          text-3xl/tight font-bold tracking-tight text-balance
-          sm:text-4xl/tight
-        `}
-      >
-        {title}
-      </h1>
-      <p
-        className={`
-          text-lg text-pretty text-muted
-          sm:text-xl
-        `}
-      >
-        {description}
-      </p>
+      <h1 className="text-3xl/tight font-bold tracking-tight text-balance sm:text-4xl/tight">{title}</h1>
+      <p className="text-lg text-pretty text-muted sm:text-xl">{description}</p>
 
       <dl className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
         {/* 작성 주체 노출: 소개 페이지로 연결해 책임 소재를 명시 */}
@@ -58,10 +39,7 @@ export function PostHeader({ post }: Props) {
           <dd>
             <Link
               href="/about"
-              className={`
-                font-medium text-accent underline-offset-4
-                hover:underline
-              `}
+              className="font-medium text-accent underline-offset-4 hover:underline"
             >
               {AUTHOR_NAME}
             </Link>
@@ -90,10 +68,7 @@ export function PostHeader({ post }: Props) {
           <dd>
             <Link
               href={categoryPath(category)}
-              className={`
-                font-medium text-accent underline-offset-4
-                hover:underline
-              `}
+              className="font-medium text-accent underline-offset-4 hover:underline"
             >
               {CATEGORY_MAP[category].name}
             </Link>

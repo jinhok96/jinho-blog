@@ -1,5 +1,5 @@
-import type { Button } from '@/core/ui';
 import type { ComponentProps, PropsWithChildren } from 'react';
+import type { Button } from '@/core/ui';
 
 export type DropdownPosition = 'bottomLeft' | 'bottomRight' | 'topLeft' | 'topRight';
 

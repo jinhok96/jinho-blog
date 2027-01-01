@@ -1,7 +1,7 @@
+import type { ReactNode } from 'react';
 import type { TocItem } from '@/core/mdx';
 import type { BreadcrumbItem } from '@/core/seo';
 import type { AdjacentPosts, Post } from '@/entities/post';
-import type { ReactNode } from 'react';
 
 import { AdSlot } from '@/core/ads';
 import { Breadcrumbs, Container, Prose, Toc } from '@/core/ui';
@@ -31,10 +31,7 @@ export function PostView({ post, content, toc, relatedPosts, adjacentPosts, brea
     <>
       <Container
         size="narrow"
-        className={`
-          py-8
-          sm:py-12
-        `}
+        className="py-8 sm:py-12"
       >
         <Breadcrumbs
           items={breadcrumbs}

@@ -36,14 +36,11 @@ export function TechStackBadge({ className, tech }: Props) {
 
   return (
     <div className={cn('@container relative', className)}>
-      {/* 아이콘 */}
+      {/* 아이콘: 터치로 라벨을 잠시 보여 주는 보조 동작이며, 같은 정보를 이미지 alt가 제공한다 */}
+      {/* biome-ignore lint/a11y/noStaticElementInteractions: 위 설명 참고 */}
+      {/* biome-ignore lint/a11y/useKeyWithClickEvents: 위 설명 참고 */}
       <div
-        className={`
-          peer aspect-square w-full overflow-hidden rounded-md bg-background p-1 shadow-md
-          @min-[2.5rem]:rounded-lg @min-[2.5rem]:p-1.5
-          @min-[3rem]:p-2
-          dark:bg-foreground-2
-        `}
+        className="peer aspect-square w-full overflow-hidden rounded-md bg-background p-1 shadow-md @min-[2.5rem]:rounded-lg @min-[2.5rem]:p-1.5 @min-[3rem]:p-2 dark:bg-foreground-2"
         onClick={handleImageClick}
         ref={ref}
       >
@@ -60,13 +57,7 @@ export function TechStackBadge({ className, tech }: Props) {
       <div
         aria-hidden="true"
         className={cn(
-          `
-            pointer-events-none absolute bottom-full left-1/2 mb-2 size-fit -translate-x-1/2 rounded-lg bg-foreground-7
-            px-2 py-1 text-center align-text-bottom font-body-14 leading-tight text-background opacity-0
-            backdrop-blur-sm select-none animated-100
-            peer-hover:opacity-100
-            dark:font-medium
-          `,
+          'pointer-events-none absolute bottom-full left-1/2 mb-2 size-fit -translate-x-1/2 rounded-lg bg-foreground-7 px-2 py-1 text-center align-text-bottom font-body-14 leading-tight text-background opacity-0 backdrop-blur-sm select-none animated-100 peer-hover:opacity-100 dark:font-medium',
           isVisible && 'touch:opacity-100',
         )}
       >

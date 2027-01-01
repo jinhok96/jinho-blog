@@ -1,5 +1,5 @@
-import type { AdjacentPosts, CategorySummary, Post, PostListOptions } from '@/entities/post/types';
 import type { PaginatedResult } from '@jinho-blog/shared';
+import type { AdjacentPosts, CategorySummary, Post, PostListOptions } from '@/entities/post/types';
 
 import { paginateContentWithMeta, sortContent } from '@jinho-blog/mdx-handler';
 

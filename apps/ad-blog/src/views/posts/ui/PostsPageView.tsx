@@ -19,12 +19,7 @@ type Props = {
  */
 export function PostsPageView({ posts, currentPage, totalPages, breadcrumbs }: Props) {
   return (
-    <Container
-      className={`
-        py-8
-        sm:py-12
-      `}
-    >
+    <Container className="py-8 sm:py-12">
       <Breadcrumbs
         items={breadcrumbs}
         className="mb-6"

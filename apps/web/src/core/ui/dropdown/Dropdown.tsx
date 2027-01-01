@@ -115,7 +115,7 @@ function Container({ children, className, contentClassName, position = 'bottomLe
         'absolute flex-col-start overflow-hidden animated-150',
         DROPDOWN_POSITION_CLASSNAME_MAP[position],
         isOpen && 'visible opacity-100',
-        !isOpen && 'invisible opacity-0 scale-75',
+        !isOpen && 'invisible scale-75 opacity-0',
         !isOpen && {
           'origin-top-left': position === 'bottomLeft',
           'origin-top-right': position === 'bottomRight',

@@ -1,5 +1,5 @@
-import { execFileSync } from 'child_process';
-import { setTimeout as sleep } from 'timers/promises';
+import { execFileSync } from 'node:child_process';
+import { setTimeout as sleep } from 'node:timers/promises';
 
 import { SITE_INDEXABLE, SITE_URL } from '../src/core/config';
 import { contentConfig } from '../src/core/content';

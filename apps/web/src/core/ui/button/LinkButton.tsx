@@ -1,7 +1,7 @@
 'use client';
 
-import type { ButtonProps } from '@/core/ui/button/types';
 import type { ComponentProps, TouchEventHandler } from 'react';
+import type { ButtonProps } from '@/core/ui/button/types';
 
 import Link from 'next/link';
 

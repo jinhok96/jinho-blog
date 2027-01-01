@@ -1,3 +1,4 @@
+import type { ErrorResponse } from '@jinho-blog/shared';
 import type {
   FetchWithRetryOptions,
   FetchWithTimeoutOptions,
@@ -6,7 +7,6 @@ import type {
   HttpResponse,
   HttpResponseDefault,
 } from '@/core/http/internal/types';
-import type { ErrorResponse } from '@jinho-blog/shared';
 
 import { ERROR_CODES } from '@jinho-blog/shared';
 
@@ -35,7 +35,7 @@ async function fetchWithTimeout(url: string | URL | Request, options: FetchWithT
   } catch (error) {
     if (error instanceof Error && error.name === 'TimeoutError')
       console.error(`FetchWithTimeout(타임아웃: ${timeout / 1000}초)`);
-    else if (signal.aborted) console.error(`FetchWithTimeout(취소 요청됨)`, error);
+    else if (signal.aborted) console.error('FetchWithTimeout(취소 요청됨)', error);
     else console.error('FetchWithTimeout(기타)', error);
 
     throw error;

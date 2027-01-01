@@ -18,7 +18,7 @@ vi.mock('sharp', () => ({
   default: mocks.mockSharp,
 }));
 
-import * as fs from 'fs';
+import * as fs from 'node:fs';
 
 import { generateOgImage, OG_IMAGE_HEIGHT, OG_IMAGE_WIDTH } from './generateOgImage.js';
 

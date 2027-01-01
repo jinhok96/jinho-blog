@@ -1,5 +1,5 @@
-import type { Category } from '@/core/config';
 import type { Metadata } from 'next';
+import type { Category } from '@/core/config';
 
 import { notFound } from 'next/navigation';
 

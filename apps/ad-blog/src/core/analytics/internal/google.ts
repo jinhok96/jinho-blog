@@ -96,11 +96,13 @@ export type GtagTarget = {
  */
 export function initGtag(target: GtagTarget, measurementId: string): void {
   target.dataLayer ??= [];
-  const gtag = (target.gtag ??= function gtag() {
+  target.gtag ??= function gtag() {
     // gtag.js는 dataLayer의 arguments 객체만 gtag 명령으로 처리 (rest 파라미터 배열을 넣으면 명령으로 인식되지 않음)
-    // eslint-disable-next-line prefer-rest-params
-    (target.dataLayer ??= []).push(arguments);
-  });
+    target.dataLayer ??= [];
+    // biome-ignore lint/complexity/noArguments: gtag.js가 arguments 객체를 요구
+    target.dataLayer.push(arguments);
+  };
+  const { gtag } = target;
 
   gtag('consent', 'default', getConsentDefault());
   gtag('js', new Date());

@@ -1,2 +1,3 @@
-export { type MdxResult, renderMdx, type RenderMdxOptions } from './internal/renderMdx';
 export type { TocItem } from 'remark-flexible-toc';
+
+export { type MdxResult, type RenderMdxOptions, renderMdx } from './internal/renderMdx';

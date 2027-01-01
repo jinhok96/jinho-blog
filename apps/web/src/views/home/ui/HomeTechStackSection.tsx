@@ -15,20 +15,12 @@ function TechStacks({ label, stacks }: TechStacksProps) {
     <div className="size-fit">
       <p className="mb-4 font-caption-14 text-foreground-6">{label}</p>
 
-      <ul
-        className={`
-          grid w-fit grid-cols-3 gap-2
-          tablet:gap-2.5
-        `}
-      >
+      <ul className="grid w-fit grid-cols-3 gap-2 tablet:gap-2.5">
         {stacks.map(item => (
           <li key={item}>
             <TechStackBadge
               tech={item}
-              className={`
-                size-10
-                tablet:size-11
-              `}
+              className="size-10 tablet:size-11"
             />
           </li>
         ))}
@@ -44,12 +36,7 @@ export function HomeTechStackSection() {
     <HomeSection id={id}>
       <HomeSection.Header label={label}>아래 기술과 도구를 사용할 수 있어요</HomeSection.Header>
 
-      <div
-        className={`
-          grid size-fit grid-cols-2 gap-x-10 gap-y-8
-          tablet:grid-cols-3 tablet:gap-x-12 tablet:gap-y-10
-        `}
-      >
+      <div className="grid size-fit grid-cols-2 gap-x-10 gap-y-8 tablet:grid-cols-3 tablet:gap-x-12 tablet:gap-y-10">
         <TechStacks
           label="프론트엔드"
           stacks={['html', 'javascript', 'typescript', 'react', 'vue', 'nextjs', 'react-native']}

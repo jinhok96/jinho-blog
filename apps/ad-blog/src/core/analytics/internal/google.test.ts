@@ -2,7 +2,7 @@ import type { GtagTarget } from './google';
 
 import { describe, expect, it, vi } from 'vitest';
 
-import { CONSENT_REQUIRED_REGIONS, getConsentDefault, getGtagSrc, GTAG_SRC, initGtag } from './google';
+import { CONSENT_REQUIRED_REGIONS, GTAG_SRC, getConsentDefault, getGtagSrc, initGtag } from './google';
 
 const ID = 'G-TEST123';
 

@@ -37,6 +37,7 @@ export function HomeSlideTab() {
     target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: 마운트 시 한 번만 관찰을 시작
   useLayoutEffect(() => {
     if (!tabs.length) return;
 
@@ -71,14 +72,11 @@ export function HomeSlideTab() {
   }, []);
 
   return (
-    <div className="pointer-events-none sticky top-(--height-header) right-0 left-0 z-10 w-full px-layout">
+    <div className="pointer-events-none sticky inset-x-0 top-(--height-header) z-10 w-full px-layout">
       <SlideTab
         selectedIndex={selectedIndex}
         onTabChange={handleTabChange}
-        className={`
-          pointer-events-auto mx-auto scrollbar-hidden w-fit max-w-full rounded-full bg-foreground-2 p-2
-          backdrop-blur-md
-        `}
+        className="pointer-events-auto mx-auto w-fit max-w-full rounded-full bg-foreground-2 p-2 backdrop-blur-md scrollbar-hidden"
         indicatorClassName="rounded-full bg-white"
       >
         {tabs.map(({ id, label }, index) => (

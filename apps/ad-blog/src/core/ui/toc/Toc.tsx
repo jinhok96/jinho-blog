@@ -24,13 +24,7 @@ export function Toc({ toc, className }: Props) {
   return (
     <nav
       aria-label="On this page"
-      className={cn(
-        `
-          rounded-lg border border-border bg-surface p-4
-          sm:p-5
-        `,
-        className,
-      )}
+      className={cn('rounded-lg border border-border bg-surface p-4 sm:p-5', className)}
     >
       <p className="text-sm font-semibold">On this page</p>
       <ol className="mt-2 text-sm">
@@ -41,10 +35,7 @@ export function Toc({ toc, className }: Props) {
           >
             <a
               href={item.href}
-              className={`
-                inline-block py-1 text-muted underline-offset-4
-                hover:text-foreground hover:underline
-              `}
+              className="inline-block py-1 text-muted underline-offset-4 hover:text-foreground hover:underline"
             >
               {item.value}
             </a>

@@ -61,11 +61,7 @@ export default function RootLayout({ children, modal }: Props) {
         {/* 본문 바로가기: 포커스를 받을 때만 노출 */}
         <a
           href={`#${MAIN_CONTENT_ID}`}
-          className={`
-            sr-only
-            focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-modal focus:rounded-lg focus:bg-blue-7
-            focus:px-4 focus:py-2 focus:text-white
-          `}
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-modal focus:rounded-lg focus:bg-blue-7 focus:px-4 focus:py-2 focus:text-white"
         >
           본문 바로가기
         </a>

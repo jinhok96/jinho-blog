@@ -15,12 +15,7 @@ export function Header() {
 
   return (
     <header className="border-b border-border">
-      <Container
-        className={`
-          flex flex-wrap items-center justify-between gap-x-6 py-2
-          sm:py-3
-        `}
-      >
+      <Container className="flex flex-wrap items-center justify-between gap-x-6 py-2 sm:py-3">
         <Link
           href={HOME_PATH}
           className="inline-flex min-h-11 items-center text-lg font-bold tracking-tight"
@@ -35,10 +30,7 @@ export function Header() {
                 <li key={category}>
                   <Link
                     href={categoryPath(category)}
-                    className={`
-                      inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-muted
-                      hover:text-foreground
-                    `}
+                    className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-muted hover:text-foreground"
                   >
                     {CATEGORY_MAP[category].name}
                   </Link>

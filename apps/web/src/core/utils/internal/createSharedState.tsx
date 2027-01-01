@@ -30,6 +30,7 @@ export function createSharedState<TState extends Record<string, unknown>, TActio
 
     // actions는 useMemo로 안정적인 참조 유지
     // → actions만 사용하는 컴포넌트는 state 변경 시 리렌더링 안됨
+    // biome-ignore lint/correctness/useExhaustiveDependencies: set은 setState만 참조하므로 최초 1회만 생성
     const actions = useMemo(() => createActions(set), []);
 
     return (

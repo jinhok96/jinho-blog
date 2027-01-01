@@ -17,16 +17,10 @@ type LibraryLinkButtonProps = {
 function LibraryLinkButton({ slug, title, type }: LibraryLinkButtonProps) {
   return (
     <LinkButton
-      className={cn(
-        `
-          w-1/2 gap-2 p-4
-          desktop:p-5
-        `,
-        {
-          'flex-col-start': type === 'prev',
-          'flex-col-end': type === 'next',
-        },
-      )}
+      className={cn('w-1/2 gap-2 p-4 desktop:p-5', {
+        'flex-col-start': type === 'prev',
+        'flex-col-end': type === 'next',
+      })}
       color="background"
       size="md"
       variant="outline"

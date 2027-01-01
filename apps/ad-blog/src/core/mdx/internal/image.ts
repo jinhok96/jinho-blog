@@ -1,6 +1,6 @@
-import * as fs from 'fs';
+import * as fs from 'node:fs';
+import * as path from 'node:path';
 import { imageSize } from 'image-size';
-import * as path from 'path';
 
 import { VIDEO_EXTENSIONS } from '@jinho-blog/shared';
 

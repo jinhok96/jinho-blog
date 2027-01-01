@@ -66,12 +66,7 @@ export function Pagination({ basePath, currentPage, totalPages, className }: Pro
       aria-label="Pagination"
       className={className}
     >
-      <ul
-        className={`
-          flex items-center justify-between gap-1
-          sm:justify-center
-        `}
-      >
+      <ul className="flex items-center justify-between gap-1 sm:justify-center">
         <li>
           <StepLink
             href={currentPage > 1 ? paginatedPath(basePath, currentPage - 1) : null}
@@ -80,12 +75,7 @@ export function Pagination({ basePath, currentPage, totalPages, className }: Pro
           />
         </li>
 
-        <li
-          className={`
-            text-sm text-muted
-            sm:hidden
-          `}
-        >
+        <li className="text-sm text-muted sm:hidden">
           <span aria-hidden="true">
             {currentPage} / {totalPages}
           </span>
@@ -98,10 +88,7 @@ export function Pagination({ basePath, currentPage, totalPages, className }: Pro
           typeof item === 'number' ? (
             <li
               key={item}
-              className={`
-                hidden
-                sm:block
-              `}
+              className="hidden sm:block"
             >
               <Link
                 href={paginatedPath(basePath, item)}
@@ -119,10 +106,7 @@ export function Pagination({ basePath, currentPage, totalPages, className }: Pro
             <li
               key={item}
               aria-hidden="true"
-              className={`
-                hidden px-1 text-muted
-                sm:block
-              `}
+              className="hidden px-1 text-muted sm:block"
             >
               …
             </li>

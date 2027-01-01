@@ -47,10 +47,7 @@ export function RouteModal({ children }: Props) {
       role="dialog"
       aria-modal="true"
       aria-label="상세 보기"
-      className={`
-        fixed inset-0 z-modal flex-col-center h-screen w-screen justify-center overflow-hidden
-        tablet:pt-header tablet:px-layout tablet:pb-layout
-      `}
+      className="fixed inset-0 z-modal flex-col-center h-screen w-screen justify-center overflow-hidden tablet:pt-header tablet:pb-layout tablet:px-layout"
     >
       {/* 오버레이: 보조 기술에는 노출하지 않고, 닫기는 Escape 키와 닫기 버튼으로도 가능하다 */}
       <div
@@ -62,30 +59,18 @@ export function RouteModal({ children }: Props) {
       {/* 모달 콘텐츠 */}
       <div
         className={cn(
-          `
-            size-full overflow-hidden border-foreground-2 bg-background drop-shadow-2xl animated-150
-            dark:bg-gray-1
-            tablet:size-fit tablet:max-h-180 tablet:w-lg tablet:rounded-4xl tablet:border
-          `,
-          !isShow && 'opacity-0 translate-x-6 tablet:translate-x-0 tablet:translate-y-20 tablet:scale-85',
+          'size-full overflow-hidden border-foreground-2 bg-background drop-shadow-2xl animated-150 dark:bg-gray-1 tablet:size-fit tablet:max-h-180 tablet:w-lg tablet:rounded-4xl tablet:border',
+          !isShow && 'translate-x-6 opacity-0 tablet:translate-x-0 tablet:translate-y-20 tablet:scale-85',
         )}
       >
-        <div
-          className={`
-            relative size-full overflow-y-auto px-8
-            tablet:scrollbar-margin-6
-          `}
-        >
+        <div className="relative size-full overflow-y-auto px-8 tablet:scrollbar-margin-6">
           <div className="pt-8 pb-16">{children}</div>
         </div>
 
         {/* 닫기 버튼 */}
         <Button
           onClick={handleClose}
-          className={`
-            absolute top-5 right-5 size-11 p-3 text-foreground-5
-            hover:text-foreground-7
-          `}
+          className="absolute top-5 right-5 size-11 p-3 text-foreground-5 hover:text-foreground-7"
           aria-label="닫기"
           rounded
         >

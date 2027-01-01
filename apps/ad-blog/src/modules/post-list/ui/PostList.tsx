@@ -39,16 +39,7 @@ export function PostList({
   const adIndex = inFeedAd ? getInFeedAdIndex(posts.length) : null;
 
   return (
-    <ul
-      className={cn(
-        `
-          grid gap-6
-          sm:grid-cols-2
-          lg:grid-cols-3
-        `,
-        className,
-      )}
-    >
+    <ul className={cn('grid gap-6 sm:grid-cols-2 lg:grid-cols-3', className)}>
       {posts.map((post, index) => (
         <Fragment key={post.slug}>
           <li>
@@ -59,13 +50,7 @@ export function PostList({
             />
           </li>
           {index === adIndex && (
-            <li
-              className={`
-                col-span-full
-                empty:hidden
-                has-[ins[data-ad-status=unfilled]]:hidden
-              `}
-            >
+            <li className="col-span-full empty:hidden has-[ins[data-ad-status=unfilled]]:hidden">
               <AdSlot placement="listInFeed" />
             </li>
           )}

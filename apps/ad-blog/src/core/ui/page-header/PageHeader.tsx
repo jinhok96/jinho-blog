@@ -15,14 +15,7 @@ type Props = {
 export function PageHeader({ title, description, className }: Props) {
   return (
     <header className={cn('flex flex-col gap-2', className)}>
-      <h1
-        className={`
-          text-2xl font-bold tracking-tight text-balance
-          sm:text-3xl
-        `}
-      >
-        {title}
-      </h1>
+      <h1 className="text-2xl font-bold tracking-tight text-balance sm:text-3xl">{title}</h1>
       {description && <p className="text-pretty text-muted">{description}</p>}
     </header>
   );

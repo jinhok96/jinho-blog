@@ -9,17 +9,7 @@ import { Show } from '@/core/ui/wrapper';
 import { cn, formatDateToString } from '@/core/utils';
 
 export function ContentCardSection({ children }: PropsWithChildren) {
-  return (
-    <div
-      className={`
-        flex-col-center size-full grid-cols-2 gap-4
-        tablet:grid
-        desktop:grid-cols-3
-      `}
-    >
-      {children}
-    </div>
-  );
+  return <div className="flex-col-center size-full grid-cols-2 gap-4 tablet:grid desktop:grid-cols-3">{children}</div>;
 }
 
 type CardProps = ComponentProps<typeof LinkButton> & {
@@ -51,10 +41,7 @@ function Card({
     <LinkButton
       href={href}
       className={cn(
-        `
-          group size-full overflow-hidden rounded-2xl drop-shadow-lg drop-shadow-black/5
-          hover:scale-103
-        `,
+        'group size-full overflow-hidden rounded-2xl drop-shadow-lg drop-shadow-black/5 hover:scale-103',
         className,
       )}
       {...props}
@@ -80,14 +67,7 @@ function Card({
         </div>
       </Show>
 
-      <article
-        className={`
-          flex-col-start size-full gap-1.5 bg-background p-5 text-foreground animated-150
-          group-hover:bg-blue-6
-          dark:group-hover:bg-blue-5
-          light:group-hover:text-background
-        `}
-      >
+      <article className="flex-col-start size-full gap-1.5 bg-background p-5 text-foreground animated-150 group-hover:bg-blue-6 dark:group-hover:bg-blue-5 light:group-hover:text-background">
         {/* 카테고리, 작성일 */}
         <div className="flex-row-center w-full justify-between opacity-70">
           <p className="font-caption-14">{category}</p>

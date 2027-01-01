@@ -1,6 +1,6 @@
+import type { Metadata } from 'next';
 import type { Category } from '@/core/config';
 import type { BreadcrumbItem } from '@/core/seo';
-import type { Metadata } from 'next';
 
 import { CATEGORY_MAP } from '@/core/config';
 import { categoryPath, HOME_BREADCRUMB, paginatedPath, paginatedTitle } from '@/core/routes';

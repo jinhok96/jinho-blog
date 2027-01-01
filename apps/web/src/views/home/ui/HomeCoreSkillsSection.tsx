@@ -48,13 +48,7 @@ export function HomeCoreSkillsSection() {
     <HomeSection id={id}>
       <HomeSection.Header label={label}>사용자 경험을 개선하고 안정적으로 개발합니다</HomeSection.Header>
 
-      <div
-        className={`
-          grid size-full max-w-sm grid-cols-1 gap-12
-          tablet:max-w-5xl tablet:grid-cols-2 tablet:gap-x-6
-          desktop:grid-cols-3
-        `}
-      >
+      <div className="grid size-full max-w-sm grid-cols-1 gap-12 tablet:max-w-5xl tablet:grid-cols-2 tablet:gap-x-6 desktop:grid-cols-3">
         <Article
           src={CoreSkill2Image}
           alt="상황에 맞는 기술 선택을 나타내는 일러스트"

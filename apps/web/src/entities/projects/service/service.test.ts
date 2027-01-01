@@ -1,5 +1,5 @@
-import type { Project } from '@/entities/projects/types';
 import type { TechStack } from '@jinho-blog/shared';
+import type { Project } from '@/entities/projects/types';
 
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 

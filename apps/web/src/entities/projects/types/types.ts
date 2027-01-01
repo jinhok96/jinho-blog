@@ -1,5 +1,5 @@
-import type { ContentEntryOf } from '@/core/content';
 import type { PaginatedResult, ProjectCategory, SortOption, TechStack } from '@jinho-blog/shared';
+import type { ContentEntryOf } from '@/core/content';
 
 /** 프로젝트 (frontmatter + 빌드 생성 필드) */
 export type Project = ContentEntryOf<'projects'>;

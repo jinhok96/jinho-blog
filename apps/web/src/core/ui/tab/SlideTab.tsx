@@ -17,6 +17,11 @@ import { Button, Show } from '@/core/ui';
 import { cn, createSharedState } from '@/core/utils';
 
 const DEFAULT_INDICATOR_CLASSNAME = 'pointer-events-none inset-0 absolute h-full -z-10';
+
+function getScrollOffsetLeft(index: number, offsetLeft: number, offsetWidth: number) {
+  if (index === 0) return 0;
+  return offsetLeft - offsetWidth / 4;
+}
 const SPRING: Transition = { type: 'spring', damping: 30, stiffness: 300 };
 
 type SharedState = {
@@ -67,11 +72,6 @@ function SlideTabContent({
 
   const { selectedTabIndex, tabRefs } = useSharedState();
   const { setSelectedTabIndex, setIndicatorClassName } = useSharedActions();
-
-  const getScrollOffsetLeft = (index: number, offsetLeft: number, offsetWidth: number) => {
-    if (index === 0) return 0;
-    return offsetLeft - offsetWidth / 4;
-  };
 
   const updateIndicatorPosition = useCallback(() => {
     const selectedTab = tabRefs[selectedTabIndex];
@@ -141,7 +141,7 @@ function SlideTabContent({
 
   return (
     <div
-      className={cn('relative scrollbar-minimal flex-row-center overflow-x-auto scroll-smooth', className)}
+      className={cn('relative flex-row-center overflow-x-auto scroll-smooth scrollbar-minimal', className)}
       ref={scrollRef}
     >
       <div className={cn('flex-row-center shrink-0', itemContainerClassName)}>
